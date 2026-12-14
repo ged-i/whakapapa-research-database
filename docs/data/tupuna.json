@@ -4017,7 +4017,7 @@
   "birthplace": "",
   "mother": "Turikatuku",
   "father": "Hongi Hika",
-  "notes": "NZHistory: second son of Hongi Hika and Turikatuku; leader of Te Tahawai, principal residence Te Wainui; hapū Ngāpuhi, Ngāti Uru, Ngāi Tawake, Te Tahawai. TREATY CONTEXT: the Tribunal reports name him with Te Tahawai of Whangaroa (Grey's 1845 list — Stage 2 Part I Vol 1, p 395) and as 'Ngāti Uru of Whangaroa' (Vol 2, p 834). He signed He Whakaputanga (Stage 1, p 166). Vol 3, pp 1128–1130, sets out the Te Pupuke title contest 1880–91 from Horsley's #A57 report on the Otangaroa, Te Pupuke and Waihapa blocks.",
+  "notes": "NZHistory: second son of Hongi Hika and Turikatuku; leader of Te Tahawai, principal residence Te Wainui; hapū Ngāpuhi, Ngāti Uru, Ngāi Tawake, Te Tahawai. TREATY CONTEXT: the Tribunal reports name him with Te Tahawai of Whangaroa (Grey's 1845 list — Stage 2 Part I Vol 1, p 395) and as 'Ngāti Uru of Whangaroa' (Vol 2, p 834). He signed He Whakaputanga (Stage 1, p 166). Vol 3, pp 1128–1130, sets out the Te Pupuke title contest 1880–91 from Horsley's #A57 report on the Otangaroa, Te Pupuke and Waihapa blocks. NAMESAKE: the 'Hare Hongi' who went with Tareha's 1820 Kaipara taua (Walzl #R2 pp 35, 51) is Hongi's elder son, killed at Te Ika-ā-ranganui in 1825, whose name this Hāre took.",
   "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
   "identities": [
    {
@@ -4446,6 +4446,54 @@
     "document_url": "reports/Wai1040_G32_Robinson_Whangaroa_Archaeological_Survey_1992.pdf#page=3",
     "document_id": "",
     "note": "Robinson 1992 (Wai 1040 #G32), p 3. Secondary: Robinson reports the names on the plan; the plan itself (OLC 103) and Berghan's Old Land Claim file have not been checked"
+   },
+   {
+    "event_id": "E016-R2a",
+    "type": "Land transaction",
+    "date": "1856-12-22",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "With Ururoa, Hone Heke, Tāmati Wāka Nene, the Ngāti Rēhia chiefs Kingi Wiremu Hakiro and Te Pakira and 15 others, sells Taraire No 1 (Whangaroa, 2,700 acres) to the Crown for £300. The burial places Orotere and Tanaki, and 270 acres of Toro te Tana, are excepted.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=200",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 160"
+   },
+   {
+    "event_id": "E016-R2b",
+    "type": "Other",
+    "date": "1857-02",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Named with Tāmati Wāka, Patuone and Ururoa among the claimants of the Mawhe block, which Kemp asks authority to buy for £2,000.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=193",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 153 (citing O'Malley pp 342–343)"
+   },
+   {
+    "event_id": "E016-R2c",
+    "type": "Other",
+    "date": "1882",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Signs the 1882 Ngāpuhi petition direct to Queen Victoria (with Parore Te Awha, Maihi Paraone Kawiti, Hirini Taiwhanga and others) asking for a Royal Commission and a Māori Parliament.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=224",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 184"
    }
   ]
  },
@@ -4580,7 +4628,7 @@
   "birthplace": "",
   "mother": "Tuhikura",
   "father": "Te Hōtete",
-  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa.",
+  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa. NGĀTI RĒHIA: Munro EIC (2021) para 36 says Hongi's marriages tie Ngāti Rēhia to the Whangaroa hapū Ngāti Kura, Te Whānau Pani, Ngāti Kāwau, Kaitangata, Ngāti Rua, Ngāti Ruamahue, Ngātiuru, Te Tahawai and Ngāti Pākahi.",
   "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
   "identities": [],
   "events": [
@@ -4887,6 +4935,54 @@
     "document_url": "reports/Wai1040_G32_Robinson_Whangaroa_Archaeological_Survey_1992.pdf#page=3",
     "document_id": "",
     "note": "Robinson 1992 (Wai 1040 #G32), p 3. Robinson cites Hona pers. comm. and Lee 1980: 4, 8"
+   },
+   {
+    "event_id": "E017-R2a",
+    "type": "Marriage",
+    "date": "",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Married Turikatuku and Tangiwhare, daughters of Te Koki and Mutunga of Ngāti Rēhia. Turikatuku was the mother of Hāre Hongi and of Rongo (Hariata).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=72",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 32 and n 49 (citing Henare, Petrie & Puckey #A37 p 67 and Lee p 32); Munro EIC para 34 (PDF p 8)"
+   },
+   {
+    "event_id": "E017-R2b",
+    "type": "Other",
+    "date": "1819",
+    "place_type": "Place",
+    "place_ref": "Whangaroa",
+    "place_detail": "Whangaroa",
+    "latitude": -35.05,
+    "longitude": 173.74,
+    "description": "Leads an expedition to Whangaroa on hearing that people there had disturbed the bones of Mutunga, Turikatuku's parent.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=72",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 32 n 49 (citing #A37 pp 269–271)"
+   },
+   {
+    "event_id": "E017-R2c",
+    "type": "Other",
+    "date": "1827",
+    "place_type": "Place",
+    "place_ref": "Whangaroa",
+    "place_detail": "Whangaroa",
+    "latitude": -35.05,
+    "longitude": 173.74,
+    "description": "Turikatuku dies while accompanying Hongi on the war party against Ngāti Uru and Ngāti Pou of Whangaroa.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=72",
+    "document_id": "",
+    "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 32 n 49 (citing #A37 pp 269–271)"
    }
   ]
  },
