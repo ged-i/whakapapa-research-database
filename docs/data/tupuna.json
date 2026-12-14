@@ -2419,7 +2419,7 @@
   "birthplace": "",
   "mother": "Ani Tangiwhare",
   "father": "Tangiwhare",
-  "notes": "Died in Omaunu. Two death records with slightly different information. NOT the same man as Wiremu Ratana Snr / Wiremu Ratana Tamaho I of Mititai (d. 26 Dec 1954; daughters Elizabeth Mrs Adams, Lottie/Harata Mrs Martin Matiu, Ema Mrs Harrison) — the three succession orders of 19 Sep 1957, HK 28/172 (docs 1445525, 1396552, 1301211). 'Wiremu Tana' remains one of his names (Court, 8 Oct 2026). BDM: death registered twice in 1927 — reg. 1927012178 (Kaeo): d. 13 Feb 1927 at Omaunu, Pupuke, Tahaawai, aged 66, father Tangiwhare and mother Ani Tangiwhare, both of Pupuke, Tahaawai; reg. 1927012511 (Pupuke): Ngāpuhi, aged 70, father 'Tangawhare' (Pupuke, Ngāpuhi), mother Ani (Pupuke, Ngāti Pakihi). Wife Tura on both.",
+  "notes": "Died in Omaunu. Two death records with slightly different information. NOT the same man as Wiremu Ratana Snr / Wiremu Ratana Tamaho I of Mititai (d. 26 Dec 1954; daughters Elizabeth Mrs Adams, Lottie/Harata Mrs Martin Matiu, Ema Mrs Harrison) — the three succession orders of 19 Sep 1957, HK 28/172 (docs 1445525, 1396552, 1301211). 'Wiremu Tana' remains one of his names (Court, 8 Oct 2026). BDM: death registered twice in 1927 — reg. 1927012178 (Kaeo): d. 13 Feb 1927 at Omaunu, Pupuke, Tahaawai, aged 66, father Tangiwhare and mother Ani Tangiwhare, both of Pupuke, Tahaawai; reg. 1927012511 (Pupuke): Ngāpuhi, aged 70, father 'Tangawhare' (Pupuke, Ngāpuhi), mother Ani (Pupuke, Ngāti Pakihi). Wife Tura on both. TREATY CONTEXT: 'Tahaawai' on his 1927 death registration is very probably Te Tahawai, the Whangaroa hapū the Tribunal associates with Waitaruke, Pūpuke–Kaingapipiwai and Kāeo and with Ururoa and Hāre Hongi (Stage 2 Part I Vol 1, pp 131–132, 395). Te Tahawai is in the Whangaroa Papa Hapū grouping (2024); Wai 2382 (Tahawai) and Wai 2254 (Te Tahawai / Snowden descendants) are Te Tahawai claims.",
   "source": "https://drive.google.com/file/d/1PUQgjUGvdDGytfeg68-0NLKUY0kLCS3Y/view?usp=sharing",
   "identities": [
    {
@@ -3567,6 +3567,22 @@
     "document_url": "https://drive.google.com/file/d/1NC6fkyMfzgWLzcqBEm4zazbfn__s_tjF/view",
     "document_id": "PW-1428614",
     "note": ""
+   },
+   {
+    "event_id": "E003",
+    "type": "Other",
+    "date": "1857-10",
+    "place_type": "Place",
+    "place_ref": "Mangonui",
+    "place_detail": "Mangonui",
+    "latitude": -34.9904,
+    "longitude": 173.5313,
+    "description": "At Bell's Land Claims Commission inquiry into James Kemp's Whangaroa claims (OLC 599–602), he and Hāre Hongi endorse Heremaia's (Ngāti Uru) objection that the land was 'wrongfully sold'; Heremaia's boundaries ran from Puketī north to Torohanga and Mangaiti.",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol2_2023.pdf#page=215",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 2 (2023), p 639 (PDF p 215)"
    }
   ]
  },
@@ -3689,7 +3705,7 @@
   "birthplace": "",
   "mother": "",
   "father": "Arama Te Patara",
-  "notes": "Wife of Taniora Rihari (T003) and mother of Arama Taniora (T002). Transcription error 'Riha' on Arama Taniora's death certificate is resolved on Rihari Taniora's marriage certificate as 'Raiha Taniora'. Whānau (6 Oct 2026): daughter of (Arama) Te Patara, known as Raiha Arama before her marriage.\n\nDEATH AND CHILDREN (17 Oct 2026, doc 1428316): the Waikukupa 'List of Succession Orders' records 'Raiha Taniora (24-3-97)' — died 24 March 1897 — and the order of 16 Jul 1898 dividing her Waikukupa interest equally among seven children: Hoana Pereme f.a., Himi Taniora m.a., Hetaraka Taniora m.a., Arama Taniora m.a., Rihari Taniora m.a., Manga Taniora m. 6, Matire Taniora f. 4, with 'Taniora Rihari, Trustee for minors'. This is the earliest complete list of the family and fixes the births of Manga (c. 1892) and Matire (c. 1894).\n\nTE KOHANGA No. 1 (D015, resolved 26 Nov 2026 — the minutes show Rihipeti Arama was the wife of Arama Hohepa, childless, d. 1922): the 'Rihipeti Arama' who succeeded at Ahipara in 1896 and died 17 Dec 1922 cannot be Raiha, who had died in 1897. The 1896, 1922 and 1925 Te Kohanga events formerly shown here have been removed; the identity is kept on the record as contradicted.",
+  "notes": "Wife of Taniora Rihari (T003) and mother of Arama Taniora (T002). Transcription error 'Riha' on Arama Taniora's death certificate is resolved on Rihari Taniora's marriage certificate as 'Raiha Taniora'. Whānau (6 Oct 2026): daughter of (Arama) Te Patara, known as Raiha Arama before her marriage.\n\nDEATH AND CHILDREN (17 Oct 2026, doc 1428316): the Waikukupa 'List of Succession Orders' records 'Raiha Taniora (24-3-97)' — died 24 March 1897 — and the order of 16 Jul 1898 dividing her Waikukupa interest equally among seven children: Hoana Pereme f.a., Himi Taniora m.a., Hetaraka Taniora m.a., Arama Taniora m.a., Rihari Taniora m.a., Manga Taniora m. 6, Matire Taniora f. 4, with 'Taniora Rihari, Trustee for minors'. This is the earliest complete list of the family and fixes the births of Manga (c. 1892) and Matire (c. 1894).\n\nTE KOHANGA No. 1 (D015, resolved 26 Nov 2026 — the minutes show Rihipeti Arama was the wife of Arama Hohepa, childless, d. 1922): the 'Rihipeti Arama' who succeeded at Ahipara in 1896 and died 17 Dec 1922 cannot be Raiha, who had died in 1897. The 1896, 1922 and 1925 Te Kohanga events formerly shown here have been removed; the identity is kept on the record as contradicted. TREATY CONTEXT: the Tribunal (Stage 2 Part I Vol 1, pp 11, 132) places Ngāti Pakahi at Mangaiti Marae and with Ngāti Uru and Te Whānaupani at Te Patunga Marae, and describes Ngāti Pakahi of Mangaiti as closely related to Ngāti Uru. Her father Arama Te Patara held Mangaiti No 1, and her grandfather Patara Roro is recorded as Ngāti Uru (1880). Ngāti Pakahi, Ngāti Uru and Te Tahawai are all in the Whangaroa Papa Hapū grouping confirmed by the Minister on 24 Sep 2024.",
   "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing",
   "identities": [
    {
@@ -4001,7 +4017,7 @@
   "birthplace": "",
   "mother": "Turikatuku",
   "father": "Hongi Hika",
-  "notes": "NZHistory: second son of Hongi Hika and Turikatuku; leader of Te Tahawai, principal residence Te Wainui; hapū Ngāpuhi, Ngāti Uru, Ngāi Tawake, Te Tahawai.",
+  "notes": "NZHistory: second son of Hongi Hika and Turikatuku; leader of Te Tahawai, principal residence Te Wainui; hapū Ngāpuhi, Ngāti Uru, Ngāi Tawake, Te Tahawai. TREATY CONTEXT: the Tribunal reports name him with Te Tahawai of Whangaroa (Grey's 1845 list — Stage 2 Part I Vol 1, p 395) and as 'Ngāti Uru of Whangaroa' (Vol 2, p 834). He signed He Whakaputanga (Stage 1, p 166). Vol 3, pp 1128–1130, sets out the Te Pupuke title contest 1880–91 from Horsley's #A57 report on the Otangaroa, Te Pupuke and Waihapa blocks.",
   "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
   "identities": [
    {
@@ -4286,6 +4302,134 @@
     "document_url": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
     "document_id": "",
     "note": ""
+   },
+   {
+    "event_id": "E016",
+    "type": "Other",
+    "date": "1845-12",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Governor Grey lists 'Ururoa and Hongi (Te Tahawai of Whangaroa)' among the principal non-combatants of the Northern War; Ururoa nonetheless sent 130 men to protect Heke after Kororāreka.",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol1_2023.pdf#page=427",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 1 (2023), p 395 (PDF p 427)"
+   },
+   {
+    "event_id": "E017",
+    "type": "Other",
+    "date": "1857-10",
+    "place_type": "Place",
+    "place_ref": "Mangonui",
+    "place_detail": "Mangonui",
+    "latitude": -34.9904,
+    "longitude": 173.5313,
+    "description": "At Bell's Land Claims Commission inquiry into James Kemp's Whangaroa claims (OLC 599–602), Heremaia of Ngāti Uru objects that the land was 'wrongfully sold' and gives boundaries from Puketī north to Torohanga and Mangaiti; 'Hare Hongi, Rihari Te Kuri, and others indicated their endorsement of his evidence'.",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol2_2023.pdf#page=215",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 2 (2023), p 639 (PDF p 215)"
+   },
+   {
+    "event_id": "E018",
+    "type": "Other",
+    "date": "1858-03-30",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Gives evidence (OLC 1357) that he, Ururoa, Hira Te Puna and others intended 'Totara' at Lake Mawhe to be set aside for Ururoa's grandchildren by Raupane and Henry Davis Snowden; the gift was later contested and disallowed (1870).",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol2_2023.pdf#page=239",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 2 (2023), p 663 (PDF p 239)"
+   },
+   {
+    "event_id": "E019",
+    "type": "Other",
+    "date": "1874-12",
+    "place_type": "Place",
+    "place_ref": "Otangaroa",
+    "place_detail": "Otangaroa",
+    "latitude": -35.087,
+    "longitude": 173.6546,
+    "description": "Native Minister McLean is told that 'Hongi Hika' and Paora Ururoa will not allow the survey of the Otangaroa and Patoa blocks, because tāmana (advances) had been paid to three individuals without their knowledge or approval. (The report writes 'Hongi Hika'; in 1874 this is Hāre Hongi Hika.)",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=198",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 3 (2023), p 1190 (PDF p 198)"
+   },
+   {
+    "event_id": "E020",
+    "type": "Partition / land order",
+    "date": "1876-10",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Whangaroa Native Land Court: memorials of ownership ordered for Ohakui (43 acres) and another block to Hare Hongi and Paora Ururoa, and for Opuhuti No 3 and No 4 to Hare Hongi Hika, all without opposition (Whangaroa Minute Book 2).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=57",
+    "document_id": "",
+    "note": "Whangaroa Papa Hapū report (2006), p 57"
+   },
+   {
+    "event_id": "E021",
+    "type": "Other",
+    "date": "1877-09-25",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Petition of Hāre Hongi Hika and others to Parliament on the rating of Māori land: asks for the Rating Act to be translated into Māori, separate rates demands for each grantee, and customary land not to be rated (AJHR 1877, I-3, p 25).",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartII_prepublication_2025.pdf#page=365",
+    "document_id": "",
+    "note": "Stage 2, Part II (pre-publication, 2025), p 341 (PDF p 365)"
+   },
+   {
+    "event_id": "E022",
+    "type": "Other",
+    "date": "1880",
+    "place_type": "Place",
+    "place_ref": "Te Pupuke",
+    "place_detail": "Te Pupuke",
+    "latitude": -35.0973,
+    "longitude": 173.7265,
+    "description": "First Native Land Court hearing for Te Pupuke, on the application of Hāre Hongi Hika and Paora Ururoa — adjourned because the surveyor had not been paid for work on the Waihapa block.",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=136",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 3 (2023), p 1128 (PDF p 136)"
+   },
+   {
+    "event_id": "E023",
+    "type": "Other",
+    "date": "1884",
+    "place_type": "Place",
+    "place_ref": "Te Pupuke",
+    "place_detail": "Te Pupuke",
+    "latitude": -35.0973,
+    "longitude": 173.7265,
+    "description": "The Komiti o te Tiriti o Waitangi (chaired by Wiremu Kātene) hears Te Pupuke over two days and divides it between Taniora Arapata (Ngāti Pou) and 'Hika and Ururoa'; Hāre Hongi Hika's party rejects the decision. In 1885 the Court awards 'Te Pupuke West' to Arapata's party of 65; Hāre's people do not attend.",
+    "source_id": "S12",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=137",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 3 (2023), p 1129 (PDF p 137)"
    }
   ]
  },
@@ -4695,6 +4839,22 @@
     "document_url": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
     "document_id": "",
     "note": "Same date in the DOC Ranfurly Bay assessment."
+   },
+   {
+    "event_id": "E018",
+    "type": "Other",
+    "date": "1820",
+    "place_type": "Place",
+    "place_ref": "Te Pupuke",
+    "place_detail": "Te Pupuke",
+    "latitude": -35.0973,
+    "longitude": 173.7265,
+    "description": "In the 1891 Te Pupuke rehearing the Native Land Court rests its decision on 'the return of Hongi Hika to Pupuke in 1820 when Ngāti Hau had conquered and driven Ngāti Pou from the area'; Te Pupuke (1,841 acres) went to Mita Hape, Paora Ururoa, 39 others and 33 minors, and Te Pupuke 1 (522 acres) to Ngawhare, daughter of Whiro, to whom Hongi had gifted part of it.",
+    "source_id": "S12",
+    "confidence": "as found by the Court in 1891",
+    "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=138",
+    "document_id": "",
+    "note": "Stage 2, Part I, Vol 3 (2023), p 1130 (PDF p 138)"
    }
   ]
  },
@@ -4733,7 +4893,7 @@
   "birthplace": "",
   "mother": "",
   "father": "Mutunga II",
-  "notes": "DNZB: daughter of Mutunga II, of Te Hikutū and Ngāti Rēhia; she and her younger sister Tangiwhare were both wives of Hongi Hika; Ururoa was their brother. Children: Hāre Hongi (killed 1825) and Rongo, later Hariata (T149).",
+  "notes": "DNZB: daughter of Mutunga II, of Te Hikutū and Ngāti Rēhia; she and her younger sister Tangiwhare were both wives of Hongi Hika; Ururoa was their brother. Children: Hāre Hongi (killed 1825) and Rongo, later Hariata (T149). TREATY CONTEXT: the Tribunal (Stage 2 Part I Vol 1, p 131) records that Hongi's wives Turikatuku and Tangiwhare were daughters of Te Koki and Te Mutunga, and that Ururoa was their son.",
   "source": "https://teara.govt.nz/en/biographies/1t114/turikatuku",
   "identities": [],
   "events": [
@@ -16045,10 +16205,26 @@
     "longitude": null,
     "description": "As 'Arama Te Pehi' (a transcription of Arama te Puhi) succeeded, with Horiana Motio, to his father Patara Roro (Patara te Whakarorowai) in Otangaroa No 1",
     "source_id": "S07",
-    "confidence": "inferred",
+    "confidence": "stated",
     "document_url": "https://drive.google.com/file/d/1oYtUaVkzbKID8QAHYpCtfvSzVTDXYIkX/view",
     "document_id": "PW-1439296",
-    "note": ""
+    "note": "Confirmed by the Whangaroa Papa Hapū report (2006), p 64: Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' on 1 Apr 1880."
+   },
+   {
+    "event_id": "E005",
+    "type": "Succession order",
+    "date": "1880-04-01",
+    "place_type": "Place",
+    "place_ref": "Otangaroa",
+    "place_detail": "Otangaroa",
+    "latitude": -35.087,
+    "longitude": 173.6546,
+    "description": "With his sister Horiana Te Puhi, succeeds to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' in Otangaroa, and then to his Waikukupa interests (Whangaroa Native Land Court, 1 April 1880).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
+    "document_id": "",
+    "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
    }
   ]
  },
@@ -16195,13 +16371,13 @@
  {
   "tupuna_id": "T150",
   "name": "Patara te Whakarorowai",
-  "other_names": "Te Patara Te Whakararowai; Patara te Whakarorowai; Patara Roro; Patara Roro alias Kaierau(?)",
+  "other_names": "Te Patara Te Whakararowai; Patara te Whakarorowai; Patara Roro; Patara Roro alias Kaierau(?); Patara Kairau",
   "born": "",
   "died": "before 1880-04-02",
   "birthplace": "",
   "mother": "",
   "father": "",
-  "notes": "Father of Arama Te Patara (T148) in the whānau whakapapa. The Waikukupa succession list (doc 1428316) opens with him: 'Patara te Whakarorowai, 2.4.80 → Arama te Puhi m 1/2, Horiana Motio f 1/2' (the earlier struck-through list dates the order 9.10.96). He is therefore an original owner of Waikukupa (Whangaroa) and great-grandfather of Arama Taniora (T002) through Raiha Taniora (T013). OTANGAROA (26 Nov 2026): identified with 'Patara Roro', owner of Otangaroa under the certificate of title of 26 Aug 1875 (doc 1439295) and the Otangaroa No 1 memorial of 9 Oct 1876 (doc 1439447). The memorial register (doc 1439296) records Patara Roro alias Kaierau(?) deceased, succeeded 1.4.80 by Arama Te Pehi and Horiana Motio — the same pair as on Waikukupa the next day. Otangaroa is also where Hāre Hongi Hika's 1890 succession is recorded, so both of Arama Taniora's parents' lines hold in this block.",
+  "notes": "Father of Arama Te Patara (T148) in the whānau whakapapa. The Waikukupa succession list (doc 1428316) opens with him: 'Patara te Whakarorowai, 2.4.80 → Arama te Puhi m 1/2, Horiana Motio f 1/2' (the earlier struck-through list dates the order 9.10.96). He is therefore an original owner of Waikukupa (Whangaroa) and great-grandfather of Arama Taniora (T002) through Raiha Taniora (T013). OTANGAROA (26 Nov 2026): identified with 'Patara Roro', owner of Otangaroa under the certificate of title of 26 Aug 1875 (doc 1439295) and the Otangaroa No 1 memorial of 9 Oct 1876 (doc 1439447). The memorial register (doc 1439296) records Patara Roro alias Kaierau(?) deceased, succeeded 1.4.80 by Arama Te Pehi and Horiana Motio — the same pair as on Waikukupa the next day. Otangaroa is also where Hāre Hongi Hika's 1890 succession is recorded, so both of Arama Taniora's parents' lines hold in this block. TREATY CONTEXT / CONFIRMATION (15 Dec 2026): the Whangaroa Papa Hapū report (2006, pp 64–65) summarises the 1 April 1880 hearing — Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' in Otangaroa, then to his Waikukupa interests. This confirms Patara Roro = Patara te Whakarorowai and gives his hapū as NGĀTI URU.",
   "source": "Whānau whakapapa; MLC records (doc 1428316)",
   "identities": [
    {
@@ -16267,10 +16443,10 @@
     "longitude": null,
     "description": "As 'Patara Roro', one of 34 owners named in the certificate of title for Otangaroa (Whangaroa), 26 Aug 1875",
     "source_id": "S07",
-    "confidence": "inferred",
+    "confidence": "stated",
     "document_url": "https://drive.google.com/file/d/1pmlwQ2J4WGtpaKapm_6ZDRnTs5IwYFXa/view",
     "document_id": "PW-1439295",
-    "note": ""
+    "note": "Confirmed by the Whangaroa Papa Hapū report (2006), p 64: Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' on 1 Apr 1880."
    },
    {
     "event_id": "E004",
@@ -16283,10 +16459,10 @@
     "longitude": null,
     "description": "As 'Patara Roro', owner no. 6 of 17 in the memorial of ownership for Otangaroa No 1 (Waipuna, Whangaroa), 9 Oct 1876",
     "source_id": "S07",
-    "confidence": "inferred",
+    "confidence": "stated",
     "document_url": "https://drive.google.com/file/d/1H5ZIyRqbb6MuOh42Ief-vi4WCRZZqROa/view",
     "document_id": "PW-1439447",
-    "note": ""
+    "note": "Confirmed by the Whangaroa Papa Hapū report (2006), p 64: Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' on 1 Apr 1880."
    },
    {
     "event_id": "E005",
@@ -16299,10 +16475,26 @@
     "longitude": null,
     "description": "As 'Patara Roro alias Kaierau(?)', deceased: his Otangaroa No 1 interest to Arama Te Pehi (Arama te Puhi) and Horiana Motio",
     "source_id": "S07",
-    "confidence": "inferred",
+    "confidence": "stated",
     "document_url": "https://drive.google.com/file/d/1oYtUaVkzbKID8QAHYpCtfvSzVTDXYIkX/view",
     "document_id": "PW-1439296",
-    "note": ""
+    "note": "Confirmed by the Whangaroa Papa Hapū report (2006), p 64: Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' on 1 Apr 1880."
+   },
+   {
+    "event_id": "E006",
+    "type": "Succession order",
+    "date": "1880-04-01",
+    "place_type": "Place",
+    "place_ref": "Otangaroa",
+    "place_detail": "Otangaroa",
+    "latitude": -35.087,
+    "longitude": 173.6546,
+    "description": "Whangaroa Native Land Court, Thursday 1 April 1880 (Judge Monro): 'Arama te Puhi and his sister Horiana Te Puhi applied for succession to their father Patara Roro's (Patara Kairau) of Ngati Uru interests in the Otangaroa Block' — granted on the 9 Oct 1876 memorial; they then succeeded, again successfully, to his interests in Waikukupa. Himiona Maka's application for his Mangaiti interests was dismissed for want of a memorial of ownership.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
+    "document_id": "",
+    "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
    }
   ],
   "links": [
@@ -16556,13 +16748,13 @@
  {
   "tupuna_id": "T151",
   "name": "Horiana Motio",
-  "other_names": "Horiona Motio",
+  "other_names": "Horiona Motio; Horiana Te Puhi",
   "born": "",
   "died": "1915",
   "birthplace": "",
   "mother": "",
   "father": "",
-  "notes": "Co-successor with Arama te Puhi (Arama Te Patara, T148) to Patara te Whakarorowai's Waikukupa interest, 2 Apr 1880 (doc 1428316) — so a sister, or at least a close kinswoman, of Raiha Taniora's father; also took one share of Mohi te Rahiri (24 Oct 1894). Owner no. 2 of Waikukupa A (50.000 of 100.000 shares) after the 1901 partition. Died 1915; her succession of 16 Mar 1916 (N 56/311) went to twelve people in sevenths, fourteenths and twenty-eighths: Poni Rewharewha 1/7 (one of Hare Hongi Hika's successors of 1890), 'Hira Hi Taniora', Hemo Hoera, Pinikera Hoera and Henare Tutere 1/28 each, Wereta Hura 1/7, Kate and Puti Hemi 1/14 each, Pahi and Ruakino Puru 1/14 each, Hau and Rutete Toetoe 1/7 each (docs 1428316, 1428389). That pattern (one seventh split four ways) suggests a deceased sibling's line — the Taniora quarter-share is worth tracing.",
+  "notes": "Co-successor with Arama te Puhi (Arama Te Patara, T148) to Patara te Whakarorowai's Waikukupa interest, 2 Apr 1880 (doc 1428316) — so a sister, or at least a close kinswoman, of Raiha Taniora's father; also took one share of Mohi te Rahiri (24 Oct 1894). Owner no. 2 of Waikukupa A (50.000 of 100.000 shares) after the 1901 partition. Died 1915; her succession of 16 Mar 1916 (N 56/311) went to twelve people in sevenths, fourteenths and twenty-eighths: Poni Rewharewha 1/7 (one of Hare Hongi Hika's successors of 1890), 'Hira Hi Taniora', Hemo Hoera, Pinikera Hoera and Henare Tutere 1/28 each, Wereta Hura 1/7, Kate and Puti Hemi 1/14 each, Pahi and Ruakino Puru 1/14 each, Hau and Rutete Toetoe 1/7 each (docs 1428316, 1428389). That pattern (one seventh split four ways) suggests a deceased sibling's line — the Taniora quarter-share is worth tracing. Daughter of Patara te Whakarorowai / Patara Roro and sister of Arama te Puhi (Arama Te Patara, T148) — Whangaroa Papa Hapū report (2006), p 64, summarising the 1 Apr 1880 succession.",
   "source": "MLC records (docs 1428316, 1428389)",
   "identities": [
    {
@@ -16624,6 +16816,22 @@
     "document_url": "https://drive.google.com/file/d/18lsjhSrelng4cSm2Q2qR4fo25CkJnbv6/view",
     "document_id": "PW-1428389",
     "note": ""
+   },
+   {
+    "event_id": "E004",
+    "type": "Succession order",
+    "date": "1880-04-01",
+    "place_type": "Place",
+    "place_ref": "Otangaroa",
+    "place_detail": "Otangaroa",
+    "latitude": -35.087,
+    "longitude": 173.6546,
+    "description": "As 'Horiana Te Puhi', sister of Arama te Puhi, succeeds with him to their father Patara Roro's (Patara Kairau) Ngāti Uru interests in Otangaroa, then Waikukupa (Whangaroa Native Land Court, 1 April 1880).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
+    "document_id": "",
+    "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
    }
   ],
   "links": [

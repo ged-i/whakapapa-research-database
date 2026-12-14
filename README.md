@@ -80,6 +80,19 @@ the whakapapa collection and *Collect connected* pulls in everyone linked to the
 generation further); the map then shows the union of all collected tupuna's marae, hapū, iwi,
 waka and places, labelled with who connects there and how.
 
+## Treaty context — Te Paparahi o Te Raki (Wai 1040)
+
+Waitangi Tribunal reports and Whangaroa hapū research are kept as a **context layer**, separate from the succession evidence.
+
+- **Reports** — `docs/reports/` holds the PDFs (Stage 1 report 2014; Stage 2 Part I vols 1–3, 2023; Stage 2 Part II pre-publication, 2025; the Record of Inquiry index, 2019; Harris #E32(a), 2013; the Whangaroa Papa Hapū Final Report, 2006, with an OCR text layer added). `docs/data/reports.json` registers each one, with the offset between PDF page and printed page so links open at the cited page. Plain-text copies for searching are in `reports_text/`.
+- **Sources** — `S12` Waitangi Tribunal reports and `S13` inquiry evidence & hapū research. Both are marked `layer: "inquiry"` and `default_off: true`: their pins appear on the map only when ticked in the Sources tab.
+- **Tupuna cards** — events from S12/S13 are listed under **Treaty context**, not in the timeline, each with the report, printed page and a link to the page.
+- **Block cards** — `claims.json` rows with `relationship: "inquiry_ref"` (subject = block id) give a **Treaty context** entry for the Te Pupuke, Otangaroa, Waihapa, Kaingapipiwai, Mangaiti, Waikukupa and Rotokakahi parcels.
+- **Claims** — `docs/data/wai1040_claims.json`: the statements of claim from the Record of Inquiry that name our hapū, tūpuna or rohe, ranked *direct / Whangaroa / related line / check*, with why each matters.
+- **Page** — `docs/reports/index.html` (linked from the map header): settlement status for our hapū, the reports, the claims table, every passage on our tūpuna and blocks, and the evidence still to request (#A57 Horsley, #E32 full report, etc.).
+
+These are context for settlement, not proof of succession — for succession go back to the minute books and BDM records.
+
 ## Whenua — Māori land blocks
 
 `docs/data/blocks/` holds the Māori Land Court **Māori Land Spatial Dataset (May 2017)** — all

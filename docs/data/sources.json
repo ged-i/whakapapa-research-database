@@ -108,5 +108,29 @@
   "colour": "#2e6b4e",
   "retrieved": "2026-11-02",
   "weight_note": "DOC site assessments for reserves; local histories compiled from published and oral sources."
+ },
+ {
+  "source_id": "S12",
+  "name": "Waitangi Tribunal — Te Paparahi o Te Raki reports (Wai 1040)",
+  "type": "Waitangi Tribunal (official report)",
+  "url": "https://waitangitribunal.govt.nz/",
+  "licence": "Crown copyright; cite report, volume and page",
+  "colour": "#8a3b5c",
+  "retrieved": "2026-12-15",
+  "layer": "inquiry",
+  "default_off": true,
+  "weight_note": "Tribunal findings and narrative drawn from commissioned research and claimant evidence. Context for settlement, not succession evidence. Off by default on the map; always listed under 'Treaty context' on cards."
+ },
+ {
+  "source_id": "S13",
+  "name": "Wai 1040 inquiry evidence & hapū research (Whangaroa)",
+  "type": "Hapū research / Tribunal evidence",
+  "url": "",
+  "licence": "Published by the hapū / filed on the Record of Inquiry; cite author, document and page",
+  "colour": "#b5651d",
+  "retrieved": "2026-12-15",
+  "layer": "inquiry",
+  "default_off": true,
+  "weight_note": "Whangaroa Papa Hapū report (2006) and Te Uira Associates' oral and traditional history (#E32, #E32(a)). Paraphrases Native Land Court minutes and oral history; check against the minute books before relying on it for succession."
  }
 ]

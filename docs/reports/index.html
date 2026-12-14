@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Treaty context — Wai 1040</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b2426; --ink-2:#26393a; --ink-3:#334a4b;
+  --bone:#f5f4f0; --bone-2:#e6e3db; --mist:#b8bfba; --muted:#8a928d;
+  --kokowai:#b4432b; --pounamu-soft:#7fb3a3; --kowhai:#d9a21b; --tribunal:#c77b9b; --hapu:#d9935a;
+  --serif:"Fraunces",Georgia,serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--bone);font:15px/1.55 var(--sans)}
+a{color:var(--pounamu-soft)} a:hover{color:var(--bone)}
+main{max-width:1060px;margin:0 auto;padding:28px 16px 60px}
+h1{font:600 34px/1.1 var(--serif);margin:6px 0 8px;letter-spacing:-.01em}
+h2{font:600 22px/1.2 var(--serif);margin:42px 0 10px;padding-top:18px;border-top:1px solid var(--ink-3)}
+h3{font:600 16px/1.3 var(--sans);margin:22px 0 6px}
+.lede{color:var(--bone-2);max-width:760px}
+.back{font-size:13px}
+.note{color:var(--mist);font-size:13px}
+.callout{background:var(--ink-2);border:1px solid var(--ink-3);border-left:4px solid var(--kowhai);border-radius:8px;padding:12px 16px;margin:16px 0;max-width:860px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--ink-2);border:1px solid var(--ink-3);border-radius:10px;padding:14px 16px}
+.card h3{margin:0 0 4px}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:2px 7px;border-radius:999px;border:1px solid currentColor;margin-right:6px}
+.t-S12{color:var(--tribunal)} .t-S13{color:var(--hapu)}
+.meta{font-size:12.5px;color:var(--mist)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{text-align:left;vertical-align:top;padding:8px 8px;border-bottom:1px solid var(--ink-3)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mist);font-weight:600;position:sticky;top:0;background:var(--ink)}
+td.w{white-space:nowrap;font-weight:600}
+.tier{font-size:11px;font-weight:600;padding:2px 7px;border-radius:999px;white-space:nowrap}
+.tier.direct{background:var(--kowhai);color:var(--ink)} .tier.whangaroa{background:var(--ink-3);color:var(--bone)} .tier.line{border:1px solid var(--mist);color:var(--mist)} .tier.check{border:1px dashed var(--mist);color:var(--mist)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
+.filters button{background:var(--ink-2);color:var(--bone);border:1px solid var(--ink-3);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.filters button.on{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.pass{border-left:3px solid var(--tribunal);padding:4px 0 4px 12px;margin:10px 0}
+.pass.S13{border-left-color:var(--hapu)}
+.pass .when{font-weight:600}
+ul.tight{margin:6px 0;padding-left:20px} ul.tight li{margin:3px 0}
+.scroll{overflow-x:auto}
+@media (max-width:640px){ th:nth-child(4),td:nth-child(4){display:none} h1{font-size:28px} }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Back to the map</a>
+  <h1>Treaty context — Te Paparahi o Te Raki (Wai 1040)</h1>
+  <p class="lede">The Waitangi Tribunal reports and Whangaroa hapū research that bear on our tūpuna, blocks and hapū. They explain what the Crown did in the rohe, what the Tribunal found, and which claims and hapū groupings carry that into settlement. On the map they are a separate layer: off by default, listed under <b>Treaty context</b> on tupuna and block cards, and shown as plum (Tribunal) or amber (hapū research) pins when you tick the two Wai 1040 sources in the Sources tab.</p>
+  <div class="callout"><b>Context, not succession evidence.</b> Tribunal reports summarise commissioned research and claimant evidence; the hapū reports paraphrase Court minutes and oral history. For succession, go back to the Māori Land Court minute books and the BDM record. Page numbers below are the printed page; links open the PDF at the right page.</div>
+
+  <h2>Where our hapū sit in the settlement process</h2>
+  <div id="status"></div>
+
+  <h2>The reports</h2>
+  <div class="grid" id="reports"></div>
+
+  <h2>Claims that name our hapū, tūpuna or rohe</h2>
+  <p class="note">From the Wai 1040 Record of Inquiry index (statements of claim, as at 1 July 2019). <b>Direct</b> = names a hapū or tupuna of our lines; <b>Whangaroa</b> = other Whangaroa groupings; <b>Related line</b> = hapū of the Hongi, Ngāti Manu and Te Rarawa sides; <b>Check</b> = needs confirming.</p>
+  <div class="filters" id="tierF"></div>
+  <div class="scroll"><table id="claims"><thead><tr><th>Wai</th><th>Claimant</th><th>Representing</th><th>Why it matters to us</th><th></th></tr></thead><tbody></tbody></table></div>
+
+  <h2>What the reports say about our tūpuna</h2>
+  <div id="tupuna"></div>
+
+  <h2>What the reports say about our blocks</h2>
+  <div id="blocks"></div>
+
+  <h2>Evidence worth requesting</h2>
+  <p class="note">Filed on the Wai 1040 Record of Inquiry but not yet held. These are where the reports' Whangaroa passages come from.</p>
+  <ul class="tight">
+    <li><b>#A57</b> Alexandra Horsley, <i>A History of Otangaroa, Te Pupuke, and Waihapa Blocks (Whangaroa) 1874–1990</i> (2016), with index and supporting documents #A57(a). Three of our core blocks; the source of the Te Pupuke account in Vol 3.</li>
+    <li><b>#E32</b> Dr Aroha Harris, <i>Oral and Traditional History Report for Te Rohe o Whangaroa</i> (Te Uira Associates for Whangaroa Papa Hapū, April 2012) — the full report summarised in #E32(a): Otangaroa 1875 (pp 184–196), Kaingapipiwai 1876 (pp 196–199), Te Pupuke 1891 (pp 212–221), Hongi Hika (pp 113–142).</li>
+    <li><b>#C2 / #G1</b> Erimana Taniora, briefs of evidence for Wai 1333 (Ngāti Uru and Te Whānaupani), 2010 and 2013.</li>
+    <li><b>#A9</b> Stirling &amp; Towers, <i>“Not With the Sword But With the Pen”</i> (old land claims, 2007) — the Kemp and Shepherd Whangaroa claims.</li>
+    <li><b>#A15</b> Stirling, <i>Eating Away at the Land, Eating Away at the People</i> — rating of Māori land, incl. Waihapa and Rotokakahi.</li>
+    <li><b>#A37</b> Henare, Petrie &amp; Puckey, <i>“He Whenua Rangatira”</i> northern landscape overview (2010); <b>#A36</b> McBurney, traditional history overview.</li>
+    <li><b>#G32</b> J Robinson, <i>Whangaroa Archaeological Survey</i> — field work in the Maungahoutoa, Pupuke and Muritoki blocks (1992).</li>
+  </ul>
+  <p class="note">The full report texts are also kept as plain text in the repository (<code>reports_text/</code>) so they can be searched.</p>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fixUrl=u=>u&&u.startsWith('reports/')?u.slice(8):u;
+document.getElementById('status').innerHTML=`
+  <p class="lede">Ngāti Pakahi (Raiha Taniora's hapū), Ngāti Uru (Patara Roro's hapū) and Te Tahawai (Wiremu Tangata's 'Tahaawai', and the hapū of Ururoa and Hāre Hongi) are all in the <b>Whangaroa Papa Hapū</b> grouping, together with Ngāti Pou, Ngāti Kura, Ngāti Miro, Te Uri o Te Aho, Ngāi Tūpango, Te Whānau Pani and others (29 hapū).</p>
+  <ul class="tight">
+    <li><b>24 Sep 2024</b> — the Minister for Treaty of Waitangi Negotiations confirmed Whangaroa Papa Hapū as a hapū grouping. It does not yet hold a mandate to negotiate.</li>
+    <li><b>8 Dec 2025 – 2 Feb 2026</b> — submissions on the draft Whangaroa Papa Hapū mandate strategy; Whangaroa Papa Hapū and Te Tari Whakatau are now considering them.</li>
+    <li><b>Ngatikahu ki Whangaroa</b> settled separately (deed of settlement 18 Dec 2015, legislation 16 Aug 2017).</li>
+    <li><b>Ngāpuhi more widely</b> — Te Whakaaetanga's mandate was recognised on 15 July 2025 and terms of negotiation signed on 15 December 2025; other hapū groupings (Ngā Hapū o te Takutai Moana incl. Ngāti Rēhia; Ngā Pūriri Pūmau o Te Waimate me Taiāmai; Te Rūnanga o Ngāti Hine) are at the mandate stage.</li>
+    <li><b>Te Rarawa</b> (the Pawarenga / Te Uri o Tai side: Peri Paraihe, Matiu Wiripo) has a completed settlement.</li>
+  </ul>
+  <p class="note">Status as published by Te Tari Whakatau (whakatau.govt.nz), checked 15 Dec 2026. Check there for later changes.</p>`;
+Promise.all(['../data/reports.json','../data/wai1040_claims.json','../data/tupuna.json','../data/claims.json','../data/sources.json'].map(u=>fetch(u).then(r=>r.json()))).then(([R,C,T,CL,S])=>{
+  const src=Object.fromEntries(S.map(s=>[s.source_id,s]));
+  document.getElementById('reports').innerHTML=R.map(r=>`<div class="card"><span class="tag t-${r.source_id}">${esc(r.kind)}</span><h3><a href="${esc(fixUrl(r.file))}" target="_blank" rel="noopener">${esc(r.short)}</a></h3><div class="meta">${esc(r.title)} · ${esc(r.author)} · ${r.pages} pp · ${esc(r.status)}</div><p style="margin:8px 0 0;font-size:14px">${esc(r.about)}</p></div>`).join('');
+  const tiers=[['all','All'],['direct','Direct'],['whangaroa','Whangaroa'],['line','Related line'],['check','Check']];
+  let cur='direct'; const tb=document.querySelector('#claims tbody'); const tf=document.getElementById('tierF');
+  const draw=()=>{ tf.innerHTML=tiers.map(([k,l])=>`<button class="${k===cur?'on':''}" data-k="${k}">${l} · ${k==='all'?C.length:C.filter(c=>c.tier===k).length}</button>`).join('');
+    tb.innerHTML=C.filter(c=>cur==='all'||c.tier===cur).map(c=>`<tr><td class="w">Wai ${esc(c.wai)}</td><td>${esc(c.claimant)}<div class="meta">${esc(c.date)}${c.status?' · '+esc(c.status):''}</div></td><td>${esc(c.representing||'—')}<div class="meta">${esc(c.concerning.slice(0,180))}${c.concerning.length>180?'…':''}</div></td><td>${esc(c.why)}</td><td><span class="tier ${c.tier}">${esc({direct:'Direct',whangaroa:'Whangaroa',line:'Related line',check:'Check'}[c.tier])}</span></td></tr>`).join(''); };
+  tf.addEventListener('click',e=>{ const k=e.target.dataset.k; if(k){cur=k;draw();} }); draw();
+  const inq=e=>src[e.source_id]&&src[e.source_id].layer==='inquiry';
+  document.getElementById('tupuna').innerHTML=T.filter(t=>(t.events||[]).some(inq)).map(t=>`<h3>${esc(t.name)}</h3>`+t.events.filter(inq).sort((a,b)=>String(a.date).localeCompare(String(b.date))).map(e=>`<div class="pass ${e.source_id}"><span class="when">${esc(e.date)}</span>${e.place_ref?' · '+esc(e.place_ref):''} — ${esc(e.description)}<div class="meta">${esc(e.note)} · <a href="${esc(fixUrl(e.document_url))}" target="_blank" rel="noopener">open</a></div></div>`).join('')).join('');
+  const fam=n=>(n.match(/^(Te Pupuke|Pupuke|Otangaroa|Waihapa|Kaingapipiwai|Mangaiti|Waikukupa|Rotokakahi)/)||[,n])[1].replace(/^Pupuke$/,'Te Pupuke');
+  const byFam=new Map(); CL.filter(c=>c.relationship==='inquiry_ref').forEach(c=>{ const f=fam(c.subject_detail); if(!byFam.has(f)) byFam.set(f,{blocks:new Set(),refs:new Map()}); const g=byFam.get(f); g.blocks.add(c.subject_detail); g.refs.set(c.object_ref,c); });
+  document.getElementById('blocks').innerHTML=[...byFam].map(([f,g])=>`<h3>${esc(f)} <span class="meta">(${g.blocks.size} parcel${g.blocks.size===1?'':'s'} on the map)</span></h3>`+[...g.refs.values()].map(c=>`<div class="pass ${c.source_id}">${esc(c.object_ref)}<div class="meta">${esc(c.note)} · <a href="${esc(fixUrl(c.page_url))}" target="_blank" rel="noopener">open</a></div></div>`).join('')).join('');
+}).catch(err=>{ document.getElementById('reports').innerHTML='<p class="note">Could not load the data files ('+esc(err.message)+').</p>'; });
+</script>
+</body>
+</html>
