@@ -1697,6 +1697,70 @@
     "document_url": "https://drive.google.com/file/d/1_r423RU8WEZpHZ1f9Fs8DmjxpJsgF4EX/view",
     "document_id": "PW-1428316",
     "note": ""
+   },
+   {
+    "event_id": "T003-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
+   },
+   {
+    "event_id": "T003-E32kp",
+    "type": "Land Court",
+    "date": "1899-11-02",
+    "place_type": "Place",
+    "place_ref": "Kaingapokeno",
+    "place_detail": "Kaingapokeno",
+    "latitude": null,
+    "longitude": null,
+    "description": "Kaingapokeno (340 acres), Kāeo: by agreement announced by More Tukariri, 60 acres to Taniora Arapata and the rest in three equal parts — one each for Taniora Rihari, Kata te Pahi and Horianga Motio.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=239",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 232"
+   },
+   {
+    "event_id": "T003-E32ta",
+    "type": "Land Court",
+    "date": "1899",
+    "place_type": "Place",
+    "place_ref": "Tauaki",
+    "place_detail": "Tauaki",
+    "latitude": null,
+    "longitude": null,
+    "description": "Tauaki (65 acres): spokesperson for More Tukariri and others, claiming through the tūpuna Te Take and his sister Taihurihia, all of whose descendants he says have a rightful claim except those who have not kept up occupation.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=243",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 236"
+   },
+   {
+    "event_id": "T003-A57w2c",
+    "type": "Other",
+    "date": "1908",
+    "place_type": "Place",
+    "place_ref": "Waihapa 2C",
+    "place_detail": "Waihapa 2C",
+    "latitude": null,
+    "longitude": null,
+    "description": "The Stout–Ngata Commission recommends Waihapa 2C (177 a) be reserved, with 10 acres as a papakāinga for Taniora Rihari.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=110",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), p 110"
    }
   ]
  },
@@ -2013,6 +2077,22 @@
     "document_url": "https://drive.google.com/file/d/18XQRW0wK2Kyzs0dC9LjtNF9JjZI4VWwU/view",
     "document_id": "PW-1361175",
     "note": ""
+   },
+   {
+    "event_id": "T004-A57",
+    "type": "Land transaction",
+    "date": "1910–1912",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Named among the selling owners: Te Pupuke B1 to Thomas Hayes (1910, as Peti Wi Tangata); Te Pupuke H to W. H. Saies (Sep/Oct 1912, as Peti Wiremu); Waihapa 3B1 (400 a) to Thomas Major Lane, 20 May 1912 (as Peti Wiremu Tangata, with Raiha and Hemi Riwhi, Rango Kahira, Mate and Ani Wiremu).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=126",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), pp 122, 126, 191"
    }
   ]
  },
@@ -2519,6 +2599,54 @@
     "document_url": "",
     "document_id": "MLC-DS-29057",
     "note": ""
+   },
+   {
+    "event_id": "T006-E32om",
+    "type": "Land Court",
+    "date": "1878",
+    "place_type": "Place",
+    "place_ref": "Omaunu",
+    "place_detail": "Omaunu",
+    "latitude": null,
+    "longitude": null,
+    "description": "Omaunu No 1 (2,633 acres): named among the Ngāpuhi owners in the list given by Hāre Hongi Hika at Waipuna, after the Court split Omaunu between claimants and opponents.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=222",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 215"
+   },
+   {
+    "event_id": "T006-A57tp",
+    "type": "Land Court",
+    "date": "1891",
+    "place_type": "Place",
+    "place_ref": "Te Pupuke",
+    "place_detail": "Te Pupuke",
+    "latitude": null,
+    "longitude": null,
+    "description": "Te Pupuke rehearing: one of 41 owners listed by Mita Hape and Ngawhare (with Paora Ururoa, Mita Hape and others, and many minors); Te Pupuke (1,841 a) vested in this list.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=83",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), p 83, citing Northern MB 10 pp 340–342; also Harris, #E32 (2012), p 227"
+   },
+   {
+    "event_id": "T006-A57tpj",
+    "type": "Land transaction",
+    "date": "1911-02-16",
+    "place_type": "Place",
+    "place_ref": "Te Pupuke J",
+    "place_detail": "Te Pupuke J",
+    "latitude": null,
+    "longitude": null,
+    "description": "Sells Te Pupuke J (19 acres), as its sole owner, to the storekeeper William Henry Saies of Totara North for £76 — well above the £15 valuation of July 1911.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=134",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), pp 122, 134"
    }
   ]
  },
@@ -3583,6 +3711,38 @@
     "document_url": "reports/Wai1040_Stage2_PartI_Vol2_2023.pdf#page=215",
     "document_id": "",
     "note": "Stage 2, Part I, Vol 2 (2023), p 639 (PDF p 215)"
+   },
+   {
+    "event_id": "T012-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
+   },
+   {
+    "event_id": "T012-E32pk",
+    "type": "Land Court",
+    "date": "1867-03-07",
+    "place_type": "Place",
+    "place_ref": "Paikotare",
+    "place_detail": "Paikotare",
+    "latitude": null,
+    "longitude": null,
+    "description": "Paikotare (8 acres), Waipuna: Rihari te Kuri says he and his nephew Wiremu Naihi claim it and do not want to sell, asking for a deed 'so that we cannot sell it'. Grant ordered to the two of them, inalienable.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=193",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 186"
    }
   ]
  },
@@ -3761,6 +3921,22 @@
     "document_url": "https://drive.google.com/file/d/1_r423RU8WEZpHZ1f9Fs8DmjxpJsgF4EX/view",
     "document_id": "PW-1428316",
     "note": ""
+   },
+   {
+    "event_id": "T013-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
    }
   ]
  },
@@ -4494,6 +4670,22 @@
     "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=224",
     "document_id": "",
     "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 184"
+   },
+   {
+    "event_id": "T016-E32om",
+    "type": "Land Court",
+    "date": "1878",
+    "place_type": "Place",
+    "place_ref": "Omaunu",
+    "place_detail": "Omaunu",
+    "latitude": null,
+    "longitude": null,
+    "description": "Omaunu No 1 (2,633 acres): gives the list of Ngāpuhi owners, headed by himself and Paora Ururoa.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=222",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 215"
    }
   ]
  },
@@ -4628,7 +4820,7 @@
   "birthplace": "",
   "mother": "Tuhikura",
   "father": "Te Hōtete",
-  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa. NGĀTI RĒHIA: Munro EIC (2021) para 36 says Hongi's marriages tie Ngāti Rēhia to the Whangaroa hapū Ngāti Kura, Te Whānau Pani, Ngāti Kāwau, Kaitangata, Ngāti Rua, Ngāti Ruamahue, Ngātiuru, Te Tahawai and Ngāti Pākahi.",
+  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa. NGĀTI RĒHIA: Munro EIC (2021) para 36 says Hongi's marriages tie Ngāti Rēhia to the Whangaroa hapū Ngāti Kura, Te Whānau Pani, Ngāti Kāwau, Kaitangata, Ngāti Rua, Ngāti Ruamahue, Ngātiuru, Te Tahawai and Ngāti Pākahi. Harris #E32 (2012) p 136: Tangiwhare was sister to Turikatuku and half-sister to the Whangaroa chief Ururoa.",
   "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
   "identities": [],
   "events": [
@@ -12278,6 +12470,22 @@
     "document_url": "",
     "document_id": "MLC-DS-29057",
     "note": ""
+   },
+   {
+    "event_id": "T085-A57",
+    "type": "Land transaction",
+    "date": "1910–1912",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Named among the selling owners: Te Pupuke B1 to Thomas Hayes (1910, as Ani Wi Tangata); Te Pupuke H to W. H. Saies (1912, as Ani Wiremu); Waihapa 3B1 (400 a) to Thomas Major Lane, 20 May 1912 (as Ani Wiremu).",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=126",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), pp 122, 126, 191"
    }
   ],
   "links": [
@@ -16353,6 +16561,22 @@
     "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
     "document_id": "",
     "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
+   },
+   {
+    "event_id": "T148-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
    }
   ]
  },
@@ -16505,7 +16729,7 @@
   "birthplace": "",
   "mother": "",
   "father": "",
-  "notes": "Father of Arama Te Patara (T148) in the whānau whakapapa. The Waikukupa succession list (doc 1428316) opens with him: 'Patara te Whakarorowai, 2.4.80 → Arama te Puhi m 1/2, Horiana Motio f 1/2' (the earlier struck-through list dates the order 9.10.96). He is therefore an original owner of Waikukupa (Whangaroa) and great-grandfather of Arama Taniora (T002) through Raiha Taniora (T013). OTANGAROA (26 Nov 2026): identified with 'Patara Roro', owner of Otangaroa under the certificate of title of 26 Aug 1875 (doc 1439295) and the Otangaroa No 1 memorial of 9 Oct 1876 (doc 1439447). The memorial register (doc 1439296) records Patara Roro alias Kaierau(?) deceased, succeeded 1.4.80 by Arama Te Pehi and Horiana Motio — the same pair as on Waikukupa the next day. Otangaroa is also where Hāre Hongi Hika's 1890 succession is recorded, so both of Arama Taniora's parents' lines hold in this block. TREATY CONTEXT / CONFIRMATION (15 Dec 2026): the Whangaroa Papa Hapū report (2006, pp 64–65) summarises the 1 April 1880 hearing — Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' in Otangaroa, then to his Waikukupa interests. This confirms Patara Roro = Patara te Whakarorowai and gives his hapū as NGĀTI URU.",
+  "notes": "Father of Arama Te Patara (T148) in the whānau whakapapa. The Waikukupa succession list (doc 1428316) opens with him: 'Patara te Whakarorowai, 2.4.80 → Arama te Puhi m 1/2, Horiana Motio f 1/2' (the earlier struck-through list dates the order 9.10.96). He is therefore an original owner of Waikukupa (Whangaroa) and great-grandfather of Arama Taniora (T002) through Raiha Taniora (T013). OTANGAROA (26 Nov 2026): identified with 'Patara Roro', owner of Otangaroa under the certificate of title of 26 Aug 1875 (doc 1439295) and the Otangaroa No 1 memorial of 9 Oct 1876 (doc 1439447). The memorial register (doc 1439296) records Patara Roro alias Kaierau(?) deceased, succeeded 1.4.80 by Arama Te Pehi and Horiana Motio — the same pair as on Waikukupa the next day. Otangaroa is also where Hāre Hongi Hika's 1890 succession is recorded, so both of Arama Taniora's parents' lines hold in this block. TREATY CONTEXT / CONFIRMATION (15 Dec 2026): the Whangaroa Papa Hapū report (2006, pp 64–65) summarises the 1 April 1880 hearing — Arama te Puhi and his sister Horiana succeeded to 'their father Patara Roro's (Patara Kairau) of Ngati Uru interests' in Otangaroa, then to his Waikukupa interests. This confirms Patara Roro = Patara te Whakarorowai and gives his hapū as NGĀTI URU. ORAL HISTORY (Harris #E32, 2012, p 37, citing kōrero at Mangaiti): 'At Mangaiti is Ngati Pakahi. Ko Patara te tupuna, no Ngati Kahu ia.' Patara married Tahawai of Ngāti Uru (her sister Ngaarai married Te Pahi); their daughter Te Koruhu (Te Kohuru) was chieftainess of Mangaiti and Ngāti Pākahi and first wife of Wilhelm Rudolph (their daughter Peeti Rudolph). Patara is buried in the wāhi tapu above the sewage ponds on Mangaiti 4D (p 54); Tarawa-kahawai above Mangaiti may have been his principal pā (p 43). Identity with Patara te Whakarorowai / Patara Roro is probable (same Ngāti Uru connection and wife Tahāwai as the whānau whakapapa) but not stated in the report. If so, Te Koruhu is a sister of Arama te Puhi (T148) and Horiana (T151).",
   "source": "Whānau whakapapa; MLC records (doc 1428316)",
   "identities": [
    {
@@ -16623,6 +16847,38 @@
     "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
     "document_id": "",
     "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
+   },
+   {
+    "event_id": "T150-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
+   },
+   {
+    "event_id": "T150-A57",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Horsley's Table 2 lists Patara Roro among those named as owners at the Otangaroa title investigation but not on the certificate of title; he is on the memorial of ownership for Otangaroa 1.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=89",
+    "document_id": "",
+    "note": "Horsley, #A57 (2016), pp 65, 89"
    }
   ],
   "links": [
@@ -16960,6 +17216,22 @@
     "document_url": "reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf#page=64",
     "document_id": "",
     "note": "Whangaroa Papa Hapū report (2006), p 64; continues on p 65"
+   },
+   {
+    "event_id": "T151-E32kp",
+    "type": "Land Court",
+    "date": "1899-11-02",
+    "place_type": "Place",
+    "place_ref": "Kaingapokeno",
+    "place_detail": "Kaingapokeno",
+    "latitude": null,
+    "longitude": null,
+    "description": "Kaingapokeno (340 acres): one of three equal parts (after 60 acres to Taniora Arapata) for 'Horianga Motio', alongside Taniora Rihari and Kata te Pahi.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=239",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 232"
    }
   ],
   "links": [
@@ -17241,6 +17513,22 @@
     "document_url": "https://drive.google.com/file/d/1NC6fkyMfzgWLzcqBEm4zazbfn__s_tjF/view",
     "document_id": "PW-1428614",
     "note": ""
+   },
+   {
+    "event_id": "T152-E32wk",
+    "type": "Land Court",
+    "date": "1876",
+    "place_type": "Place",
+    "place_ref": "Waikukupa",
+    "place_detail": "Waikukupa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Waikukupa (1,114 acres): on Arama Te Puhi's claim (he had asked Ururoa for the land, 'and he gave it to me and my relatives'; Paora Ururoa corroborated), the Court orders a memorial of ownership to twenty, among them Arama Te Puhi, Patara Whakarorowai, Rihari Te Kuri, Taniora Rihari, Hemi Rihari, Hetaraka Arama and Raiha Taniora.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
+    "document_id": "",
+    "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
    }
   ],
   "links": [

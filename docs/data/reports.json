@@ -148,5 +148,35 @@
   "pages": 584,
   "kind": "Hapū evidence / Tribunal research",
   "about": "Munro's brief (PDF pp 1–36) sets out Ngāti Rēhia whakapapa and mana whenua, incl. Hongi Hika's marriage to Turikatuku and Tangiwhare (para 34) and Ngāti Rēhia's links to the Whangaroa hapū Ngātiuru, Te Tahawai and Ngāti Pākahi (para 36). Exhibit KM3, Walzl's Ngāti Rēhia Overview Report, runs PDF pp 41–431; printed page = PDF page − 40. Later exhibits: coastal cultural health index (KM4), Ngāti Rēhia Hapū Environmental Management Plan 2018, Mana Whakahono ā Rohe (KM6). 'Hare Hongi' in the 1820 Kaipara taua (pp 35, 51) is Hongi's elder son, who died in 1825, not Hāre Hongi Hika (T016)."
+ },
+ {
+  "report_id": "R11",
+  "short": "Horsley, Otangaroa, Te Pupuke and Waihapa blocks (2016) — #A57",
+  "title": "A History of the Otangaroa, Te Pupuke and Waihapa Blocks",
+  "author": "Alexandra Horsley",
+  "year": "2016",
+  "status": "Wai 1040 Record of Inquiry #A57 (research report commissioned by the Waitangi Tribunal). Linked to the Whangaroa Papa Hapū online copy (20 MB, not stored in this repo); searchable text in reports_text/.",
+  "wai": "",
+  "file": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
+  "source_id": "S13",
+  "printed_offset": 0,
+  "pages": 275,
+  "kind": "Block history",
+  "about": "Title investigations, rehearings, owner lists, Stout–Ngata recommendations, leases and sales for Otangaroa, Te Pupuke and Waihapa. Includes the 1891 Te Pupuke owner list from Northern MB 10 p 340 (p 83), the Otangaroa 1 memorial with Patara Roro (p 89), Waihapa 2C papakāinga for Taniora Rihari (p 110), and the 1910–1912 sales by Wiremu Tangata and his daughters (pp 122, 126, 134)."
+ },
+ {
+  "report_id": "R12",
+  "short": "Harris, Oral and Traditional History Report for Te Rohe o Whangaroa (2012) — #E32",
+  "title": "Oral and Traditional History Report for Te Rohe o Whangaroa",
+  "author": "Aroha Harris / Te Uira Associates, for Whangaroa Papa Hapū",
+  "year": "2012",
+  "status": "Wai 1040 Record of Inquiry #E32 (full report; #E32(a) is the summary, R07). Linked to the Whangaroa Papa Hapū online copy (65 MB, not stored in this repo); searchable text in reports_text/.",
+  "wai": "",
+  "file": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "printed_offset": 7,
+  "pages": 353,
+  "kind": "Oral & traditional history",
+  "about": "Hapū traditions, pā and wāhi tapu, Hongi Hika and Ururoa, and a block-by-block account of Native Land Court cases from the minute books: Paikotare (1867), Waikukupa (1876), Omaunu (1878), Te Pupuke (1891), Kaingapokeno and Tauaki (1899). Patara of Ngāti Kahu and Tahawai of Ngāti Uru as tūpuna of Ngāti Pākahi at Mangaiti (p 37). PDF page = printed page + 7."
  }
 ]
