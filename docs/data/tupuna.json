@@ -4430,6 +4430,22 @@
     "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=137",
     "document_id": "",
     "note": "Stage 2, Part I, Vol 3 (2023), p 1129 (PDF p 137)"
+   },
+   {
+    "event_id": "E016-G32a",
+    "type": "Other",
+    "date": "1830s",
+    "place_type": "Place",
+    "place_ref": "Muritoki Block (Oruaiti Valley)",
+    "place_detail": "Muritoki Block (Oruaiti Valley)",
+    "latitude": -35.05,
+    "longitude": 173.625,
+    "description": "Named as 'Hari Hongi' on the Muritoki Block plan (OLC 103, Campbell & Richardson 1862) among the parties — with Te Ururoa and Pororua — who sold to Berghan in the 1830s.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_G32_Robinson_Whangaroa_Archaeological_Survey_1992.pdf#page=3",
+    "document_id": "",
+    "note": "Robinson 1992 (Wai 1040 #G32), p 3. Secondary: Robinson reports the names on the plan; the plan itself (OLC 103) and Berghan's Old Land Claim file have not been checked"
    }
   ]
  },
@@ -4855,6 +4871,22 @@
     "document_url": "reports/Wai1040_Stage2_PartI_Vol3_2023.pdf#page=138",
     "document_id": "",
     "note": "Stage 2, Part I, Vol 3 (2023), p 1130 (PDF p 138)"
+   },
+   {
+    "event_id": "E017-G32a",
+    "type": "Other",
+    "date": "1820s",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Te Ururoa, paramount chief of Whangaroa, was a brother-in-law of Hongi Hika; through him the people of Whangaroa remained a force through the 1820s.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "reports/Wai1040_G32_Robinson_Whangaroa_Archaeological_Survey_1992.pdf#page=3",
+    "document_id": "",
+    "note": "Robinson 1992 (Wai 1040 #G32), p 3. Robinson cites Hona pers. comm. and Lee 1980: 4, 8"
    }
   ]
  },

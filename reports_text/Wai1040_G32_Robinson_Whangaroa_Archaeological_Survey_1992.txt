@@ -1,0 +1,592 @@
+INTRODUCTION
+
+In early 1992 Landcorp put the Kohumaru Station up for sale. This land holds significance
+for local Maori and consequently a claim was lodged with the Waitangi Tribunal.
+Lodgement of the claim provided a brief interval for researching the case before it was to
+be presented to the Tribunal. As part of this research the trustees of the Maungahoutoa
+Block situated on the station’s northern boundary felt that an archaeological survey of the
+general area would further substantiate the significant Maori occupation traditionally known
+to have occurred here in the past.
+
+At the request of the Maungahoutoa trustees and local kaumatua, Department of
+Conservation archaeologists were invited to a series of hui at Waihapa and Otangaroa
+Marae in June and July of 1992. These resulted in a request for DoC to intensively survey
+the Maungahoutoa Block and the part of Kohumaru Station that is in the Pupuke Block.
+The rest of the station is in the Kohumaru Block and is traditionally connected to the
+Kenana people; as yet they have not approved a survey of the area (see Fig. 1).
+
+To start this long term project it was agreed that DoC archaeologists would carry out a two
+week survey concentrating on the Maungahoutoa Block and the area of Kohumaru Station
+situated in the Pupuke Block. If time was available reported sites would be checked in the
+Muritoki Block overlooking the Oruaiti Valley.
+
+It was further agreed that the trustees Ihaka Riwhi (Jnr) and Billy Jean Shepherd would
+assist in the field work, and that once the survey was completed a draft report would be
+brought back to the tangata whenua for their editing and final approval.
+
+On Monday, 3 August 1992, kaumatua Toru Tepania and Reitu Heke conducted a
+ceremony to lift the tapu on traditionally important places. Those present included the
+Maungahoutoa Trust Chairman, Tarewa Rota, trustees Thaka Riwhi and Billy Jean
+Shepherd, and archaeologists James Robinson and Catheryn Barr.
+
+THE ENVIRONMENT
+
+The Maungahoutoa and associated land blocks are located inland from Northland’s east
+coast, south-east of Mangonui Harbour (see Fig. 1). The landscape is dominated by rolling
+hills and some steeper high ridges, rising in excess of 200 m which are cut through by the
+Oruru, Kohumaru and Oruaiti-Wainui River Valleys, These roughly parallel rivers drain the
+inland catchment areas out to Doubtless Bay.
+
+The landforms are composed of ancient, deeply weathered marine volcanics and associated
+sedimentary rocks of the Tangihua complex (Brook and Hayward 1989). Weathering of the
+igneous rock that underlies all four land blocks has resulted in a soil profile dominated by
+Mangonui and Rangiuru clays. These brown granular soils form under kauri dominant
+FIG.1. LOCATION OF SURVEY
+
+Maungahoutoa Block
+
+Muritoki Block
+
+Part of Kohumaru Station
+Located on Pupuke Block
+forest at low altitudes and are characterised by low fertility and good drainage, but often dry
+out in summer (MoW 1962:30, Malloy 1988:88-89).
+
+The only other soil type present is a small area of Mangakahia recent alluvium along the
+Oruaiti Valley. This consists mainly of mud, sand, peat and gravel laid down along the flood
+plain and alluvial terraces to a depth of 20 m and Occurring up to 10 m above stream level.
+Mangakahia silt and clay loams are well drained and fertile and produce excellent crops of
+kumara and other vegetables (Heke pers. comm.).
+
+Early land maps show that the area previously contained large tracts of fern and kauri forest
+(SO 781 & OLC 103). Today much of the land is in pasture or in regenerating native scrub.
+Small patches of native bush remain in isolated gullies and on Crown land. A few large
+plantations of Pinus radiata occur to the west while large areas of native bush in the
+Otangaroa State Forest border the survey area to the south.
+
+HISTORICAL BACKGROUND
+
+In the early 1800s the great ariki Te Pahi commanded the support of all the people on the
+east coast from the Bay of Islands to Mangonui. Among the different iwi in this Tegion was
+the loose tribal grouping called Ngatikahu which included, among others, the Whangaroa
+Ngatipou people who occupied the area around Taratara (Lee 1980:4).
+
+After Te Pahi’s death in 1810-1811 his empire disintegrated and there was a period of
+warfare that coincided with the expansion of Ngapuhi into the east coast of Northland.
+However, the people of Whangaroa continued to be a force to be reckoned with through
+the 1820s both in their own right and because Te Ururoa, the paramount chief of the area,
+was a brother-in-law of Hongi Hika (Hona pers. comm., Lee 1980:4,8),
+
+Today the tangata whenua of these four land blocks are associated with two iwi, Ngatikahu
+to the west and Ngapuhi to the east and south. The boundary of their rohe runs down the
+eastern side of the Kohumaru Block.
+
+"Paroanui" is a name still applied to a place on the alluvial flats of the Oruaiti River.
+Traditionally, this was the name of a large Maori settlement that last century was reputed
+to have extended back up the river along the border between the Muritoki and
+Maungahoutoa Blocks (Hobbs pers. comm.). It is significant that the 1863 plan of the
+Muritoki Block, OLC 103, shows the name "Parawa-i-nui" at this same spot on the river.
+Presumably it refers to the same settlement, although nothing is visible there today.
+
+Further evidence that the area was of importance to the tangata whenua can be seen in the
+prominence of the chiefs Te Ururoa, Pororua and Hari Hongi whose names appear on the
+Muritoki Block plan as some of the parties who sold to Berghan in the 1830s. The fact that
+the 1866 plan of the Maungahoutoa Block, ML 151, is titled "Belonging to Pororua" clearly
+establishes a connection between this and the Muritoki Block.
+
+Through the latter half of the 19th century the large stands of kauri in the survey area were
+felled and probably processed at the nearby mill at Totara North. At the same time digging
+for kauri gum became a major industry in the north and was often the only source of cash
+for the local Maori inhabitants.
+
+A kauri gum reserve was located somewhere near Paroanui (Reed 1948:68-69), possibly on
+the Maungahoutoa, Kohumaru or Muritoki Blocks, parts of which still have a vegetation
+cover of low manuka and wiwi that is typical of gumlands (Coster 1976:5 )-
+
+With the decline of gumdigging in the 1930s and the advent of ballot farms after the Second
+World War, the post war years saw pastoral farming and, more recently, exotic forestry
+become the principle activities in the Whangaroa area.
+
+ARCHAEOLOGICAL EVIDENCE
+Previous Information
+
+No archaeological sites have previously been recorded in this area. However, a survey in
+the nearby Oruru Valley identified numerous remains of pa and kainga which indicated that
+a large population had developed there over centuries of occupation.
+
+By the late 1800s an estimated population of 8000 people lived in this valley alone (Johnson
+1986:42). The adjacent Kohumaru and Oruaiti Valleys have not yet been surveyed, but the
+number of sites visible on aerial photographs suggest that their fertile alluvial soils were also
+a focus of Maori settlement.
+
+Recent Survey
+
+Before field-.work began research was carried out at the Maori Land Court, Department of
+Survey and Land Information, Whangarei Library and the Department of Conservation.
+This identified sites recorded on early maps and suggested areas that were likely to contain
+others. The survey itself involved walking over the land and recording any visible
+archaeological features (see Fig. 2).
+
+The primary objectives of the field work was to survey the Maungahoutoa Block and that
+part of the Kohumaru Station located on the Pupuke Block. Once this was achieved a start
+was to be made on surveying the Muritoki Block,
+:
+
+i
+
+@ | Recorded sites: (Appendix 1)
+
+OC] Possible sites: (Appendix 2)
+
+LJ] Survey area.
+
+Beginning from 3 August 1992 a ten day period of field work was planned for two DoC
+archaeologists and two local assistants. Only six day’s work was carried out however, owing
+to a hui and other commitments of the assistants. All the sites located are listed in
+appendix 1.
+
+Maungahoutoa Block
+
+This block is roughly square in shape and covers 118 hectares (Figs. 1 & 2). It is
+characterised by rolling hills that rise up to the north-west, a catchment area that drains
+eastward into the Maungahoutoa Stream. Infertile clay soils support a vegetation cover of
+mature manuka with some pockets of native bush in the stream gullies. Examination of
+aerial photographs taken in 1950 (run 1363 No. 40-43) show that the areas presently under
+manuka were previously in pasture and that no archaeological features were visible.
+
+Method: The survey team first examined the high point on the north-west
+boundary where the Maungahoutoa, Kohumaru and Muritoki Blocks
+meet (Plate 1). This is named Taro(h)a Tangata on three early survey
+maps.
+
+The main east-west ridge line was followed down to the
+Maungahoutoa Stream, however, the dense manuka that covers most
+of the block made surveying difficult.
+
+In contrast the land surrounding Maungahoutoa is in pasture wheré
+any surface archaeological features present would be easily visible.
+Therefore the boundaries of the block were inspected with the
+expectation that any sites found there would reflect the type of
+features to be found within it.
+
+Results: No archaeological features were visible along the routes traversed
+within the Maungahoutoa Block. This is consistent with 1950 aerial
+photographs (run 1363 No. 40-43) that show no archaeological features
+on the block or surrounding area.
+
+However, since a few small gumdigging features were noted when
+walking over the adjacent and topographically similar part of the
+Pupuke Block it is possible that similar gumdigging sites do exist under
+the thick manuka in the Maungahoutoa Block.
+PLATE 1 Looking north to Taro(h)a Tangata Point at the north-west corner of
+the Maungahoutoa Block .
+
+PLATE 2 — Looking north on the pa of Pororua (004/635) in the Muritoki Block.
+The prominent high point at the north-west corner of the block where
+the Maungahoutoa, Pupuke and Kohumaru Blocks come together
+lacks any archaeological features. The fact that it is named "Taro(h)a
+Tangata" on all three of the earliest plans of these blocks suggests that
+this was an accepted boundary marker for the Maori inhabitants of the
+area.
+
+Pupuke Block (Kohumaru Station)
+
+The area surveyed is roughly rectangular in shape and covers approximately 150 hectares
+(Figs. 1 & 2), It extends for 1.5 km south from the Maungahoutoa Block and is bordered
+by the Kohumaru Block to the west and Kenana Road to the south and east. This is the
+only part of the 270 hectares of Kohumaru Station on the Pupuke Block currently up for
+sale. The land is similar to Maungahoutoa in terrain and topography, but it has been
+developed as a farm and therefore is mainly in pasture with only pockets of native bush in
+the gullies.
+
+It should be noted that the Maungahoutoa Trig 18 previously located within this block and
+recorded on the 1984 edition of the NZMS 260 map sheet 004 at grid reference 666 796,
+has since been removed and a new trig titled Kohumaru built 500 m to the south east at
+grid reference 661 792.
+
+Method: The survey team walked along the ridge tops and stream flats
+traversing both the open grasslands and the pockets of native bush.’
+
+Results: Five areas with archaeological evidence were found. These contained
+a number of features including irregular terraces, and round and
+rectangular holes with spoil mounds on their down hill side (appendix
+
+Dv.
+
+All of these features have the characteristics of historic gum digging
+activities (Coster 1976:APP 3:3). One of the sites, 004/645, is near to
+the previous location of Maungahoutoa Trig 18 on the boundary of the
+Kohumaru Block, and is named "Te Tiki o Pokerihu" on the 1859
+survey plan of Kohumaru. It too must have held earlier Maori
+significance.
+
+Muritoki Block
+
+This block is roughly diamond shaped and covers approximately 1000 hectares. It contains
+a section of the Oruaiti River along its western and southern borders and some rolling land
+with high ridges to the east and north (Plate 2).
+Method:
+
+Results:
+
+Discussions with kaumatua indicated that there were already a number
+of known sites within the block. Examination of aerial photographs
+confirmed some of these and located a number of other sites.
+However, the area was not intensively surveyed owing to time
+constraints and so the field work was limited to recording the sites of
+greatest importance.
+
+Pa Sites:
+
+Two pa about 1.5 km apart were recorded on the eastern hills
+overlooking the Oruaiti River. These were two of the three sites from
+which the tapu had been lifted at the beginning of the survey.
+
+004/635 The southern pa is situated on a ridge immediately
+above the historically known settlement of Paroanui and
+is known locally as the pa of Chief Pororua (Riwhi pers.
+comm.). It consists of a tihi or platform, 8 terraces and
+a defensive ditch and bank. Two terraces at the
+southern end of the pa are faced with stone that is only
+present in this area (Fig. 3).
+
+004/636 The second pa is situated further north along the same
+main ridge line on a hill top which looks across to a
+traditionally known burial site on the western side of the
+valley. The occupants of these two pa were reputed to
+be friendly (Hobbs pers. comm.). The site consists of a
+tihi or platform, 12 terraces and at least 6 pits which
+suggests that it may have been a defended food store for
+the gardens on the valley floor below. Some of these
+features have been modified by a farm track cut through
+the site since the 1950 aerial photograph was taken (see
+Fig. 4).
+
+Pit sites:
+
+Only 1 pit site was recorded in this area. However, Mr Malcolm
+Hobbs mentioned that 20 years of disc ploughing on the eastern slopes
+below the pa of Pororua destroyed a number of other pit sites, and
+that the area on the southern side of the Oruaiti Valley was likely to
+contain pits.
+‘TERRACES
+
+004/637 A single pit is cut into the south facing slope about 100
+m below the pa of Chief Pororua. It measures 1.5 m
+long by 2 m wide by 1.5 m deep and appears to be
+partially infilled.
+
+Garden lines:
+
+Examination of aerial photographs (1361 & 1362) showed an area of
+lines or drains underlying the modern farm features in the Oruaiti
+River flats. These are characteristic of boundary lines or drainage
+ditches found in pre-European Maori gardens.
+
+004/638 A number of parallel lines are visible on lower hill
+slopes and over a 700 m area of river flat. The lines run
+down to the Oruaiti River suggesting that they represent
+a drainage system.
+
+Carvings:
+
+Rocks with carved marks on them were found within 100 m of each
+other on the flats of the Oruaiti River.
+
+004/639 A group of rectangular blocks of rock lie just east of the
+pine wind break that protects Colin Jay’s kiwifruit
+orchard. One of these blocks appears to have been
+deliberately incised with lines which have no obvious
+meaning (Plate 3).
+
+004/640 A single water rolled boulder was exposed by a
+bulldozer in 1950 by Mr Hobbs (Snr) in the river flats at
+the northern end of the orchard. On it are inscribed the
+words "W-H-NGA TAWA". There are less easily
+identified lines below that include both letters and
+numbers (see Plate 4).
+
+Midden:
+
+Only one patch of midden was visible in an area disturbed by a survey
+peg. However, this suggests that other subsurface deposits may exist.
+
+004/641 A patch of shells covering an area of 1 x 1 m was noted
+
+on the saddle between the two pa. It consists entirely of
+cockle (Austrovenus stutchburyi).
+
+12
+PLATE 3 Unidentified carvings on stone (004/639) in the Oruaiti Valley
+
+PLATE 4 Historic carvings on stone (004/640) in the Oruaiti Valley
+Historic features:
+
+The only post-European features found in the area related to gum
+digging activities.
+
+004/642 A 200 sq m area of ridge bordering Kohumaru Block
+and overlooking the Oruaiti River contains at least 15
+small, round, 1 x 2 m holes and associated spoil piles
+that relate to gum digging.
+
+Unconfirmed Sites
+
+Information about a further 5 pa, 3 groups of pits and an area containing koiwi, came from
+the study of aerial photographs or were reported to us by local residents. These were not
+confirmed as archaeological sites either because of time constraints or because they were
+outside the survey area or, in the case of the koiwi, because the kaumatua wished to visit
+the area first. However, they have been included in figure 2 and listed in appendix 2 for
+future investigation.
+
+DISCUSSION
+
+Background research and field work in the survey area shows the Maungahoutoa Block and
+the adjacent section of the Pupuke Block to be gumlands with typically infertile soils formed
+under a vegetation cover of kauri forest. They were not suitable for early occupation
+although the forest would have provided valuable resources for Maori people. The names
+attributed to several places indicate that these held Maori significance. The later evidence
+of gumdigging substantiates that this was economically important in the 19th century.
+
+In contrast, the necessarily brief inspection of the Muritoki Block revealed areas containing
+fertile river soils suited to early Maori agriculture. The large number of archaeological sites
+found here relating to pre-European gardening, food storage, settlement and defence,
+suggests that this was an optimum area for settlement which continued over a long period
+of time.
+
+Overall the evidence recorded during this survey suggests that pre-European Maori
+settlement was concentrated around the river valleys and that most of the sites on land
+between the valleys relate to post-European gumdigging activities. This is supported by
+Similar site distributions recorded during previous surveys in this part of Northland. For
+example the intensive Maori settlement surrounding Oruru Valley and the preponderance
+of gum digging sites in the back blocks of the Stony Creek area.
+
+14
+Together the evidence from the preliminary inspection and from earlier records indicates
+that further archaeological surveys focused on the other fertile valleys in the Whangaroa
+area would produce valuable results.
+
+ACKNOWLEDGEMENTS
+
+I would like to thank kaumatua Hone Turo Tepania and Reitu Heke for their guidance and
+support during this survey.
+
+Furthermore I wish to thank Ihaka Riwhi, Billy Jean Shepherd and Catheryn Barr for
+assistance in the field work.
+
+Na reira ra, tena koutou, tena koutou, tena koutou.
+REFERENCES
+Heke R 1992 : Personal communication.
+
+Hobbs M 1992 : Personal communication based on information passed to him and his
+father by local kaumatua Taepa Karena.
+
+Hona, T A 1992 : Personal communication.
+
+Johnson, L 1986 : Aspects of the prehistory of the far northern valley systems. MA Thesis
+University of Auckland.
+
+Lee, J 1986 : Bay of Islands and Whangaroa History, from early Maori to Modern Times.
+Unpublished manuscript.
+
+Malloy, L 1988 : Soils in the New Zealand Landscape. Mallinson Rendel Ltd.
+
+Reed, A H: 1948 : The Gumdigger: The story of kauri gum. A H and A W Reed,
+Wellington.
+
+ee 1964 : Ministry of Works, Town and Country Planning Branch. National Resources
+Survey, Part 3, Northland Region.
+
+15
+Early Land Plans
+
+Campbell & Richardson 1862 : Old Land Claim Plan (OLC) 103; Plan of Muritoki Block
+(Berghans Claim).
+
+Richardson H J F 1866 : Maori Land Plan (ML) 151; Plan of Maunghoutoa belonging to
+Pororua.
+
+Richardson H J F 1864 : Survey Ordinance Plan (SO) 759; Pupuke North-east Block.
+
+Kempthorne J 1859 : Survey Ordinance Plan (SO) 781; Upper Kohumaru Block.
+
+16
+APPENDIX 1:
+
+Number
+
+004/635
+
+004/636
+
+004/637
+
+004/638
+
+004/639
+
+004/640
+
+004/641
+
+004/642
+
+004/643
+
+SITES RECORDED
+
+Grid Ref.
+
+E 682.0 N 829.0
+
+E 672.0 N 842.0
+
+E 683.0 N 828.0
+
+E 665.0 N 838.0
+
+E 679.0 N 823.5
+
+E 678.5 N 824.0
+
+E 676.5 N 836.5
+
+E 664-6 N 820-2
+
+E 670.0 N 797.0
+
+Description
+
+Ridge pa with ditch and bank and
+terraces, overlooking the Oruaiti Valley
+teputed to belong to Chief Pororua. This
+is a recognised wahi tapu.
+
+Hill top pa with terraces and terraces and
+pits, overlooking the Oruaiti Valley, whose
+inhabitants were reputed to be friends
+with Chief Pororua. This is a recognised
+wahi tapu.
+
+One 2 x 1 m pit partly filled, located on
+the southern slope 100m below the pa of
+Pororua.
+
+A 700 x 400 m area of garden lines
+relating to Maori gardening bordering the
+Oruaiti River.
+
+A pile of volcanic rock with unidentified
+marks carved in them, located on the
+Oruaiti Valley floor.
+
+A rounded rock 1 m in diameter
+unearthed from the Oruaiti River flats in
+1950 with "W-H-NGA TAWA" carved on
+it.
+
+A 1x 1 m area of scattered cockle
+midden exposed when a boundary pole
+was erected.
+
+A group of over 15 gum digging holes left
+around a hill top overlooking the Oruaiti
+River.
+
+A 2x 1x 1m deep gum hole and
+associated spoil heap cut into a steep
+sloping ridge.
+004/644
+
+004/645
+
+004/646
+
+E 670.0 N 798.0
+
+E 663.5 N 793.0
+
+E 671.0 N 796.0
+
+Nn
+
+A series of small depressions and spoil
+heaps relating to gum digging extending
+along a ridge for over 100 m.
+
+Over 10 oval and "L" shaped gum holes
+with spoil heaps, occur on the steep
+northern slopes below Kohumaru Trig.
+The name "Te Tihi o Pokerihu" appears
+here on SO 801.
+
+A small group of 8 gumdigging features
+including terraces, gumholes, spoil heaps
+and drains on a small knoll looking south
+to a tributary of the Maungahoutoa
+Stream.
+APPENDIX 2: POSSIBLE SITES
+
+These sites were noted from aerial photographs, local information and from the survey itself.
+However they were not confirmed on the ground either through lack of time or because
+
+they were outside the survey area.
+
+Number Grid Ref.
+
+A E 657.0 N 841.0
+B. E 693.5 N 791.0
+& E 694.5 N 794.5
+Dz. E 680.5 N 819.5
+E. E 688.0 N 837.0
+F. E 684.0 N 834.0
+G. E 663.0 N 826.5
+
+Description
+
+Pa visible on aerial photographs (AP)
+1361/41-2 showing Tihi, terraces and
+possibly pits overlooking the Oruaiti
+Valley from the Kohumaru Block.
+
+A small pa on a knoll in the Otangaroa
+River flats visible on aerial photograph
+AP 1363 43-4, and named "Otangaroa" on
+survey plan SO 781. Some features are
+visible from the road.
+
+A ridge pa 100 m north of the previous
+pa where a small stream and the
+Otangaroa River intersect. Features
+visible from aerial photograph (AP) 1363
+43-4,
+
+A hill top pa overlooking the Oruaiti
+Valley to the north, opposite the pa of
+Pororua (Hobbs pers. comm.)
+
+A possible hill top pa and associated pipi
+midden at the end of Hobbs Rd reputedly
+destroyed by the construction of an
+airstrip (Karena via Hobbs pers. comm.).
+Also known as a wahi tapu.
+
+Pits on a ridge running down hill to
+tributary of the Oruaiti River
+approximately 500 m south-west of pa "E"
+(Hobbs pers. comm.).
+
+Area of koiwi on the western slopes of
+the Oruaiti Valley (Karena via Hobbs
+pers. comm.).
+E 689.0 N 822.5
+
+E 686.0 N 829.0
+
+Possible pits on ridge descending from a
+pa (site "D" above) north towards the
+Oruaiti Valley (Hobbs pers. comm.).
+
+A number of pits destroyed by farm
+discing noted on a ridge east of the pa of
+Chief Pororua (Hobbs pers. comm.).
