@@ -4686,6 +4686,22 @@
     "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=222",
     "document_id": "",
     "note": "Harris, #E32 (2012), p 215"
+   },
+   {
+    "event_id": "T016-RAL",
+    "type": "Other",
+    "date": "1835-10-28",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "He Whakaputanga signatories as printed by Henare: 'Ko Ururoa, (nō Te Taha Wai)', followed two names later by 'Ko Hare Hongi'.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://cdn.auckland.ac.nz/assets/arts/schools/anthropology/rale_08_d_WEB01.pdf#page=24",
+    "document_id": "",
+    "note": "Henare, He Whenua Rangatira (2021), p 23"
    }
   ]
  },
@@ -4820,7 +4836,7 @@
   "birthplace": "",
   "mother": "Tuhikura",
   "father": "Te Hōtete",
-  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa. NGĀTI RĒHIA: Munro EIC (2021) para 36 says Hongi's marriages tie Ngāti Rēhia to the Whangaroa hapū Ngāti Kura, Te Whānau Pani, Ngāti Kāwau, Kaitangata, Ngāti Rua, Ngāti Ruamahue, Ngātiuru, Te Tahawai and Ngāti Pākahi. Harris #E32 (2012) p 136: Tangiwhare was sister to Turikatuku and half-sister to the Whangaroa chief Ururoa.",
+  "notes": "Whangaroa take raupatu (1826, whānau account): taua assembled at Tauranga Bay; Ōpōrae, Ohauroro and Taratara pā taken from Ngāti Pou; Te Puhi of Ngāti Uru fled Pōhue Pā for Hokianga; Hongi shot through the chest pursuing Ngāti Pou, lived another year at Whangaroa; mana to Hāre Hongi Hika and Ururoa. NGĀTI RĒHIA: Munro EIC (2021) para 36 says Hongi's marriages tie Ngāti Rēhia to the Whangaroa hapū Ngāti Kura, Te Whānau Pani, Ngāti Kāwau, Kaitangata, Ngāti Rua, Ngāti Ruamahue, Ngātiuru, Te Tahawai and Ngāti Pākahi. Harris #E32 (2012) p 136: Tangiwhare was sister to Turikatuku and half-sister to the Whangaroa chief Ururoa. Henare (2021) pp 20, 76: Hongi's nephew Eruera Pare Hika (Edward Parry), writer of the earliest known Māori letter (1825), baptised Nov 1831, died Oct 1836, probably translated He Whakaputanga.",
   "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
   "identities": [],
   "events": [
@@ -5175,6 +5191,22 @@
     "document_url": "reports/Wai1040_R2_Walzl_Ngati_Rehia_Overview_2015_in_Munro_EIC_2021.pdf#page=72",
     "document_id": "",
     "note": "Walzl, Ngati Rehia Overview Report (2015, Wai 1040 #R2), exhibit KM3 to Munro EIC (2021), p 32 n 49 (citing #A37 pp 269–271)"
+   },
+   {
+    "event_id": "T017-RAL",
+    "type": "Other",
+    "date": "1820-03-02",
+    "place_type": "",
+    "place_ref": "",
+    "place_detail": "",
+    "latitude": null,
+    "longitude": null,
+    "description": "Leaves for England with Waikato (of the Mawhatu people of Kaihiki, Mangonui Inlet) and Thomas Kendall, reaching London on 8 Aug 1820 and meeting King George IV — the start of what Hone Heke in 1849 called the 'conversation' between Ngāpuhi and the Crown.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://cdn.auckland.ac.nz/assets/arts/schools/anthropology/rale_08_d_WEB01.pdf#page=34",
+    "document_id": "",
+    "note": "Henare, He Whenua Rangatira (2021), p 33"
    }
   ]
  },
