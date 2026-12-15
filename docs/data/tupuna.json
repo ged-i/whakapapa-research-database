@@ -1536,6 +1536,18 @@
     "relationship": "Child",
     "notes": "named among Raiha Taniora's seven children, 1898",
     "source": "Māori Land Court records (Pātaka Whenua) — Waikukupa succession order list (doc 1428316)"
+   },
+   {
+    "link_id": "L692",
+    "tupuna_id": "T003",
+    "location_type": "Tupuna",
+    "location_ref": "T168",
+    "location_detail": "Harata",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Mother",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
    }
   ],
   "name": "Taniora Rihari",
@@ -1543,8 +1555,8 @@
   "born": "-",
   "died": "1922",
   "birthplace": "",
-  "mother": "",
-  "father": "",
+  "mother": "Harata",
+  "father": "Rihari Te Kuri",
   "notes": "As per Arama Taniora's death certificate Taupo 23C succession schedule (doc 1527268): \"Taniora Rihari or Rihari Taniora\", died 1922 (N66A/99); succession order 29 Feb 1932 divided his interest into sevenths among his children and their issue — Manga Taniora Rihari, Rihari Taniora Rihari, the seven Hetaraka Taniora children, the eight Arama Taniora children (trustee Peti Wiremu Tangata), the Kini/Tarapatiki/Ngarangi group, the two Heremaia Kingi children (trustee Peti Kingi) and the four Herewini children of Matire Taniora. Original owner of Mangaiti No 1 (1873 title) and Mangaiti 1A1 (sold 1912). The ownership schedule (doc 1527452) heads his entry \"Himi Taniora Rihari\" (list no. 2, 4.000 shares) — a further recorded name.\n\nWAIKUKUPA (17 Oct 2026): certified on 19 Feb 1894 as one of the three successors in equal shares to his father Rihari te Kuri (d. 15 Oct 1885/86), with Himi (Hemi) Rihari and Matire Ritete (Putete) — docs 1428614, 1428316. On 16 Jul 1898 the Court divided his late wife Raiha Taniora's (d. 24 Mar 1897) Waikukupa interest among their seven children — Hoana Pereme, Himi, Hetaraka, Arama, Rihari, Manga (6) and Matire (4) — and appointed him trustee for the two minors. Note the adult son Himi Taniora in 1898: the 'Himi Taniora' names on Taupo 23C (1957 heading) and Tauaki (d. 1918, N66A/100) recorded here as further names of Taniora Rihari may belong to that son — D020.",
   "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing",
   "identities": [
@@ -3651,6 +3663,42 @@
     "relationship": "Child",
     "notes": "co-successor to Rihari te Kuri, 19 Feb 1894",
     "source": "Māori Land Court records (Pātaka Whenua) — certificate of succession to Rihari te Kuri, 19 Feb 1894 (doc 1428614)"
+   },
+   {
+    "link_id": "L689",
+    "tupuna_id": "T012",
+    "location_type": "Tupuna",
+    "location_ref": "T166",
+    "location_detail": "Hori Te Ara",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Father",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+   },
+   {
+    "link_id": "L690",
+    "tupuna_id": "T012",
+    "location_type": "Tupuna",
+    "location_ref": "T167",
+    "location_detail": "Kaimoe",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Mother",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+   },
+   {
+    "link_id": "L691",
+    "tupuna_id": "T012",
+    "location_type": "Tupuna",
+    "location_ref": "T168",
+    "location_detail": "Harata",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Spouse / partner",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
    }
   ],
   "name": "Rihari Te Kuri",
@@ -3658,9 +3706,9 @@
   "born": "",
   "died": "1885-10-15 or 1886-10-15",
   "birthplace": "",
-  "mother": "",
-  "father": "",
-  "notes": "CONFIRMED 17 Oct 2026 by the Court's certificate of succession (doc 1428614): Rihari te Kuri, owner in Waikukupa (near Whangaroa), died 15 October 1885 'or eighty-six'; at Whangaroa on 19 Feb 1894 the Native Land Court (J. S. Clendon, Recorder; Rehe Aperahama, Assessor) certified Taniora Rihari m.a., Himi Rihari m.a. and Matire Ritete f.a. as entitled to succeed in equal shares — his three children. The Waikukupa succession list (doc 1428316) carries the same order. Previously 'Unconfirmed tupuna — father of Taniora Rihari' from the Pawarenga Te Uri o Tai page.",
+  "mother": "Kaimoe",
+  "father": "Hori Te Ara",
+  "notes": "CONFIRMED 17 Oct 2026 by the Court's certificate of succession (doc 1428614): Rihari te Kuri, owner in Waikukupa (near Whangaroa), died 15 October 1885 'or eighty-six'; at Whangaroa on 19 Feb 1894 the Native Land Court (J. S. Clendon, Recorder; Rehe Aperahama, Assessor) certified Taniora Rihari m.a., Himi Rihari m.a. and Matire Ritete f.a. as entitled to succeed in equal shares — his three children. The Waikukupa succession list (doc 1428316) carries the same order. Previously 'Unconfirmed tupuna — father of Taniora Rihari' from the Pawarenga Te Uri o Tai page. PARENTS AND WIFE (#G2, Rawiri David Hemi, 2013, para 1.2): son of Hori Te Ara (T166), one of the three rangatira of Ngāti Uru of Whangaroa, and Kaimoe (T167); married Harata (T168), mother of Hemi Rihari and Taniora Rihari.",
   "source": "",
   "identities": [],
   "events": [
@@ -17514,8 +17562,8 @@
   "born": "",
   "died": "",
   "birthplace": "",
-  "mother": "",
-  "father": "",
+  "mother": "Harata",
+  "father": "Rihari Te Kuri",
   "notes": "Son of Rihari te Kuri (T012) and brother of Taniora Rihari (T003): one of the three successors 'in equal shares' to Rihari te Kuri's Waikukupa interest, 19 Feb 1894 (certificate doc 1428614, 'Himi Rihari m.a.'; list doc 1428316, 'Hemi Rihari'). Lead: the 'Hone Hemi Rihari or Hone Hemi Tau or Hone Hemi or Hone Tau or Hone Kae' who died Dec 1942 (Waikukupa C, doc 1428324; succeeded solely by his daughter Maki Hone Hemi, b. c. 1903) is probably his son.",
   "source": "MLC records (docs 1428614, 1428316)",
   "identities": [
@@ -17580,6 +17628,18 @@
     "shares": "1/3",
     "source_id": "S07",
     "document_id": "PW-1428614"
+   },
+   {
+    "link_id": "L693",
+    "tupuna_id": "T152",
+    "location_type": "Tupuna",
+    "location_ref": "T168",
+    "location_detail": "Harata",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Mother",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
    }
   ]
  },
@@ -18251,5 +18311,80 @@
     "source": "NZ Births, Deaths and Marriages — certificate held by the whānau (copy not published)"
    }
   ]
+ },
+ {
+  "tupuna_id": "T166",
+  "name": "Hori Te Ara",
+  "other_names": "",
+  "born": "",
+  "died": "",
+  "birthplace": "",
+  "mother": "",
+  "father": "",
+  "notes": "One of the three rangatira of Ngāti Uru of Whangaroa; husband of Kaimoe and father of Rihari te Kuri (T012). Rawiri David Hemi, a descendant, says all the land in Kāeo belonged to Hori Te Ara and his brothers (#G2 para 10.1, p 19), and identifies him as the Hori Te Ara of the Boyd story (paras 12.10–12.13, p 24). 'Ko Hori Te Ara te tupuna. Ko ia tetahi o nga rangatira e toru o Ngati Uru, o Whangaroa. Ka moe a Hori Te Ara ki a Kaimoe. Ka puta ki waho a Rihari te Kuri, ka moe a Rihari te Kuri ki a Harata, ka puta ki waho a Hemi Rihari [rāua] ko Taniora Rihari.' Single claimant source (Tribunal evidence, oral tradition); not yet confirmed by a Court record.",
+  "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2",
+  "identities": [],
+  "events": [
+   {
+    "event_id": "T166-G2",
+    "type": "Other",
+    "date": "",
+    "place_type": "Place",
+    "place_ref": "Kāeo",
+    "place_detail": "Kāeo, Whangaroa",
+    "latitude": null,
+    "longitude": null,
+    "description": "Named in Wai 1040 evidence as one of the three rangatira of Ngāti Uru of Whangaroa, to whom (with his brothers) the land at Kāeo belonged.",
+    "source_id": "S13",
+    "confidence": "stated",
+    "document_url": "https://forms.justice.govt.nz/search/Documents/WT/wt_DOC_52441827/Wai%201040%2C%20%23G2.pdf#page=2",
+    "document_id": "",
+    "note": "#G2 paras 1.2, 10.1"
+   }
+  ],
+  "links": [
+   {
+    "link_id": "L688",
+    "tupuna_id": "T166",
+    "location_type": "Tupuna",
+    "location_ref": "T167",
+    "location_detail": "Kaimoe",
+    "latitude": null,
+    "longitude": null,
+    "relationship": "Spouse / partner",
+    "notes": "",
+    "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+   }
+  ]
+ },
+ {
+  "tupuna_id": "T167",
+  "name": "Kaimoe",
+  "other_names": "",
+  "born": "",
+  "died": "",
+  "birthplace": "",
+  "mother": "",
+  "father": "",
+  "notes": "Wife of Hori Te Ara (T166) and mother of Rihari te Kuri (T012). 'Ko Hori Te Ara te tupuna. Ko ia tetahi o nga rangatira e toru o Ngati Uru, o Whangaroa. Ka moe a Hori Te Ara ki a Kaimoe. Ka puta ki waho a Rihari te Kuri, ka moe a Rihari te Kuri ki a Harata, ka puta ki waho a Hemi Rihari [rāua] ko Taniora Rihari.' Single claimant source; not yet confirmed by a Court record.",
+  "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2",
+  "identities": [],
+  "events": [],
+  "links": []
+ },
+ {
+  "tupuna_id": "T168",
+  "name": "Harata",
+  "other_names": "",
+  "born": "",
+  "died": "",
+  "birthplace": "",
+  "mother": "",
+  "father": "",
+  "notes": "Wife of Rihari te Kuri (T012) and mother of Hemi Rihari (T152) and Taniora Rihari (T003); the 1894 Waikukupa succession also names a daughter, Matire Ritete. 'Ko Hori Te Ara te tupuna. Ko ia tetahi o nga rangatira e toru o Ngati Uru, o Whangaroa. Ka moe a Hori Te Ara ki a Kaimoe. Ka puta ki waho a Rihari te Kuri, ka moe a Rihari te Kuri ki a Harata, ka puta ki waho a Hemi Rihari [rāua] ko Taniora Rihari.' Single claimant source; not yet confirmed by a Court record.",
+  "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2",
+  "identities": [],
+  "events": [],
+  "links": []
  }
 ]
