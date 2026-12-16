@@ -123486,7 +123486,7 @@
   "url": "https://drive.google.com/file/d/1bsQsn7sb4GudS376xFW_BAFiGizVDFof/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Pakinga B2C (51a 1r 13p = 20.7730 ha; 100 shares), owners as at 19 Sep 1957: Ema Wiremu Ratana or Mrs Harrison 16.667; Hare or Rihari Haimona Paraihe 5.556; Huhana Haimona Paraihe 5.556; Huria, Mataki, Merita, Perepeti and Rena Hone Wharewaka 3.333 each; Pire Ratana Tamaho II 16.667; Rewi Perekara Haimona or Heremaia Haimona Paraihe 5.556; Tene or Tapana Ratana Tamaho 16.667; Wiremu or Pirikotaha Ratana Tamaho I 16.666. Tene or Tapana Ratana Tamaho’s 16.667 was vested in one owner (sole) in 1969, and Merita’s and Perepeti Hone Wharewaka’s shares were vested in the same owner in 1972 (s 213/53); that owner’s surname, McMath, is relevant to “Tamaho McMath” noted under Iri Tamaho Maika (T083). Later orders (1985–1993) pass Pire Ratana Tamaho II’s and Huhana Haimona Paraihe’s shares to the next generation and put the McMath interest in a whānau trust (recent; not named). Recent owners not named.",
+  "summary": "Pakinga B2C (51a 1r 13p = 20.7730 ha; 100 shares), owners as at 19 Sep 1957: Ema Wiremu Ratana or Mrs Harrison 16.667; Hare or Rihari Haimona Paraihe 5.556; Huhana Haimona Paraihe 5.556; Huria, Mataki, Merita, Perepeti and Rena Hone Wharewaka 3.333 each; Pire Ratana Tamaho II 16.667; Rewi Perekara Haimona or Heremaia Haimona Paraihe 5.556; Tene or Tapana Ratana Tamaho 16.667; Wiremu or Pirikotaha Ratana Tamaho I 16.666. Later orders: Tene or Tapana Ratana Tamaho (list no. 11, 16.667; KT4/57, vesting order 30 Sep 1969) → no. 13 Arthur McMath (m), solely. Merita and Perepeti Hone Wharewaka (3.333 each; KT7/208, s 213/53, 19 Jul 1972) → Arthur McMath, bringing him to 23.333. Pire Ratana Tamaho II (list no. 8, 16.667; AT8/1/30, s 789/67, 27 Nov 1985) → Wikitaringa Nati Ratana and Eruini Ratana, 1/2 each (8.333/8.334). Huhana Haimona Paraihe (list no. 3, 5.556; 1 WH(S) 301, order 784/67, 25 May 1987) → Martha Topia, Hilda Tumata, Lena White, Margaret Matthews, Joseph Matthews, Heta Matthews and William Matthews, equally (.793/.794 each). Arthur McMath or Arthur Eruera Wiremu (list no. 15, 23.333; 24 AT 219–220, s 214/93 and 222/93, 26 Feb 1997) → no. 25 Arthur Eruera McMath Whānau Trust, with Raymond James McMath, Sarah Snellings and Christina Jacobs as trustees. The McMath connection to the Ratana Tamaho family is relevant to 'Tamaho McMath' noted under Iri Tamaho Maika (T083). Recorded 14 Aug 1998.",
   "names": [
    {
     "name": "Mataki Hone Wharewaka",
@@ -123521,6 +123521,86 @@
     "sex": "m",
     "tupuna_id": "T161",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Arthur McMath or Arthur Eruera Wiremu",
+    "role": "vestee 1969 and 1972",
+    "sex": "m",
+    "shares": "23.333"
+   },
+   {
+    "name": "Wikitaringa Nati Ratana",
+    "role": "successor 1985",
+    "sex": "m",
+    "shares": "8.333"
+   },
+   {
+    "name": "Eruini Ratana",
+    "role": "successor 1985",
+    "sex": "m",
+    "shares": "8.334"
+   },
+   {
+    "name": "Martha Topia",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": ".793"
+   },
+   {
+    "name": "Hilda Tumata",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": ".793"
+   },
+   {
+    "name": "Lena White",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": ".794"
+   },
+   {
+    "name": "Margaret Matthews",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": ".794"
+   },
+   {
+    "name": "Joseph Matthews",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": ".794"
+   },
+   {
+    "name": "Heta Matthews",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": ".794"
+   },
+   {
+    "name": "William Matthews",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": ".794"
+   },
+   {
+    "name": "Arthur Eruera McMath Whānau Trust",
+    "role": "vestee 1997",
+    "shares": "23.333"
+   },
+   {
+    "name": "Raymond James McMath",
+    "role": "trustee 1997",
+    "sex": "m"
+   },
+   {
+    "name": "Sarah Snellings",
+    "role": "trustee 1997",
+    "sex": "f"
+   },
+   {
+    "name": "Christina Jacobs",
+    "role": "trustee 1997",
+    "sex": "f"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -124254,7 +124334,7 @@
   "url": "https://drive.google.com/file/d/1vyLzYBEHd1--j-vhEnPP8486F2KECjQ-/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Typed schedule of 46 owners of Pokaka B (Tahere, Keina Poata/Tari, Heketoro/Hetekia Heke, Rika, Hohepa Tahere, Te Awaroa Heke, Rogers, Pullen, Putete, Hughes, Reweti, Korewha, Waikeri Heke families; (46) Wiremu Tangiwhare 1.000; Māori Trustee trustee for one owner), with later orders (Heke, Karena, Redden, Broughton families; 1950s–1975). No order affects Wiremu Tangiwhare’s share. Recent owners not itemised.",
+  "summary": "Typed schedule of the 46 owners of Pokaka B (51a 3r 33p; 14.000 shares), from the Tahere, Keina Poata/Tari, Heketoro/Hetekia Heke, Rika, Hohepa Tahere, Te Awaroa Heke, Rogers, Pullen, Putete, Hughes, Reweti, Korewha and Waikeri Heke families. No. 46 is Wiremu Tangiwhare (1.000), and the Māori Trustee is trustee for one owner. Later orders (pp. 3–6): Taepa Wi Karena (1.000; KT4/68, SVO 4 Jul 1967) → Waaka or Waatakikito Karena, solely. Te Whanepouri Waikeri Heke (.500; SVO Nov 1967) → Raymond Alton Heke. Hori Te Awaroa Heke (.100; KT6/10, s 137(2), 2 Jul 1969) → the Māori Trustee; the Māori Trustee (.100; s 150/53, 24 Aug 1972) → Hamare Hapa. Rehopoama Waikeri Heke (.500; WH4/159–8, 16 Mar 1971) → Raumati Heke Jnr (m 16). Ria Rika (1.000; AK5/312, SVO 7 May 1974) → Kamarera Hetekia Heke, Te Haurunga Hetekia Heke and Matire Hall, 1/3 each. Ani Tauaiti Tahere (.333; KT8/298, 16 Jul 1974) → Maraea Hilda Redden. In 1974–75 (WH50/121 and KT9/31, KH8/294; s 213/53 vesting orders, 30 Oct 1974 to 17 Mar 1975), the shares of Raumati Heke Jnr, Hone Rika Mihi, Ngakope Taurau, Wiremu Pere Rika Heke, Kamarera Hetekia Heke, Matire Hall, Huhana Rika Heke, Te Haukainga Hetekia Heke, Hemi Ngapine Heke, Hone Rika Heke, Ripeka Hetekia Heke, Kiri, Tini, Wana, Rewiri, Hare, Rau and Raumati Hohepa Tahere, Hamare Hapa and Raymond Alton Heke were vested in Annie Lorna Broughton, bringing her to 4.005 shares by 17 Mar 1975. No order affects Wiremu Tangiwhare's 1.000.",
   "names": [
    {
     "name": "Wiremu Tangiwhare",
@@ -124262,6 +124342,60 @@
     "sex": "m",
     "tupuna_id": "T006",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Waaka or Waatakikito Karena",
+    "role": "successor 1967",
+    "sex": "m",
+    "shares": "1.000"
+   },
+   {
+    "name": "Raymond Alton Heke",
+    "role": "successor 1967; vested out 1975",
+    "sex": "m",
+    "shares": ".500"
+   },
+   {
+    "name": "Hamare Hapa",
+    "role": "vestee 1972",
+    "sex": "m",
+    "shares": ".100"
+   },
+   {
+    "name": "Raumati Heke Jnr",
+    "role": "successor 1971",
+    "sex": "m",
+    "shares": ".500"
+   },
+   {
+    "name": "Kamarera Hetekia Heke",
+    "role": "successor 1974",
+    "sex": "m",
+    "shares": ".333"
+   },
+   {
+    "name": "Te Haurunga Hetekia Heke",
+    "role": "successor 1974",
+    "sex": "m",
+    "shares": ".333"
+   },
+   {
+    "name": "Matire Hall",
+    "role": "successor 1974",
+    "sex": "f",
+    "shares": ".334"
+   },
+   {
+    "name": "Maraea Hilda Redden",
+    "role": "successor 1974",
+    "sex": "f",
+    "shares": ".333"
+   },
+   {
+    "name": "Annie Lorna Broughton",
+    "role": "vestee 1974–75 (4.005)",
+    "sex": "f",
+    "shares": "4.005"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -124572,8 +124706,79 @@
   "url": "https://drive.google.com/file/d/1-vHIOwijXrAAOiLh87fUyC4nz9sWTOWS/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Rotokakahi A3A1A2 (54.1327 ha; 100.000 shares): ten owners as at 28 Apr 1966 — Harata Waru or Harata Tamaho Peri, Ira, Makariti Leech or Makarita Tamaho Peri, Maraea Tamaho Peri, Nete Clarke, Pene, Peri, Raureti and Wiremu Tamaho Peri (33.692), Wihira Anderson. 1970–1976 vesting and succession orders consolidate most shares in Matiu Tamaho Peri and pass Raureti’s and others’ shares to the next generation. Probably connected to Iri Tamaho Maika (T083), not established. Recent successors not named.",
-  "names": [],
+  "summary": "Rotokakahi A3A1A2 (54.1327 ha; 100.000 shares): ten owners as at 28 Apr 1966 — Harata Waru or Harata Tamaho Peri, Ira, Makariti Leech or Makarita Tamaho Peri, Maraea Tamaho Peri, Nete Clarke, Pene, Peri, Raureti and Wiremu Tamaho Peri (33.692), Wihira Anderson. Orders 1970–1976: Harata Waru or Tamaho Peri (11.384; KT6/213–4, SVO 3 Jul 1970) → Cecilia Forbes, Tamaho (Tom) Waru, Reihana Waru, Helen Kaipo, Andrew Waru, Kathleen Tipene and Margaret Leach (1.626/1.627 each; later struck). Ira Tamaho Peri (10.616; KT8/352, s 213/53 VO, 3 Oct 1974) → Matiu Tamaho Peri, solely; likewise the shares of Peri Tamaho Peri (10.616), Wiremu Tamaho Peri (33.692) and Merenea Tamaho Peri (.615). Raureti Tamaho Peri (10.615; WH50/106, s 3/65 VO, 29 Oct 1974) → Meri Raureti Tamaho (Mrs Smith), Harata Raureti Tamaho (Mrs Peri), Wiremu Raureti Tamaho and Erihapeti Raureti Tamaho (Mrs Leach), 1/4 each (2.653–2.654). Wihira Anderson or Wihira Tamaho Peri (.615; s 213(1)(b) VO, 22 Nov 1974) → Matiu Tamaho Peri (55.539). Pene or Peene Tamaho Peri (10.616; WH50/106, SVO 21 Oct 1974) → Matiu Tamaho Peri 5/9, Miriam Tolich 1/9 and Makarita Tamaho (deceased) 1/9; Meri Raureti Tamaho (Mrs Mary Smith), Harata Raureti Tamaho (Dolly Peri), Wiremu Raureti Tamaho and Erihapeti Raureti Tamaho (Elizabeth Leach) 1/36 each; Celia Forbes, Tom Waru, Reihana Waru, Helen Kaipo, Andrew Waru, Kathleen Tipene and Margaret Leach 1/63 each. Matiu Tamaho Peri ends with 62.050 shares. Probably connected to Iri Tamaho Maika (T083), but not linked.",
+  "names": [
+   {
+    "name": "Matiu Tamaho Peri",
+    "role": "vestee and successor 1974 (62.050)",
+    "sex": "m"
+   },
+   {
+    "name": "Cecilia Forbes",
+    "role": "successor 1970 and 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Tamaho (Tom) Waru",
+    "role": "successor 1970 and 1974",
+    "sex": "m"
+   },
+   {
+    "name": "Reihana Waru",
+    "role": "successor 1970 and 1974",
+    "sex": "m"
+   },
+   {
+    "name": "Helen Kaipo",
+    "role": "successor 1970 and 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Andrew Waru",
+    "role": "successor 1970 and 1974",
+    "sex": "m"
+   },
+   {
+    "name": "Kathleen Tipene",
+    "role": "successor 1970 and 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Margaret Leach",
+    "role": "successor 1970 and 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Meri Raureti Tamaho (Mrs Mary Smith)",
+    "role": "successor 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Harata Raureti Tamaho (Dolly Peri)",
+    "role": "successor 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Wiremu Raureti Tamaho",
+    "role": "successor 1974",
+    "sex": "m"
+   },
+   {
+    "name": "Erihapeti Raureti Tamaho (Elizabeth Leach)",
+    "role": "successor 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Miriam Tolich",
+    "role": "successor 1974",
+    "sex": "f"
+   },
+   {
+    "name": "Makarita Tamaho",
+    "role": "successor 1974 (deceased)",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -125051,8 +125256,93 @@
   "url": "https://drive.google.com/file/d/1khh0ILjxSwGybJ6QA6W44lQPuFXWN2kC/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Rotokakahi A3B1B2 (16a 2r 13p = 6.7101 ha; 20.000 shares): the 1959 list of seven owners — Ritete Waipouri’s children and grandchildren (Amiria Ritete Waipouri @ Mrs Pukeroa, Atama and Elma Himiona Ihaka, Pene Waati Topia, Raiha Ritete Waipouri @ Mrs Cashell, Ringori and Wiremu Ritete Waipouri) — then successions 1974–1994. Not directly our line; recent owners not named.",
-  "names": [],
+  "summary": "Rotokakahi A3B1B2 (16a 2r 13p = 6.7101 ha; 20.000 shares). List of owners as at 4 Feb 1959, seven owners — Ritete Waipouri's children and grandchildren: Amiria Ritete Waipouri or Mrs Pukeroa 3.333, Atama Himiona Ihaka 1.667, Elma Himiona Ihaka 1.667, Pene Waati Topia 3.334, Raiha Ritete Waipouri or Mrs Cashell 3.333, Ringori Ritete Waipouri 3.333 and Wiremu Ritete Waipouri 3.333. Later orders: Amiria Ritete Waipouri (Mrs Pukeroa) (WH49/31, s 213/53 VO, 26 Jun 1974) → no. 8 Raiha Ritete Waipouri or Elizabeth Cashell, solely (6.666). Wiremu Ritete Waipouri (KH12/335, order 784/67, 1982) → Ringori Ritete Waipouri, Amiria Ritete Waipouri (Mrs Pukeroa) and Raiha Ritete Waipouri (Mrs Cashell) 1/5 each (.667), and Elma Ihaka, Atama Ihaka (1/10 each) and Pene Topia (1/5). Ringori Ritete Waipouri (4.000; KH14/151, s 213, 4 Oct 1984) → no. 15 Thomas Matthew Waipouri (4.000). Benjamin Topia or Pene Waati Topia (list no. 14, 3.667; 8 RGTO 308, s 78/67, 13 Jul 1987) → no. 16 Public Trustee (Papakura) as administrator. Raiha Ritete Waipouri or Cashell (list no. 11, 7.333; 3 AT(S) 162, order 784/67, 25 Jun 1992) → Lisa Lena Leger (Cashell), Richard Hapa Kahupekere Cashell, Benjamen Tofori Cashell, Joseph Adam Cashell, Nolleen Maria Cashell and Harris Hauaru Cashell, 1.222 each (Harris 1.223). Public Trustee as administrator of the estate of Benjamin Topia or Pene Waati Topia (list no. 16, 3.667; 8 RGTO 143, s 78A/67, 20 Jan 1994) → Isaac Jone Topia, Virginia Leeanne Rose Topia, Frank Lewis Topia, Walter Reginald Benjamin Topia, Peter Ashley Topia and Brown Amoso(?) Topia, .611/.612 each. Not directly our line.",
+  "names": [
+   {
+    "name": "Raiha Ritete Waipouri or Elizabeth Cashell",
+    "role": "owner; deceased by 1992",
+    "sex": "f",
+    "shares": "7.333"
+   },
+   {
+    "name": "Thomas Matthew Waipouri",
+    "role": "successor 1984",
+    "sex": "m",
+    "shares": "4.000"
+   },
+   {
+    "name": "Lisa Lena Leger (Cashell)",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": "1.222"
+   },
+   {
+    "name": "Richard Hapa Kahupekere Cashell",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": "1.222"
+   },
+   {
+    "name": "Benjamen Tofori Cashell",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": "1.222"
+   },
+   {
+    "name": "Joseph Adam Cashell",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": "1.222"
+   },
+   {
+    "name": "Nolleen Maria Cashell",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": "1.222"
+   },
+   {
+    "name": "Harris Hauaru Cashell",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": "1.223"
+   },
+   {
+    "name": "Isaac Jone Topia",
+    "role": "successor 1994",
+    "sex": "m",
+    "shares": ".611"
+   },
+   {
+    "name": "Virginia Leeanne Rose Topia",
+    "role": "successor 1994",
+    "sex": "f",
+    "shares": ".611"
+   },
+   {
+    "name": "Frank Lewis Topia",
+    "role": "successor 1994",
+    "sex": "m",
+    "shares": ".612"
+   },
+   {
+    "name": "Walter Reginald Benjamin Topia",
+    "role": "successor 1994",
+    "sex": "m",
+    "shares": ".612"
+   },
+   {
+    "name": "Peter Ashley Topia",
+    "role": "successor 1994",
+    "sex": "m",
+    "shares": ".612"
+   },
+   {
+    "name": "Brown Amoso Topia",
+    "role": "successor 1994",
+    "sex": "m",
+    "shares": ".612"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },

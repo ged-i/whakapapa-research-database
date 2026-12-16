@@ -14275,6 +14275,21 @@
         "source_id": "S07",
         "document_id": "PW-1526219"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T103-RN1",
+        "kind": "death / successors",
+        "field": "died; other names",
+        "current": "before 1983",
+        "proposed": "died before 25 Mar 1983; also 'Mane Arama' and 'Monday Adams'",
+        "evidence": "Otangaroa 1C3B1: 'Mane Arama Taniora or Mane Arama or Monday Adams' (list no. 13, .447; AT14/353, order 136/53, 25 Mar 1983) → Sarah Waikato, William, Peter Moses, Joseph, Nicholas, Albert and Jacob Adams, and Maria Moses, equally — presumably his children.",
+        "documents": [
+          "1280081"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -14557,6 +14572,21 @@
         "shares": ".009",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T107-RN1",
+        "kind": "death / alias",
+        "field": "died; other names",
+        "current": "before 1979",
+        "proposed": "died before 9 Oct 1979; also 'Taitimu (Wereta) Arama Taniora' and 'Tim Adams'",
+        "evidence": "Otangaroa 1C3B1: Taitimu Arama or Tim Adams (.446) → Annie Theresa Waipouri as executrix (RW2/283, 9 Oct 1979) → Rosie Adams, Hinemoa Adams and Annie Theresa Waipouri equally (18 Apr 1980).",
+        "documents": [
+          "1280081"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
