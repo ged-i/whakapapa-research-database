@@ -334,5 +334,15 @@
   "hypothesis": "Te Pupuke J was later partitioned (J1, Pt J Residue on the map): the 1911 sale may have been of one part only, or the 1949 order may relate to a part not transferred. Alternatively the 1911 transfer was never completed or confirmed.",
   "status": "open",
   "note": "Tests: Saies's transfer instrument and the Native Land Board confirmation (Horsley's footnote to p 134); the partition order creating Te Pupuke J1 and J residue; the land transfer title for Te Pupuke J."
+ },
+ {
+  "disc_id": "D032",
+  "tupuna_id": "T003",
+  "title": "“Himi Taniora (Rihari)”: Taniora Rihari himself, or his son Himi Taniora (T155)?",
+  "side_a": "The database gives Taniora Rihari (T003) the alias “Himi Taniora Rihari”, from the Taupo 23C list (doc 1527452) and the 29 Feb 1932 succession (doc 1527268), whose successors were Manga and Rihari Taniora Rihari (1/7 each) and the issue of other children.",
+  "side_b": "Mangaiti No 3 succession, 16 Jul 1898 (doc 1447010): Raiha Taniora’s children include Himi Taniora (adult). Mangaiti 3B, 29 Feb 1932 (doc 1446870): “Himi Taniora”’s 1.000 went to his siblings Manga and Rihari (1/7 each) and the children of his deceased siblings (1/49, 1/56, 1/28, 1/14) — a sibling succession for a man with no children. Kaingapokeno No 2 (1899) lists Taniora Rihari (no 1) and Himi Taniora (no 13) as separate owners.",
+  "hypothesis": "“Himi Taniora (Rihari)” is Raiha’s son Himi Taniora (T155), who died without issue before 1932; the 1932 Taupo 23C succession was probably to him, not to his father. The Taupo 23C share and the 1932 orders would then need re-attributing from T003 to T155.",
+  "status": "open",
+  "note": "Test: Northern MB 66/100–101 (29 Feb 1932) minutes for the Himi Taniora succession, and any record of Taniora Rihari’s own death and succession."
  }
 ]
