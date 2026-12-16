@@ -13236,6 +13236,19 @@
         "documents": "1492791",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T091-RN2",
+        "kind": "relationship / birth",
+        "field": "mother; born",
+        "current": "mother blank; born blank",
+        "proposed": "mother Raiha Taniora (T013); born c.1892",
+        "evidence": "Waikukupa trustee order, Kāeo, 16 Jul 1898 (year possibly read as 1895): 'Manga Taniora m 6 years, Matire Taniora f 4' are part successors to Raiha Taniora, deceased, with Taniora Rihari as trustee.",
+        "documents": [
+          "1428602"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -15072,6 +15085,21 @@
         "shares": "1/7",
         "source_id": "S07",
         "document_id": "PW-1428316"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T117-RN1",
+        "kind": "relationship / birth",
+        "field": "parents; born",
+        "current": "daughter of Taniora Rihari (inferred)",
+        "proposed": "confirmed daughter of Taniora Rihari and Raiha Taniora; born c.1894",
+        "evidence": "Waikukupa trustee order, Kāeo, 16 Jul 1898 (year possibly read as 1895): 'Manga Taniora m 6 years, Matire Taniora f 4' are part successors to Raiha Taniora, deceased, with Taniora Rihari as trustee.",
+        "documents": [
+          "1428602"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
