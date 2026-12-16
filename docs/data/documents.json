@@ -121476,28 +121476,71 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1N5B — list of owners (Pātaka Whenua doc 1285037)",
+  "title": "Paihia 1N5B — list of owners as at 20 Jul 1987 after partition (about 25.5 ha; 199.316 shares; c. 140 owners) and later orders",
   "blocks_recorded": [
    "Paihia 1N5B"
   ],
   "block_ids": [
    "30716"
   ],
-  "record_date": "",
+  "record_date": "1987-07-20",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 15,
   "page_range": "",
   "file_name": "Paihia_1N5B_Historic_ownership_schedule_Document-1285037.pdf",
   "drive_id": "1bxk-3lLMQ0mAzpEQE6BUvlflKcj9yfBi",
   "file_size": 3830328,
   "url": "https://drive.google.com/file/d/1bxk-3lLMQ0mAzpEQE6BUvlflKcj9yfBi/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Schedule of ownership orders for Paihia 1N5B after the partition order of 20 Jul 1987 (25.500 ha approx; 199.316 shares). The 1987 list (pages 1–3 read, owners 1–106) includes from our lines Iwa Atama, Mane Atama (.690), Manuera Atama (.690), Manuera Mane Atama, Matiu, Mini and Pateriki Mane Atama, Pateriki Atama, Pita, Nikora and Kataraina Manihera, and Hohepa Riki (1.000), alongside many Kanara, Pirini/Ritete, Taitimu, Poa, Hamahona, Manuera Ihaka and Kawerio families. Distribution was amended by succession (28 May 1987, 141–142). Later pages not itemised; recent owners not named.",
+  "names": [
+   {
+    "name": "Mane Atama",
+    "role": "owner .690 (1987 list)",
+    "tupuna_id": "T050",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Manuera Atama",
+    "role": "owner .690",
+    "tupuna_id": "T054",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Iwa Atama",
+    "role": "owner (whānau trust)",
+    "tupuna_id": "T055",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pateriki Atama",
+    "role": "owner",
+    "tupuna_id": "T053",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pita Manihera",
+    "role": "owner",
+    "tupuna_id": "T056",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Nikora Manihera",
+    "role": "owner",
+    "tupuna_id": "T059",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hohepa Riki",
+    "role": "owner 1.000",
+    "tupuna_id": "T137",
+    "confidence": "likely"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -129751,7 +129794,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — historic memorial schedule (Pātaka Whenua doc 1279749)",
+  "title": "Whakakoro F4 — memorial schedule (100a 1r 0p; 1966 rating agent; 1972 occupier; 1976 relative interests; whānau trusts 1994–1995)",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
@@ -129763,15 +129806,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Whakakoro_F4_Historic_memorial_schedule_Document-1279749.pdf",
   "drive_id": "1TlrD5vEJ-l0fhxGNLHSlT0dbE4qrYFrj",
   "file_size": 732151,
   "url": "https://drive.google.com/file/d/1TlrD5vEJ-l0fhxGNLHSlT0dbE4qrYFrj/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Memorial schedule for Whakakoro F Section 4 (100a 1r 0p = 40.5697 ha, plan 8129; Blk IV Herekino SD, Whangape Rd). Gazetted s 23/29 (25 Sep 1930); s 127/1925 rating agent order (1 Nov 1966); Raiha Ngawini Harrison(?) appointed occupier (20 Jul 1972); s 30(1)(a)/53 order determining relative interests (30 Jul 1976); 1990 s 78A/67 successor order subject to a family arrangement; a trustee order for a minor (1986); whānau trust orders under ss 214–222/93 (1994–1995) — the Miriama Tipene Whānau Trust and the Te Ari o Te Uri o Hina Whānau Trust. Trustees and recent owners not itemised.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129844,27 +129887,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517662)",
+  "title": "Whakakoro F No 4 — trustee order, Opononi, 8 Nov 1919: Eruera Rikihana (Rangi Point) trustee for five minors, successors to Timoti Rikihana",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
+  "record_date": "1919-11-08",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Opononi",
+  "judge": "A. G. Holland J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517662.pdf",
   "drive_id": "1VdHmxxoZkIVY7ro21Z8Mm2Qu54sTlPaG",
   "file_size": 102922,
   "url": "https://drive.google.com/file/d/1VdHmxxoZkIVY7ro21Z8Mm2Qu54sTlPaG/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Trustee order: Eruera Rikihana of Rangi Point appointed trustee for the five minor successors of Timoti Rikihana. Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129906,28 +129949,79 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517805)",
+  "title": "Whakakoro F Sec 4 — succession to Hone Paraihe (from 1898), Opononi, 28 Apr 1914: Peri Paraihe and Mereana Pirini 1/3 each; four Amuketi 1/12 each",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1914-04-28",
+  "effective_date": "1898",
+  "court": "Native Land Court, Opononi",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517805.pdf",
   "drive_id": "1nxWRa18frqzKBIIjVZUhh8p6msm9fH7r",
   "file_size": 99958,
   "url": "https://drive.google.com/file/d/1nxWRa18frqzKBIIjVZUhh8p6msm9fH7r/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession to Hone Paraihe, deceased, in Whakakoro F Section 4, from 1898: Peri Paraihe (m, 1/3), Mereana Pirini (f, 1/3), Ani Amuketi (f, 1/12), Hamahona Amuketi (m, 1/12), Mereana Amuketi (f, 1/12) and Rirena Amuketi (f, 20, 1/12). A sibling succession: Hone Paraihe died (by 1898) without issue; his brother Peri, sister Mereana Pirini, and the four Amuketi children (representing a deceased sibling) took his interest.",
+  "names": [
+   {
+    "name": "Hone Paraihe",
+    "role": "deceased (from 1898)",
+    "sex": "m",
+    "tupuna_id": "T034",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peri Paraihe",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "successor 1/3",
+    "sex": "f",
+    "tupuna_id": "T035",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ani Amuketi",
+    "role": "successor 1/12",
+    "sex": "f",
+    "tupuna_id": "T036",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hamahona Amuketi",
+    "role": "successor 1/12",
+    "sex": "m",
+    "tupuna_id": "T037",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Amuketi",
+    "role": "successor 1/12",
+    "sex": "f",
+    "tupuna_id": "T038",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Amuketi",
+    "role": "successor 1/12",
+    "sex": "f",
+    "age": "20",
+    "tupuna_id": "T039",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -129968,28 +130062,50 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517828)",
+  "title": "Whakakoro F Sec 4 — trustee order, Opononi, 28 Apr 1914: Amuketi Himiona trustee for Rirena Amuketi (20), successor to Hone Paraihe",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
+  "record_date": "1914-04-28",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Opononi",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517828.pdf",
   "drive_id": "1Fc5VuveW3diKPUDOmpZK2_blg2Ou83tv",
   "file_size": 95704,
   "url": "https://drive.google.com/file/d/1Fc5VuveW3diKPUDOmpZK2_blg2Ou83tv/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order: Amuketi Himiona appointed trustee for Rirena Amuketi (f, 20 years) in her interest as successor to Hone Paraihe. Amuketi Himiona is presumably the father of the Amuketi children (T136).",
+  "names": [
+   {
+    "name": "Amuketi Himiona",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "T136",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Amuketi",
+    "role": "minor successor",
+    "sex": "f",
+    "age": "20",
+    "tupuna_id": "T039",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Paraihe",
+    "role": "deceased",
+    "tupuna_id": "T034",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
