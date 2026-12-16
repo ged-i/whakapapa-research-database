@@ -1832,6 +1832,20 @@
         "documents": "1374435; 1428332; 1374311",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T003-RN4",
+        "kind": "supporting evidence",
+        "field": "land",
+        "current": "—",
+        "proposed": "Original owner (no. 47) of Omaunu No 2, title order 25 Nov 1895, with Hemi Rihari (9) and Hoera Hemi (10)",
+        "evidence": "Omaunu No 2 title order, Whangaroa, 25 Nov 1895. Most of the block was acquired by the Crown in 1897 (Omaunu 2B).",
+        "documents": [
+          "1449081",
+          "1449064"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -16230,6 +16244,21 @@
         "documents": [
           "1509081",
           "1509086"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "T139-RN2",
+        "kind": "identity",
+        "field": "name / role",
+        "current": "two possible women (Merana 1889, Mereana 1896)",
+        "proposed": "one woman — Merana/Mereana Paraihe, mother of Kaperiere (Peri), Wiremu, Hira and Mereana",
+        "evidence": "The Rotokakahi A partition order of 2 Aug 1889 lists Merana Paraihe (no. 83) next to her four children (nos. 129–132), each with 1/312. The 1889 succession dealt with her pre-partition interest; her 1/312 passed to the three surviving children in 1896 (annotated 1/3–1/3–1/3).",
+        "documents": [
+          "1509061",
+          "1509081",
+          "1509013"
         ],
         "status": "proposed — not applied",
         "date": "2026-12-17"

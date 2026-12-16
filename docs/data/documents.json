@@ -117811,7 +117811,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Omaunu",
-  "title": "Omaunu — record sheet (Pātaka Whenua doc 1448913)",
+  "title": "Omaunu — block order file cover",
   "blocks_recorded": [
    "Omaunu"
   ],
@@ -117821,15 +117821,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Omaunu_Historic_record_sheet_Document-1448913.pdf",
   "drive_id": "12rOKOB_QOoJRjurCeqWGJIZdl8VPVpE1",
   "file_size": 38157,
   "url": "https://drive.google.com/file/d/12rOKOB_QOoJRjurCeqWGJIZdl8VPVpE1/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "File cover only ('OMAUNU — Block Order File', no. 15).",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -117840,26 +117840,52 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Omaunu",
-  "title": "Omaunu — court order (Pātaka Whenua doc 1449081)",
+  "title": "Omaunu No 2 — title order (investigation of title), Whangaroa, 25 Nov 1895 (Judges L. O'Brien and W. G. Mair; assessor Hone Hara): 54 owners, including Arama Patara (no. 1), Hemi Rihari (9), Hoera Hemi (10) and Taniora Rihari (47)",
   "blocks_recorded": [
    "Omaunu"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1895-11-25",
   "effective_date": "",
-  "court": "",
+  "court": "Whangaroa",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Omaunu_Order_Document-1449081.pdf",
   "drive_id": "1qIkfkiZ3onKHzXdyz5EpiBq1PTo-To3x",
   "file_size": 436811,
   "url": "https://drive.google.com/file/d/1qIkfkiZ3onKHzXdyz5EpiBq1PTo-To3x/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "The original title to Omaunu No 2, with 54 owners. Our names among them: no. 1 Arama Patara (probably Arama Te Patara, T148), no. 9 Hemi Rihari (T152), no. 10 Hoera Hemi (Hemi's son), and no. 47 Taniora Rihari (T003). Also listed are the Pihema, Rakena, Hepehi, Tukariri, Arapata (incl. Taniora Arapata, no. 44) and Rapi families. In 1897 the Crown acquired most of the block (Omaunu 2B, doc 1449064); the non-sellers' residue became Omaunu 2A (doc 1449089). So Taniora's and Hemi's Omaunu 2 interests most likely went to the Crown.",
+  "names": [
+   {
+    "name": "Arama Patara",
+    "role": "owner",
+    "tupuna_id": "T148",
+    "confidence": "probable"
+   },
+   {
+    "name": "Hemi Rihari",
+    "role": "owner",
+    "sex": "m",
+    "tupuna_id": "T152",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoera Hemi",
+    "role": "owner",
+    "sex": "m"
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "owner",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -117869,25 +117895,25 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Omaunu",
-  "title": "Omaunu — court order (Pātaka Whenua doc 1449083)",
+  "title": "Omaunu No 1A (792a 3r 20p, plan 9267) — title order, Whangaroa, 25 Nov 1895 (Judges L. O'Brien and W. G. Mair): 19 owners (Hare Reweti, Heke, Urwoa, Nganiho, Rihari families), with plan (three pages)",
   "blocks_recorded": [
    "Omaunu"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1895-11-25",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Omaunu_Order_Document-1449083.pdf",
   "drive_id": "1C6fT49cIaXMkzk4_GieW-LAYKOj_TUvq",
   "file_size": 441552,
   "url": "https://drive.google.com/file/d/1C6fT49cIaXMkzk4_GieW-LAYKOj_TUvq/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Owners include Anaru Hare Reweti, Kino Urwoa, Pera Nganiho, Wiremu Hererika, Heeti Rihari (18) and Rihari Rihari (19). The last two are not linked: there's no evidence connecting them to Rihari Te Kuri's family. No direct-line tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -117898,26 +117924,45 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Omaunu",
-  "title": "Omaunu — court order (Pātaka Whenua doc 1449091)",
+  "title": "Omaunu No 2 — title order (investigation of title), Whangaroa, 25 Nov 1895 (Judges L. O'Brien and W. G. Mair; assessor Hone Hara) — another copy of the order (two pages; schedule nos. 1–27 only)",
   "blocks_recorded": [
    "Omaunu"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1895-11-25",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Omaunu_Order_Document-1449091.pdf",
   "drive_id": "16sA2J-sQMxYrw0Ws88vLXyTi75DaapYE",
   "file_size": 283575,
   "url": "https://drive.google.com/file/d/16sA2J-sQMxYrw0Ws88vLXyTi75DaapYE/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Duplicate of doc 1449081, schedule page 1 only: Arama Patara (1), Hemi Rihari (9), Hoera Hemi (10).",
+  "names": [
+   {
+    "name": "Arama Patara",
+    "role": "owner",
+    "tupuna_id": "T148",
+    "confidence": "probable"
+   },
+   {
+    "name": "Hemi Rihari",
+    "role": "owner",
+    "sex": "m",
+    "tupuna_id": "T152",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoera Hemi",
+    "role": "owner",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123890,25 +123935,25 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3A",
-  "title": "Rotokakahi A3A — court order (Pātaka Whenua doc 1509366)",
+  "title": "Rotokakahi A No 3A — succession order, Rawene, 22 Jun 1901 (Judge W. G. Mair; assessor Karaka Kererutawhiti): Anatia Peri → Tamati(?), Tamati(?) and Hepora(?) Peri of Whangape, from November 1900",
   "blocks_recorded": [
    "Rotokakahi A3A"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1901-06-22",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3A_Order_Document-1509366.pdf",
   "drive_id": "1f2olnW4Aduz5lgd8fjtlOtK3uDVy-FDk",
   "file_size": 468327,
   "url": "https://drive.google.com/file/d/1f2olnW4Aduz5lgd8fjtlOtK3uDVy-FDk/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Anatia Peri (Analaia Peri, an 1889 Rotokakahi A owner) is not connected to Peri Paraihe on present evidence. No direct-line tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -124996,26 +125041,53 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3",
-  "title": "Rotokakahi A3 — court order (Pātaka Whenua doc 1509436)",
+  "title": "Rotokakahi A3 — title order (partition), Rawene, 30 Mar 1897 (Judge J. A. Wilson; assessor Karaka Kererutawhiti): 89 entries, including Kaperiere Paraihe, Hira Amuketi and Mereana Pirini, with plan (six pages)",
   "blocks_recorded": [
    "Rotokakahi A3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1897-03-30",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Rawene",
+  "judge": "J. A. Wilson",
   "minute_book": "",
-  "pages": null,
+  "pages": 6,
   "page_range": "",
   "file_name": "Rotokakahi_A3_Order_Document-1509436.pdf",
   "drive_id": "15F3NALpumUXH4jkvns4PI1ZgtePI-0Pg",
   "file_size": 608018,
   "url": "https://drive.google.com/file/d/15F3NALpumUXH4jkvns4PI1ZgtePI-0Pg/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "The title to Rotokakahi A3 (2,496 acres), cut out of Rotokakahi A, with 89 numbered entries. Several owners appear more than once because the succession shares are listed separately. Paraihe family: no. 38 Kaperiere Paraihe (Peri, m a); Hira Amuketi at nos. 18, 26 (as successor to Merana Paraihe) and 27 (as successor to Wiremu Paraihe); Mereana Pirini at nos. 49, 54 and 56 on the same pattern; no. 6 Amuketi Himiona. Rotokakahi A3 is the parent of Rotokakahi A3B1B1B, which stayed in the Rirena line down to Makura (direct-line land). The land is declared inalienable except by lease for up to 21 years. Also listed: no. 48 Matiu Arama (not linked).",
+  "names": [
+   {
+    "name": "Kaperiere Paraihe",
+    "role": "owner no. 38",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Amuketi",
+    "role": "owner nos. 18, 26 (succ. Merana Paraihe), 27 (succ. Wiremu Paraihe)",
+    "sex": "f",
+    "tupuna_id": "T135",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "owner nos. 49, 54 (succ. Merana Paraihe), 56 (succ. Wiremu Paraihe)",
+    "sex": "f"
+   },
+   {
+    "name": "Amuketi Himiona",
+    "role": "owner no. 6",
+    "sex": "m",
+    "tupuna_id": "T136",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -125025,26 +125097,53 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3",
-  "title": "Rotokakahi A3 — court order (Pātaka Whenua doc 1509442)",
+  "title": "Rotokakahi A3 — title order (partition), Rawene, 30 Mar 1897 (Judge J. A. Wilson): second copy, with plan (six pages)",
   "blocks_recorded": [
    "Rotokakahi A3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1897-03-30",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 6,
   "page_range": "",
   "file_name": "Rotokakahi_A3_Order_Document-1509442.pdf",
   "drive_id": "1Wc9Fb_iisb8jgt3QUXIjy3R30IjgHKGO",
   "file_size": 640478,
   "url": "https://drive.google.com/file/d/1Wc9Fb_iisb8jgt3QUXIjy3R30IjgHKGO/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Duplicate of doc 1509436. The title to Rotokakahi A3 (2,496 acres), cut out of Rotokakahi A, with 89 numbered entries. Several owners appear more than once because the succession shares are listed separately. Paraihe family: no. 38 Kaperiere Paraihe (Peri, m a); Hira Amuketi at nos. 18, 26 (as successor to Merana Paraihe) and 27 (as successor to Wiremu Paraihe); Mereana Pirini at nos. 49, 54 and 56 on the same pattern; no. 6 Amuketi Himiona. Rotokakahi A3 is the parent of Rotokakahi A3B1B1B, which stayed in the Rirena line down to Makura (direct-line land). The land is declared inalienable except by lease for up to 21 years. Also listed: no. 48 Matiu Arama (not linked).",
+  "names": [
+   {
+    "name": "Kaperiere Paraihe",
+    "role": "owner no. 38",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Amuketi",
+    "role": "owner nos. 18, 26 (succ. Merana Paraihe), 27 (succ. Wiremu Paraihe)",
+    "sex": "f",
+    "tupuna_id": "T135",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "owner nos. 49, 54 (succ. Merana Paraihe), 56 (succ. Wiremu Paraihe)",
+    "sex": "f"
+   },
+   {
+    "name": "Amuketi Himiona",
+    "role": "owner no. 6",
+    "sex": "m",
+    "tupuna_id": "T136",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -125860,26 +125959,60 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi",
-  "title": "Rotokakahi A — court order (Pātaka Whenua doc 1509057)",
+  "title": "Rotokakahi A — partition order, 2 Aug 1889: second copy of doc 1509061 (165 owners, with plan; five pages)",
   "blocks_recorded": [
    "Rotokakahi A"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1889-08-02",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Rotokakahi_A_Order_Document-1509057.pdf",
   "drive_id": "1sZQknSwxZmDD6oOOqlqxEKULOwsRouAu",
   "file_size": 643274,
   "url": "https://drive.google.com/file/d/1sZQknSwxZmDD6oOOqlqxEKULOwsRouAu/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Duplicate of doc 1509061: Merana Paraihe (83), Kaperiere Paraihe (129), Wiremu Paraihe (130), Hira Amuketi (131), Mereana Pirini (132), 1/312 each.",
+  "names": [
+   {
+    "name": "Merana Paraihe",
+    "role": "owner no. 83",
+    "sex": "f",
+    "tupuna_id": "T139",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Kaperiere Paraihe",
+    "role": "owner no. 129",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Paraihe",
+    "role": "owner no. 130",
+    "sex": "m",
+    "tupuna_id": "T138",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Amuketi",
+    "role": "owner no. 131",
+    "sex": "f",
+    "tupuna_id": "T135",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "owner no. 132",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -125889,26 +126022,65 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi",
-  "title": "Rotokakahi A — court order (Pātaka Whenua doc 1509061)",
+  "title": "Rotokakahi A — partition order, Ahipara(?), 2 Aug 1889 (order signed by Chief Judge G. B. Davy for E. W. Puckey): 165 owners named as tenants in common of Rotokakahi A (7,821 acres), with plan; land declared inalienable except by lease up to 21 years (five pages)",
   "blocks_recorded": [
    "Rotokakahi A"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1889-08-02",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Rotokakahi_A_Order_Document-1509061.pdf",
   "drive_id": "1_e2HzgrJ8lYN4ae_48AaVTSk48fryKDQ",
   "file_size": 469832,
   "url": "https://drive.google.com/file/d/1_e2HzgrJ8lYN4ae_48AaVTSk48fryKDQ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Partition of Rotokakahi, held under a certificate of title of 27 Feb 1874 (s 17, Native Lands Act 1867). A note says 513 acres were awarded to the Crown. Paraihe family entries: no. 83 Merana Paraihe (f a, 1/312, later annotated 1/3–1/3–1/3); no. 129 Kaperiere Paraihe; no. 130 Wiremu Paraihe (annotated 1/3–1/3–1/3); no. 131 Hira Amuketi; no. 132 Mereana Pirini — each 1/312. So the four children held their own shares alongside Merana's. The 2 Aug 1889 succession to Merana (docs 1509081/1509086) and the 1896 succession to Mereana Paraihe (docs 1509013/1509008) therefore deal with different interests, and Merana and Mereana are most likely the same woman. Also listed: no. 54 Te Hau Heremia (succeeded by Amuketi Himiona, 1905) and no. 119 Matiu Arama (not linked).",
+  "names": [
+   {
+    "name": "Merana Paraihe",
+    "role": "owner no. 83",
+    "sex": "f",
+    "shares": "1/312",
+    "tupuna_id": "T139",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Kaperiere Paraihe",
+    "role": "owner no. 129",
+    "sex": "m",
+    "shares": "1/312",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Paraihe",
+    "role": "owner no. 130",
+    "sex": "m",
+    "shares": "1/312",
+    "tupuna_id": "T138",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Amuketi",
+    "role": "owner no. 131",
+    "sex": "f",
+    "shares": "1/312",
+    "tupuna_id": "T135",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "owner no. 132",
+    "sex": "f",
+    "shares": "1/312"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -130111,7 +130283,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Waikukupa",
-  "title": "Waikukupa — record sheet (Pātaka Whenua doc 1270508)",
+  "title": "Waikukupa — record sheet (index of partitions): Waikukupa A, B, C1, C2, D, E1, E2, F, G, H1, H2, J, Reserve, D1, D2, with dates of orders 1917–1975, areas and notes (sales to Connolly and others)",
   "blocks_recorded": [
    "Waikukupa"
   ],
@@ -130121,15 +130293,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Waikukupa_Historic_record_sheet_Document-1270508.pdf",
   "drive_id": "1wqoXK3MySzMgxmmLSVD6IPC6ek18njEY",
   "file_size": 197882,
   "url": "https://drive.google.com/file/d/1wqoXK3MySzMgxmmLSVD6IPC6ek18njEY/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Index sheet. The partitions date from 13 Mar 1917 (A, B, D, F, G), with C1/C2 (29 Apr 1918), E1/E2 (25 Oct 1920), H1/H2 (9 Mar 1918), J (24 Jul 1916) and the Reserve. Several partitions are marked sold to Connolly. Useful for tracing where Arama Taniora's 1/7 of Raiha's interest ended up.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
