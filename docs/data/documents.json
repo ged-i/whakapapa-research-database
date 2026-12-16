@@ -133084,28 +133084,44 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1C2 — list of owners (Pātaka Whenua doc 1280322)",
+  "title": "Paihia 1D1C2 — ownership schedule: Wharemate Pirini Ritete (sole owner, 1940) to the seven children of Mane Atama (1953 order)",
   "blocks_recorded": [
    "Paihia 1D1C2"
   ],
   "block_ids": [
    "30803"
   ],
-  "record_date": "",
+  "record_date": "1953-04-18",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 28/265",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1C2_Historic_ownership_schedule_Document-1280322.pdf",
   "drive_id": "10imfvhJSppszS06Pf3fq5ivr8WbuR6Gb",
   "file_size": 161080,
   "url": "https://drive.google.com/file/d/10imfvhJSppszS06Pf3fq5ivr8WbuR6Gb/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1C2 (0a 2r 0p = 0.2023 ha; 10.000 shares). Hokianga Consolidation Scheme card (20 Aug 1940): Wharemate Pirini Ritete, sole owner. Succession order HK 28/265: his interest to the seven children of Mane Atama (T050), 1/7 each (1.428/1.429); the list of owners as at 18 Feb 1958 gives their birth years (1960s–1970s, entered later). The relationship of Wharemate Pirini Ritete to Mane Atama is not stated. The children are recent and are counted, not named. (Docs 1479915, 1537366 and 1280322 are three versions of this schedule.)",
+  "names": [
+   {
+    "name": "Wharemate Pirini Ritete",
+    "role": "sole owner (1940); deceased",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Pirini name — compare Pirini Wiripo / Mereana Pirini; relationship to Mane Atama not stated"
+   },
+   {
+    "name": "Mane Atama",
+    "role": "parent of the seven successors (named in their names)",
+    "sex": "m",
+    "tupuna_id": "T050",
+    "confidence": "likely"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133115,28 +133131,44 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1C2 — list of owners (Pātaka Whenua doc 1479915)",
+  "title": "Paihia 1D1C2 — ownership schedule: Wharemate Pirini Ritete (sole owner, 1940) to the seven children of Mane Atama (1953 order)",
   "blocks_recorded": [
    "Paihia 1D1C2"
   ],
   "block_ids": [
    "30803"
   ],
-  "record_date": "",
+  "record_date": "1953-04-18",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 28/265",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1C2_Historic_ownership_schedule_Document-1479915.pdf",
   "drive_id": "16du3OrAkVFHvysar8rSUKtzF1TJPOYxU",
   "file_size": 141544,
   "url": "https://drive.google.com/file/d/16du3OrAkVFHvysar8rSUKtzF1TJPOYxU/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1C2 (0a 2r 0p = 0.2023 ha; 10.000 shares). Hokianga Consolidation Scheme card (20 Aug 1940): Wharemate Pirini Ritete, sole owner. Succession order HK 28/265: his interest to the seven children of Mane Atama (T050), 1/7 each (1.428/1.429); the list of owners as at 18 Feb 1958 gives their birth years (1960s–1970s, entered later). The relationship of Wharemate Pirini Ritete to Mane Atama is not stated. The children are recent and are counted, not named. (Docs 1479915, 1537366 and 1280322 are three versions of this schedule.)",
+  "names": [
+   {
+    "name": "Wharemate Pirini Ritete",
+    "role": "sole owner (1940); deceased",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Pirini name — compare Pirini Wiripo / Mereana Pirini; relationship to Mane Atama not stated"
+   },
+   {
+    "name": "Mane Atama",
+    "role": "parent of the seven successors (named in their names)",
+    "sex": "m",
+    "tupuna_id": "T050",
+    "confidence": "likely"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133146,28 +133178,36 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1C2 — list of owners (Pātaka Whenua doc 1488166)",
+  "title": "Paihia 1D1C2 — schedule of orders on succession: Wharemate Pirini to the seven Mane Atama children (HK 28/265, 18 Apr 1953)",
   "blocks_recorded": [
    "Paihia 1D1C2"
   ],
   "block_ids": [
    "30803"
   ],
-  "record_date": "",
+  "record_date": "1953-04-18",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 28/265",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1C2_Historic_ownership_schedule_Document-1488166.pdf",
   "drive_id": "1EaYsSrmts6YmTLS7SO4AEN6NQ9Zo-vFu",
   "file_size": 229614,
   "url": "https://drive.google.com/file/d/1EaYsSrmts6YmTLS7SO4AEN6NQ9Zo-vFu/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Fourth version of the Paihia 1D1C2 succession (see doc 1479915): Wharemate Pirini (Ritete), deceased → the seven children of Mane Atama, 1/7 each, by succession vesting order HK 28/265 of 18 Apr 1953. Successors counted, not named.",
+  "names": [
+   {
+    "name": "Wharemate Pirini",
+    "role": "deceased",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133177,28 +133217,44 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1C2 — list of owners (Pātaka Whenua doc 1537366)",
+  "title": "Paihia 1D1C2 — ownership schedule: Wharemate Pirini Ritete (sole owner, 1940) to the seven children of Mane Atama (1953 order)",
   "blocks_recorded": [
    "Paihia 1D1C2"
   ],
   "block_ids": [
    "30803"
   ],
-  "record_date": "",
+  "record_date": "1953-04-18",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 28/265",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1C2_Historic_ownership_schedule_Document-1537366.pdf",
   "drive_id": "10QzN_h0OBlk40auTBHHli4ONOaB6BuYn",
   "file_size": 156423,
   "url": "https://drive.google.com/file/d/10QzN_h0OBlk40auTBHHli4ONOaB6BuYn/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1C2 (0a 2r 0p = 0.2023 ha; 10.000 shares). Hokianga Consolidation Scheme card (20 Aug 1940): Wharemate Pirini Ritete, sole owner. Succession order HK 28/265: his interest to the seven children of Mane Atama (T050), 1/7 each (1.428/1.429); the list of owners as at 18 Feb 1958 gives their birth years (1960s–1970s, entered later). The relationship of Wharemate Pirini Ritete to Mane Atama is not stated. The children are recent and are counted, not named. (Docs 1479915, 1537366 and 1280322 are three versions of this schedule.)",
+  "names": [
+   {
+    "name": "Wharemate Pirini Ritete",
+    "role": "sole owner (1940); deceased",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Pirini name — compare Pirini Wiripo / Mereana Pirini; relationship to Mane Atama not stated"
+   },
+   {
+    "name": "Mane Atama",
+    "role": "parent of the seven successors (named in their names)",
+    "sex": "m",
+    "tupuna_id": "T050",
+    "confidence": "likely"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133208,7 +133264,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Paihia",
-  "title": "Paihia 1D1E1 — historic memorial schedule (Pātaka Whenua doc 1284638)",
+  "title": "Paihia 1D1E1 — memorial schedule (unsurveyed 2 acres; 1972 easement; 1994 whānau trust for Iwa Atama’s interests)",
   "blocks_recorded": [
    "Paihia 1D1E1"
   ],
@@ -133220,16 +133276,23 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Paihia_1D1E1_Historic_memorial_schedule_Document-1284638.pdf",
   "drive_id": "1fmShnuAh1AIfuwbKpGYqxJTuzHIpmLot",
   "file_size": 452271,
   "url": "https://drive.google.com/file/d/1fmShnuAh1AIfuwbKpGYqxJTuzHIpmLot/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Memorial schedule for Paihia 1D1E1 (unsurveyed, 2a 0r 0p = 0.8093 ha; Hokianga County). Easement created 3 Aug 1972 (s 30(1)(j)/1953, KT 7/281); valuations 1971–1986; on 6 Apr 1994 orders under ss 214 and 220/93 constituted a whānau trust over the interests of Iwa Atama (T055) and appointed four trustees (4 AT(L) 77–78). Trustees not named here.",
+  "names": [
+   {
+    "name": "Iwa Atama",
+    "role": "owner whose interests were placed in a whānau trust (1994)",
+    "tupuna_id": "T055",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133446,7 +133509,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Paihia",
-  "title": "Paihia 1D1E2 — historic memorial schedule (Pātaka Whenua doc 1284641)",
+  "title": "Paihia 1D1E2 — memorial schedule (unsurveyed 19a 2r 27p; 1972 easement; 1991 occupation order for Wati Manihera)",
   "blocks_recorded": [
    "Paihia 1D1E2"
   ],
@@ -133458,16 +133521,24 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Paihia_1D1E2_Historic_memorial_schedule_Document-1284641.pdf",
   "drive_id": "1iNIueB1HPw50el8psFcdMnpQJGsd7O5g",
   "file_size": 393683,
   "url": "https://drive.google.com/file/d/1iNIueB1HPw50el8psFcdMnpQJGsd7O5g/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Memorial schedule for Paihia 1D1E2 (unsurveyed, 19a 2r 27p = 7.9596 ha; Hokianga County). Easement 3 Aug 1972 (s 30(1)(j)/1953, KT 7/281); valuations 1971–1986; order 21 Feb 1991 (s 30(1)(a) Maori Affairs Act 1953, 17 KT 301) determining that Wati Manihera (Maunsell) has a right of occupation of a house site of about 4,320 m² with access.",
+  "names": [
+   {
+    "name": "Wati Manihera (Maunsell)",
+    "role": "house-site occupation right (1991)",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Manihera line — compare T056–T059"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
