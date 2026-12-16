@@ -136968,8 +136968,99 @@
   "url": "https://drive.google.com/file/d/1VWNyKUOQ5PQUE_0JyLlwQr3QVWk_Jrhy/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Raiha Hiripo Kaihe or Mrs George Solomon, sole owner (1954); her share passed to 15 successors in 1996 (recent, not named). No names of our tupuna.",
-  "names": [],
+  "summary": "Raiha Hiripo Kaihe or Mrs George Solomon, sole owner (list of owners as at 12 Jan 1954; 21a 1r 15p; 1.000 share). Raiha Wiripo Hone Kaihe (Mrs George Solomon) or Raiha Wiripo Kaihe or Raiha Wiri Kaihe (list no. 1; 4 AT(S) 336–9, s 78A/67, 1 Feb 1996) → Ned, Walter, Wiripo William and George Solomon, Janet Montgomery and Eliza Solomon (.125 each); Ngaio and Conrad Solomon (.063/.062); Anna, Waina, Charlie, Philip, John, Frances and Raymond Neho (.017–.018 each). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Ned Solomon",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".125"
+   },
+   {
+    "name": "Walter Solomon",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".125"
+   },
+   {
+    "name": "Wiripo William Solomon",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".125"
+   },
+   {
+    "name": "Janet Montgomery",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".125"
+   },
+   {
+    "name": "George Solomon",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".125"
+   },
+   {
+    "name": "Eliza Solomon",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".125"
+   },
+   {
+    "name": "Ngaio Solomon",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".063"
+   },
+   {
+    "name": "Conrad Solomon",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".062"
+   },
+   {
+    "name": "Anna Neho",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".018"
+   },
+   {
+    "name": "Waina Neho",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".018"
+   },
+   {
+    "name": "Charlie Neho",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".018"
+   },
+   {
+    "name": "Philip Neho",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".018"
+   },
+   {
+    "name": "John Neho",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".018"
+   },
+   {
+    "name": "Frances Neho",
+    "role": "successor 1996",
+    "sex": "f",
+    "shares": ".018"
+   },
+   {
+    "name": "Raymond Neho",
+    "role": "successor 1996",
+    "sex": "m",
+    "shares": ".017"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -137061,8 +137152,53 @@
   "url": "https://drive.google.com/file/d/1PJvcbQbQ5CNGMZZMPTlfplitE6RhxvpP/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Memorial instruments only (three pages). No direct-line tupuna.",
-  "names": [],
+  "summary": "Otangaroa 1A North 2C (99a 3r 13p = 40.2991 ha), memorial schedule (corrected on re-reading). Gazette s 23/29 (26 Jun 1930). Order under s 30(1)(a)/53 determining relative interests (31 May 1972; KH7/341). Trustee order under s 93/53 (1 Nov 1988; KA 19 H?): Florence Manuel appointed trustee of David Ross(?) Manuel, a minor of 15 years. Order under s 438(1)/53 (6 Dec 1990; 20 AT 204–6) vesting the land in Anna Witana, Regina Parker, David Manuel, Florence Manuel, Waata Solomon, Ross Manuel, Gabriel Henry and George Baker as joint tenants (trustees), with an order under s 438(5)/53 of the same date declaring the terms of trust (the Marangamai Trust). Valuations to 1995 (occupier: the Māori owners, Marangamai Trust, c/- the Secretary, East Tāmaki). No direct-line tupuna.",
+  "names": [
+   {
+    "name": "Florence Manuel",
+    "role": "trustee 1988, 1990",
+    "sex": "f"
+   },
+   {
+    "name": "David Manuel",
+    "role": "trustee 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Anna Witana",
+    "role": "trustee 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Regina Parker",
+    "role": "trustee 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Waata Solomon",
+    "role": "trustee 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Ross Manuel",
+    "role": "trustee 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Gabriel Henry",
+    "role": "trustee 1990",
+    "sex": "m"
+   },
+   {
+    "name": "George Baker",
+    "role": "trustee 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Marangamai Trust",
+    "role": "trust 1990"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -137092,8 +137228,357 @@
   "url": "https://drive.google.com/file/d/1Kwz1QflqwG22SObRHBg-QGJxVNrmpy85/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "All 7 pages viewed: the Wiripo/Manuera/Bond owners and later Te Wake, Witana, Mangapa, Manuel, Kanara, Solomon and Neho successions (recent; not named). No direct-line tupuna.",
-  "names": [],
+  "summary": "Otangaroa 1A North 2C (99a 2r 13p = 40.2990 ha; 105.000 shares), read in full (seven pages). List of owners as at 12 Jan 1954: Heremia Taweke 5.000; Hoani Manuera @ Ruinga Manuera 15.000; Katera Manuera 22.500; Katerina Bond 1.666; Maria Motio 5.000; Mereana Haumia Manuera (b. 1971) 5.000; Motio Wiripo 5.000; Raiha Wiripo Kaihe 7.500; Ramari Bond 1.667; Waerete Bond 1.667; Wiremu Haumia Manuera (b. 1974) 5.000; Wiripo Manuera 30.000 (trustee Piri Mokena). Orders: Wiripo Maihi or Manuera (30.000; SVO 30 Oct 1968) → Matiu, Ararau(?) Maihi and Keti Spicer (later declared null and void); Matiu Maihi (10.000; SVO 1974) → Mabel Marsh (also null and void); later order for nos. 14–16. Heremia Taweke (5.000; WH55/28–30, SVO 19 May 1978) → Whina te Wake (Mrs Cooper) 1/5, then James, Richard, William, Paul, Albert, Bill, Anna and Mary Witana, Emma Masters and Freda Joan Takerei (.200 each), and Moramona Mananga, Bibi Kereama, Maria Paeka(?), Akinihi Gilbert, Frances Cook, May Rangi Tana, Joseph Gabriel te Wake, Matengi Paul te Wake, Gabriel te Wake II or Gabriel Pirihira te Wake, Margaret Gabrielle te Wake and Gabriel Kanara (.181/.182 each). Whina te Wake (Mrs Cooper) (1.000; WH56/26, s 213/53, 1979) → Napoia Tau Henare Cooper. Motio Wiripo (5.000; KT11/221, s 136/53, 6 Jun 1980) and Mana Motio or Mirata (5.000; same date) → Tini Motio or Mereana or Jean Wilkinson or Jean Barnes 1/3 (3.334 total), Riparata Theresa Mito, Mikaere, Maria (Mrs Perenara), Rakau Charlie, Te Kiro, Tini Ginger, Pitopito and Hurinui Joseph Minarapa, Mary Nepia and Puke Julia Tamihana Maneeka (1/30 each), and Kiri Wilds, Marian Jones, Georgina Whittle, John Kawhato(?), Ernest Jones and John Jones (1/18 each). Joseph Gabriel te Wake (.182; RW4/310, s 81/67, 2 Apr 1985) → Elizabeth te Wake as executrix. Kathleen Mabel Baker or Katerina Bond (1.666; 16 KT 300, s 213/53, 4 Nov 1987) → George William Baker. Katera Manuera or Katera Manuera Wiripo (22.500; 19 AT 34, s 213/53, 1 Nov 1988) → Phillip Alexander Manuel, Beverly Manuel and Dion James Manuel (7.500 each; Florence Manuel as trustee, expired). Hoani Manuera @ Ruinga Manuera (15.000; 2 AT(S) 37, s 78A/67, 5 Sep 1988) → Thomas Manuel, Sarah Jones, Irene King, Cecilia Mitchell, David Manuel, Ross Manuel, Robert Manuel, Kathleen Williams, Elizabeth Anckett, Dorothy Wolgast and Margaret Ross (1.363/1.364 each). William Witana or William Joseph Witana (.200; 8 RGTO 116, s 81/67, 1 Dec 1993) → Mangarongoroa Witana as administratrix; then (s 81A/67) → Mangarongoroa Witana for life or until remarriage, remainder equally to Carol Marino, Tuuki Witana, Thomas Witana and Desmond Witana. Thomas Gabriel Kanara (Karena) or Gabriel Kanara (.181; 77 South Is. MB 162–163, s 118/93, 12 Jan 1995) → Diane Kanara for life, remainder to Gabriel Thomas, Billy, Perry, Lisa, Tony, Joseph, Peter, Joanne and Michael Kanara. Raiha Wiripo Hone Kaihe (Mrs George Solomon) (7.500; 4 AT(S) 338–339, s 78A/67, 1 Feb 1996) → Ned, Walter, Wiripo William and George Solomon, Janet Montgomery and Eliza Solomon (.937/.938 each), Ngaio and Conrad Solomon (.469 each) and Anna, Waina, Charlie, Philip, John, Frances and Raymond Neho (.134 each). Phillip Alexander Manuel, Beverly Manuel and Dion James Manuel (22.500; 24 AT 269, s 164/93, 1 Jul 1997) → Katera Manuera Wiripo or Alexander Manuel. No direct-line tupuna.",
+  "names": [
+   {
+    "name": "Whina te Wake (Mrs Cooper)",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "James Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Richard Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "William Joseph Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Paul Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Albert Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Bill Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Anna Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Mary Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Emma Masters",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Freda Joan Takerei",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Moramona Mananga",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Bibi Kereama",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Maria Paeka",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Akinihi Gilbert",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Frances Cook",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "May Rangi Tana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Joseph Gabriel te Wake",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Matengi Paul te Wake",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Gabriel Pirihira te Wake",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Margaret Gabrielle te Wake",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Gabriel Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Napoia Tau Henare Cooper",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Tini Motio or Jean Wilkinson or Jean Barnes",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Riparata Theresa Mito",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Mikaere Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Maria Minarapa (Mrs Perenara)",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Rakau Charlie Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Mary Nepia",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Puke Julia Tamihana Maneeka",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Te Kiro Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Tini Ginger Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Pitopito Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Hurinui Joseph Minarapa",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Kiri Wilds",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Marian Jones",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Georgina Whittle",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "John Kawhato",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Ernest Jones",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "John Jones",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Elizabeth te Wake",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "George William Baker",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Phillip Alexander Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Beverly Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Dion James Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Thomas Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Sarah Jones",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Irene King",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Cecilia Mitchell",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "David Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Ross Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Robert Manuel",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Kathleen Williams",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Elizabeth Anckett",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Dorothy Wolgast",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Margaret Ross",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Mangarongoroa Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Carol Marino",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Tuuki Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Thomas Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Desmond Witana",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Diane Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Gabriel Thomas Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Billy Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Perry Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Lisa Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Tony Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Joseph Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Peter Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Joanne Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Michael Kanara",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Ned Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Walter Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Wiripo William Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "George Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Janet Montgomery",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Eliza Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Ngaio Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Conrad Solomon",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Anna Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Waina Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Charlie Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Philip Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "John Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Frances Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Raymond Neho",
+    "role": "successor / vestee 1968–1997"
+   },
+   {
+    "name": "Katera Manuera Wiripo or Alexander Manuel",
+    "role": "successor / vestee 1968–1997"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -137247,8 +137732,159 @@
   "url": "https://drive.google.com/file/d/1Mg3GKsbFUxV5tvye2M1a35te69o-CKig/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Read in full (two pages). No names of our tupuna; recent owners not named.",
-  "names": [],
+  "summary": "Otangaroa 1A South A (partition 27 Oct 1966; 0.2023 ha; 60 shares). List of owners as at 27 Oct 1966: Aneta, Ema, Hohepa, Keepa Manu, Makarena (Mrs Samuels) and Pereni Nahi Tukariri, 10.000 each. Aneta Hokai or Aneta Nahi Tukariri (10.000; AT5/352, SVO 19 Jan 1972) → Isobel May Richardson, solely. Later orders: Hohepa Nahi Tukariri or Joseph Nelson Solomon (10.000; AT13/167, SVO 18 Jan 1969) → Philomena Dorothy Savage, solely. Ema Nahi Tukariri or Ema Nahi Chellew (list no. 2, 10.000; 1 WH(S) 174–175, s 78A/67, 3 Nov 1987) → Kathleen Nellie Puru, Shannie Chellew, Horace Joseph Chellew, Lucy Ivy Harris (McCarthy), Caroline May Chellew, Albert Henry Green and David Chellew (1.428/1.429 each). Kathleen Nellie Puru (1.429; 2 KH(S) 3–4, s 78A/67, 1 Oct 1992) → Albert Green, Lucy Ivy Hotere, Margaret Elizabeth Luke, William Waru Puru, Joseph Koti Puru, Kathleen Nellie Wilcox, Christopher Te Waru Puru, Hohepa Joseph Puru, Ada Martha Nepe, Cecilia Kihiria Mark, Caroline Mary Po-ching, Mary Magdalen Puru, Victor James Puru, Emma Christine Torckler, Doreen Anne Puru and Martha Elizabeth Wakeman (.089/.090 each). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Isobel May Richardson",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Kathleen Nellie Puru",
+    "role": "successor 1987; deceased by 1992",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Shannie Chellew",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Horace Joseph Chellew",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.429"
+   },
+   {
+    "name": "Lucy Ivy Harris (McCarthy)",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Caroline May Chellew",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.428"
+   },
+   {
+    "name": "Albert Henry Green",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.428"
+   },
+   {
+    "name": "David Chellew",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.428"
+   },
+   {
+    "name": "Albert Green",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Lucy Ivy Hotere",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Margaret Elizabeth Luke",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "William Waru Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Joseph Koti Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Kathleen Nellie Wilcox",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Christopher Te Waru Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Hohepa Joseph Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Ada Martha Nepe",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Cecilia Kihiria Mark",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Caroline Mary Po-ching",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Mary Magdalen Puru",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Victor James Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".090"
+   },
+   {
+    "name": "Emma Christine Torckler",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Doreen Anne Puru",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Martha Elizabeth Wakeman",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Philomena Dorothy Savage",
+    "role": "successor 1969",
+    "sex": "f",
+    "shares": "10.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -137309,8 +137945,207 @@
   "url": "https://drive.google.com/file/d/1n4n2CJy91ZD5sJAQvRxm0cEjJmt0adoe/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Read in full (two pages). No names of our tupuna; recent owners not named.",
-  "names": [],
+  "summary": "Otangaroa 1A South B (partition 27 Oct 1966; 0.2023 ha; 60 shares). List of owners as at 27 Oct 1966: the six Nahi Tukariri siblings (Aneta, Ema, Hohepa, Keepa Manu, Makarena (Mrs Samuels) and Pereni), 10.000 each. Aneta Hokai or Aneta Nahi Tukariri or Maude Hokai (10.000; AT5/352, SVO 19 Jan 1972) → Isobel Allen (now Baker), Miriam, Rose, Charles, Sidney, William, Nita, Wilma and Bonnette Allen, 1/9 each (1.111/1.112). Later orders: Hohepa Nahi Tukariri or Joseph Nelson Solomon (10.000; AT13/167, SVO 18 Jan 1969) → Philomena Dorothy Savage, solely. Ema Nahi Tukariri or Ema Nahi Chellew (list no. 2, 10.000; 1 WH(S) 174–175, s 78A/67, 3 Nov 1987) → Kathleen Nellie Puru, Shannie Chellew, Horace Joseph Chellew, Lucy Ivy Harris (McCarthy), Caroline May Chellew, Albert Henry Green and David Chellew (1.428/1.429 each). Kathleen Nellie Puru (1.429; 2 KH(S) 3–4, s 78A/67, 1 Oct 1992) → Albert Green, Lucy Ivy Hotere, Margaret Elizabeth Luke, William Waru Puru, Joseph Koti Puru, Kathleen Nellie Wilcox, Christopher Te Waru Puru, Hohepa Joseph Puru, Ada Martha Nepe, Cecilia Kihiria Mark, Caroline Mary Po-ching, Mary Magdalen Puru, Victor James Puru, Emma Christine Torckler, Doreen Anne Puru and Martha Elizabeth Wakeman (.089/.090 each). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Isobel Allen (now Baker)",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.112"
+   },
+   {
+    "name": "Miriam Allen",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Rose Allen",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Charles Allen",
+    "role": "successor 1972",
+    "sex": "m",
+    "shares": "1.111"
+   },
+   {
+    "name": "Sidney Allen",
+    "role": "successor 1972",
+    "sex": "m",
+    "shares": "1.111"
+   },
+   {
+    "name": "William Allen",
+    "role": "successor 1972",
+    "sex": "m",
+    "shares": "1.111"
+   },
+   {
+    "name": "Nita Allen",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Wilma Allen",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Bonnette Allen",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Kathleen Nellie Puru",
+    "role": "successor 1987; deceased by 1992",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Shannie Chellew",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Horace Joseph Chellew",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.429"
+   },
+   {
+    "name": "Lucy Ivy Harris (McCarthy)",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.429"
+   },
+   {
+    "name": "Caroline May Chellew",
+    "role": "successor 1987",
+    "sex": "f",
+    "shares": "1.428"
+   },
+   {
+    "name": "Albert Henry Green",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.428"
+   },
+   {
+    "name": "David Chellew",
+    "role": "successor 1987",
+    "sex": "m",
+    "shares": "1.428"
+   },
+   {
+    "name": "Albert Green",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Lucy Ivy Hotere",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Margaret Elizabeth Luke",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "William Waru Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Joseph Koti Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Kathleen Nellie Wilcox",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Christopher Te Waru Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Hohepa Joseph Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".089"
+   },
+   {
+    "name": "Ada Martha Nepe",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Cecilia Kihiria Mark",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Caroline Mary Po-ching",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".089"
+   },
+   {
+    "name": "Mary Magdalen Puru",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Victor James Puru",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".090"
+   },
+   {
+    "name": "Emma Christine Torckler",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Doreen Anne Puru",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Martha Elizabeth Wakeman",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".090"
+   },
+   {
+    "name": "Philomena Dorothy Savage",
+    "role": "successor 1969",
+    "sex": "f",
+    "shares": "10.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
