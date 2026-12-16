@@ -114602,26 +114602,55 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1446978)",
+  "title": "Mangaiti No 1 — succession to Mere Hepehi (Mangonui, 2 Nov 1909) and Registrar’s memo on Arama Patara’s will (Peti H. Kingi)",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1909-11-02",
+  "effective_date": "1904",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1446978.pdf",
   "drive_id": "1FdQ_mvVGLIWy_omXTYw1Tqditvoe8wR-",
   "file_size": 222910,
   "url": "https://drive.google.com/file/d/1FdQ_mvVGLIWy_omXTYw1Tqditvoe8wR-/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Page 1: order (s 17, 1894 Act) determining that Annie Emily Bramley (f, 4 shares), Julia Heneriere(?) Taniora (f, 4) and Tei Hepehi (m, 2) succeed to Mere Hepehi, deceased, in Mangaiti No 1, from 1904. Page 2: memo to Judge Gilfedder — on 10 Nov 1898 administration with the will annexed of the estate of Arama Patara was granted to Peti H. Kingi and Pani(?) Rewharewha; by the will the deceased “(who I understand is one and the same as Arama Whakapeka)” gives all his interest in Mangaiti No 1 to Peti H. Kingi, whose application for succession is on file, but there is not enough on the file to show her right to succeed. This is documentary support for Arama Patara = Arama Whakapeka (T148) and for Peti Henare Kingi taking his Mangaiti No 1 interest by will rather than by kinship. Julia Taniora is not yet identified.",
+  "names": [
+   {
+    "name": "Mere Hepehi",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Julia Heneriere Taniora",
+    "role": "successor, 4 shares",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "not identified; given name partly uncertain"
+   },
+   {
+    "name": "Arama Patara (Arama Whakapeka)",
+    "role": "testator (memo)",
+    "sex": "m",
+    "tupuna_id": "T148",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peti H. Kingi",
+    "role": "administratrix and devisee under Arama Patara’s will",
+    "sex": "f",
+    "tupuna_id": "T116",
+    "confidence": "possible"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114631,26 +114660,43 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1446980)",
+  "title": "(Te) Mangaiti No 1 — succession: Peti Henare Kingi to Arama Whakapeka alias Arama Patara, Mangonui, 2 Nov 1909",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1909-11-02",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1446980.pdf",
   "drive_id": "15avbYvoFE2Fc35VA1IZRK3xlRRzq_Wro",
   "file_size": 105702,
   "url": "https://drive.google.com/file/d/15avbYvoFE2Fc35VA1IZRK3xlRRzq_Wro/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order (s 17, Native Land Court Act 1894) determining that Peti Henare Kingi (f) is entitled to succeed to Arama Whakapeka alias Arama Patara, deceased, in (Te) Mangaiti No 1. Effective date not filled in. Peti Henare Kingi is probably Peti Kingi (T116) — and the “Peti Kingi” owner of Mangaiti 5A, Matauri 2K and other blocks (currently marked weak links) may therefore be our Peti Kingi; this needs checking.",
+  "names": [
+   {
+    "name": "Arama Whakapeka alias Arama Patara",
+    "role": "deceased",
+    "sex": "m",
+    "tupuna_id": "T148",
+    "confidence": "confirmed",
+    "note": "Arama Whakapeka alias Arama Patara = Arama Te Patara / Arama te Puhi (T148), father of Raiha Taniora; died 17 May 1895 (Mangaiti No 1 schedule, doc 1446852)"
+   },
+   {
+    "name": "Peti Henare Kingi",
+    "role": "sole successor",
+    "sex": "f",
+    "tupuna_id": "T116",
+    "confidence": "possible",
+    "note": "probably Peti Kingi (T116); relationship to Arama Whakapeka not stated"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114660,26 +114706,33 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1447007)",
+  "title": "Mangaiti No 1 — succession to Arama te Wewhi, Kāeo, 14 Nov 1898: the Arano family",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1898-11-14",
+  "effective_date": "1893",
+  "court": "Native Land Court, Kāeo",
+  "judge": "D. Scannell J; Nikorima Poutotara, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1447007.pdf",
   "drive_id": "1_XMq8M2GBWN1EAx0e5Uu69GmHoMsa8e6",
   "file_size": 249038,
   "url": "https://drive.google.com/file/d/1_XMq8M2GBWN1EAx0e5Uu69GmHoMsa8e6/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Succession to Arama te Wewhi (an 1873 grantee of Mangaiti No 1), deceased: Matarae Arano, Pene Arano, Mere Arano, Ngakuku(?) Arano, Wairama Arano (adults) and Hikiwa Arano (f, 14), all of Kāeo, equally from 1893. Not our line.",
+  "names": [
+   {
+    "name": "Arama te Wewhi",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114689,26 +114742,47 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1447008)",
+  "title": "Mangaiti No 1 — trustee order, Kāeo, 14 Nov 1898: Matarae Arano trustee for Hikiwa Arano (14), part successor to Arama te Wewhi",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1898-11-14",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "D. Scannell J; Nikorima Poutotara, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1447008.pdf",
   "drive_id": "1h5IYSI8X50OI6ne_rsDUjKhEhL0j7LM4",
   "file_size": 129602,
   "url": "https://drive.google.com/file/d/1h5IYSI8X50OI6ne_rsDUjKhEhL0j7LM4/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order (Maori Real Estate Management Act 1888): the interest of Hikiwa(?) Arano (f, 14), part successor to Arama te Wewhi, deceased, in Mangaiti No 1, vested in Matarae(?) Arano as trustee. Names partly uncertain.",
+  "names": [
+   {
+    "name": "Arama te Wewhi",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hikiwa Arano",
+    "role": "minor part successor",
+    "sex": "f",
+    "age": "14",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Matarae Arano",
+    "role": "trustee",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114718,26 +114792,40 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1447015)",
+  "title": "Mangaiti No 1 — succession: Mere Hepehi to Mikipou (Miki Pou), Whangaroa, Nov 1896",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1896-11",
+  "effective_date": "1892-09-26",
+  "court": "Native Land Court, Whangaroa",
+  "judge": "J. S. Clendon, Commissioner; Mita Taupopoki(?), assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1447015.pdf",
   "drive_id": "1OjKW73E11kRERaoFsmT5BG6b5nKQxZqo",
   "file_size": 143500,
   "url": "https://drive.google.com/file/d/1OjKW73E11kRERaoFsmT5BG6b5nKQxZqo/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order determining that Mere Hepehi (f, adult) succeeds to Mikipou (Miki Pou, an 1873 grantee of Mangaiti No 1), deceased, as from 26 Sep 1892.",
+  "names": [
+   {
+    "name": "Mikipou",
+    "role": "deceased (1873 grantee)",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Mere Hepehi",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114747,26 +114835,58 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1 — court order (Pātaka Whenua doc 1447029)",
+  "title": "Mangaiti No 1 — certificate of title, Mangonui, 3 Jan 1873 (Judge Maning): Arama Whakapeka, Arama Te Wewhi, Taniora Rihare and Miki Pou, 52 acres",
   "blocks_recorded": [
    "Mangaiti 1"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1873-01-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Mangonui",
+  "judge": "F. E. Maning J; Rawiri Te Tahua(?), assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1_Order_Document-1447029.pdf",
   "drive_id": "1erSzrKNjqZWmrgPr5Mak_x5FOw9h3DQa",
   "file_size": 109920,
   "url": "https://drive.google.com/file/d/1erSzrKNjqZWmrgPr5Mak_x5FOw9h3DQa/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order under the Native Lands Act 1865 for a certificate of title to Mangaiti No 1 (52 acres, Whangaroa) in the names of Arama Whakapeka, Arama Te Wewhi(?), Taniora Rihare and Miki Pou(?), to vest on 3 January 1873. Taniora Rihari’s earliest known title, alongside Arama Whakapeka (alias Arama Patara). Second and fourth names partly uncertain.",
+  "names": [
+   {
+    "name": "Arama Whakapeka",
+    "role": "grantee (1873)",
+    "sex": "m",
+    "tupuna_id": "T148",
+    "confidence": "confirmed",
+    "note": "Arama Whakapeka alias Arama Patara = Arama Te Patara / Arama te Puhi (T148), father of Raiha Taniora; died 17 May 1895 (Mangaiti No 1 schedule, doc 1446852)"
+   },
+   {
+    "name": "Arama Te Wewhi",
+    "role": "grantee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "reading uncertain"
+   },
+   {
+    "name": "Taniora Rihare",
+    "role": "grantee",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Miki Pou",
+    "role": "grantee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "reading uncertain"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114988,7 +115108,7 @@
   "url": "https://drive.google.com/file/d/1S8N9VRSLi0jzdcvtOg0jlvt0sJdR_kLy/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Certificate of succession (Native Land Court Act 1886): Raiha Taniora (f) is the person entitled to succeed to the interest of Hetaraka Arama alias Hetaraka Whakapeka, deceased, in Mangaiti No 3 (Whangaroa). He died on 23 May 1875. Raiha being his sole successor suggests he was her father — a new lead on Raiha Taniora’s parentage (not stated in the order).",
+  "summary": "Certificate of succession (Native Land Court Act 1886): Raiha Taniora (f) is the person entitled to succeed to the interest of Hetaraka Arama alias Hetaraka Whakapeka, deceased, in Mangaiti No 3 (Whangaroa). He died on 23 May 1875. His name (Hetaraka Arama alias Hetaraka Whakapeka) and Raiha being his sole successor suggest he was a son of Arama Whakapeka (T148), and so Raiha’s brother, who died young; Arama Whakapeka himself lived until 1895. Not stated in the order.",
   "names": [
    {
     "name": "Hetaraka Arama alias Hetaraka Whakapeka",
@@ -114996,7 +115116,7 @@
     "sex": "m",
     "tupuna_id": "",
     "confidence": "",
-    "note": "probably Raiha Taniora’s father — inference only"
+    "note": "Hetaraka Arama alias Hetaraka Whakapeka, d. 23 May 1875, with Raiha Taniora (daughter of Arama Whakapeka, T148) as his sole successor in 1894 — probably Raiha’s brother (a son of Arama Whakapeka), not her father, since Arama Whakapeka lived until 1895. Inference only."
    },
    {
     "name": "Raiha Taniora",
@@ -115078,7 +115198,7 @@
   "url": "https://drive.google.com/file/d/1lpUBwSX642fWIeEdHQ65hGykjTnU7BJz/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Order under the Native Lands Act 1865 for a certificate of title to Mangaiti No 3 (9 acres 2 roods 12 perches at Kāeo, Whangaroa) in the names of Hetaraka Whakapeka, Hone Pikanui(?) and Hone Tiaki, to vest on 3 January 1873. Hetaraka Whakapeka is also called Hetaraka Arama (see doc 1447017); his successor in 1894 was Raiha Taniora. Second and third names partly uncertain.",
+  "summary": "Order under the Native Lands Act 1865 for a certificate of title to Mangaiti No 3 (9 acres 2 roods 12 perches at Kāeo, Whangaroa) in the names of Hetaraka Whakapeka, Hone Pikanui(?) and Hone Tiaki, to vest on 3 January 1873. Hetaraka Whakapeka is also called Hetaraka Arama (see doc 1447017); his successor in 1894 was Raiha Taniora; probably a son of Arama Whakapeka (T148). Hone Tiaki may be connected to the later name “Arama (Hone Tiaki) Arama Taniora”. Second and third names partly uncertain.",
   "names": [
    {
     "name": "Hetaraka Whakapeka",
@@ -115086,7 +115206,7 @@
     "sex": "m",
     "tupuna_id": "",
     "confidence": "",
-    "note": "= Hetaraka Arama alias Hetaraka Whakapeka (doc 1447017), d. 23 May 1875; Raiha Taniora (T013) was his sole successor — probably her father. Compare the alias “Arama Whakapeka alias Arama Patara” already in the database."
+    "note": "Hetaraka Arama alias Hetaraka Whakapeka, d. 23 May 1875, with Raiha Taniora (daughter of Arama Whakapeka, T148) as his sole successor in 1894 — probably Raiha’s brother (a son of Arama Whakapeka), not her father, since Arama Whakapeka lived until 1895. Inference only."
    },
    {
     "name": "Hone Pikanui",
