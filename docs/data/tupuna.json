@@ -3308,7 +3308,20 @@
         "note": "Name on title of Te Puna Topu O Hokianga (LINZ 150005 — Partition Order (1974-05-02))"
       }
     ],
-    "events": []
+    "events": [],
+    "research_notes": [
+      {
+        "note_id": "T009-RN1",
+        "kind": "land — unsucceeded interest",
+        "field": "land",
+        "current": "—",
+        "proposed": "Still a current owner in his own name: Parengarenga B3A 4.417; Te Puna Topu o Hokianga 0.115 (as Rihari Matiu Wiripo)",
+        "evidence": "Pātaka Whenua ownership search, 17 Dec 2026.",
+        "documents": [],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
+    ]
   },
   {
     "tupuna_id": "T010",
@@ -3609,6 +3622,19 @@
         "document_url": "https://drive.google.com/file/d/1XVSEXmu9IAiqin57HCFoF2meZ00kZTv8/view",
         "document_id": "PW-1279339",
         "note": ""
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T010-RN1",
+        "kind": "land — unsucceeded interest",
+        "field": "land",
+        "current": "—",
+        "proposed": "Still a current owner in his own name: Paihia No 1D No 13, 1.000 of 212",
+        "evidence": "Pātaka Whenua ownership search, 17 Dec 2026.",
+        "documents": [],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -6120,6 +6146,17 @@
         "documents": [
           "1396590"
         ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "T021-RN2",
+        "kind": "land — unsucceeded interest",
+        "field": "land",
+        "current": "—",
+        "proposed": "Still a current owner in his own name: Parengarenga B3A 3.363; Te Puna Topu o Hokianga 14.42",
+        "evidence": "Pātaka Whenua ownership search, 17 Dec 2026.",
+        "documents": [],
         "status": "proposed — not applied",
         "date": "2026-12-17"
       }
@@ -12042,6 +12079,19 @@
         "shares": "0.443",
         "source_id": "S07",
         "document_id": "PW-1284640"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T069-RN1",
+        "kind": "land — current holdings",
+        "field": "land",
+        "current": "Paihia 1D1E2 0.443 (and others in the direct-line view)",
+        "proposed": "Current owner (8 RGTO 120, 20 Apr 1993) in five blocks: Owhata C 0.098; Paihia 1D1E2 0.443; Te Pupuke Pt J Residue 0.028; Rotokakahi A3B1B1B 1.948; Te Puna Topu o Hokianga 0.43",
+        "evidence": "Pātaka Whenua ownership search for “Hannah% %A%”, 17 Dec 2026.",
+        "documents": [],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
