@@ -374,5 +374,15 @@
     "hypothesis": "The court dealt with both spouses at the same 1949 sitting on the same evidence (children Ani, Peti and the late Mate, whose share went to her Whitinui children), so the shares are identical; Tura (T007) died 31 Dec 1910 and Wiremu Tangata 13 Feb 1927. Alternatively one schedule names the wrong deceased. The minute-book page 397 should be read for both (and the volume number 27 vs 77 checked).",
     "status": "open",
     "note": "Proposed: T007 died 1910-12-31 (from this schedule), pending the minute. If confirmed, Tura is the mother of Ani (T085), Erihapeti (T004) and Mate."
+  },
+  {
+    "disc_id": "D036",
+    "tupuna_id": "T002",
+    "title": "Arama Taniora: died 1915 or 1920?",
+    "side_a": "Database: Arama Taniora died 1915.",
+    "side_b": "Kaingapokeno 2E1 succession schedule (doc 1374252): “Arama Taniora, N 66A/100, 1920”, order 29 Feb 1932 to his eight children. The 1932 Otangaroa schedule also has “1920” beside his name.",
+    "hypothesis": "“1920” may be the death year entered by the clerk from evidence given in 1932, or a misreading of the year of an earlier event; the 1915 date should be checked against its source (death registration). N 66A/100 should be read (it is also cited for “Himi Taniora, 1918”).",
+    "status": "open",
+    "note": "No change proposed until the minute and death record are compared."
   }
 ]
