@@ -140072,7 +140072,7 @@
   "url": "https://drive.google.com/file/d/1lO6QveHSK7wfIHBUIFA9SmI-6_s7_lYz/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Paihia 1D1G (60a 0r 0p = 24.2811 ha; 64.584 shares). The 1959 list of 26 owners is mainly the Hohepa Riki children (Eparaima, Kata, Kereama, Pateriki, Puhirere, Te Rua — 3.762 each), the Pirini family (Paraihe, Pio, Tamaho Wharemate, Wiremu), the te Waru/Witana, Hunia, Topia, Peita, Wiremu and Waipouri families, and Hone Tame Matiu (2.375). Later pages (1972 onward) record further successions; page 1 only itemised. Possible links: Hone Tame Matiu and “Peri Wiremu” (5.750) — not established. SECOND PASS (all pages viewed again, 17 Dec): the 26 owners of 1959 (Wiremu, Pukepuke, Tipene, Hohepa Riki, Pirini, Tahana, Toi, Waipouri families) and later orders (recent; not named); no direct-line tupuna.",
+  "summary": "Paihia 1D1G (60a 0r 0p = 24.2811 ha; 64.584 shares). Compiled list of 26 owners as at 4 Feb 1959: Ani Eruera Witana @ Mrs L. Baird .800; Eparaima Hohepa Riki 3.762; Hera te Waru @ Hera Matiu Witana .800; Hihiria Pakihi Peita .800; Hiki Wiremu 5.750; Hone Tame Matiu 3.762; Huhana Hunia 2.375; Kanara Topia 1.000; Kata Hohepa Riki 3.762; Kereama Hohepa Riki 3.762; Maria Ngawha Topia @ Mrs Kuha Panapa 2.800; Ngawini Takinui Tahana @ Mrs Parkinson .300; Menehia Takinui Tahana .150; Paraihe Pirini .450; Pateriki Hohepa Riki 3.762; Peri Wiremu 5.750; Pio Pirini .450; Pita Henare .800; Puhirere Hohepa Riki 3.762; Pukewa Wiremu 5.750; Raiha Hunia 2.375; Te Rua Hohepa Riki 3.762; Taiwhenua Waipouri 3.500; Tamaho Wharemate Pirini .450; Wiremu Pirini .450; Wiremu Ritete Waipouri 3.500. Orders: Kanara Topia (1.000; KH7/232, SVO 1 Feb 1973) → Rewi Kanara Topia, solely. Ngawini Takinui Parkinson or Tahana (.300; AT5/112, SVO 8 Aug 1973) → Garnham Thomas Parkinson, solely. Tamaho Wharemate Pirini (.450; WH53/57–8, SVO 30 May 1977) → Joseph Pirini II, solely. Raiha Hunia or Raiha Wiremu Hunia or Eliza Ella Lee (2.375; RW2/230, s 81/67, 20 Apr 1979) → Edward James Lee and Murdoch Kenneth Lee as executors → (RW2/288, s 81A/67, 19 Oct 1979) Edward James Lee, Charles William Lee, Walter Leslie Lee, Rita Joan Perry and Catherine Eliza Dale (.475 each). Wiremu Ritete Waipouri (3.500; KH12/335, s 78A/67, 7 Oct 1982) → Ringori Ritete Waipouri, solely. Pio Pirini or Pio Pirini Ritete (.450; KT13/42–3, s 78A, 22 Nov 1983) → Elizabeth Proctor, solely. Paraihe Pirini or Paraihe Pirini Ritete (.450; AT(S)1/73, s 78A/67, 18 Apr 1986) → Wiremu Pirini, William Robertson (f) and James Pirini (snr) 1/4 each (.113), and Francis Pirini, Iris Rose Adams and James Pirini (jnr) 1/12 each (.037). Possible links: Hone Tame Matiu and 'Peri Wiremu' (5.750) — not established. No direct-line tupuna.",
   "names": [
    {
     "name": "Hone Tame Matiu",
@@ -140087,6 +140087,74 @@
     "tupuna_id": "",
     "confidence": "possible",
     "note": "compare Wiremu Peri (T074) — probably a different, earlier person"
+   },
+   {
+    "name": "Rewi Kanara Topia",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Garnham Thomas Parkinson",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Joseph Pirini II",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Edward James Lee",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Murdoch Kenneth Lee",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Charles William Lee",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Walter Leslie Lee",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Rita Joan Perry",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Catherine Eliza Dale",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Ringori Ritete Waipouri",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Elizabeth Proctor",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Wiremu Pirini",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "William Robertson",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "James Pirini (snr)",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Francis Pirini",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "Iris Rose Adams",
+    "role": "successor 1973–1986"
+   },
+   {
+    "name": "James Pirini (jnr)",
+    "role": "successor 1973–1986"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -140118,7 +140186,7 @@
   "url": "https://drive.google.com/file/d/1bJSo873QvohblXXsUXSFk1ofjNPLXx8C/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Typed copy of the 4 Feb 1959 compiled list for Paihia 1D1G (26 owners; 64.584 shares) — same content as doc 1284646 — with later order pages (not itemised). SECOND PASS (all pages viewed again, 17 Dec): the 26 owners of 1959 (Wiremu, Pukepuke, Tipene, Hohepa Riki, Pirini, Tahana, Toi, Waipouri families) and later orders (recent; not named); no direct-line tupuna.",
+  "summary": "Paihia 1D1G (60a; 64.584 shares): typed compiled list of the 26 owners as at 4 Feb 1959 (same as doc 1284646), followed by four pages of the EARLIER schedule of ownership orders (1922–1959), which set up the 1959 list: Heremaia Henare (HK 19/55, 1922) → Rangatira, Maata, Maria, Hera and Pauro Pouaka te Waru; Pouaka te Waru (1922) and Pauro Pouaka te Waru (1933) → the te Waru children; Rangatira te Waru (HK 24/174, 1934) → Maata, Maria and Hera te Waru @ Hera Matiu Witana; Rihari Hohepa (HK 10a/133, 13 Aug 1940) → Hohepa Riki and Mere Hohepa; Pirini (HK 10a/123, 13 Aug 1940) → Wharemate, Paraihe, Wiremu and Pio Pirini, Ngawini Takinui Tahana, Totina and Menehia (1/5 and 1/15 shares); Tamati Hunia (HK 13/40, 1942) → Huhana and Raiha Hunia; Hohepa Riki and Mere Hohepa (HK 24/155, 1952) → their six children Kereama, Eparaima, Puhirere, Pateriki, Te Rua and Kata Hohepa Riki; Maata te Waru (HK 25/107, 1954) → Hihiria Pakihi Peita; Pateriki Hohepa (HK 26/341–2, 1955) → his siblings and Hone Tame Matiu; Maria te Waru (HK 27/267, 1956) → Ani Eruera Witana @ Mrs L. Baird; Ngawha Ngata(?) Topia (HK 28/88, 1957) and Maata Topia (HK 28/??, 1957) → Maria Ngawha Topia @ Mrs Kuha Panapa; Wharemate Pirini (HK 28/265, 1958) → Tamaho Wharemate Pirini; Ritete Waipouri (HK 29/89, 1959) → Wiremu Ritete Waipouri; Totina Takinui Tahana (HK 29/90, 1959) → Ngawini Takinui Tahana @ Mrs Parkinson. The later (post-1959) orders are on doc 1284646. Hone Tame Matiu comes in through Pateriki Hohepa's succession; his link to the Rihari Matiu line is not established. No direct-line tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
