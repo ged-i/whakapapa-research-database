@@ -110711,8 +110711,19 @@
   "url": "https://drive.google.com/file/d/1zTuHNM2K3VpyL8WUGZ7g80VFCY3BSspI/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "One owner of the Renata family; later administration and a sole successor (1970; recent). Names partly uncertain. No names of our tupuna.",
-  "names": [],
+  "summary": "Kaingapokeno 2C1A (2023 m²): list of owners as at 29 Jul 1952 — Munro Renata, sole. Munro Renata (RW1/23, s 81/67, 17 Jun 1970) → the Māori Trustee as administrator → (R7/742, 2 Jul 1970) James Renata, sole owner. No names of our tupuna.",
+  "names": [
+   {
+    "name": "Munro Renata",
+    "role": "sole owner 1952",
+    "sex": "m"
+   },
+   {
+    "name": "James Renata",
+    "role": "sole owner 1970",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -113662,8 +113673,62 @@
   "url": "https://drive.google.com/file/d/1ybd3pgawDA6045E8TMXo1Jy_78y1VuN0/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Typed list of 61 owners as at 18 Oct 1968 — Arano, Tooti, Tomo Tua, Eruera Karena, Peita Hamo, Hori Ru, Poni, Kingi (Kiri Kingi 1.000) and other families — with later administration and succession orders (recent). Page 1 is a stray page from another block’s list. No names of our tupuna identified.",
-  "names": [],
+  "summary": "Kaingapokeno 4A (13a 3r 34.5p = 5.6516 ha; 12.000 shares). Typed list of 61 owners as at 18 Oct 1968: Allan McPherson; Bowman, Hone Pene, Huria Wairama, Joanna, Kathleen, Manga Pene, Miria Nopera, Ngaronoa More, Rora Wairama, Tare Pene, Whare More and Wiremu Maihi Wairama Arano; Maraea Collins (Arano); Eruera, Mihi, Mori, Ngaronoa, Rapi, Rahupotiki, Teira and Wiremu Tooti; Hami, Hemi, Tame and Ngawini Peita Hamo, Meri Peita Hamo; Hana, Henare, Iritana, Makere, Matekino, Mau, Mei, Piripi, Porae and Wake Tomo Tua; Hoera, Keita, Mae or Matekino, Morehu, Pai, Pera, Reweti, Waipa and Whau Eruera Karena; Hoey Robert Allen; Hohepa Maihi Wairama; Kataraina, Tahi and Taitimu or Wereta Hori Ru; Maata Pomana; Maggie Larkin or Mrs Hargreaves; Maki Hone Hemi; Marama Grbic; Muka Ritete Peata or Mori Muka Tei; Kiri Kingi 1.000; Taka, Tooti and Taniora or Taniora (Daniel) Poni Pihema; and Te Uru Martin (12.000 in all). Later orders (pp. 5–6; partly faint): Muka Ritete Peata or Muka Te? (1.000; KT4/346, SVO 1 Jul 1969) → Hera Rudolph, solely. Wiremu Maihi Wairama Arano (.233; RW1/17, s 81/67, 1970) → Rev Father Gerard Cushlow(?) as executor. Ngawini Peita Hamo (.200; 1972) → Ngawini Peke Hamo. Ngaronoa More Arano (.389; RW1/138, s 81/67, 17 Jul 1972) → Hori Herewini or Hare Herewini as administrator → Hori or Hare Herewini; Hare Herewini (.389) → William Pere Arano or William Arano (1975?). Maki Hone Hemi (.166; AT7/50, 2 May 1975) → Betty Mona Goldsbury. Morehu Eruera Karena or Morehu Karu Heke (.118; WH52/136, 25 Mar 1975) → Bertha Anna Heke, solely. Waipa Eruera Karena (.118; KT10/45, SVO 13 Jul 1976) → Olive Anna Karena. Miria Nopera Arano (.167; AT8/35, SVO 25 Nov 1976) → Ruti(?) Rose Te Awa. A note at the foot records a vesting order to Maurice Kareko(?). Page 1 is a stray page from another block's list. No names of our tupuna identified.",
+  "names": [
+   {
+    "name": "Hera Rudolph",
+    "role": "successor 1969",
+    "sex": "f",
+    "shares": "1.000"
+   },
+   {
+    "name": "Gerard Cushlow",
+    "role": "executor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Ngawini Peke Hamo",
+    "role": "successor 1972",
+    "sex": "f",
+    "shares": ".200"
+   },
+   {
+    "name": "Hori or Hare Herewini",
+    "role": "administrator; successor 1972",
+    "sex": "m",
+    "shares": ".389"
+   },
+   {
+    "name": "William Pere Arano",
+    "role": "successor 1975",
+    "sex": "m",
+    "shares": ".389"
+   },
+   {
+    "name": "Betty Mona Goldsbury",
+    "role": "vestee 1975",
+    "sex": "f",
+    "shares": ".166"
+   },
+   {
+    "name": "Bertha Anna Heke",
+    "role": "successor 1975",
+    "sex": "f",
+    "shares": ".118"
+   },
+   {
+    "name": "Olive Anna Karena",
+    "role": "successor 1976",
+    "sex": "f",
+    "shares": ".118"
+   },
+   {
+    "name": "Ruti Rose Te Awa",
+    "role": "successor 1976",
+    "sex": "f",
+    "shares": ".167"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114279,8 +114344,51 @@
   "url": "https://drive.google.com/file/d/1HBx-dYW6IInd-CzBgOAC_FEkBCsf2qvf/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "List of owners as at 26 Jul 1963: six Rapi Taurua / Taniwha family owners; later orders (recent). Names partly uncertain. No names of our tupuna.",
-  "names": [],
+  "summary": "Kaingapokeno 4D1 (4a 0r 06p; 4.000 shares). List of owners as at 26 Feb 1963: Himiona Rapi Tauroa .400, Hone Rapi Tauroa .400, Iwa Rapi Tauroa .400, Mona Mohi Taniwha 2.000, Matekino Rapi Tauroa .400 and Toetu Rapi Tauroa .400. Mona Mohi Taniwha (2.000; AT10/24–5, SVO s 78A, 10 Oct 1978) → James Alton Rudolph, solely. No names of our tupuna.",
+  "names": [
+   {
+    "name": "Himiona Rapi Tauroa",
+    "role": "owner 1963",
+    "sex": "m",
+    "shares": ".400"
+   },
+   {
+    "name": "Hone Rapi Tauroa",
+    "role": "owner 1963",
+    "sex": "m",
+    "shares": ".400"
+   },
+   {
+    "name": "Iwa Rapi Tauroa",
+    "role": "owner 1963",
+    "sex": "f",
+    "shares": ".400"
+   },
+   {
+    "name": "Mona Mohi Taniwha",
+    "role": "owner 1963; deceased by 1978",
+    "sex": "f",
+    "shares": "2.000"
+   },
+   {
+    "name": "Matekino Rapi Tauroa",
+    "role": "owner 1963",
+    "sex": "f",
+    "shares": ".400"
+   },
+   {
+    "name": "Toetu Rapi Tauroa",
+    "role": "owner 1963",
+    "sex": "f",
+    "shares": ".400"
+   },
+   {
+    "name": "James Alton Rudolph",
+    "role": "successor 1978",
+    "sex": "m",
+    "shares": "2.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
