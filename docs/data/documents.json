@@ -114776,26 +114776,86 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447010)",
+  "title": "Mangaiti No 3 — succession to Raiha Taniora (d. 24 Mar 1897), Kāeo, 16 Jul 1898: her seven children",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1898-07-16",
+  "effective_date": "1897-03-24",
+  "court": "Native Land Court, Kāeo",
+  "judge": "J. S. Clendon, Commissioner; Hone Peti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447010.pdf",
   "drive_id": "1ROyuUt2YAQ7d5A9xDa9PU249swumTeMK",
   "file_size": 154010,
   "url": "https://drive.google.com/file/d/1ROyuUt2YAQ7d5A9xDa9PU249swumTeMK/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order determining that Hoana Pereme (f, adult), Himi Taniora (m, adult), Hetaraka Taniora (m, adult), Arama Taniora (m, adult), Rihari Taniora (m, adult), Manga Taniora (m, 6) and Matire Taniora (f, 4) succeed equally to Raiha Taniora, deceased, in Mangaiti No 3, as from 24 March 1897 — giving Raiha’s death date and the full list of her children. Note: Arama Taniora is marked adult (“a”) here, but aged 14 on the Kaingapokeno No 2 orders of Nov 1899 (docs 1374441, 1374435), and Rihari is adult here but 11 there — the “a” entries may be unreliable. Himi Taniora is one of Raiha’s sons, which bears on who “Himi Taniora” is in the 1932 Mangaiti 3B succession (doc 1446870).",
+  "names": [
+   {
+    "name": "Raiha Taniora",
+    "role": "deceased (d. 24 Mar 1897)",
+    "sex": "f",
+    "tupuna_id": "T013",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Pereme",
+    "role": "successor (child)",
+    "sex": "f",
+    "tupuna_id": "T154",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Himi Taniora",
+    "role": "successor (child)",
+    "sex": "m",
+    "tupuna_id": "T155",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hetaraka Taniora",
+    "role": "successor (child)",
+    "sex": "m",
+    "tupuna_id": "T094",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama Taniora",
+    "role": "successor (child)",
+    "sex": "m",
+    "tupuna_id": "T002",
+    "confidence": "confirmed",
+    "note": "marked adult — conflicts with age 14 in Nov 1899"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "successor (child)",
+    "sex": "m",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Manga Taniora",
+    "role": "successor (child)",
+    "sex": "m",
+    "age": "6",
+    "tupuna_id": "T091",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Matire Taniora",
+    "role": "successor (child)",
+    "sex": "f",
+    "age": "4",
+    "tupuna_id": "T117",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114805,26 +114865,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447012)",
+  "title": "Mangaiti No 3 — succession to Meri Hone Pihema, Kāeo, 14 Nov 1898 (Judge Scannell)",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1898-11-14",
+  "effective_date": "1897-08-30",
+  "court": "Native Land Court, Kāeo",
+  "judge": "D. Scannell J; Nikorima Poutotara, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447012.pdf",
   "drive_id": "1vZtV123GOjq4SCRVh-Khm5vKzXrjgn-6",
   "file_size": 149217,
   "url": "https://drive.google.com/file/d/1vZtV123GOjq4SCRVh-Khm5vKzXrjgn-6/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Succession to Meri Hone Pihema, deceased, in Mangaiti No 3, from 30 Aug 1897: Marara Mere, Hana Tei, Hariata Taniora, Hera Waikere, Poni Hone Pihema (m), Kaa Hone Pihema (f) and Marara Hone Pihema (f), “of Kaingapipiwai”, equally. Hariata Taniora is not yet identified in our whakapapa.",
+  "names": [
+   {
+    "name": "Meri Hone Pihema",
+    "role": "deceased",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hariata Taniora",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "not identified — check against Taniora Rihari’s family"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114834,26 +114910,57 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447013)",
+  "title": "Mangaiti No 3 — trustee order, Kāeo, 16 Jul 1898: Taniora Rihari trustee for Manga (6) and Matire Taniora (4), part successors to Raiha Taniora",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1898-07-16",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "J. S. Clendon, Commissioner; Hone Peti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447013.pdf",
   "drive_id": "1ZaQORntjQTIN6DU2TUxLN5_roA6NmFIu",
   "file_size": 141700,
   "url": "https://drive.google.com/file/d/1ZaQORntjQTIN6DU2TUxLN5_roA6NmFIu/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order (Maori Real Estate Management Act 1888): the interests of Manga Taniora (m, 6 years) and Matire Taniora (f, 4), part successors to Raiha Taniora, deceased, in Mangaiti No 3 are vested in Taniora Rihari as trustee. Shows Raiha Taniora had died by July 1898; Manga born c. 1892, Matire c. 1894.",
+  "names": [
+   {
+    "name": "Manga Taniora",
+    "role": "minor part successor to Raiha Taniora",
+    "sex": "m",
+    "age": "6",
+    "tupuna_id": "T091",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Matire Taniora",
+    "role": "minor part successor to Raiha Taniora",
+    "sex": "f",
+    "age": "4",
+    "tupuna_id": "T117",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Taniora",
+    "role": "deceased",
+    "tupuna_id": "T013",
+    "confidence": "confirmed",
+    "note": "died before 16 Jul 1898"
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114863,26 +114970,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447017)",
+  "title": "Mangaiti No 3 — succession: Raiha Taniora to Hetaraka Arama alias Hetaraka Whakapeka (d. 23 May 1875), Whangaroa, 19 Feb 1894",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1894-02-19",
+  "effective_date": "1875-05-23",
+  "court": "Native Land Court, Whangaroa",
+  "judge": "J. S. Clendon, Commissioner; Reha Aperahama, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447017.pdf",
   "drive_id": "1S8N9VRSLi0jzdcvtOg0jlvt0sJdR_kLy",
   "file_size": 136651,
   "url": "https://drive.google.com/file/d/1S8N9VRSLi0jzdcvtOg0jlvt0sJdR_kLy/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Certificate of succession (Native Land Court Act 1886): Raiha Taniora (f) is the person entitled to succeed to the interest of Hetaraka Arama alias Hetaraka Whakapeka, deceased, in Mangaiti No 3 (Whangaroa). He died on 23 May 1875. Raiha being his sole successor suggests he was her father — a new lead on Raiha Taniora’s parentage (not stated in the order).",
+  "names": [
+   {
+    "name": "Hetaraka Arama alias Hetaraka Whakapeka",
+    "role": "deceased owner (d. 23 May 1875)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "probably Raiha Taniora’s father — inference only"
+   },
+   {
+    "name": "Raiha Taniora",
+    "role": "sole successor",
+    "sex": "f",
+    "tupuna_id": "T013",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114892,26 +115015,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447019)",
+  "title": "Mangaiti No 3 — succession to Hone Pihema alias Hone Pihama, Whangaroa, 24 Oct 1894",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1894-10-24",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Whangaroa",
+  "judge": "J. S. Clendon, Recorder; Karaka Tarawhiti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447019.pdf",
   "drive_id": "1D1jT-7vQdRCVx0R9DFI20-P-kQ5MF-IU",
   "file_size": 153693,
   "url": "https://drive.google.com/file/d/1D1jT-7vQdRCVx0R9DFI20-P-kQ5MF-IU/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Certificate of succession: Maraea Hone, Hana Tei, Hariata Taniora, Hera Waikere, Poni Hone Pihema (m), Kaa Hone Pihema, Meri Hone Pihema and Marara Hone Pihema (f) succeed equally to Hone Pihema alias Hone Pihama, deceased, in Mangaiti No 3.",
+  "names": [
+   {
+    "name": "Hone Pihema alias Hone Pihama",
+    "role": "deceased",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hariata Taniora",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "not identified"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -114921,26 +115060,50 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3 — court order (Pātaka Whenua doc 1447023)",
+  "title": "Mangaiti No 3 — certificate of title, Mangonui, 3 Jan 1873 (Judge Maning): Hetaraka Whakapeka, Hone Pikanui and Hone Tiaki, 9a 2r 12p",
   "blocks_recorded": [
    "Mangaiti 3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1873-01-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Mangonui",
+  "judge": "F. E. Maning J; Rawiri Te Tahua(?), assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_3_Order_Document-1447023.pdf",
   "drive_id": "1lpUBwSX642fWIeEdHQ65hGykjTnU7BJz",
   "file_size": 121681,
   "url": "https://drive.google.com/file/d/1lpUBwSX642fWIeEdHQ65hGykjTnU7BJz/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order under the Native Lands Act 1865 for a certificate of title to Mangaiti No 3 (9 acres 2 roods 12 perches at Kāeo, Whangaroa) in the names of Hetaraka Whakapeka, Hone Pikanui(?) and Hone Tiaki, to vest on 3 January 1873. Hetaraka Whakapeka is also called Hetaraka Arama (see doc 1447017); his successor in 1894 was Raiha Taniora. Second and third names partly uncertain.",
+  "names": [
+   {
+    "name": "Hetaraka Whakapeka",
+    "role": "grantee (certificate of title 1873)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "= Hetaraka Arama alias Hetaraka Whakapeka (doc 1447017), d. 23 May 1875; Raiha Taniora (T013) was his sole successor — probably her father. Compare the alias “Arama Whakapeka alias Arama Patara” already in the database."
+   },
+   {
+    "name": "Hone Pikanui",
+    "role": "grantee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "reading uncertain"
+   },
+   {
+    "name": "Hone Tiaki",
+    "role": "grantee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -129628,27 +129791,27 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1A1 — historic memorial schedule (Pātaka Whenua doc 1275183)",
+  "title": "Mangaiti 1A1 — memorial schedule 1992–1995: vested in Māori freehold, status changed, Ngā Uri o Ngāti Pākahi Trust",
   "blocks_recorded": [
    "Mangaiti 1A1"
   ],
   "block_ids": [
    "32303"
   ],
-  "record_date": "",
+  "record_date": "1992-05-13",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Mangaiti_1A1_Historic_memorial_schedule_Document-1275183.pdf",
   "drive_id": "1hUCCnGTePTl52udiAYyOM4hOTOuXFG9-",
   "file_size": 382663,
   "url": "https://drive.google.com/file/d/1hUCCnGTePTl52udiAYyOM4hOTOuXFG9-/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Later memorial schedule for Mangaiti 1A1 (4.8562 ha, CT 695/29): order vesting freehold land (s 438(1)/53) and order changing status of general land (s 433A/53), both 13 May 1992 (17 KT 255–256); a trust order (s 438(5)/53) of the same date constituting the Ngā Uri o Ngāti Pākahi Trust; a Housing Corporation charge (1992); 1992–1995 valuations. Relevant context: Ngāti Pākahi is the hapū recorded for Arama Taniora through his mother. Recent owners not itemised.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129659,7 +129822,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1A1 — historic memorial schedule (Pātaka Whenua doc 1446970)",
+  "title": "Mangaiti 1A1 — memorial schedule (survey; 1912 Tana Kingi purchase; 1975 sale by Māori Trustee; roadway 1981)",
   "blocks_recorded": [
    "Mangaiti 1A1"
   ],
@@ -129671,15 +129834,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Mangaiti_1A1_Historic_memorial_schedule_Document-1446970.pdf",
   "drive_id": "1aRB6xd5l1buEH26b9oUeOq1hk5voxz5U",
   "file_size": 358049,
   "url": "https://drive.google.com/file/d/1aRB6xd5l1buEH26b9oUeOq1hk5voxz5U/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule: 12a 0r 0p, plan 8989, with a right of way over Mangaiti 1A2 to the Mangaiti creek; gazetted s 23/29 (25 Sep 1930) and included in the Mangonui Development Scheme (16 Sep 1937). Notes that ownership changes since the Tana Kingi purchase were recorded by the DLR (1962). Orders 1946–1974; alienation by transfer from the Māori Trustee for $460 (14 Mar 1975), and the land declared European; released from Part 24 of the 1953 Act (4 Sep 1975); roadway laid out (s 418/53, 1981). Recent owners not itemised.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -130076,7 +130239,7 @@
   "url": "https://drive.google.com/file/d/1f1vt1ya1dVQt47RkHfM2RPJR170Ou1rz/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Mangaiti 3B (3a 1r 12p; 7.000 shares). Succession orders of 29 Feb 1932 (N 66/100): Arama Taniora’s 1.000 to his eight children (1/8 each: Mane, Pepi, Wiremu, Arama (Hone Tiaki), Raiha, Taitimu (Wereta), Rirena, Mio); Hetaraka Taniora’s 1.000 to his seven children; Himi Taniora’s 1.000 to Manga and Rihari Taniora Rihari (1/7 each), the Hetaraka and Arama grandchildren (1/49, 1/56), the Pereene Kini/Tarapatiki/Ngarangi group (1/28), the Heremaia Kingi pair (1/14) and the Hamuera Herewini four (1/28) — the same pattern as Taniora Rihari’s 1932 Taupo 23C succession, so Himi Taniora here is Taniora Rihari; Hoana Pereene’s 1.000 to Werahiko Pereene Kini, Te Uinga, Mori Mone Tarapatiki and Peka Toma Ngarangi (1/4 each); Matire Taniora’s 1.000 to the four Hamuera Herewini children. 16 Mar 1962 (N 88/126): Manga Taniora Rihari’s 1.143 to Maria Mandy Rihari @ Mrs Rapana. New evidence: Hoana Pereene was the mother of the Pereene Kini group.",
+  "summary": "Mangaiti 3B (3a 1r 12p; 7.000 shares). Succession orders of 29 Feb 1932 (N 66/100): Arama Taniora’s 1.000 to his eight children (1/8 each: Mane, Pepi, Wiremu, Arama (Hone Tiaki), Raiha, Taitimu (Wereta), Rirena, Mio); Hetaraka Taniora’s 1.000 to his seven children; Himi Taniora’s 1.000 to Manga and Rihari Taniora Rihari (1/7 each), the Hetaraka and Arama grandchildren (1/49, 1/56), the Pereene Kini/Tarapatiki/Ngarangi group (1/28), the Heremaia Kingi pair (1/14) and the Hamuera Herewini four (1/28) — a sibling succession, so Himi Taniora here is Raiha’s son Himi (T155), who seems to have died without children; Hoana Pereene’s 1.000 to Werahiko Pereene Kini, Te Uinga, Mori Mone Tarapatiki and Peka Toma Ngarangi (1/4 each); Matire Taniora’s 1.000 to the four Hamuera Herewini children. 16 Mar 1962 (N 88/126): Manga Taniora Rihari’s 1.143 to Maria Mandy Rihari @ Mrs Rapana. New evidence: Hoana Pereene was the mother of the Pereene Kini group.",
   "names": [
    {
     "name": "Arama Taniora",
@@ -130198,9 +130361,9 @@
    {
     "name": "Himi Taniora",
     "role": "deceased owner (list 2, 1.000)",
-    "tupuna_id": "T003",
+    "tupuna_id": "T155",
     "confidence": "likely",
-    "note": "his successors are exactly Taniora Rihari’s 1932 successors (cf. Taupo 23C, doc 1527268), so Himi Taniora here = Taniora Rihari (alias Himi Taniora Rihari)"
+    "note": "Raiha Taniora’s son Himi Taniora (doc 1447010). His 1932 successors are his siblings Manga and Rihari (1/7 each) and the children of his deceased siblings (Hetaraka 1/49, Arama 1/56, Hoana Pereene and Matire 1/28, and a Heremaia Kingi pair 1/14) — a sibling succession for a man with no children. The same pattern in Taupo 23C (doc 1527268) may mean the database alias “Himi Taniora Rihari” on T003 really belongs to T155 — see discrepancy D032."
    },
    {
     "name": "Manga Taniora Rihari",
