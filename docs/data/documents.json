@@ -121697,28 +121697,90 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pakinga B2A1",
-  "title": "Pakinga B2A1 — list of owners (Pātaka Whenua doc 1281934)",
+  "title": "Pakinga B2A1 — Arapeta Peri Paraihe sole owner (1956; 90 shares); Public Trustee as administrator; to his nine children equally (1982)",
   "blocks_recorded": [
    "Pakinga B2A1"
   ],
   "block_ids": [
    "31398"
   ],
-  "record_date": "",
+  "record_date": "1956-06-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "KH 3/213 (1982)",
+  "pages": 1,
   "page_range": "",
   "file_name": "Pakinga_B2A1_Historic_ownership_schedule_Document-1281934.pdf",
   "drive_id": "1TqemVQ5KVyNJo4j_QTYfzyhqOVDLSbya",
   "file_size": 243185,
   "url": "https://drive.google.com/file/d/1TqemVQ5KVyNJo4j_QTYfzyhqOVDLSbya/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Pakinga B2A1 (90.000 shares): list of owners as at 28 Jun 1956 — Arapeta Peri Paraihe, sole owner. After his death the Public Trustee was appointed administrator (s 81/67, 1982) and his interest passed equally (10.000 each) to Henry, Richard, Frances, Wiremu, Jane Takurua, Annette, Alfred, Anthony and John Peri (Paraihe).",
+  "names": [
+   {
+    "name": "Arapeta Peri Paraihe",
+    "role": "sole owner (1956); deceased",
+    "sex": "m",
+    "tupuna_id": "T030",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Henry Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T071",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Richard Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T072",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Frances Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T073",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T074",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jane Takurua",
+    "role": "successor 10.000",
+    "tupuna_id": "T075",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Annette Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T076",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Alfred Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T077",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Anthony Peri",
+    "role": "successor 10.000",
+    "tupuna_id": "T078",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "John Peri (Paraihe)",
+    "role": "successor 10.000",
+    "tupuna_id": "T079",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -122640,27 +122702,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3A1A2",
-  "title": "Rotokakahi A3A1A2 — list of owners (Pātaka Whenua doc 1279327)",
+  "title": "Rotokakahi A3A1A2 — schedule as at 28 Apr 1966 (Tamaho Peri family; 54.1327 ha; 100 shares) and orders 1970–1976",
   "blocks_recorded": [
    "Rotokakahi A3A1A2"
   ],
   "block_ids": [
    "28396"
   ],
-  "record_date": "",
+  "record_date": "1966-04-28",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Rotokakahi_A3A1A2_Historic_ownership_schedule_Document-1279327.pdf",
   "drive_id": "1-vHIOwijXrAAOiLh87fUyC4nz9sWTOWS",
   "file_size": 378769,
   "url": "https://drive.google.com/file/d/1-vHIOwijXrAAOiLh87fUyC4nz9sWTOWS/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Rotokakahi A3A1A2 (54.1327 ha; 100.000 shares): ten owners as at 28 Apr 1966 — Harata Waru or Harata Tamaho Peri, Ira, Makariti Leech or Makarita Tamaho Peri, Maraea Tamaho Peri, Nete Clarke, Pene, Peri, Raureti and Wiremu Tamaho Peri (33.692), Wihira Anderson. 1970–1976 vesting and succession orders consolidate most shares in Matiu Tamaho Peri and pass Raureti’s and others’ shares to the next generation. Probably connected to Iri Tamaho Maika (T083), not established. Recent successors not named.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -122671,28 +122733,37 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3A1A2",
-  "title": "Rotokakahi A3A1A2 — list of owners (Pātaka Whenua doc 1491606)",
+  "title": "Rotokakahi A3A1A2 — list of owners as at 31 Mar 1955 (the Tamaho Peri family; 100 shares) and 1963 succession",
   "blocks_recorded": [
    "Rotokakahi A3A1A2"
   ],
   "block_ids": [
    "28396"
   ],
-  "record_date": "",
+  "record_date": "1955-03-31",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "KT 1/27",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3A1A2_Historic_ownership_schedule_Document-1491606.pdf",
   "drive_id": "10FEJhkGhoA9nJSW2ZNhnX7_LuRSNmn5c",
   "file_size": 203650,
   "url": "https://drive.google.com/file/d/10FEJhkGhoA9nJSW2ZNhnX7_LuRSNmn5c/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Rotokakahi A3A1A2 (100.000 shares): eight owners in 1955, all “Tamaho Peri” — Harata (10.769), Ira (10.000), Makerita, Pene, Peri, Raureti, Taka (6.154) and Wiremu Tamaho Peri (33.077). Taka Tamaho Peri’s 6.154 passed in 1963 to ten successors (Tamaho Peri siblings and others). The Tamaho Peri family is probably connected to Iri Tamaho Maika (T083) and the Peri Paraihe line, but the link is not stated.",
+  "names": [
+   {
+    "name": "Wiremu Tamaho Peri",
+    "role": "owner 33.077 (1955)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Tamaho Peri family — compare Iri Tamaho Maika (T083)"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123283,28 +123354,44 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B4B",
-  "title": "Rotokakahi A3B1B4B — list of owners (Pātaka Whenua doc 1491549)",
+  "title": "Rotokakahi A3B1B4B — succession schedule (second): 1940 exchange to Mereana Pirini; Tahana and Pirini Ritete successions; Wharemate Pirini (1958) and Mereana Pirini (1959)",
   "blocks_recorded": [
    "Rotokakahi A3B1B4B"
   ],
   "block_ids": [
    "30176"
   ],
-  "record_date": "",
+  "record_date": "1959-01-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 17/317; HK 10/206; M 10/228; HK 28/265; HK 29/89",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B4B_Historic_ownership_schedule_Document-1491549.pdf",
   "drive_id": "1KsTkDYpzfkbPa_gFqegR51Wzr0KuhvUQ",
   "file_size": 252925,
   "url": "https://drive.google.com/file/d/1KsTkDYpzfkbPa_gFqegR51Wzr0KuhvUQ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Exchange order 16 Aug 1940 (HK 17/317) vesting another owner’s interest in Mereana Pirini; Rama Takinui Tahana (1929) → Ngawini, Totina and Renehia Takinui Tahana (13 Aug 1940); Rakiri(?) Pirini Ritete (1933) → Wharemate, Paraihe, Wiremu and Pio Pirini and the Tahana three (13 Aug 1940); Wharemate Pirini → Tamaho Wharemate Pirini, Ani, and the seven children of Mane Atama (HK 28/265, 1958); Mereana Pirini → Tamaho Wharemate Pirini, Ani, Pera, Menehia Takinui Tahana, Ngawini, Paraihe, Wiremu and Pio Pirini (HK 29/89, 28 Jan 1959). Shows Mereana Pirini (T035, sister of Peri Paraihe) as the senior of the Pirini/Ritete family here, and a link between Wharemate Pirini’s line and Mane Atama’s children (not explained).",
+  "names": [
+   {
+    "name": "Mereana Pirini",
+    "role": "vestee 1940; deceased by 1959",
+    "sex": "f",
+    "tupuna_id": "T035",
+    "confidence": "likely"
+   },
+   {
+    "name": "Wharemate Pirini",
+    "role": "deceased (succession 1958)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "successors include Mane Atama’s seven children"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123314,28 +123401,43 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B4B",
-  "title": "Rotokakahi A3B1B4B — list of owners (Pātaka Whenua doc 1491556)",
+  "title": "Rotokakahi A3B1B4B — succession order schedule: 1940 exchange (Ruhia Peri Matiu, Iri Tamaho Maika) to Maika Noa Ritete; 1949 vesting",
   "blocks_recorded": [
    "Rotokakahi A3B1B4B"
   ],
   "block_ids": [
    "30176"
   ],
-  "record_date": "",
+  "record_date": "1940-08-16",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 17/316; HK 22/143; HK 28/367",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B4B_Historic_ownership_schedule_Document-1491556.pdf",
   "drive_id": "1yZNpFjUQcF4CGCuMOZ2KnE1HcmAkVLEp",
   "file_size": 179490,
   "url": "https://drive.google.com/file/d/1yZNpFjUQcF4CGCuMOZ2KnE1HcmAkVLEp/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Exchange order 16 Aug 1940 (HK 17/316) vesting the interests of Ruhia Peri Matiu and Iri Tamaho Maika in Maika Noa Ritete; vesting order 16 Sep 1949 (HK 22/143) of Iri Tamaho Maika’s remaining interest in Maika Noa Ritete (sole); a later succession vesting order for the Manuera Ihaka family (HK 28/367) was cancelled (1960). See doc 1491692.",
+  "names": [
+   {
+    "name": "Ruhia Peri Matiu",
+    "role": "owner; interest exchanged 1940",
+    "sex": "f",
+    "tupuna_id": "T023",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Iri Tamaho Maika",
+    "role": "owner; interest exchanged 1940 and vested 1949",
+    "sex": "f",
+    "tupuna_id": "T083",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -124966,28 +125068,36 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi",
-  "title": "Rotokakahi Y — list of owners (Pātaka Whenua doc 1279408)",
+  "title": "Rotokakahi Y — list of owners as at 9 Apr 1959 (Pirini, Tahana and Mane Atama children; 2.875 shares) and orders to 1990",
   "blocks_recorded": [
    "Rotokakahi Y"
   ],
   "block_ids": [
    "30229"
   ],
-  "record_date": "",
+  "record_date": "1959-04-09",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Rotokakahi_Y_Historic_ownership_schedule_Document-1279408.pdf",
   "drive_id": "1MNYiOwrWtYTovjWdzPbGoD2a9bVS9Ps9",
   "file_size": 756512,
   "url": "https://drive.google.com/file/d/1MNYiOwrWtYTovjWdzPbGoD2a9bVS9Ps9/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Rotokakahi Y (45a 3r 0p = 18.5143 ha; 2.875 shares): 12 owners in 1959 — Ani Wharemate Pirini, Paraihe Pirini Ritete (1.000), Tamaho Wharemate Pirini, Menehia and Ngawini Takinui Tahana, and the seven Mane Atama children (with birth years 1960s added later). Later orders 1973–1990 pass these shares among the Pirini, Parkinson and related families; Rose Adams appears as a remainderman (1987). Recent owners not named.",
+  "names": [
+   {
+    "name": "Rose Adams",
+    "role": "remainderman (1987)",
+    "sex": "f",
+    "tupuna_id": "T122",
+    "confidence": "possible"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
