@@ -126791,28 +126791,57 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Te Pupuke J Residue",
-  "title": "Te Pupuke J Residue — list of owners (Pātaka Whenua doc 1420582)",
+  "title": "Te Pupuke J (Residue) (6a 3r 10.7p; 10 shares) — list of owners as at 20 Jul 1949 (Ani and Peti Wiremu Tangata, Mereana and Toetoe Whitinui) and orders 1981–1987: Peti’s 3.333 to 27 successors (1981); s 213 vestings in one owner (1985)",
   "blocks_recorded": [
    "Te Pupuke J Residue"
   ],
   "block_ids": [
    "30581"
   ],
-  "record_date": "",
+  "record_date": "1949-07-20",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "KT 2/16? (1981); AT 17/32 (1985)",
+  "pages": 4,
   "page_range": "",
   "file_name": "Te_Pupuke_J_Residue_Historic_ownership_schedule_Document-1420582.pdf",
   "drive_id": "1VNgTG7UBsZgdbaRVWIyduaar9Prp2sLv",
   "file_size": 851964,
   "url": "https://drive.google.com/file/d/1VNgTG7UBsZgdbaRVWIyduaar9Prp2sLv/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Owners as at 20 Jul 1949: (1) Ani Wiremu Tangata F(d) 3.333; (2) Mereana Whitinui 1.667; (3) Peti Wiremu Tangata 3.333; (4) Toetoe Whitinui 1.667. Peti, entered as “Peti or Whare(?) Arama Taniora or Peti Wiremu Tangata” (list 3, 3.333), succeeded by order under s 136/53 dated 7 Jul 1981 by 27 successors (mostly 1/40 each — her Adams, Arama, Wano, Tane, Moses and other grandchildren; recent, not named). From 1985 a series of s 213 vesting orders consolidated many of these small shares in one recent owner. Confirms that Peti Wiremu Tangata was known as Peti Arama Taniora (wife of Arama Taniora, T002), and that Ani’s 3.333 remained unsucceeded (she is marked deceased).",
+  "names": [
+   {
+    "name": "Ani Wiremu Tangata",
+    "role": "owner 3.333 (1949), marked deceased; not succeeded",
+    "sex": "f",
+    "tupuna_id": "T085",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peti or Whare(?) Arama Taniora or Peti Wiremu Tangata",
+    "role": "owner 3.333; succeeded 7 Jul 1981",
+    "sex": "f",
+    "tupuna_id": "T004",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Whitinui",
+    "role": "owner 1.667",
+    "sex": "f",
+    "tupuna_id": "T087",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toetoe Whitinui",
+    "role": "owner 1.667",
+    "sex": "m",
+    "tupuna_id": "T086",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128207,26 +128236,42 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waikukupa",
-  "title": "Waikukupa A — list of owners (Pātaka Whenua doc 1428321)",
+  "title": "Waikukupa A — succession schedules: Horiana Motio (d. 1915; order 16 Mar 1916) → twelve successors including Hira Hi Taniora; Ani Rewharewha (1922); Hira Moki alias Hira Moki Taniwha alias Hira te Kooti (1947); Hira Hi Taniora (1932) → Ngatoki, Hauraki, Erina and Mama Hii Taniora; Paekama(?) Hoera (1932); Henare Tutere (1932); Ritete Toetoe (1942)",
   "blocks_recorded": [
    "Waikukupa A"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1916-03-16",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Waikukupa_A_Historic_ownership_schedule_Document-1428321.pdf",
   "drive_id": "13r1j1kHo_8TSuuOaWbb7voFmfNihFUZs",
   "file_size": 779084,
   "url": "https://drive.google.com/file/d/13r1j1kHo_8TSuuOaWbb7voFmfNihFUZs/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Horiana Motio (died 1915), 16 Mar 1916 → Poni Rewharewha m 1/7; Hira Hi Taniora m, Hemo Hoera f, Pinikera Hoera f, Henare Tutere m 9, 1/28 each; Wereta Huia m 1/7; Mate Hemi f, Puti Hemi f, Pahi Puru m, Ruakino Puru f 1/14 each; Hau Toetoe m 1/7; Ritete Toetoe m 1/7 (as already recorded for T151 from docs 1428316/1428389). Later: Ani Rewharewha (d. 22 Sep 1922; 1928) → Pepi Poni, Ana Maki Tarawhiti(?), Waina Keti Poni; HIRA HI TANIORA (N 66A/104?, 1932) → Ngatoki, Hauraki, Erina and Mama Hii Taniora equally; Paekama(?) Hoera (1932) → Arihia Wirihana Tomo, Hauraki, Timikara; Henare Tutere (1932) → Hemoata Hoera Hemi, the Hii Taniora four and the Wirihana Tomo children; Hira Moki (Taniwha / te Kooti) (1947) → Mama Mohi Taniwha (Mrs Cameron) and others; Ritete Toetoe (1942) → Hera and Keti Ritete; Hone Rurawhe alias Ura Rudolph (1947) → Wiremu Wereta Rurawhe. Hira Hi Taniora is the father of the Hii Taniora siblings on Waikukupa A (doc 1428352). The 1915 death year for Horiana Motio here conflicts with the 1898 reading in D034.",
+  "names": [
+   {
+    "name": "Horiana Motio",
+    "role": "deceased (1915); succession 16 Mar 1916",
+    "sex": "f",
+    "tupuna_id": "T151",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Hi Taniora",
+    "role": "successor 1/28 (1916); deceased by 1932",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Taniora name — link to Taniora Rihari not shown"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128568,28 +128613,37 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waikukupa C2",
-  "title": "Waikukupa C2 — list of owners (Pātaka Whenua doc 1428332)",
+  "title": "Waikukupa C No 2 — schedules of successors: Hemi Rihari (order 8 Mar 1917) → Hoera, Piripi, Hone, Ari, Karena and Tamati Hemi and Hamihana Rapi equally; Piripi Hemi (1932), Karena Hemi (1932), Hoera Hemi (1932) → Hoera Hemi children and the Hii Taniora four; later vestings",
   "blocks_recorded": [
    "Waikukupa C2"
   ],
   "block_ids": [
    "29254"
   ],
-  "record_date": "",
+  "record_date": "1917-03-08",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Waikukupa_C2_Historic_ownership_schedule_Document-1428332.pdf",
   "drive_id": "143SdNS3Uta_Lk41YY0AMmfpueQ8SkV9q",
   "file_size": 567443,
   "url": "https://drive.google.com/file/d/143SdNS3Uta_Lk41YY0AMmfpueQ8SkV9q/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Hemi Rihari (died 1915?), 8 Mar 1917 → Hoera, Piripi, Hone, Ari, Karena and Tamati Hemi and Hamihana Rapi, equally. Piripi Hemi (N 66A/?, 29 Feb 1932) → Paurama Piripi Hemi and nine siblings; Karena Hemi (1932) → Rina Karena Hemi and Hoera; Hoera Hemi (1932) → Hemoata Hoera Hemi, and Ngatoki, Hauraki, Erina and Mama Hii Taniora and the Wirihana Tomo children. The Hii Taniora children inherit through Hoera Hemi (perhaps their mother’s line). Hemi Rihari is not identified in the database.",
+  "names": [
+   {
+    "name": "Hemi Rihari",
+    "role": "deceased; succession 8 Mar 1917",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "not identified; Rihari name only"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
