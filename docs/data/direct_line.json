@@ -31,7 +31,11 @@
       "status": "held",
       "holder": "Hannah Margaret Adams 0.443",
       "path": "Matiu Wiripo 111.666 in Paihia 1D1E → (SVO 3 Mar 1970) Rirena Rihari Matiu 5.317 (doc 1488889) → partition → Rirena Rihari Matiu 5.317 → (will, 20 Oct 1981) Makura Arama 1.329 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama 0.443 each",
-      "docs": "1284640; 1355796; 1488889"
+      "docs": "1284640; 1355796; 1488889",
+      "block_ids": [
+        30723
+      ],
+      "opportunity": "Hannah already holds 0.443 (with Christine Anne and Jason Arama). Nothing to succeed — she is a current owner."
     },
     {
       "block": "Te Pupuke J Residue",
@@ -39,7 +43,11 @@
       "status": "held",
       "holder": "Hannah Margaret Adams 0.028",
       "path": "Wiremu Tangata & Tura → (20 Jul 1949) Peti (Erihapeti) Wiremu Tangata 3.333 → (7 Jul 1981) 27 successors incl. Makura Arama .083 → (20 Apr 1993) Christine Anne Arama 0.028, Hannah Margaret Adams 0.028, Jason Arama 0.027",
-      "docs": "1420582; 1285475"
+      "docs": "1420582; 1285475",
+      "block_ids": [
+        30581
+      ],
+      "opportunity": "Hannah already holds 0.028. Ani Wiremu Tangata's 3.333 is still unsucceeded on the same title — a further possible claim through Peti's line."
     },
     {
       "block": "Pokaka B, B2 and B2B; Te Pupuke Church Site & Tapu",
@@ -47,7 +55,12 @@
       "status": "court",
       "holder": "Wiremu Tangata (Tangiwhare), 1.000 in each — never succeeded until 2026",
       "path": "Wiremu Tangata (d. 1927) → 2026 succession (Pānui 28, 8 Oct 2026): Erihapeti (Peti) 1/3. Peti’s third then passes to her successors — on the 1981 pattern, through Makura to his children including Hannah.",
-      "docs": "1475582; 1475897; 1475573; 1475594; 1285995; DS-29057"
+      "docs": "1475582; 1475897; 1475573; 1475594; 1285995; DS-29057",
+      "block_ids": [
+        30171,
+        30658
+      ],
+      "opportunity": "Before the court now (2026 succession to Wiremu Tangata, 1.000 in each). Peti's 1/3 would then pass to her successors — on the 1981 pattern through Makura to his children, including Hannah."
     },
     {
       "block": "Rotokakahi A3B1B1B",
@@ -63,7 +76,11 @@
       "status": "inline",
       "holder": "Rirena Rihari Matiu (Mrs Arama) 6.534 — still in her name on the c. 1988 list",
       "path": "Hone Paraihe → (28 Apr 1914) Peri Paraihe 1/3 → (25 Sep 1936) Rirena 2.178, with Whina’s and Tame’s 2.178 each; Rirena’s holding stood at 6.534 by the c. 1988 list (so she had taken further shares, probably Whina’s and Tame’s). Whakakoro F4 is not in the schedule of her 1981 will order, so this interest appears never to have been succeeded. Her will’s beneficiaries (incl. Makura’s line) could apply.",
-      "docs": "1279748; 1517478; 1517616; 1355796"
+      "docs": "1279748; 1517478; 1517616; 1355796",
+      "block_ids": [
+        29100
+      ],
+      "opportunity": "Rirena's 6.534 appears never to have been succeeded. Hannah could apply as one of Makura's children, under or alongside Rirena's 1981 will."
     },
     {
       "block": "Owhata C",
@@ -71,7 +88,11 @@
       "status": "inline",
       "holder": "Makura Arama .294 (1981)",
       "path": "Rirena 2.350 → (20 Oct 1981) eight children .293/.294 each incl. Makura → check whether Makura’s .294 has been succeeded.",
-      "docs": "1280290; 1355796"
+      "docs": "1280290; 1355796",
+      "block_ids": [
+        30779
+      ],
+      "opportunity": "Makura's .294 (from Rirena, 1981) — if Makura's 1993 succession did not cover it, Hannah could apply with Christine Anne and Jason."
     },
     {
       "block": "Te Puna o Hokianga",
@@ -79,7 +100,11 @@
       "status": "inline",
       "holder": "Makura Arama 1/8 (1981)",
       "path": "Rirena’s interest → (will, 20 Oct 1981) 1/8 each to eight children incl. Makura → check Makura’s succession.",
-      "docs": "1355796"
+      "docs": "1355796",
+      "block_ids": [
+        30124
+      ],
+      "opportunity": "Makura's 1/8 (from Rirena, 1981) — check whether it was included in his 1993 succession; if not, Hannah could apply."
     },
     {
       "block": "Owhata A (now A1–A3)",
@@ -87,7 +112,11 @@
       "status": "inline",
       "holder": "Rirena Arama .152 (1936) — not in her 1981 schedule",
       "path": "Peri Paraihe 2.273 → (25 Sep 1936) nine successors incl. Rirena .152. Her 1981 succession lists other blocks only, so this share may never have been succeeded. Check the current Owhata A2 list.",
-      "docs": "1487280; 1487296"
+      "docs": "1487280; 1487296",
+      "block_ids": [
+        30778
+      ],
+      "opportunity": "Rirena's .152 (1936) is not in her 1981 schedule — possibly unsucceeded; Hannah could apply through Makura."
     },
     {
       "block": "Pokaka A",
@@ -95,7 +124,11 @@
       "status": "inline",
       "holder": "Peti Wiremu Tangata .333 (1961 list)",
       "path": "Tura’s share → (20 Jul 1949) Ani 1/3, Peti 1/3, Mate’s children 1/6 each. Peti’s .333 is still in her name on the 1961 list and no later order is entered for it — it appears never to have been succeeded (her 1981 succession covered Te Pupuke J Residue). Her successors (including Makura’s line) could apply.",
-      "docs": "1475561; 1475672; 1285988"
+      "docs": "1475561; 1475672; 1285988",
+      "block_ids": [
+        30694
+      ],
+      "opportunity": "Peti's .333 still in her name (no later order) — her successors, including Makura's line and so Hannah, could apply."
     },
     {
       "block": "Kaingapipiwai 1H",
@@ -111,7 +144,9 @@
       "status": "inline",
       "holder": "Wiremu Arama 1/56 (1918)",
       "path": "Taniora Rihari → (8 Mar 1918) grandchildren incl. Wiremu 1/56 (Peti trustee). Not in Wiremu’s 1981 schedule — check whether it is still in his name (it would then go as his other lands did, to Betty Hori, unless the court orders otherwise).",
-      "docs": "1306329"
+      "docs": "1306329",
+      "block_ids": [],
+      "opportunity": "Wiremu Arama's 1/56 (1918) — possibly still in his name; under the 1981 arrangement it would likely go to Betty Hori unless the court decides otherwise. Low priority."
     },
     {
       "block": "Tauaki; Mangaiti 3B; Otangaroa 1C3B1; Taupo 23C; Waihapa 2B4B",
@@ -175,7 +210,17 @@
       "status": "inline",
       "holder": "Rirena Rihari Matiu 1/15 (1936) + 1/15 (1940 exchange)",
       "path": "Peri Paraihe → (25 Sep 1936) Rirena Arama 1/15; plus (14 Aug 1940 exchange) Ria Hone Wharewaka's successors' 1/5 → Rirena, Manuera and Whina Rihari Matiu 1/15 each. Oturu A1 (hall site) set apart as a Māori reservation in 1967. Present position of Rirena's interest not yet traced.",
-      "docs": "1486536; 1280212"
+      "docs": "1486536; 1280212",
+      "block_ids": [
+        30933,
+        30934,
+        30935,
+        30936,
+        30937,
+        30938,
+        30939
+      ],
+      "opportunity": "Rirena's 2/15 (1936, 1940) — present position not traced; Oturu A1 is a marae reservation. If any share stands in Rirena's name, Hannah could apply through Makura."
     },
     {
       "block": "Omaunu 1B",
@@ -183,7 +228,9 @@
       "status": "inline",
       "holder": "Peti Wiremu Tangata 1/4 of Tura's interest (1905)",
       "path": "Tura Wi Tangata (d. 14 May 1905) → (23 Nov 1905) Mata, Ani and Peti Wiremu Tangata and Wiremu Tangata equally; shares inalienable except by lease. Later succession to Peti (d. 1960) not yet traced.",
-      "docs": "1449053; 1449051; 1448916"
+      "docs": "1449053; 1449051; 1448916",
+      "block_ids": [],
+      "opportunity": "Peti's 1/4 of Tura's interest (1905) — later succession not traced; a possible claim through Peti → Makura. No current parcel in the 2017 index."
     },
     {
       "block": "Waikukupa (C, D, G and other partitions)",
@@ -191,7 +238,16 @@
       "status": "inline",
       "holder": "Arama Taniora 1/7 of Raiha Taniora's interest (1898)",
       "path": "Raiha Taniora (d. 24 Mar 1897) → (16 Jul 1898) her seven children incl. Arama Taniora 1/7. Succession to Arama (d. 1915) in the Waikukupa partitions not yet traced.",
-      "docs": "1428599; 1428624"
+      "docs": "1428599; 1428624",
+      "block_ids": [
+        29252,
+        29254,
+        29260,
+        29668,
+        296923,
+        29670
+      ],
+      "opportunity": "Arama Taniora's 1/7 of Raiha's interest (1898) — succession to Arama (d. 1915) not yet traced; possibly unsucceeded."
     },
     {
       "block": "Kaingapokeno No 4 (original title)",
@@ -199,7 +255,10 @@
       "status": "inline",
       "holder": "Wiremu Tangata 1/84 (1897; reading probable)",
       "path": "Wiremu Tangata, owner no. 84 on the 1897 title (equal shares, 84 owners). Not among the 4B or 4C partition owners (1909); his partition and later succession not yet traced. Most partitions were later sold to the Herbert family.",
-      "docs": "1374430"
+      "docs": "1374430",
+      "block_ids": [],
+      "opportunity": "Wiremu Tangata's 1/84 (1897; probable) — partitions mostly sold to the Herbert family; low priority."
     }
-  ]
+  ],
+  "opportunity_colour": "#7cc6f2"
 }
