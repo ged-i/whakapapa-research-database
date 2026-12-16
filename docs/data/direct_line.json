@@ -17,11 +17,13 @@
     }
   ],
   "statuses": {
-    "held": "Hannah holds a share",
+    "held": "Hannah holds a share now",
     "court": "Before the court now",
-    "inline": "Still in the line — succession or check needed",
+    "inline": "Possible succession — still in a direct ancestor’s name or untraced",
     "left": "Left Hannah’s direct line",
-    "unassessed": "Named in records — not yet assessed"
+    "unassessed": "Named in records — not yet assessed",
+    "remote": "Remote — only if a sibling line died without issue",
+    "alienated": "Alienated — no longer Māori land (event)"
   },
   "disclaimer": "Indicative only, from the records read so far. Entitlement to succeed is decided by the Māori Land Court on the evidence before it; this is not legal advice.",
   "land": [
@@ -29,25 +31,29 @@
       "block": "Paihia 1D1E2",
       "line": "rirena",
       "status": "held",
-      "holder": "Hannah Margaret Adams 0.443",
+      "holder": "Hannah Margaret Adams 0.443 (with Christine Anne and Jason Arama, 0.443 each)",
       "path": "Matiu Wiripo 111.666 in Paihia 1D1E → (SVO 3 Mar 1970) Rirena Rihari Matiu 5.317 (doc 1488889) → partition → Rirena Rihari Matiu 5.317 → (will, 20 Oct 1981) Makura Arama 1.329 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama 0.443 each",
       "docs": "1284640; 1355796; 1488889",
       "block_ids": [
         30723
       ],
-      "opportunity": "Hannah already holds 0.443 (with Christine Anne and Jason Arama). Nothing to succeed — she is a current owner."
+      "opportunity": "Hannah already holds 0.443 (with Christine Anne and Jason Arama). Nothing to succeed — she is a current owner.",
+      "hannah_share": "0.443",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
     },
     {
       "block": "Te Pupuke J Residue",
       "line": "wiremu",
       "status": "held",
-      "holder": "Hannah Margaret Adams 0.028",
+      "holder": "Hannah Margaret Adams 0.028 (Christine 0.028, Jason 0.027)",
       "path": "Wiremu Tangata & Tura → (20 Jul 1949) Peti (Erihapeti) Wiremu Tangata 3.333 → (7 Jul 1981) 27 successors incl. Makura Arama .083 → (20 Apr 1993) Christine Anne Arama 0.028, Hannah Margaret Adams 0.028, Jason Arama 0.027",
       "docs": "1420582; 1285475",
       "block_ids": [
         30581
       ],
-      "opportunity": "Hannah already holds 0.028. Ani Wiremu Tangata's 3.333 is still unsucceeded on the same title — a further possible claim through Peti's line."
+      "opportunity": "Hannah already holds 0.028. Ani Wiremu Tangata's 3.333 is still unsucceeded on the same title — a further possible claim through Peti's line.",
+      "hannah_share": "0.028",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
     },
     {
       "block": "Pokaka B, B2 and B2B; Te Pupuke Church Site & Tapu",
@@ -65,10 +71,16 @@
     {
       "block": "Rotokakahi A3B1B1B",
       "line": "rirena",
-      "status": "left",
-      "holder": "Michael Arama (Makura’s share, 1990)",
-      "path": "Rirena vested her 9.091 in Makura 4.546 and Charlie Arama 4.545 (4 Nov 1969); Whina’s 9.091 came to Rirena (1970); Rirena’s remaining 10.390 → (20 Oct 1981) eight children 1.299 each incl. Makura → (1990) Makura’s share to Michael Arama. Since 1995 the block is in the Rotokakahi A3B1B1B Ahu Whenua Trust (advisory trustees include Graham Arama). Check whether all of Makura’s holdings went to Michael or only part.",
-      "docs": "1279339; 1279342; 1355796"
+      "status": "held",
+      "holder": "Hannah Margaret Adams 1.948 (Christine Anne 1.948, Jason 1.949)",
+      "path": "Matiu Wiripo → (3 Mar 1970) Rihari Matiu line incl. Rirena; Rirena’s holdings → (20 Oct 1981, 12 AT 360) eight children incl. Makura 1.299 each, plus Makura’s 4.546 vested by Rirena in 1969 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama. Pātaka Whenua shows Hannah 1.948 today, so Makura’s interest did come to his three children (the earlier note that it went to Michael Arama is superseded). Block is in the Rotokakahi A3B1B1B Ahu Whenua Trust.",
+      "docs": "1279339; 1279342; 1355796",
+      "hannah_share": "1.948",
+      "block_ids": [
+        30211
+      ],
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "opportunity": "Hannah is a current owner (1.948). Also on this title: Tame Rihari Matiu 9.091, Rirena’s brother, still in his name — see the remote entry."
     },
     {
       "block": "Whakakoro F4",
@@ -85,26 +97,30 @@
     {
       "block": "Owhata C",
       "line": "rirena",
-      "status": "inline",
-      "holder": "Makura Arama .294 (1981)",
-      "path": "Rirena 2.350 → (20 Oct 1981) eight children .293/.294 each incl. Makura → check whether Makura’s .294 has been succeeded.",
+      "status": "held",
+      "holder": "Hannah Margaret Adams 0.098 (Christine Anne and Jason Arama 0.098 each)",
+      "path": "Rirena Rihari Matiu (Mrs Arama) 2.350 → (20 Oct 1981, 12 AT 360) eight children .293/.294 each incl. Makura → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama 0.098 each.",
       "docs": "1280290; 1355796",
       "block_ids": [
         30779
       ],
-      "opportunity": "Makura's .294 (from Rirena, 1981) — if Makura's 1993 succession did not cover it, Hannah could apply with Christine Anne and Jason."
+      "opportunity": "Hannah is a current owner (0.098). Makura’s .294 was succeeded in 1993 — nothing further to claim here.",
+      "hannah_share": "0.098",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
     },
     {
-      "block": "Te Puna o Hokianga",
+      "block": "Te Puna Topu o Hokianga",
       "line": "rirena",
-      "status": "inline",
-      "holder": "Makura Arama 1/8 (1981)",
-      "path": "Rirena’s interest → (will, 20 Oct 1981) 1/8 each to eight children incl. Makura → check Makura’s succession. The block (Te Puna Topu o Hokianga, about 1,362 ha) has been a s 438 trust since 2 May 1974, leased for forestry to Northern Pulp for 46 years from 1975; the memorial schedule to 1997 (doc 1273529) shows no order for Makura's share — request the current owner list.",
+      "status": "held",
+      "holder": "Hannah Margaret Adams 0.43 (Christine Anne 0.429, Jason 0.43)",
+      "path": "Rirena’s interest → (20 Oct 1981, 12 AT 360) eight children 1.288/1.289 each incl. Makura → (20 Apr 1993, 8 RGTO 120) Christine Anne, Hannah Margaret Adams and Jason Arama. The block (about 1,362 ha) has been a s 438 trust since 2 May 1974, leased for forestry from 1975 (doc 1273529).",
       "docs": "1355796; 1273529",
       "block_ids": [
         30124
       ],
-      "opportunity": "Makura's 1/8 (from Rirena, 1981) — check whether it was included in his 1993 succession; if not, Hannah could apply."
+      "opportunity": "Hannah is a current owner (0.43). Peri Paraihe (14.42) and Rihari Matiu Wiripo (0.115) are also still on this title in their own names — see the separate entry.",
+      "hannah_share": "0.43",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
     },
     {
       "block": "Owhata A (now A1–A3)",
@@ -133,20 +149,34 @@
     {
       "block": "Kaingapipiwai 1H",
       "line": "wiremu",
-      "status": "left",
+      "status": "alienated",
       "holder": "sold to the Crown",
       "path": "Peti Wiremu .142 on the 1962 list; the whole block is marked “Sold to the Crown” and no longer exists as Māori land.",
-      "docs": "1314443; 1361175"
+      "docs": "1314443; 1361175",
+      "point": [
+        -35.125,
+        173.73
+      ],
+      "approx": true,
+      "event": "Kaingapipiwai 1H: whole block sold to the Crown; no longer Māori land.",
+      "block_ids": [],
+      "opportunity": "Kaingapipiwai 1H: whole block sold to the Crown; no longer Māori land."
     },
     {
       "block": "Kaingapipiwai No 2 North A",
       "line": "wiremu",
-      "status": "inline",
+      "status": "alienated",
       "holder": "Wiremu Arama 1/56 (1918)",
       "path": "Taniora Rihari → (8 Mar 1918) grandchildren incl. Wiremu 1/56 (Peti trustee). Not in Wiremu’s 1981 schedule — check whether it is still in his name (it would then go as his other lands did, to Betty Hori, unless the court orders otherwise).",
       "docs": "1306329",
       "block_ids": [],
-      "opportunity": "Wiremu Arama's 1/56 (1918) — possibly still in his name; under the 1981 arrangement it would likely go to Betty Hori unless the court decides otherwise. Low priority."
+      "opportunity": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found.",
+      "point": [
+        -35.12,
+        173.71
+      ],
+      "approx": true,
+      "event": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found."
     },
     {
       "block": "Tauaki; Mangaiti 3B; Otangaroa 1C3B1; Taupo 23C; Waihapa 2B4B",
@@ -167,26 +197,50 @@
     {
       "block": "Kaingapokeno 2E1",
       "line": "wiremu",
-      "status": "left",
+      "status": "alienated",
       "holder": "sold",
       "path": "Arama Taniora → (29 Feb 1932) eight children incl. Wiremu 1/8 → interest sold to Meretiana Roiho; now European land.",
-      "docs": "1374252; 1374582"
+      "docs": "1374252; 1374582",
+      "point": [
+        -35.1172,
+        173.7482
+      ],
+      "approx": true,
+      "event": "Kaingapokeno 2E1: Wiremu’s 1/8 sold to Meretiana Roiho; now European land.",
+      "block_ids": [],
+      "opportunity": "Kaingapokeno 2E1: Wiremu’s 1/8 sold to Meretiana Roiho; now European land."
     },
     {
       "block": "Whakakoro B2",
       "line": "rirena",
-      "status": "left",
+      "status": "alienated",
       "holder": "general land since 1971",
       "path": "Rirena 2.222 (incl. Whina’s share, 1970) → declared European land 1971 (CT 21A/1169) — no longer Māori freehold land, so it is outside Māori Land Court succession.",
-      "docs": "1517758"
+      "docs": "1517758",
+      "point": [
+        -35.3517,
+        173.2287
+      ],
+      "approx": true,
+      "event": "Whakakoro B2: declared European land 1971 (CT 21A/1169) — outside Māori Land Court succession.",
+      "block_ids": [],
+      "opportunity": "Whakakoro B2: declared European land 1971 (CT 21A/1169) — outside Māori Land Court succession."
     },
     {
       "block": "Whirinaki 4A",
       "line": "rirena",
-      "status": "left",
+      "status": "alienated",
       "holder": "sold 1947",
       "path": "Peri Paraihe 1/15 to Rirena (1936) → whole block sold to Poi Karora, 1947.",
-      "docs": "1493066; 1273227"
+      "docs": "1493066; 1273227",
+      "point": [
+        -35.4665,
+        173.462
+      ],
+      "approx": true,
+      "event": "Whirinaki 4A: whole block sold to Poi Karora, 1947.",
+      "block_ids": [],
+      "opportunity": "Whirinaki 4A: whole block sold to Poi Karora, 1947."
     },
     {
       "block": "Pakinga B2A",
@@ -225,12 +279,18 @@
     {
       "block": "Omaunu 1B",
       "line": "wiremu",
-      "status": "inline",
+      "status": "alienated",
       "holder": "Peti Wiremu Tangata 1/4 of Tura's interest (1905)",
       "path": "Tura Wi Tangata (d. 14 May 1905) → (23 Nov 1905) Mata, Ani and Peti Wiremu Tangata and Wiremu Tangata equally; shares inalienable except by lease. Later succession to Peti (d. 1960) not yet traced.",
       "docs": "1449053; 1449051; 1448916",
       "block_ids": [],
-      "opportunity": "Peti's 1/4 of Tura's interest (1905) — later succession not traced; a possible claim through Peti → Makura. No current parcel in the 2017 index."
+      "opportunity": "No Omaunu block is Māori land today (Pātaka Whenua block search, 17 Dec 2026). Omaunu 1B was partitioned (1B1, 1B2A, 1B2B, 1B3B, 1B4); 1B3B was sold to the Crown (owners’ resolution confirmed; transfer 1964, doc 1448992). Peti’s 1/4 of Tura’s interest (1905) went with whichever partition held it.",
+      "point": [
+        -35.085,
+        173.76
+      ],
+      "approx": true,
+      "event": "No Omaunu block is Māori land today (Pātaka Whenua block search, 17 Dec 2026). Omaunu 1B was partitioned (1B1, 1B2A, 1B2B, 1B3B, 1B4); 1B3B was sold to the Crown (owners’ resolution confirmed; transfer 1964, doc 1448992). Peti’s 1/4 of Tura’s interest (1905) went with whichever partition held it."
     },
     {
       "block": "Waikukupa (C, D, G and other partitions)",
@@ -252,13 +312,109 @@
     {
       "block": "Kaingapokeno No 4 (original title)",
       "line": "wiremu",
-      "status": "inline",
+      "status": "alienated",
       "holder": "Wiremu Tangata 1/84 (1897; reading probable)",
       "path": "Wiremu Tangata, owner no. 84 on the 1897 title (equal shares, 84 owners). Not among the 4B or 4C partition owners (1909); his partition and later succession not yet traced. Most partitions were later sold to the Herbert family.",
       "docs": "1374430",
       "block_ids": [],
-      "opportunity": "Wiremu Tangata's 1/84 (1897; probable) — partitions mostly sold to the Herbert family; low priority."
+      "opportunity": "Kaingapokeno 4 was partitioned in 1909. Only 4A and 4D1 remain Māori land, and Wiremu Tangata’s line is not among their owners today. 4B, 4C and 4D2 were bought by the Herbert family and declared European land in 1970 (docs 1374391, 1374400, 1374510) — Wiremu Tangata’s 1/84 most likely went with one of them.",
+      "point": [
+        -35.115,
+        173.744
+      ],
+      "approx": true,
+      "event": "Kaingapokeno 4 was partitioned in 1909. Only 4A and 4D1 remain Māori land, and Wiremu Tangata’s line is not among their owners today. 4B, 4C and 4D2 were bought by the Herbert family and declared European land in 1970 (docs 1374391, 1374400, 1374510) — Wiremu Tangata’s 1/84 most likely went with one of them."
+    },
+    {
+      "block": "Te Puna Topu o Hokianga — Peri Paraihe and Rihari Matiu Wiripo interests",
+      "line": "rirena",
+      "status": "inline",
+      "block_ids": [
+        30124
+      ],
+      "holder": "Peri Paraihe 14.42; Rihari Matiu Wiripo 0.115 — both still in their own names",
+      "hannah_share": "≈0.04 + a share of 0.115 (indicative)",
+      "path": "Peri Paraihe (Rirena’s maternal grandfather) → his 1936 succession (15 HK 261) gave Rirena 1/15 through her mother Maraea, but this block was not in it. Rihari Matiu Wiripo is Rirena’s father, Rihari Matiu. On the 1936 and 1981 patterns: Peri’s 14.42 × 1/15 (Rirena) × 1/8 (Makura) × 1/3 (Hannah) ≈ 0.040.",
+      "opportunity": "Two unsucceeded direct-ancestor interests on a block Hannah already owns in. A succession application for Peri Paraihe and for Rihari Matiu (with the Rirena and Makura steps) could bring further shares to Hannah, Christine and Jason.",
+      "docs": "",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Parengarenga B3A",
+      "line": "rirena",
+      "status": "inline",
+      "block_ids": [
+        30072
+      ],
+      "holder": "Rihari Matiu 4.417; Peri Paraihe 3.363 — both still in their own names (of about 1,398 shares)",
+      "hannah_share": "share of 4.417 + ≈0.009 (indicative)",
+      "path": "Rihari Matiu (Rirena’s father, d. 1949) and Peri Paraihe (her maternal grandfather) are both still on this title. Neither has been succeeded here. Rirena is a child of Rihari Matiu and took 1/15 of Peri’s estate in 1936; her 1981 successors include Makura, whose 1993 successors are Christine, Hannah and Jason.",
+      "opportunity": "Strong lead: two direct ancestors unsucceeded on a current Māori freehold title (Te Kao). Succession to Rihari Matiu needs all his children identified (he married more than once).",
+      "docs": "1282586",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Paihia No 1D No 13",
+      "line": "rirena",
+      "status": "inline",
+      "block_ids": [],
+      "point": [
+        -35.3415,
+        173.2849
+      ],
+      "approx": true,
+      "holder": "Matiu Wiripo 1.000 (of 212 — one share each, original owners)",
+      "hannah_share": "≈0.002 (indicative)",
+      "path": "Matiu Wiripo (Rirena’s grandfather, d. 1931) is still an owner. His other interests passed by SVO 3 Mar 1970 to 18 successors incl. Rirena (5.317/111.666 in 1D1E). The same pattern here would give Rirena about 4.8%, Makura 1/8 of that, Hannah 1/3.",
+      "opportunity": "Unsucceeded great-great-grandparent interest. Block id 31086 (current, Māori freehold); no boundary in the 2017 map data, so pinned at the Paihia 1D area (approximate).",
+      "docs": "",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Rawhiti 2C",
+      "line": "wiremu",
+      "status": "inline",
+      "block_ids": [
+        30330
+      ],
+      "holder": "Wiremu Arama 2.222 (3 WH(S) 8–19) — identity not confirmed (D024)",
+      "hannah_share": "unknown",
+      "path": "A ‘Wiremu Arama’ holds 2.222 from the 1994 orders (3 WH(S) 8–19) that also gave a ‘Wiremu Arama (Adams)’ 1/15 in Te Ti B3. If this is Hannah’s grandfather Wiremu Arama Taniora, his interests went to Betty Hori under the 1980–81 arrangement, so Hannah would take only if the court treated this interest differently.",
+      "opportunity": "Low — first resolve D024 (minute 3 WH(S) 8–19 should name his parent).",
+      "docs": "1320890",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Mangaiti 3B; Otangaroa 1C3B1; Tauaki; Taupo 23C (Arama Taniora’s other children)",
+      "line": "wiremu",
+      "status": "remote",
+      "block_ids": [
+        32923,
+        31124,
+        28869
+      ],
+      "holder": "Arama Taniora (II), Mio, Peepi, Raiha and Rirena Arama Taniora (and Mane in Tauaki) — still in their names (0.143 / 0.446 / 0.009 / 0.696 each)",
+      "hannah_share": "only if a sibling died without issue",
+      "path": "These are Wiremu Arama’s brothers and sisters (the 1932 sevenths of Taniora Rihari). Wiremu’s own shares are now Betty Hori’s. If any sibling died without children, their share would go back to the siblings’ lines, including Wiremu’s.",
+      "opportunity": "Remote. Check each sibling’s issue before pursuing.",
+      "docs": "1527268",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Rotokakahi A3B1B1B — Tame Rihari Matiu",
+      "line": "rirena",
+      "status": "remote",
+      "block_ids": [
+        30211
+      ],
+      "holder": "Tame Rihari Matiu 9.091 — still in his name",
+      "hannah_share": "only if Tame died without issue",
+      "path": "Tame (also recorded as Manuera Rihari Matiu) is Rirena’s brother. If he left no children, his siblings’ lines (including Rirena’s, and so Makura’s children) would succeed.",
+      "opportunity": "Remote — establish whether Tame had children.",
+      "docs": "",
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
     }
   ],
-  "opportunity_colour": "#7cc6f2"
+  "opportunity_colour": "#7cc6f2",
+  "checked": "Current holdings confirmed by Pātaka Whenua ownership search, 17 Dec 2026 (owner searches for Hannah, her parents, grandparents and great-grandparents, with % wildcards)."
 }
