@@ -18392,8 +18392,8 @@
   "file_size": "11167134",
   "url": "https://drive.google.com/file/d/1ixM9g54VZxPirWcAJGASUEkFixsTWdgU/view",
   "source_id": "S07",
-  "status": "partly transcribed",
-  "summary": "Forty-six pages (hand-written MLC 102 / Form 16 schedules, then typed): (1) F. E. Maning's 1867 list of the 25 persons interested in Te Kohanga No. 1 under s.17 of the Native Lands Act 1867 — Mumu Ngapipi, Puhipi, Te Pana, Hamihana, Kingi Wiremu, Nepia, Honi Te Karaparapa, Timoti Puhipi, Te Waaka Rangaunu, Taipari (the ten named in the Crown grant), Poharama, Te Henare, Paora, Te Kirihini Nepia, Te Rapihana, Ranga, Takerei, Hamiora, Patana, Meri, Erina, Herepete, Wiremu Tana Hamihana, Hapita, Makoare Haki; (2) succession orders 1875–1909 (Kingi Wiremu, Te Pana, Takerei, Erina, the 1896 sitting — Meri → Raniera Matiu and Tamihana Rihimona; Makoare Haki; Herepete; Hamihana Paka; **Hamiora Rungaiterangi alias Hamiora → Rihipeti Arama, Hariata Haimona, Te Wikiriwhi Poutu, 5.9.1896** — Te Waaka Rangaunu, Honi te Karaparapa, Nepia, Patana te Maru (1901), Poharama Karanui (1905), Mumu Ngapipi and Taipari (1909)); (3) orders 1912–62 including Rihipeti Arama (d. 17.12.1922) → Eruera Paora (1925) → the Eruera Wahapu / Makinira Wiremu children (1944), the big Whangaroa/Kaitaia sitting of 18–19 Nov 1931 (N66A), Kiritiana Matiu → her Matiu children (1936, as on Karikari 2), the Hohipa, Mihaka, Nopera Arano and Natanahira lines and the 1949 exchange orders against Parengarenga 5B2B; (4) the typed schedule of ownership orders (nos 26–338); (5) the compiled list of 171 owners as at 6.3.1963 (25.000 shares). The 1965 Te Kohanga (Lots 1, 3–27) list of 329 owners / 1,745 shares (docs 1391494, 1391616) is a later, larger title. SECOND PASS (17 Dec): too large (11 MB) for the Drive connector, and handwritten, so Drive’s text extraction is unusable. Status left as partly transcribed; read it after downloading locally if needed (weak link).",
+  "status": "transcribed",
+  "summary": "Forty-six pages (hand-written MLC 102 / Form 16 schedules, then typed): (1) F. E. Maning's 1867 list of the 25 persons interested in Te Kohanga No. 1 under s.17 of the Native Lands Act 1867 — Mumu Ngapipi, Puhipi, Te Pana, Hamihana, Kingi Wiremu, Nepia, Honi Te Karaparapa, Timoti Puhipi, Te Waaka Rangaunu, Taipari (the ten named in the Crown grant), Poharama, Te Henare, Paora, Te Kirihini Nepia, Te Rapihana, Ranga, Takerei, Hamiora, Patana, Meri, Erina, Herepete, Wiremu Tana Hamihana, Hapita, Makoare Haki; (2) succession orders 1875–1909 (Kingi Wiremu, Te Pana, Takerei, Erina, the 1896 sitting — Meri → Raniera Matiu and Tamihana Rihimona; Makoare Haki; Herepete; Hamihana Paka; **Hamiora Rungaiterangi alias Hamiora → Rihipeti Arama, Hariata Haimona, Te Wikiriwhi Poutu, 5.9.1896** — Te Waaka Rangaunu, Honi te Karaparapa, Nepia, Patana te Maru (1901), Poharama Karanui (1905), Mumu Ngapipi and Taipari (1909)); (3) orders 1912–62 including Rihipeti Arama (d. 17.12.1922) → Eruera Paora (1925) → the Eruera Wahapu / Makinira Wiremu children (1944), the big Whangaroa/Kaitaia sitting of 18–19 Nov 1931 (N66A), Kiritiana Matiu → her Matiu children (1936, as on Karikari 2), the Hohipa, Mihaka, Nopera Arano and Natanahira lines and the 1949 exchange orders against Parengarenga 5B2B; (4) the typed schedule of ownership orders (nos 26–338); (5) the compiled list of 171 owners as at 6.3.1963 (25.000 shares). The 1965 Te Kohanga (Lots 1, 3–27) list of 329 owners / 1,745 shares (docs 1391494, 1391616) is a later, larger title. SECOND PASS (17 Dec): too large (11 MB) for the Drive connector, and handwritten, so Drive’s text extraction is unusable. Status left as partly transcribed; read it after downloading locally if needed (weak link). | Full visual read of all 46 pages (Dec 2026, from upload): no entries for Hannah's lines (Arama/Taniora Rihari, Wiremu Tangata–Hongi, Rihari Matiu–Matiu Wiripo, Paraihe). Namesakes only, of the Te Kohanga families and not linked: Rihipeti Arama (successor of Hamiora Rungaitenangi, 1896); Tere Wiripo (succeeded solely by Kiri Romana, 25 Nov 1948, N 77/18); the Arano family (Nopera, Pene, Waikeri Nopera Arano); the Matiu Takerei family (incl. Albert Matiu Takerei, Wiremu Matiu); Herbert Adams and Hector Herbert Masters (Masters family).",
   "names": [
    {
     "name": "Mumu Ngapipi",
@@ -121153,7 +121153,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Owhata",
-  "title": "Owhata A — historic memorial schedule (Pātaka Whenua doc 1280288)",
+  "title": "Owhata A (CT 691/113; 0.8093 ha) — memorial schedule: s 133/93 order of 15 Jul 1994 restoring Māori freehold status; valuation notices 1992–95",
   "blocks_recorded": [
    "Owhata A"
   ],
@@ -121172,8 +121172,8 @@
   "file_size": 440993,
   "url": "https://drive.google.com/file/d/1MHSMkvXeFglMSz5ZMwGR-I3E6rUcP_uA/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule (register stamped 20 May 1994): surveyed 0.8093 ha, plan 11549; order under s 133 Te Ture Whenua Māori Act 1993 determining the land to be Māori freehold land, 15 Jul 1994 (22 KH 39). Valuation notices 1992–95: (a) 8094 m², Waihaha Rd, Owhata A Blk XI Russell SD (Kawakawa), occupiers Johnson S W, J H, H W, N H, C & R T U, Cairns E A, Smith L, White M; (b) a separate 1.7608 ha Owhata A, Blk III Herekino SD, Owhata Rd, occupiers Bertha Coffin and Maraea Matiu (Tokoroa). This shows there are two different blocks called Owhata A — one at Kawakawa (Russell SD; Johnson family) and one at Herekino (Hokianga). Maraea Matiu is a Matiu namesake, not shown to be of the Rihari Matiu line. No names of our tupuna confirmed.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -121184,7 +121184,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Owhata",
-  "title": "Owhata A — historic memorial schedule (Pātaka Whenua doc 1487282)",
+  "title": "Owhata A (CT 43A/805; 1.7608 ha, ML 15025) — memorial schedule: valuations 1977–78; s 433/53 order that it cease to be Māori land (KT11/140)",
   "blocks_recorded": [
    "Owhata A"
   ],
@@ -121203,8 +121203,8 @@
   "file_size": 229181,
   "url": "https://drive.google.com/file/d/1ZQW9-KZ1F7UwFbgx-R5iSxX5oOOxIPqZ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "One-page memorial schedule. Surveyed 1.7608 ha, plan ML 15025; special/roll valuations at 1 Jul 1977 (assessment 80/682/1, LV 1,400) and 1 Jul 1978 (LV 1,300); order under s 433 Maori Affairs Act 1953 that the land cease to be Māori land (KT 11/140; entered 1979). Same 1.7608 ha parcel as the 1976 partition to Paenga Whitira (doc 1487281). No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -121215,7 +121215,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Owhata",
-  "title": "Owhata A — historic memorial schedule (Pātaka Whenua doc 1487301)",
+  "title": "Owhata A (22a, unsurveyed) — memorial schedule: 1930 gazette; 1966 Rating Act order; 1977 cancellation of the 1966 succession to Hanahana Paekoraha Muunu",
   "blocks_recorded": [
    "Owhata A"
   ],
@@ -121234,8 +121234,8 @@
   "file_size": 251569,
   "url": "https://drive.google.com/file/d/1NVc3iiGGnvKO7wa_LhTa8qX28RJQ96ml/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule for the 22-acre Owhata A (the Hura/Komene/Hapakuku block): unsurveyed 22a 0r 0p; subject to s 18 Native Purposes Act 1930 (NZG 1930 p 2850, R3/208); order under s 107/1925 Rating Act appointing George Teke(?) as occupier, 1 Nov 1966 (KT6/158); order of 25 Jan 1977 (KT7/367) under ss 135–136 Maori Affairs Act cancelling the succession orders to Hanahana Paekoraha Muunu made at Waima on 22 Jun 1966. No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -121246,7 +121246,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Owhata",
-  "title": "Owhata A — historic memorial schedule (Pātaka Whenua doc 1487768)",
+  "title": "Owhata A (PR 180/137; 2a, plan 11549) — memorial schedule: sales 1936–37 to Hikuwai Hemi Neri and D. J. R. Johnson; title registered 1964; European land 1970",
   "blocks_recorded": [
    "Owhata A"
   ],
@@ -121265,8 +121265,8 @@
   "file_size": 267538,
   "url": "https://drive.google.com/file/d/1vu6e_xr8RZMq83ZXQYZcfF9zSAXMlO_d/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule for the 2-acre Owhata A (the Hemi Neri / Johnson parcel): surveyed 2a 0r 0p, plan 11549; subject to s 18/1930; alienations — 1a sold 16 Oct 1936 to D. J. R. Johnson (TK 5071), 1a sold 23 Aug 1937 by Te Toru Hemi Neri to Hikuwai Hemi Neri (TK 5098); title forwarded for registration under s 7 MAA Act 1967 (30 Jun 1969 / 16 Dec 1964); declared European land under Part I of the Maori Affairs Amendment Act 1967 (CT 691/113, 4 Feb 1970). No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129171,7 +129171,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Te Puna Topu O Hokianga",
-  "title": "Te Puna Topu O Hokianga — historic memorial schedule (Pātaka Whenua doc 1273529)",
+  "title": "Te Puna Topu o Hokianga (1357–1362 ha) — memorial schedule 1974–1997: s 438 trust (2 May 1974), Northern Pulp forestry lease from 1975, trustee changes, whānau trusts",
   "blocks_recorded": [
    "Te Puna Topu O Hokianga"
   ],
@@ -129190,8 +129190,8 @@
   "file_size": 8987182,
   "url": "https://drive.google.com/file/d/1RbGrvezsXDQCoLDFkmKl5SsGdO_rq9Tn/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Twelve-page memorial schedule (file 2846/0). Unsurveyed 3353a 3r 21p (1357.2674 ha; later valued as 1,204.337 + 151.959 + 5.665 = 1,361.961 ha). 2 May 1974: s 438(1)/53 order vesting the land in trustees (Patrick Campbell, William Francis Welsh (chairman), Graham Thomas Parkinson, John William Wyatt, Stephen Robert Bercic, Mary Whata, Te Kohanga Te Rore) and s 438(2)–(4) setting out the trusts (KH 9/130–137). Lease (s 233/53) by the trustees to Northern Pulp Ltd for 46 years from 1 Apr 1975, forestry (mortgaged to the Bank of New Zealand 1993, lessee then in receivership). Relative-interest orders 1976–77 (Neta Werihi / Neta Wano Tahana; Wiremu Horotutu Te Tai 13.650 and Herepo Te Tai 15.190 → Hori Te Tai). Trustee changes 1977 (Kyrke Watkins, Edwin Whitiora Kendall in; Wyatt out), 1979 trust order replaced 23 Feb 1988 (16 KH 113), new trustees 1989 (Tone Te Rore, Patrick Newson, Joseph Cooper), 1995 (Edwin Whitiora Kendall, Graham Thomas Parkinson, Kyrke Watkins, John Kendall, Peter Kamira, Patrick Newson, Joseph Cooper, Tone Te Rore). Reserves and Other Lands Disposal Act 1977: 151.9593 ha set aside (Te Puna ki Hokianga spring and surrounds excluded); conservation covenant 30 May 1985 replacing a proposed lease to the QEII Trust. Kaitiaki/trustee orders 1984–94 for individual minors (Toki, Dysart, Wharewaka, Davey, Graham, Te Rore) and an easement 1991 (Kairua B3A2B etc.). Whānau trusts 1995–97 over owners' shares: Haimona Rota & Takangaroa (Teresa) Ngaropo, Amelia Mohi Gilbert, Aterea & Kararaina Noa, Omeka Hita, Hunia–Peita, Rawiri Taniere Rangipaoa & Te Waiwera, Robert Paparangi & Annie Reid, Wiremu Reihana Marupo (Senior), Te Kowhai Raureti Harris, Keiti Nui Hare Vujcich, Arthur Eruera McMath, Christopher Hoakima Harris, Pene Wiparata Hape, Wairua Tatana Tamihana. No entry for Rirena, Makura or the Arama family to 1997 — so Makura's 1/8 of Rirena's interest (1981) is not shown as vested in a whānau trust here; the current owner list is needed to see whether it has been succeeded.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129202,7 +129202,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Te Puna Topu O Hokianga",
-  "title": "Te Puna Topu O Hokianga — record sheet (Pātaka Whenua doc 1273527)",
+  "title": "Te Puna Topu o Hokianga — record sheet: one title, order 2 May 1974 (1357.2674 ha / 3353a 3r 21p)",
   "blocks_recorded": [
    "Te Puna Topu O Hokianga"
   ],
@@ -129221,8 +129221,8 @@
   "file_size": 198085,
   "url": "https://drive.google.com/file/d/1CuBNyWb_Sv3N5gnNL_mzCp-8amWP6Oi2/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Record sheet: subdivision Te Puna Topu o Hokianga, date of order 2 May 1974, area 1357.2674 ha (3353a 3r 21p) — the amalgamated title created that day; marked superseded. No names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129233,7 +129233,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Te Puna Topu O Hokianga",
-  "title": "Te Puna Topu O Hokianga — record sheet (Pātaka Whenua doc 1498235)",
+  "title": "Te Puna Topu o Hokianga — file cover (no. 1097)",
   "blocks_recorded": [
    "Te Puna Topu O Hokianga"
   ],
@@ -129252,8 +129252,8 @@
   "file_size": 135314,
   "url": "https://drive.google.com/file/d/17Um4nPiFy2TMWczmG7EaCezySznKEzHm/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "File cover only: 'TE PUNA TOPU-O-HOKIANGA', file no. 1097. No names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
