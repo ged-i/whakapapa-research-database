@@ -130312,7 +130312,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Waikukupa",
-  "title": "Waikukupa — record sheet (Pātaka Whenua doc 1428308)",
+  "title": "Waikukupa — block order file cover and index sheets (three pages): divided from the title (memorial of ownership dated 7 Oct 1876) into A–J; further divisions of C (29 Apr 1918) and E (1920s); divisions of 13 Mar 1917",
   "blocks_recorded": [
    "Waikukupa"
   ],
@@ -130322,15 +130322,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Waikukupa_Historic_record_sheet_Document-1428308.pdf",
   "drive_id": "1DhtUhh-pGltUtQMcNzEVHvCszawtd6eD",
   "file_size": 419775,
   "url": "https://drive.google.com/file/d/1DhtUhh-pGltUtQMcNzEVHvCszawtd6eD/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "File cover and handwritten index of partitions. No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -135513,7 +135513,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "PAIHIA 1D1L — list of owners (Pātaka Whenua doc 1445378)",
+  "title": "Paihia 1D1M — schedule of ownership orders (eight pages; filed as 1D1L): compiled list of owners as at 28 Jan 1959 with succession entries to the 1980s",
   "blocks_recorded": [
    "PAIHIA 1D1L"
   ],
@@ -135525,16 +135525,25 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 8,
   "page_range": "",
   "file_name": "PAIHIA_1D1L_Historic_ownership_schedule_Document-1445378.pdf",
   "drive_id": "10gLk9SyWcMhjUP-jJnw_P1ex-Ku_oxpY",
   "file_size": 1978869,
   "url": "https://drive.google.com/file/d/10gLk9SyWcMhjUP-jJnw_P1ex-Ku_oxpY/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "The same 1959 list as doc 1445550, on schedule-of-ownership forms, with later successions. The key entry: 'Deceased: Ruhia Taitimu or Ruhia Peri Matiu, list no. 72, shares 32.940, MB KT4/97, SVO, 29 Feb 1962' → no. 121 Mereana Poa and no. 122 Riperata Ratahi, 6.490 and 26.450 (both later struck through on further succession). On the same day and folio Pauro Taitimu or Pauro Taitimu Tahana (list no. 55, 5.250) passed to Jacob Taitimu. This confirms the alias 'Ruhia Taitimu' for Ruhia Peri Matiu (T023) and shows she had died by Feb 1962. Her Paihia 1D1M interest did not pass to Peri's children or to Rirena. Later entries (1960s–80s) are not itemised here.",
+  "names": [
+   {
+    "name": "Ruhia Taitimu or Ruhia Peri Matiu",
+    "role": "deceased (list no. 72)",
+    "sex": "f",
+    "shares": "32.940",
+    "tupuna_id": "T023",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -136396,27 +136405,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1M — list of owners (Pātaka Whenua doc 1284658)",
+  "title": "Paihia 1D1M (11.0782 ha, 202.720 shares) — typed owner list compiled to entries of 24 Sep 1991 (181 owners), certified correct 2 Mar 1993, with schedule-of-ownership continuation pages to 1996 (eight pages)",
   "blocks_recorded": [
    "Paihia 1D1M"
   ],
   "block_ids": [
    "30733"
   ],
-  "record_date": "",
+  "record_date": "1991-09-24",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 8,
   "page_range": "",
   "file_name": "Paihia_1D1M_Historic_ownership_schedule_Document-1284658.pdf",
   "drive_id": "1X9XJJsd9JSMySQVFvPv26YsEFTVRf50Q",
   "file_size": 1775037,
   "url": "https://drive.google.com/file/d/1X9XJJsd9JSMySQVFvPv26YsEFTVRf50Q/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Arama entries: no. 4 Andrew Arama, no. 34 Graham Arama and no. 73 Ken Arama. Makura, Michael and Hannah don't appear. This matches the direct-line note that 1D1M passed to Graham, Andrew and Ken Arama. A note says the distribution was amended by succession on 28 May 1987 (1 WH(S) 141–142). Other owners (mostly living or recent) are not itemised here. The continuation pages (1993–96) record successions and a whānau trust.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -136458,28 +136467,51 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1M — list of owners (Pātaka Whenua doc 1445550)",
+  "title": "Paihia 1D1M (202.720 shares) — compiled list of owners as at 28 Jan 1959 (93 owners; three pages)",
   "blocks_recorded": [
    "Paihia 1D1M"
   ],
   "block_ids": [
    "30733"
   ],
-  "record_date": "",
+  "record_date": "1959-01-28",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Paihia_1D1M_Historic_ownership_schedule_Document-1445550.pdf",
   "drive_id": "1yrkLqVm1im5MDjDRcc2tkrajwWxkJaDY",
   "file_size": 801171,
   "url": "https://drive.google.com/file/d/1yrkLqVm1im5MDjDRcc2tkrajwWxkJaDY/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Typed list with later annotations. Relevant entries: no. 68 Ruhia Peri Matiu (f) 32.94 — the largest holding; no. 40 Mereana Amuketi 1.82; no. 41 Mereana Pirini alias Pirini Hemoata 15.60 (struck through); nos. 6, 81 and 82 Emeri, Wikitarini and Winika Haimona Paraihe 5.09/5.08/5.08; no. 50 Paraihe Pirini Ritete 10.63; no. 55 Pio Pirini Ritete 6.17. No Arama entries in 1959.",
+  "names": [
+   {
+    "name": "Ruhia Peri Matiu",
+    "role": "owner no. 68",
+    "sex": "f",
+    "shares": "32.94",
+    "tupuna_id": "T023",
+    "confidence": "probable"
+   },
+   {
+    "name": "Mereana Amuketi",
+    "role": "owner no. 40",
+    "sex": "f",
+    "shares": "1.82",
+    "tupuna_id": "T038",
+    "confidence": "probable"
+   },
+   {
+    "name": "Mereana Pirini alias Pirini Hemoata",
+    "role": "owner no. 41 (struck)",
+    "sex": "f",
+    "shares": "15.60"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },

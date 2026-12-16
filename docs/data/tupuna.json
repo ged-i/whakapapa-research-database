@@ -6338,6 +6338,22 @@
         "source_id": "S07",
         "document_id": "PW-1488165"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T023-RN1",
+        "kind": "death / alias",
+        "field": "died; other names",
+        "current": "died blank",
+        "proposed": "died before 29 Feb 1962; alias 'Ruhia Taitimu' confirmed",
+        "evidence": "Paihia 1D1M schedule: 'Deceased Ruhia Taitimu or Ruhia Peri Matiu', list no. 72, 32.940 shares, succession vesting order 29 Feb 1962 (KT4/97) to Mereana Poa (6.490) and Riperata Ratahi (26.450). The successors are not Peri's children, so the order may have followed a will, or this may be a different Ruhia — check KT4/97.",
+        "documents": [
+          "1445378",
+          "1445550"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
