@@ -488,7 +488,7 @@ document.getElementById('bmWhenua').onclick = e=>{ whenuaOn=!whenuaOn; e.target.
 // ---- Hannah's land: current holdings and succession opportunities (light blue) ----
 const oppLayer=L.layerGroup(); let oppOn=false;
 const OPP_ST={held:'Hannah holds a share now',court:'Before the court now',inline:'Possible succession — check needed'};
-const OPP_STYLE={held:{color:'#1f7fbf',weight:3,fillColor:'#7cc6f2',fillOpacity:.55},court:{color:'#1f7fbf',weight:2.5,dashArray:'6 4',fillColor:'#7cc6f2',fillOpacity:.45},inline:{color:'#5aa9d6',weight:2,dashArray:'2 4',fillColor:'#bfe3f8',fillOpacity:.40}};
+const OPP_STYLE={held:{color:'#9fe0ff',weight:4,fillColor:'#5bc0f0',fillOpacity:.6},court:{color:'#9fe0ff',weight:3.5,dashArray:'8 5',fillColor:'#5bc0f0',fillOpacity:.5},inline:{color:'#c9ecff',weight:3,dashArray:'3 5',fillColor:'#8fd0f5',fillOpacity:.45}};
 function oppEntries(){ return (directCfg&&directCfg.land||[]).filter(x=>OPP_ST[x.status]); }
 function oppPopup(x,name){ const L=lineOf(x.line);
   return `<div class="opppop"><h4>${esc(name||x.block)}</h4><span class="st">${esc(OPP_ST[x.status])}</span>
@@ -498,9 +498,9 @@ function oppPopup(x,name){ const L=lineOf(x.line);
   <div class="k">How it came down</div><p>${esc(x.path||'')}</p>
   <div class="k">Records</div><p>${String(x.docs||'').split(';').map(s=>s.trim()).filter(Boolean).map(s=>/^\d+$/.test(s)?`<a href="#" onclick="showDocument('${s}');return false">${s}</a>`:esc(s)).join(', ')}</p>
   <p style="color:#777;font-size:11px">${esc(directCfg.disclaimer||'')}</p></div>`; }
-async function drawOpp(fit){ if(!directCfg) directCfg=await fetch('data/direct_line.json').then(r=>r.json()).catch(()=>null); oppLayer.clearLayers(); const xs=oppEntries(); const bounds=[]; const nomap=[];
+async function drawOpp(fit){ const lg0=document.getElementById('oppLegend'); lg0.innerHTML='<h4>Hannah Margaret Arama — land</h4><div class="nomap">Loading blocks…</div>'; lg0.hidden=false; if(!directCfg) directCfg=await fetch('data/direct_line.json').then(r=>r.json()).catch(()=>null); oppLayer.clearLayers(); const xs=oppEntries(); const bounds=[]; const nomap=[];
   for(const x of xs){ const ids=x.block_ids||[]; if(!ids.length){ nomap.push(x); continue; }
-    for(const id of ids){ const f=await findBlock(id); if(!f) continue; const lyr=L.geoJSON(f,{style:OPP_STYLE[x.status],onEachFeature:(ft,ly)=>{ ly.bindTooltip(`<b>${esc(ft.properties.name||x.block)}</b><br>${esc(OPP_ST[x.status])}`,{className:'blabel',sticky:true}); ly.bindPopup(oppPopup(x,ft.properties.name),{maxWidth:340}); }}).addTo(oppLayer); bounds.push(lyr.getBounds()); } }
+    for(const id of ids){ const f=await findBlock(id); if(!f) continue; const lyr=L.geoJSON(f,{style:OPP_STYLE[x.status],onEachFeature:(ft,ly)=>{ ly.bindTooltip(`<b>${esc(ft.properties.name||x.block)}</b><br>${esc(OPP_ST[x.status])}`,{className:'blabel',sticky:true}); ly.bindPopup(oppPopup(x,ft.properties.name),{maxWidth:340}); }}).addTo(oppLayer); bounds.push(lyr.getBounds()); const ix=blockById.get(String(id)); const c=ix?[ix.lat,ix.lng]:lyr.getBounds().getCenter(); L.circleMarker(c,{radius:x.status==='inline'?8:10,color:'#ffffff',weight:2.5,fillColor:x.status==='inline'?'#8fd0f5':'#3aa8e8',fillOpacity:1,pane:'markerPane'}).bindTooltip(`<b>${esc(f.properties.name||x.block)}</b><br>${esc(OPP_ST[x.status])}`,{className:'blabel'}).bindPopup(oppPopup(x,f.properties.name),{maxWidth:340}).addTo(oppLayer); } }
   const lg=document.getElementById('oppLegend'); const n=s=>xs.filter(x=>x.status===s).length;
   lg.innerHTML=`<h4>Hannah Margaret Arama — land</h4><ul>
    <li><span class="sw" style="background:#7cc6f2;border:2px solid #1f7fbf"></span>${esc(OPP_ST.held)} (${n('held')})</li>
@@ -509,7 +509,7 @@ async function drawOpp(fit){ if(!directCfg) directCfg=await fetch('data/direct_l
    ${nomap.length?`<div class="nomap">Not on the 2017 map (no current parcel): ${nomap.map(x=>`<button onclick="oppDetail(${JSON.stringify(x.block)})">${esc(x.block)}</button>`).join(', ')}</div>`:''}
    <div class="nomap">Click a block for its holder and route. <button onclick="setTab('tupuna');setTupView('lines')">Full list</button></div>`;
   lg.hidden=false;
-  if(fit&&bounds.length){ let b=bounds[0]; bounds.slice(1).forEach(x=>b.extend(x)); map.fitBounds(b.pad(.2),{maxZoom:14}); } }
+  if(fit&&bounds.length){ let b=bounds[0]; bounds.slice(1).forEach(x=>b.extend(x)); map.fitBounds(b.pad(.15),{maxZoom:14}); } }
 window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
 document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); document.getElementById('oppLegend').hidden=true; } };
 window.showOppOnMap=function(){ if(!oppOn) document.getElementById('bmOpp').click(); else drawOpp(true); };
