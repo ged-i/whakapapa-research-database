@@ -139683,7 +139683,7 @@
   "url": "https://drive.google.com/file/d/1nYiDQKkav9t1l_z9Oxg8XXUl_2-VTlKb/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Paihia 1D1E1 (2 acres = 0.8093 ha; 216.666 shares). The owner list (31) includes most of the Rihari Matiu–Matiu Wiripo and Peri Paraihe lines: Arapeta, Hone and Te Okena Piriparaihe; Hira and Rata Rihari Matiu; Rirena Rihari Matiu or Rirena Arana (5.317); Iwa, Mane, Manuera, Pateriki, Takuira, Toma and Topia Atama; Pita, Takuira and Rihipeti Manihera; Reta Waipouri and Wiremu Matui — with the Maihi, Maunsell, Taitimu, Spicer, Wihone and Hapakuku families. Later orders: Rirena Rihari Matiu (Rirena Arama)’s 5.317 to Michael Arama, solely (c. 1981; KT 12/360); Arapeta Peri Paraihe or Albert Peri → Public Trustee as administrator → his nine children (Henry, Richard, Frances, Wiremu, Jane Takurua, Annette, Alfred, Anthony, John Peri (Paraihe), .591 each, 1982); Matiu Maihi, the Manihera shares, Erina Kurawhe/Rudolph, Hini and Hone Wikitaringi Taitimu, Pateriki Atama (administratrix appointed 1990), Rata Rihari Matiu (1964) and Keti Spicer (1995) to their successors. Post-1960 successors not already in the database are counted, not named.",
+  "summary": "Paihia 1D1E1 (2 acres = 0.8093 ha; 216.666 shares). The owner list (31) includes most of the Rihari Matiu–Matiu Wiripo and Peri Paraihe lines: Arapeta, Hone and Te Okena Piriparaihe; Hira and Rata Rihari Matiu; Rirena Rihari Matiu or Rirena Arana (5.317); Iwa, Mane, Manuera, Pateriki, Takuira, Toma and Topia Atama; Pita, Takuira and Rihipeti Manihera; Reta Waipouri and Wiremu Matui — with the Maihi, Maunsell, Taitimu, Spicer, Wihone and Hapakuku families. Later orders, read in full (pp. 2–5): Matiu Maihi (list no. 15, 2.659; AT5/374, s 78A/67, 7 May 1974) → Mabel Marsh, solely. **Rirena Rihari Matiu or Rirena Arama (list no. 25, 5.317; AT12/360, s 78A/67, 20 Oct 1981) → no. 33 Michael Arama, solely.** Takuira, Rihipeti, Katarina and Pita Manihera (2.142–2.143 each; KT12/208–210, s 136/53 and 213/53, 20 Oct 1981) → Wati Manihera, solely (10.712). Arapeta Peri Paraihe or Albert Peri, shown as Arapeta Piriparaihe (list no. 2, 5.317; RW3/213, s 81/67, 2 Jul 1982) → Public Trustee as administrator → (RW3/241, s 81A/67, Aug 1982) Henry, Richard, Frances, Wiremu, Annette, Alfred, Anthony and John Peri (Paraihe) and Jane Takurua (.590/.591 each). Erina Militoia Maihi or Erina Rurawhe or Ellen Rudolph or Erina Maihi or Wiremu Rurawha or Rudolph, or Arapeti Manuera or Manuera Maihi (list no. 4, 7.976; KT13/210–212, s 78A, 14 Aug 1984) → Julia Masters, Caroline De Thierry, Maria Tecklenburg, Susan Pirini, Paul Rudolph, Mereana Campbell, John Rudolph, Joanne Swanbrook and Thomas Rudolph (1/10 each, .798), and William, Reginald, Joseph, Roger and John Ropiha (1/50 each, .158/.159). Himi Wikitaringi Taitimu or Himi Ngawati Taitimu (list no. 5, 7.976; RW5/71, s 81/67, 6 Feb 1986) → Martha Adams as executrix, then (RW5/79, s 81A, 5 Feb 1986) to Martha Adams, solely. Pateriki Atama or Pateriki te Okena Atama (list no. 19, 12.857; 6 RGTO 299, s 81/67, 30 Nov 1990) → Helen Maria Adams appointed administratrix. Hone Wikitaringi Taitimu (list no. 8, 7.976; 1 KT(S) 244, s 78A/67, 13 Sep 1994) → Mario Taitimu. Rata Rihari Matiu (list no. 23, 5.317; 2 KH(S) 132, SVO 14 Sep 1994) → Sharon Amanda, Edwin Walter, Arthur John, Barbara Kathleen, Norman James and Andrea Rosalyn Hutchinson (1/6 each, .886/.887). Keti Spicer (list no. 11, 2.659; 8 RGTO 250, s 81/67, 21 Apr 1995) → Raymond Spicer as executor → (s 81A/67) David Ngai Hunia Spicer, solely. Paihia 1D1E1 is recorded in direct_line.json as having gone to Michael Arama ('left'); this order confirms it.",
   "names": [
    {
     "name": "Arapeta Piriparaihe",
@@ -139859,6 +139859,118 @@
     "role": "successor to Arapeta Peri Paraihe, .591",
     "tupuna_id": "T079",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Michael Arama",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Mabel Marsh",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Wati Manihera",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Julia Masters",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Caroline De Thierry",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Maria Tecklenburg",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Susan Pirini",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Paul Rudolph",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Mereana Campbell",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "John Rudolph",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Joanne Swanbrook",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Thomas Rudolph",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "William Ropiha",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Reginald Ropiha",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Joseph Ropiha",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Roger Ropiha",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "John Ropiha",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Martha Adams",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Helen Maria Adams",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Mario Taitimu",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Sharon Amanda Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Edwin Walter Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Arthur John Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Barbara Kathleen Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Norman James Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Andrea Rosalyn Hutchinson",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "Raymond Spicer",
+    "role": "successor / vestee 1974–1995"
+   },
+   {
+    "name": "David Ngai Hunia Spicer",
+    "role": "successor / vestee 1974–1995"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
