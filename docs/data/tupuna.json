@@ -14893,6 +14893,17 @@
         "documents": "1446980; 1446978; 1374263",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "RN002",
+        "kind": "Proposed correction",
+        "field": "Other names / death",
+        "current": "—",
+        "proposed": "also “Rihipeti Kingi”; deceased by 17 Dec 1948, when Renata Kingi succeeded her solely in Tauaki (N 77/395)",
+        "evidence": "Tauaki succession schedule p.10",
+        "documents": "1526207",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -17804,8 +17815,8 @@
         "field": "Date of death",
         "current": "died 1915",
         "proposed": "1898 (16 Sep) or 1915 — two sources disagree; unresolved (D034)",
-        "evidence": "Otangaroa order gives 16 Sep 1898; Waikukupa A schedule gives 1915 (order 16 Mar 1916)",
-        "documents": "1428321",
+        "evidence": "Otangaroa order gives 16 Sep 1898; Waikukupa A schedule gives 1915 (order 16 Mar 1916); Tauaki schedule (cancelled 1933 entry) gives “Horiana Patara … 1899”",
+        "documents": "1428321; 1526207",
         "status": "proposed — not applied",
         "date": "2026-12-17"
       }
