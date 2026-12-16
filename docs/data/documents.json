@@ -121968,28 +121968,74 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pakinga B2C",
-  "title": "Pakinga B2C — list of owners (Pātaka Whenua doc 1396467)",
+  "title": "Pakinga B2C — succession order schedule: Rehutai Ratana (d. 1918) and Eruini Ratana (d. 1928), 14 Nov 1930, to the Ratana family, Mataki Hone Wharewaka and Hone Wharewaka’s children",
   "blocks_recorded": [
    "Pakinga B2C"
   ],
   "block_ids": [
    "31071"
   ],
-  "record_date": "",
+  "record_date": "1930-11-14",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 60/286; N 60/389; HK 28/112",
+  "pages": 1,
   "page_range": "",
   "file_name": "Pakinga_B2C_Historic_ownership_schedule_Document-1396467.pdf",
   "drive_id": "1m0W7B-xb0bOxN25tNRdj9JhloxPclKlK",
   "file_size": 103368,
   "url": "https://drive.google.com/file/d/1m0W7B-xb0bOxN25tNRdj9JhloxPclKlK/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Succession schedule for Pakinga B2C. Rehutai Ratana and Eruini Ratana (both deceased), orders of 14 Nov 1930 (N 60/286 and N 60/389) → Wiremu Ratana Tamaho II, Tapana or Tene, Pire (to Hone Ratana?) and Wiremu; Mataki Hone Wharewaka; for Hone Wharewaka’s line: Merita, Rena, Huria and Perepeti; and the Haimona children (Huhana Haimona Paraihe; Heremaia and Rihari or Hare). Later (HK 28/112, 19 Sep 1957) Wiremu Ratana II → Ema Wiremu Ratana. Read with the ownership schedule (doc 1396535): the Hone Wharewaka children (T157–T161) succeeded here as children of Riha (Riki) Ratana (T162), a daughter of Ratana Tamaho. Handwriting partly uncertain.",
+  "names": [
+   {
+    "name": "Rehutai Ratana",
+    "role": "deceased (1918)",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Mataki Hone Wharewaka",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "T157",
+    "confidence": "likely"
+   },
+   {
+    "name": "Merita Hone Wharewaka",
+    "role": "successor (for Hone Wharewaka)",
+    "tupuna_id": "T158",
+    "confidence": "likely"
+   },
+   {
+    "name": "Rena Hone Wharewaka",
+    "role": "successor (for Hone Wharewaka)",
+    "tupuna_id": "T159",
+    "confidence": "likely"
+   },
+   {
+    "name": "Huria Hone Wharewaka",
+    "role": "successor (for Hone Wharewaka)",
+    "tupuna_id": "T160",
+    "confidence": "likely"
+   },
+   {
+    "name": "Perepeti Hone Wharewaka",
+    "role": "successor (for Hone Wharewaka)",
+    "tupuna_id": "T161",
+    "confidence": "likely"
+   },
+   {
+    "name": "Huhana Raimona Paraihe",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Paraihe name — not established"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -121999,28 +122045,79 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pakinga B2C",
-  "title": "Pakinga B2C — list of owners (Pātaka Whenua doc 1396535)",
+  "title": "Pakinga B2C — schedule of ownership orders: Ratana Tamaho’s succession (1 Nov 1922) to his eight children and three Haimona grandchildren; Rehutai and Eruini Ratana (1930); Riha Ratana (1931) to the Hone Wharewaka children",
   "blocks_recorded": [
    "Pakinga B2C"
   ],
   "block_ids": [
    "31071"
   ],
-  "record_date": "",
+  "record_date": "1922-11-01",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 4/84; N 60/286; HK 10/186; HK 28/112",
+  "pages": 2,
   "page_range": "",
   "file_name": "Pakinga_B2C_Historic_ownership_schedule_Document-1396535.pdf",
   "drive_id": "1LGLv-VTYJxufMnekZlXgrKr9SRJpO8vo",
   "file_size": 363803,
   "url": "https://drive.google.com/file/d/1LGLv-VTYJxufMnekZlXgrKr9SRJpO8vo/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Pakinga B2C (51a 1r 13p; 100 shares). Ratana Tamaho (deceased) → order 1 Nov 1922: Wiremu, Riha, Rehutai, Pirikotaha, Eruini, Tene and Pire Ratana 1/8 each (12.500), and Huhana, Hare and Rewi Perekara Haimona 1/24 each (4.167). Rehutai and Eruini Ratana (deceased) → 14 Nov 1930: Wiremu Ratana Tamaho II, Tene or Tapana, Pire II, Wiremu Pirikotaha I (16.667 each), Mataki, Merita, Rena, Huria and Perepeti Hone Wharewaka (1/30 each), Huhana Haimona Paraihe, Hare Rapana(?) and Rewi Perekara Haimona or Heremaia Haimona Paraihe (1/18 each). Riha Ratana (deceased) → 23 Oct 1931 (HK 10/186): Mataki (16), Merita (17), Rena (18), Huria (19) and Perepeti (20) Hone Wharewaka, 3.333 each. Wiremu Ratana Tamaho → Ema Wiremu Ratana (HK 28/112, 1957). The same HK 10/186 order of 23 Oct 1931 is the one recorded for Riki Hone Wharewaka alias Riki Ratana (T162) in Paihia 1D12, so “Riha Ratana” here is T162 — and she was a daughter of Ratana Tamaho. Ages written beside the Wharewaka children in 1931: Mataki 16, Merita 17, Rena 18, Huria 19, Perepeti 20 — these may be list positions, not ages (they match list nos. 16–20).",
+  "names": [
+   {
+    "name": "Ratana Tamaho",
+    "role": "deceased owner; succession 1 Nov 1922",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "father of Riha (Riki) Ratana, T162"
+   },
+   {
+    "name": "Riha Ratana",
+    "role": "successor 1/8 (1922); deceased by 1931",
+    "sex": "f",
+    "tupuna_id": "T162",
+    "confidence": "likely",
+    "note": "same order HK 10/186 of 23 Oct 1931 as Riki Hone Wharewaka alias Riki Ratana"
+   },
+   {
+    "name": "Mataki Hone Wharewaka",
+    "role": "successor 1930 and 1931",
+    "tupuna_id": "T157",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Merita Hone Wharewaka",
+    "role": "successor 1930 and 1931",
+    "sex": "f",
+    "tupuna_id": "T158",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rena Hone Wharewaka",
+    "role": "successor 1930 and 1931",
+    "sex": "f",
+    "tupuna_id": "T159",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Huria Hone Wharewaka",
+    "role": "successor 1930 and 1931",
+    "sex": "f",
+    "tupuna_id": "T160",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Perepeti Hone Wharewaka",
+    "role": "successor 1930 and 1931",
+    "sex": "m",
+    "tupuna_id": "T161",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -122030,27 +122127,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Pakinga B2C",
-  "title": "Pakinga B2C — court order (Pātaka Whenua doc 1396616)",
+  "title": "Pakinga B2C — trustee order, 1 Nov 1922 (Rawene, Judge A. G. Holland): Hira Eri Kopa trustee for the Haimona children, successors to Ratana Tamaho",
   "blocks_recorded": [
    "Pakinga B2C"
   ],
   "block_ids": [
    "31071"
   ],
-  "record_date": "",
+  "record_date": "1922-11-01",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Rawene",
+  "judge": "A. G. Holland",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Pakinga_B2C_Order_Document-1396616.pdf",
   "drive_id": "1gcsJdsYMh1cc-wxlfyd12hPxpXouMc8k",
   "file_size": 126817,
   "url": "https://drive.google.com/file/d/1gcsJdsYMh1cc-wxlfyd12hPxpXouMc8k/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Hira Eri Kopa (f.) of Whangape appointed trustee for Huhana Haimona (f., 9), Hare Haimona (m., 7) and Rewi Perekara Haimona (m., 5), in respect of their interest as successors to Ratana Tamaho, deceased.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -122061,27 +122158,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Pakinga B2C",
-  "title": "Pakinga B2C — court order (Pātaka Whenua doc 1396619)",
+  "title": "Pakinga B2C — trustee order, 1 Nov 1922 (Rawene, Judge A. G. Holland): Kino Ratana trustee for five Ratana children, successors to Ratana Tamaho",
   "blocks_recorded": [
    "Pakinga B2C"
   ],
   "block_ids": [
    "31071"
   ],
-  "record_date": "",
+  "record_date": "1922-11-01",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Rawene",
+  "judge": "A. G. Holland",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Pakinga_B2C_Order_Document-1396619.pdf",
   "drive_id": "18tI_B9D74W1HFp6L3VYKiT4FkRJ-LWff",
   "file_size": 126897,
   "url": "https://drive.google.com/file/d/18tI_B9D74W1HFp6L3VYKiT4FkRJ-LWff/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Kino Ratana (f.) of Whangape appointed trustee for Rehutai Ratana (f., 16), Pirikotaha Ratana (m., 14), Eruini Ratana (m., 12), Tene Ratana (m., 10) and Pire Ratana (m., 6), in respect of their interest as successors to Ratana Tamaho, deceased. Riha (Riki) Ratana (T162) is not among the minors, so she was an adult in 1922.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -122123,27 +122220,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pakinga C1A",
-  "title": "Pakinga C1A — list of owners (Pātaka Whenua doc 1281940)",
+  "title": "Pakinga C1A — owner after partition of 14 Aug 1989 (9,650 m²; one owner)",
   "blocks_recorded": [
    "Pakinga C1A"
   ],
   "block_ids": [
    "31061"
   ],
-  "record_date": "",
+  "record_date": "1989-08-14",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Pakinga_C1A_Historic_ownership_schedule_Document-1281940.pdf",
   "drive_id": "1RK7h67M1pHyPvBxSEtSMWilyMOZC8x58",
   "file_size": 178609,
   "url": "https://drive.google.com/file/d/1RK7h67M1pHyPvBxSEtSMWilyMOZC8x58/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Pakinga C1A was created by the partition order of 14 Aug 1989 (9,650 m²; 10.000 shares) and vested in a single recent owner (not named). No historical names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -122185,28 +122282,89 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pakinga C1B",
-  "title": "Pakinga C1B — list of owners (Pātaka Whenua doc 1281942)",
+  "title": "Pakinga C1B — owners after partition of 14 Aug 1989 (3.8721 ha; 8.001 shares) and 1997 whānau trust",
   "blocks_recorded": [
    "Pakinga C1B"
   ],
   "block_ids": [
    "31400"
   ],
-  "record_date": "",
+  "record_date": "1989-08-14",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Pakinga_C1B_Historic_ownership_schedule_Document-1281942.pdf",
   "drive_id": "16Ot3V_b0QYF98MpDC-88JEgi5uvbu-HD",
   "file_size": 391975,
   "url": "https://drive.google.com/file/d/16Ot3V_b0QYF98MpDC-88JEgi5uvbu-HD/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Pakinga C1B after the partition order of 14 Aug 1989 (3.8721 ha; 8.001 shares): 15 owners, mainly Arapeta Peri Paraihe’s nine children (Alfred, Annette, Anthony, Frances, Henry, Jane Takurua, John, Richard and Wiremu Peri (Paraihe), .247 each, Wiremu .555), Robert James Perry (.555) and Lila May Perry or Mrs John Klaricich (.556), Wiremu Pirini (1.334), Ani Ranier Campbell (1.111), Heke Toro Henare Hamahona (1.111; to a whānau trust, 1997) and a life interest with remainders. Recent owners outside the database not itemised.",
+  "names": [
+   {
+    "name": "Robert James Perry",
+    "role": "owner .555",
+    "tupuna_id": "T040",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Henry Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T071",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Richard Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T072",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Frances Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T073",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T074",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jane Takurua",
+    "role": "owner .247",
+    "tupuna_id": "T075",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Annette Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T076",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Alfred Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T077",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Anthony Peri (Paraihe)",
+    "role": "owner .247",
+    "tupuna_id": "T078",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "John Peri (Paraihe)",
+    "role": "owner .246",
+    "tupuna_id": "T079",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
