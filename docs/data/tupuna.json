@@ -707,6 +707,21 @@
         "document_id": "PW-1493066",
         "note": "The schedule records 'all owners, list nos 1–99, 99.000 — Conf. Sale 26.5.47'; the individual owners are not named on the sale entry"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T901-RN1",
+        "kind": "land",
+        "field": "land",
+        "current": "—",
+        "proposed": "succeeded Matiu Wiripo solely in Paihia 1D1L (1.000), SVO 3 Mar 1970",
+        "evidence": "Paihia 1D1L schedule of ownership orders: 'Deceased Matiu Wiripo, list no. 4, 1.000, KT5/122, SVO 3 Mar 1970 → 127 Rirena Rihari Matiu or Rirena Arama, f.a., solely'. Her 1981 will left 1D1L to Graham, Andrew and Ken Arama.",
+        "documents": [
+          "1445378"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -6350,6 +6365,19 @@
         "documents": [
           "1445378",
           "1445550"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "T023-RN2",
+        "kind": "identity caution",
+        "field": "other names",
+        "current": "alias 'Ruhia Taitimu' (proposed in RN above)",
+        "proposed": "treat 'Ruhia Taitimu or Ruhia Peri Matiu' (Paihia 1D1M, 1962) with caution — possibly a Taitimu-family Ruhia",
+        "evidence": "In the same Paihia 1D1L/1D1M schedule, Iri Tamaho Maika's 1974 successors are Edward Taitimu, Mereana Poa, Riperata Ratahi, Pirini Taitimu and Jacob Taitimu — the same Poa/Ratahi pair who took 'Ruhia Taitimu or Ruhia Peri Matiu''s 32.94 in 1962. Ruhia's 1962 successors therefore look like Taitimu family, not Peri's children. Check KT4/97.",
+        "documents": [
+          "1445378"
         ],
         "status": "proposed — not applied",
         "date": "2026-12-17"
