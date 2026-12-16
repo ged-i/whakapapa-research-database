@@ -111762,8 +111762,87 @@
   "url": "https://drive.google.com/file/d/1U47tK-bYDo09p2IZUkuzLtSE_bYFcHaI/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Eight owners (12.500 each), all children of Riria Renata Kingi (not named here: recent owners), subject to a life interest in her favour; one later succession with a life interest and remainders (recent). The block had passed out of the Taniora successors’ hands by sale to Hepi Kingi (docs 1374253, 1374275). No names of our tupuna.",
-  "names": [],
+  "summary": "List of owners as at 7 Sep 1954: the eight children of Riria (Riwia) Renata Kingi, 12.500 each — Digger, Isaac, Janet, Len, Lewis, Mona, Rihari and Victoria Renata Kingi. All are subject to a life interest in favour of Riwia Renata Kingi, who was trustee for the minors. Later entry: Rihari Renata Kingi, also known as Charlie Rihari or Kingi (list no. 7, 12.500; 2 AT(S) 207, order 78A/67, 2 Oct 1989) → Elizabeth Anne Kingi for life, remainder equally to Joanna Maree King, Nicola Jane King, Leonard William King and Damian Patrick King (entered 1990). The block had left the Taniora successors' hands by sale to Hepi Kingi (docs 1374253, 1374275). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Digger Renata Kingi",
+    "role": "owner 1954",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Isaac Renata Kingi",
+    "role": "owner 1954",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Janet Renata Kingi",
+    "role": "owner 1954",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Len Renata Kingi",
+    "role": "owner 1954",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Lewis Renata Kingi",
+    "role": "owner 1954",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Mona Renata Kingi",
+    "role": "owner 1954",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Rihari Renata Kingi (Charlie Rihari or Kingi)",
+    "role": "owner 1954; deceased by 1989",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Victoria Renata Kingi",
+    "role": "owner 1954",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Riwia Renata Kingi",
+    "role": "life tenant and trustee",
+    "sex": "f"
+   },
+   {
+    "name": "Elizabeth Anne Kingi",
+    "role": "life interest 1989",
+    "sex": "f"
+   },
+   {
+    "name": "Joanna Maree King",
+    "role": "remainderman 1989",
+    "sex": "f"
+   },
+   {
+    "name": "Nicola Jane King",
+    "role": "remainderman 1989",
+    "sex": "f"
+   },
+   {
+    "name": "Leonard William King",
+    "role": "remainderman 1989",
+    "sex": "m"
+   },
+   {
+    "name": "Damian Patrick King",
+    "role": "remainderman 1989",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111930,8 +112009,54 @@
   "url": "https://drive.google.com/file/d/1uXTs6A2RqWoYUoqtN7TOG6TAY-xxwAHq/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Renata Hepi Kingi (N 82/91) → Riria Renata Kingi for life, remainder to eight children equally (minors in 1954; not named). See doc 1374275. Names partly uncertain. No names of our tupuna.",
-  "names": [],
+  "summary": "Succession vesting order, 7 Sep 1954: Renata Hepi Kingi (N 82/90, d. 21 Dec 1951) → Riwia Renata Kingi for life, remainder to Janet, Isaac, Mona, Rihari, Victoria, Len, Digger and Lewis Renata Kingi equally (minors in 1954). See doc 1374275. No names of our tupuna.",
+  "names": [
+   {
+    "name": "Riwia Renata Kingi",
+    "role": "life tenant",
+    "sex": "f"
+   },
+   {
+    "name": "Janet Renata Kingi",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Isaac Renata Kingi",
+    "role": "remainderman",
+    "sex": "m"
+   },
+   {
+    "name": "Mona Renata Kingi",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Rihari Renata Kingi",
+    "role": "remainderman",
+    "sex": "m"
+   },
+   {
+    "name": "Victoria Renata Kingi",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Len Renata Kingi",
+    "role": "remainderman",
+    "sex": "m"
+   },
+   {
+    "name": "Digger Renata Kingi",
+    "role": "remainderman",
+    "sex": "m"
+   },
+   {
+    "name": "Lewis Renata Kingi",
+    "role": "remainderman",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111959,7 +112084,7 @@
   "url": "https://drive.google.com/file/d/1zgdewJmOCpJunVIYuc_7cnhifWUqfNTj/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Owners 1–5 (100.000) by transfer to Hepi Kingi sole (100.000). Hepi Kingi (deceased) → Renata Kingi 33.333, Ihaka 33.333, Tukupoina Heremaia Kingi 16.667, Mita 16.667. Renata Kingi → Riria Renata Kingi (7 Sep 1954); Ihaka, Tukupoina and Mita’s interests vested in Riria Renata Kingi for life with remainder to her eight children equally (12.500 each; not named). So the Taniora successors’ shares in 2E2 (doc 1374253) left the family by sale to Hepi Kingi; the Kingi line (T114/T115) then held the block.",
+  "summary": "Owners 1–5 (100.000) transferred to Hepi Kingi as sole owner (T 2418, 24 Oct 1917). Hepi Kingi (deceased; N 79/292, SVO 15 May 1951) → Renata Kingi 33.333, Ihaka 33.333, Tukupoina Heremaia Kingi 16.667, Mita 16.667. Renata Kingi (N 82/90, SVO 136/53, 7 Sep 1954) → Riwia Renata Kingi. Ihaka's, Tukupoina's and Mita's interests (N 82/91, SVO 7 Sep 1954) also vest in Riwia Renata Kingi for life, with remainder to her eight children equally, 12.500 each: Janet, Isaac, Mona, Rihari, Victoria, Len, Digger and Lewis Renata Kingi. So the Taniora successors' shares in 2E2 (doc 1374253) left the family by sale to Hepi Kingi; the Kingi line (T114/T115) then held the whole block.",
   "names": [
    {
     "name": "Mita (Heremaia) Kingi",
@@ -111974,6 +112099,60 @@
     "sex": "m",
     "tupuna_id": "T115",
     "confidence": "possible"
+   },
+   {
+    "name": "Riwia Renata Kingi",
+    "role": "life tenant 1954",
+    "sex": "f",
+    "shares": "100.000"
+   },
+   {
+    "name": "Janet Renata Kingi",
+    "role": "remainderman",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Isaac Renata Kingi",
+    "role": "remainderman",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Mona Renata Kingi",
+    "role": "remainderman",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Rihari Renata Kingi",
+    "role": "remainderman",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Victoria Renata Kingi",
+    "role": "remainderman",
+    "sex": "f",
+    "shares": "12.500"
+   },
+   {
+    "name": "Len Renata Kingi",
+    "role": "remainderman",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Digger Renata Kingi",
+    "role": "remainderman",
+    "sex": "m",
+    "shares": "12.500"
+   },
+   {
+    "name": "Lewis Renata Kingi",
+    "role": "remainderman",
+    "sex": "m",
+    "shares": "12.500"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -116094,7 +116273,7 @@
   "url": "https://drive.google.com/file/d/1lWPRZZDbuuYCsRejPQD6NAjspqMxslwW/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Successions on Omaunu 1A in the Ururoa, Heke, Reweti, Nganiho/Kainamu (trustee Nganiho Kainamu), Flavell and Snowden families, 1898–1940. No names of our tupuna. SECOND PASS (all pages viewed again, 17 Dec): no direct-line tupuna; Ururoa, Heke, Reweti, Nganiho, Flavell, Snowden, Keepa, Tupe, Nehua, Hohepa, Maaka and Tuta Rewha families as summarised. (1448990 p.2: Hirawani Tuta Rewha → two later successors, not named.)",
+  "summary": "Successions on Omaunu 1A in the Ururoa, Heke, Reweti, Nganiho/Kainamu (trustee Nganiho Kainamu), Flavell and Snowden families, 1898–1940. No names of our tupuna. SECOND PASS (all pages viewed again, 17 Dec): no direct-line tupuna; Ururoa, Heke, Reweti, Nganiho, Flavell, Snowden, Keepa, Tupe, Nehua, Hohepa, Maaka and Tuta Rewha families as summarised. (1448990 p.2: Hirawani Tuta Rewha (2.000) → Te Aroha Willoughby (f) 1/2 and Naini Hepi (f) 1/2, 1.000 each.)",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -116529,7 +116708,7 @@
   "url": "https://drive.google.com/file/d/1K1VJS59P_-Ay7FreSJkoBEE32PsF3iVL/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Successions on Omaunu 1B2B and 1B3B (1915–1932). Includes Wini Hongi alias Wini Tuta (d. 1924), whose seven successors are the 1927 owners of Omaunu 1B3B (doc 1448990); compare Maraea Hongi (d. 1896) → Maraea Wini Tuta on Omaunu 1B (doc 1448916). The Hongi name here is not shown to link to Hāre Hongi Hika’s line. No names of our tupuna identified. SECOND PASS (all pages viewed again, 17 Dec): no direct-line tupuna; Ururoa, Heke, Reweti, Nganiho, Flavell, Snowden, Keepa, Tupe, Nehua, Hohepa, Maaka and Tuta Rewha families as summarised. (1448990 p.2: Hirawani Tuta Rewha → two later successors, not named.)",
+  "summary": "Successions on Omaunu 1B2B and 1B3B (1915–1932). Includes Wini Hongi alias Wini Tuta (d. 1924), whose seven successors are the 1927 owners of Omaunu 1B3B (doc 1448990); compare Maraea Hongi (d. 1896) → Maraea Wini Tuta on Omaunu 1B (doc 1448916). The Hongi name here is not shown to link to Hāre Hongi Hika’s line. No names of our tupuna identified. SECOND PASS (all pages viewed again, 17 Dec): no direct-line tupuna; Ururoa, Heke, Reweti, Nganiho, Flavell, Snowden, Keepa, Tupe, Nehua, Hohepa, Maaka and Tuta Rewha families as summarised. (1448990 p.2: Hirawani Tuta Rewha (2.000) → Te Aroha Willoughby (f) 1/2 and Naini Hepi (f) 1/2, 1.000 each.)",
   "names": [
    {
     "name": "Wini Hongi alias Wini Tuta",
@@ -116654,8 +116833,21 @@
   "url": "https://drive.google.com/file/d/1aexQWTc4I5hUS6l0YN2VOPGGJFNY0Wcg/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "List of owners as at 16 Feb 1927: Hirawani Tuta Rewha, Horima Kuru Warana, Naini Tuta Rewha, Paea Netana, Ria Hare Mohi, Taurangi Henare Tenana, Tia Kuru Warana; later orders. Handwriting partly uncertain; recent owners not itemised. No names of our tupuna. SECOND PASS (all pages viewed again, 17 Dec): no direct-line tupuna; Ururoa, Heke, Reweti, Nganiho, Flavell, Snowden, Keepa, Tupe, Nehua, Hohepa, Maaka and Tuta Rewha families as summarised. (1448990 p.2: Hirawani Tuta Rewha → two later successors, not named.)",
-  "names": [],
+  "summary": "List of owners as at 16 Feb 1927: Hirawani Tuta Rewha 2.000, Horima Kuru Warana .667, Naini Tuta Rewha 2.000, Paea Netana 2.000, Ria Hare Mohi 2.000, Taurangi Henare Tenana .667 and Tia Kuru Warana .666 (10.000). Later order: Hirawani Tuta Rewha (deceased; list no. 1, 2.000) → Te Aroha Willoughby (f) and Naini Hepi (f), 1/2 each (1.000). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Te Aroha Willoughby",
+    "role": "successor to Hirawani Tuta Rewha",
+    "sex": "f",
+    "shares": "1.000"
+   },
+   {
+    "name": "Naini Hepi",
+    "role": "successor to Hirawani Tuta Rewha",
+    "sex": "f",
+    "shares": "1.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -118183,8 +118375,14 @@
   "url": "https://drive.google.com/file/d/1VH2z8o0Gz2RHA0F41zhwS_SVZ9vUX6J-/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Certificate under s 127(2) Te Ture Whenua Māori Act 1993 that a life interest created in 1978 and 1999 was extinguished by the life tenant’s death in 1990, with a schedule of the Taitokerau interests affected (Oromahoe 18R2B2B2, Tahunga-o-Poporo B, Pukatapu 3B, Wairau North 1B4B, Waiwhariki 1D4B, Matarua C6B). Recent person, not named. No names of our tupuna.",
-  "names": [],
+  "summary": "Certificate under s 127(2) Te Ture Whenua Māori Act 1993, Tairāwhiti District, Gisborne, 30 Sep 1999 (Deputy Registrar): the interest for life or until remarriage of Keita Te Ngaro Tako, created at 23 Registrar MB 366 (23 Jun 1978) and 24 Registrar MB 4–5 (30 Sep 1999), was extinguished by her death on 8 Oct 1990. Schedule of the Taitokerau interests affected: Oromahoe 18R2B2B2 (126.392), Tahunga-o-Puoro B (8.333), Puketapu 3B (27.883), Wairau North 1B4B (3.333), Waiwhariki 1D4B (142.725) and Mataraua C6B (8.334). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Keita Te Ngaro Tako",
+    "role": "life tenant (d. 8 Oct 1990)",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -120006,8 +120204,60 @@
   "url": "https://drive.google.com/file/d/1ONqhESwxYyzSJONyCtECMXNQEUDt2K3q/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Memorial instruments only (three pages). Oturu A1 is a marae/hall reservation; Peri Paraihe’s and Rirena’s earlier interests there became reservation land.",
-  "names": [],
+  "summary": "Oturu A1 (hall site, Takahue SD) — memorial schedule. Recommendation that the land be set apart as a Māori reservation (s 439/53; 7 Jul 1966; KT 14/361); gazette setting it apart as a Māori reservation (26 Jan 1967). Order under s 439(7)/53 appointing new trustees, 8 Nov 1979 (entered 16 Jun 1981): Rev Herehere Maaka, Tutanekai Tipene, Huki Teponia, Michelle Tapatahi, Joan Reed, Jimmy Walker, Rangi Potatau, Tom Kite, Pat Thompson, Keith Ruka and Wiki Hetaraka. Valuations to 1995 (occupier: Oturu Ladies Committee, per Mrs E. Larkins, Kaitaia). Peri Paraihe's and Rirena's earlier interests in Oturu A1 became reservation land.",
+  "names": [
+   {
+    "name": "Rev Herehere Maaka",
+    "role": "trustee 1979",
+    "sex": "m"
+   },
+   {
+    "name": "Tutanekai Tipene",
+    "role": "trustee 1979",
+    "sex": "m"
+   },
+   {
+    "name": "Huki Teponia",
+    "role": "trustee 1979"
+   },
+   {
+    "name": "Michelle Tapatahi",
+    "role": "trustee 1979",
+    "sex": "f"
+   },
+   {
+    "name": "Joan Reed",
+    "role": "trustee 1979",
+    "sex": "f"
+   },
+   {
+    "name": "Jimmy Walker",
+    "role": "trustee 1979",
+    "sex": "m"
+   },
+   {
+    "name": "Rangi Potatau",
+    "role": "trustee 1979"
+   },
+   {
+    "name": "Tom Kite",
+    "role": "trustee 1979",
+    "sex": "m"
+   },
+   {
+    "name": "Pat Thompson",
+    "role": "trustee 1979"
+   },
+   {
+    "name": "Keith Ruka",
+    "role": "trustee 1979",
+    "sex": "m"
+   },
+   {
+    "name": "Wiki Hetaraka",
+    "role": "trustee 1979"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
