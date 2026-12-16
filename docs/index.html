@@ -1058,6 +1058,7 @@ window.showDocument=function(id, from){ const d=docById(id); if(!d) return; if(f
       ${d.effective_date?`<dt>Effective</dt><dd>${esc(d.effective_date)}</dd>`:''}
       ${d.court||d.judge?`<dt>Court</dt><dd>${esc([d.court,d.judge].filter(Boolean).join(' · '))}</dd>`:''}
       ${d.minute_book?`<dt>Minute book</dt><dd>${esc(d.minute_book)}</dd>`:''}
+      ${d.link_strength?`<dt>Link to tupuna</dt><dd${/^weak/.test(d.link_strength)?' style="color:#a33;font-weight:600"':''}>${esc(d.link_strength)}</dd>`:''}
       ${(d.blocks_recorded||[]).length?`<dt>Block as written</dt><dd>${esc(d.blocks_recorded.join('; '))}</dd>`:''}
       <dt>Filed under</dt><dd>${esc(d.folder||'—')}${d.pages?` · ${d.pages} page${d.pages===1?'':'s'}`:''}${d.page_range?` (${esc(d.page_range)})`:''}</dd>
       <dt>File</dt><dd>${d.url?`<a href="${esc(d.url)}" target="_blank" rel="noopener">Open the PDF ↗</a>`:`<span class="hint">not in the Drive folder yet — add the PDF to the block's sub-folder and re-scan</span>`}${d.file_name?`<div class="hint" style="word-break:break-all">${esc(d.file_name)}</div>`:''}</dd>
