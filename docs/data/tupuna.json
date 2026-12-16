@@ -1821,6 +1821,17 @@
         "documents": "1492791",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "RN003",
+        "kind": "Possible relationship",
+        "field": "Siblings",
+        "current": "—",
+        "proposed": "Hemi Rihari (d. by 1917; children Hoera, Piripi, Hone, Ari, Karena and Tamati Hemi and Hamihana Rapi) was probably his brother — listed no. 2 directly after him on the 1899 Kaingapokeno No 2 title, with his own children following",
+        "evidence": "Kaingapokeno No 2 title schedule, 3 Nov 1899; Hemi Rihari successions on Waikukupa C2 (1917) and Kaingapokeno 2D2 (1918)",
+        "documents": "1374435; 1428332; 1374311",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -17814,9 +17825,9 @@
         "kind": "Proposed correction",
         "field": "Date of death",
         "current": "died 1915",
-        "proposed": "1898 (16 Sep) or 1915 — two sources disagree; unresolved (D034)",
+        "proposed": "died 16 Sep 1898 — three schedules give 1898–99; the single “1915” (Waikukupa A) is probably the year the application was filed, the orders following in 1916 (D034)",
         "evidence": "Otangaroa order gives 16 Sep 1898; Waikukupa A schedule gives 1915 (order 16 Mar 1916); Tauaki schedule (cancelled 1933 entry) gives “Horiana Patara … 1899”",
-        "documents": "1428321; 1526207",
+        "documents": "1428321; 1526207; 1439314",
         "status": "proposed — not applied",
         "date": "2026-12-17"
       }
