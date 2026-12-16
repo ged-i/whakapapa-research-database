@@ -120386,7 +120386,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "PAIHIA 1D1L — list of owners (Pātaka Whenua doc 1284653)",
+  "title": "PAIHIA 1D1L — consolidation schedule of owners (110a 3r; c. 1970s) and later orders (23 pp.)",
   "blocks_recorded": [
    "PAIHIA 1D1L"
   ],
@@ -120398,16 +120398,55 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 23,
   "page_range": "",
   "file_name": "PAIHIA_1D1L_Historic_ownership_schedule_Document-1284653.pdf",
   "drive_id": "1Bo1SiZl9N9IOlsrMM0Xh8tU3vRtU5a4t",
   "file_size": 5057955,
   "url": "https://drive.google.com/file/d/1Bo1SiZl9N9IOlsrMM0Xh8tU3vRtU5a4t/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Paihia 1D1L (110a 3r 0p = 44.8184 ha). Schedule of owners (MLC 118a form) with about 70 names; pages 1–2 (owners 1–48) read. Includes from our lines Mane Atama (.690), Manuera Atama (.690), Manuera Mane Atama (.320), Iwa Atama (.690, later to a whānau trust), Katarina Manihera (.130), Hohepa Riki (1.000) and Emeri Haimona Paraihe (5.090), with the Kanara, Taitimu, Ratana, Hamahona, Manuera Ihaka, Pirini/Ritete, Ramoka and Parkinson families. Remaining pages (later orders) not itemised.",
+  "names": [
+   {
+    "name": "Mane Atama",
+    "role": "owner .690",
+    "tupuna_id": "T050",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Manuera Atama",
+    "role": "owner .690",
+    "tupuna_id": "T054",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Iwa Atama",
+    "role": "owner .690 (later whānau trust)",
+    "tupuna_id": "T055",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Katarina Manihera",
+    "role": "owner .130",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Manihera line (T056–T059)"
+   },
+   {
+    "name": "Hohepa Riki",
+    "role": "owner 1.000",
+    "tupuna_id": "T137",
+    "confidence": "likely"
+   },
+   {
+    "name": "Emeri Haimona Paraihe",
+    "role": "owner 5.090",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Paraihe name — not established"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -132867,27 +132906,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "PAIHIA 1D1L — list of owners (Pātaka Whenua doc 1488177)",
+  "title": "Paihia 1D1L — schedule of ownership orders: Totina Takinui Tahana to Ngawini and Menehia Takinui Tahana (HK 29/90, 1959)",
   "blocks_recorded": [
    "PAIHIA 1D1L"
   ],
   "block_ids": [
    "30730"
   ],
-  "record_date": "",
+  "record_date": "1959-01-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 29/90",
+  "pages": 4,
   "page_range": "",
   "file_name": "PAIHIA_1D1L_Historic_ownership_schedule_Document-1488177.pdf",
   "drive_id": "14eMuSQPtRzK6GolZji6SM1MjOZIBkj_C",
   "file_size": 907470,
   "url": "https://drive.google.com/file/d/14eMuSQPtRzK6GolZji6SM1MjOZIBkj_C/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Paihia 1D1L ownership schedule: Totina Takinui Tahana (list 76) → Ngawini Takinui Tahana (Mrs Parkinson) and Menehia Takinui Tahana, 1/2 each (HK 29/90, 1959). Further pages are later dealings (not itemised).",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133625,27 +133664,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1G — list of owners (Pātaka Whenua doc 1479976)",
+  "title": "Paihia 1D1G — typed compiled list of owners as at 4 Feb 1959 (copy) and later orders",
   "blocks_recorded": [
    "Paihia 1D1G"
   ],
   "block_ids": [
    "31113"
   ],
-  "record_date": "",
+  "record_date": "1959-02-04",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Paihia_1D1G_Historic_ownership_schedule_Document-1479976.pdf",
   "drive_id": "1bJSo873QvohblXXsUXSFk1ofjNPLXx8C",
   "file_size": 1020648,
   "url": "https://drive.google.com/file/d/1bJSo873QvohblXXsUXSFk1ofjNPLXx8C/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Typed copy of the 4 Feb 1959 compiled list for Paihia 1D1G (26 owners; 64.584 shares) — same content as doc 1284646 — with later order pages (not itemised).",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133812,28 +133851,64 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1M — list of owners (Pātaka Whenua doc 1480014)",
+  "title": "Paihia 1D1M — succession to Mereana Pirini @ Pirini Hemiata (HK 29/89, 28 Jan 1959): Wiremu, Pio, Paraihe and Tamaho Wharemate Pirini, Menehia Takinui Tahana and others",
   "blocks_recorded": [
    "Paihia 1D1M"
   ],
   "block_ids": [
    "30733"
   ],
-  "record_date": "",
+  "record_date": "1959-01-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 29/89; HK 29/90",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1M_Historic_ownership_schedule_Document-1480014.pdf",
   "drive_id": "1nxOhfbKE4WOySPdPFgLZEylb4MnueaOv",
   "file_size": 208729,
   "url": "https://drive.google.com/file/d/1nxOhfbKE4WOySPdPFgLZEylb4MnueaOv/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1M (26a 1r 0p?; 102.280 shares). Mereana Pirini @ Pirini Hemiata (list 41, 15.880) → Wiremu Pirini Ritete, Pio Pirini Ritete, Paraihe Pirini Ritete, Menehia Takinui Tahana, Ngawini, Tamaho Wharemate Pirini, Ani and Pera (succession vesting order HK 29/89, 28 Jan 1959); Totina Takinui Tahana → Ngawini Takinui Tahana (Mrs Parkinson) and Menehia Takinui Tahana (HK 29/90). Mereana Pirini is probably T035 (Mereana Pirini / Te Hemowai Pirini) of the Peri Paraihe line — her successors include the Pirini Ritete sons. (Docs 1480014 and 1488178 are two versions.)",
+  "names": [
+   {
+    "name": "Mereana Pirini @ Pirini Hemiata",
+    "role": "deceased (list 41, 15.880)",
+    "sex": "f",
+    "tupuna_id": "T035",
+    "confidence": "likely"
+   },
+   {
+    "name": "Paraihe Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Wiremu Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Pio Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Tamaho Wharemate Pirini",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133843,28 +133918,64 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1M — list of owners (Pātaka Whenua doc 1488178)",
+  "title": "Paihia 1D1M — succession to Mereana Pirini @ Pirini Hemiata (HK 29/89, 28 Jan 1959): Wiremu, Pio, Paraihe and Tamaho Wharemate Pirini, Menehia Takinui Tahana and others",
   "blocks_recorded": [
    "Paihia 1D1M"
   ],
   "block_ids": [
    "30733"
   ],
-  "record_date": "",
+  "record_date": "1959-01-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 29/89; HK 29/90",
+  "pages": 1,
   "page_range": "",
   "file_name": "Paihia_1D1M_Historic_ownership_schedule_Document-1488178.pdf",
   "drive_id": "1lmn34T3iirOMCpu1aCnDOwCBcmqG2W-X",
   "file_size": 209086,
   "url": "https://drive.google.com/file/d/1lmn34T3iirOMCpu1aCnDOwCBcmqG2W-X/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1M (26a 1r 0p?; 102.280 shares). Mereana Pirini @ Pirini Hemiata (list 41, 15.880) → Wiremu Pirini Ritete, Pio Pirini Ritete, Paraihe Pirini Ritete, Menehia Takinui Tahana, Ngawini, Tamaho Wharemate Pirini, Ani and Pera (succession vesting order HK 29/89, 28 Jan 1959); Totina Takinui Tahana → Ngawini Takinui Tahana (Mrs Parkinson) and Menehia Takinui Tahana (HK 29/90). Mereana Pirini is probably T035 (Mereana Pirini / Te Hemowai Pirini) of the Peri Paraihe line — her successors include the Pirini Ritete sons. (Docs 1480014 and 1488178 are two versions.)",
+  "names": [
+   {
+    "name": "Mereana Pirini @ Pirini Hemiata",
+    "role": "deceased (list 41, 15.880)",
+    "sex": "f",
+    "tupuna_id": "T035",
+    "confidence": "likely"
+   },
+   {
+    "name": "Paraihe Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Wiremu Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Pio Pirini Ritete",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Tamaho Wharemate Pirini",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133874,7 +133985,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1M — list of owners (Pātaka Whenua doc 1488179)",
+  "title": "Paihia 1D1M — schedule of ownership orders and consolidation schedule of owners (27a 1r 20p) (21 pp.)",
   "blocks_recorded": [
    "Paihia 1D1M"
   ],
@@ -133886,16 +133997,23 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 21,
   "page_range": "",
   "file_name": "Paihia_1D1M_Historic_ownership_schedule_Document-1488179.pdf",
   "drive_id": "1ziI7XgUsKWzIog8Mb3UHA5WfFzjMBPJA",
   "file_size": 5717976,
   "url": "https://drive.google.com/file/d/1ziI7XgUsKWzIog8Mb3UHA5WfFzjMBPJA/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Paihia 1D1M (27a 1r 20p = 11.0782 ha). Page 1: Totina Takinui Tahana → Ngawini and Menehia Takinui Tahana (HK 29/90, 1959). Page 2: consolidation schedule of owners (MLC 118a), owners 1–24 read — largely the same families as Paihia 1D1L (Kanara, Taitimu, Ratana, Hamahona, Manuera Ihaka, Pirini) plus Emeri Haimona Paraihe (5.090). Remaining pages not itemised.",
+  "names": [
+   {
+    "name": "Emeri Haimona Paraihe",
+    "role": "owner 5.090",
+    "tupuna_id": "",
+    "confidence": "possible"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
