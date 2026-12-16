@@ -134253,8 +134253,89 @@
   "url": "https://drive.google.com/file/d/1TlrD5vEJ-l0fhxGNLHSlT0dbE4qrYFrj/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Memorial schedule for Whakakoro F Section 4 (100a 1r 0p = 40.5697 ha, plan 8129; Blk IV Herekino SD, Whangape Rd). Gazetted s 23/29 (25 Sep 1930); s 127/1925 rating agent order (1 Nov 1966); Raiha Ngawini Harrison(?) appointed occupier (20 Jul 1972); s 30(1)(a)/53 order determining relative interests (30 Jul 1976); 1990 s 78A/67 successor order subject to a family arrangement; a trustee order for a minor (1986); whānau trust orders under ss 214–222/93 (1994–1995) — the Miriama Tipene Whānau Trust and the Te Ari o Te Uri o Hina Whānau Trust. Trustees and recent owners not itemised. SECOND PASS (all 4 pages viewed again, 17 Dec): the 1990 s 78A/67 order names a recent successor (not named) to a Riapo Tukipi owner, subject to a family arrangement; whānau trusts 1994–95 for Miriama Tipene (@ Puti Tipene) and the Te Ari o Te Uri o Hina Whānau Trust; trustee order for a minor (1986). Nothing affects Rirena’s 6.534.",
-  "names": [],
+  "summary": "Memorial schedule for Whakakoro F Section 4 (100a 1r 0p = 40.5697 ha, plan 8129; Blk IV Herekino SD, Whangape Rd). Gazetted s 23/29 (25 Sep 1930). Rating order under s 127/1925, with Wiremu Ngawaka as agent (1 Nov 1966). Raiha Ngawini Harrison appointed occupier under s 150 Rating Act 1967 (20 Jul 1972). Order under s 30(1)(a)/53 determining relative interests (30 Jul 1976). Trustee order (s 93/1953?): Iritana Wharewaka appointed trustee for the minor Christopher Mark(?) Wharewaka (21 May 1986). Order under s 78A/67 (20 Apr 1990; 2 WH(S)): Lorna Allen is successor to Paraire Haimona Riapo Puhipi, subject to a family arrangement that she holds the interests solely in trust for her family, the other successors. Whānau trust order under ss 214, 220 and 222/93 (2 Dec 1994; 3 WH(S)): Gina Kerewaro(?) and Raewyn Allen appointed trustees for Miriama Tipene @ Puti Tipene @ Puti Selwyn, deceased; trust to be known as the Miriama Tipene Whānau Trust. Whānau trust order under ss 214 and 219(1)/93 (30 Oct 1995; 23 AT 174) constituting the Te Piri o Te Uri o Hina Whānau Trust over the shares of Hopaea Iehu(?) Timoti Puhipi, with Thomas Edward Watford, Apia Wakarua Selwyn, Paul Andrew Selwyn and Toko Vercoe as trustees. Valuations to 1995 (occupier Maraea M. Brown, Whangape RD, Herekino). Rirena's 6.534 in Whakakoro F4 (direct_line.json: 'inline') is not touched by these memorials.",
+  "names": [
+   {
+    "name": "Wiremu Ngawaka",
+    "role": "rating agent 1966",
+    "sex": "m"
+   },
+   {
+    "name": "Raiha Ngawini Harrison",
+    "role": "occupier 1972",
+    "sex": "f"
+   },
+   {
+    "name": "Iritana Wharewaka",
+    "role": "trustee 1986",
+    "sex": "f"
+   },
+   {
+    "name": "Christopher Mark Wharewaka",
+    "role": "minor 1986",
+    "sex": "m"
+   },
+   {
+    "name": "Lorna Allen",
+    "role": "successor 1990 (in trust for her family)",
+    "sex": "f"
+   },
+   {
+    "name": "Paraire Haimona Riapo Puhipi",
+    "role": "deceased by 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Miriama Tipene @ Puti Tipene @ Puti Selwyn",
+    "role": "deceased by 1994",
+    "sex": "f"
+   },
+   {
+    "name": "Gina Kerewaro",
+    "role": "trustee 1994",
+    "sex": "f"
+   },
+   {
+    "name": "Raewyn Allen",
+    "role": "trustee 1994",
+    "sex": "f"
+   },
+   {
+    "name": "Miriama Tipene Whānau Trust",
+    "role": "vestee 1994"
+   },
+   {
+    "name": "Hopaea Iehu Timoti Puhipi",
+    "role": "whānau trust 1995"
+   },
+   {
+    "name": "Te Piri o Te Uri o Hina Whānau Trust",
+    "role": "vestee 1995"
+   },
+   {
+    "name": "Thomas Edward Watford",
+    "role": "trustee 1995",
+    "sex": "m"
+   },
+   {
+    "name": "Apia Wakarua Selwyn",
+    "role": "trustee 1995"
+   },
+   {
+    "name": "Paul Andrew Selwyn",
+    "role": "trustee 1995",
+    "sex": "m"
+   },
+   {
+    "name": "Toko Vercoe",
+    "role": "trustee 1995"
+   },
+   {
+    "name": "Maraea M. Brown",
+    "role": "occupier (valuation roll)",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -135722,7 +135803,7 @@
   "url": "https://drive.google.com/file/d/1y5DafgDvfxsPA8lijAuh_rAwuQ6knZjn/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Mangaiti 3B (3a 1r 12p; 1.3455 ha; 7.000 shares). The 16 Mar 1962 list has 27 owners, all from Taniora Rihari’s descendants: the eight Arama Taniora children (.143 each), the Hetaraka Taniora children (.163/.164), Manga’s 1.143 now with Maria Maudy Rihari @ Mrs Rapana, Rihari Taniora Rihari 1.143, the Pereene Kini/Tarapatiki/Ngarangi and Hamuera Herewini groups (.286/.285) and the Heremaia Kingi pair (.071). Later orders 1966–1992 pass these shares to the next generations, including: Taitimu Arama (Tim Adams) → Annie Theresa Waipouri as executrix, then Rose Adams, Hinemoa Adams and Annie Theresa Waipouri; Wiremu Arama Taniora → Betty or Erihapeti Arama (sole); Mane Arama Taniora (Monday Adams) → Sarah Waikato and the seven Adams siblings (MB 94/353, 1953 order); Pera Hetaraka Taniora → her sister Hoana Henry; Werahiko Pereene Kini → Sonny Pereme (1971) → nine successors (1981); Miria and Te Uinga Hamuera Herewini, Mori Mone Tarapatiki, Herewini and Hare Hamuera Herewini, Mita Heremaia Kingi and Hoana Henry → their successors (1958–1992). Privacy: post-1960 successors who are not already in the database are counted here, not named.",
+  "summary": "Mangaiti 3B (3a 1r 12p; 1.3455 ha; 7.000 shares). The 16 Mar 1962 list has 27 owners, all from Taniora Rihari’s descendants: the eight Arama Taniora children (.143 each), the Hetaraka Taniora children (.163/.164), Manga’s 1.143 now with Maria Maudy Rihari @ Mrs Rapana, Rihari Taniora Rihari 1.143, the Pereene Kini/Tarapatiki/Ngarangi and Hamuera Herewini groups (.286/.285) and the Heremaia Kingi pair (.071). Later orders, pp. 2–5 (1974–1992): Miria Hamuera Herewini (.286; AT5/32, 1958/1974, 14 Feb 1974) → Rapi Pourewa (m), solely. Puti Hetaraka Taniora or Puti Hetaraka (.163; KT9/304–5, 9 Feb 1976) → Hoana Henry, solely. Mori Mane Tarapatiki (.286; AT8/284–5, SVO 22 Nov 1976) → Winnie Simmonds (f), solely. Te Uinga Hamuera Herewini (.285; Rotorua 184/242, s 213/53, 10 Feb 1977) → Laura Tasker, solely; Laura Tasker (.285; 18 Aotea 162, s 213/53, 10 May 1991) → Ernest Felix Davis. Taitimu Arama or Taitimu (Wereta) Arama Taniora or Tim Adams (.143; RW2/283, s 81/67, 9 Oct 1979) → Annie Theresa Waipouri as executrix → (RW2/312, s 81A/67, 18 Apr 1980) Rose Adams .048, Hinemoa Adams .047 and Annie Theresa Waipouri .048, equally. Wiremu Arama or Wiremu Arama Taniora (.143; AT12/232–3, s 136/53, 1 Jul 1981) → Betty or Erihapeti Arama or Hori, solely. Mane Arama Taniora or Mane Arama or Monday Adams (.143; AT14/353, s 136/53, 25 Mar 1983) → Sarah Waikato .017, William, Peter Moses, Joseph, Nicholas and Albert Adams, Maria Moses and Jacob Adams .018 each. Sunny Werahiko or Werahiko Pereeme Kini (.286; 1 KT(S) 46, s 78A/67, 7 Nov 1986) → Matiu Pereme 1/3 (.095); Waka Wright, Ted Wright, Bob Wright, Babe Harris, Hoana Waitai and Hinemoa Taylor 1/18 each (.015–.016); Pereeme Poata and Mavis Attenborough 1/6 each (.048). Herewini Hamuera Herewini (.286; 15 KT 13, s 213/53, 9 Apr 1987) and Hare or Wire Hamuera Herewini or Charles Heywood Selwyn (.286; 15 KT 13, 1987) → Cindy Baker (now .572). Mita Heremaia Kingi (.071; 1 KT(S) 86, s 78A/67, 14 Oct 1987) → Maude King, for life or until remarriage, with remainder equally to Hiki King, Hine King and Waiheke Bailey. Hoana Henry or Hoana Hetaraka or Hoana Hetaraka Taniora (.163; 2 WH(S) 14?, s 78A/67, 5 Nov 1992) → Ellie Edwards, Martha Rawhiti, Racheal Mathews, Rauna Henry and Henry Henry (.065–.066 each). Mangaiti 3B is one of the five blocks Betty took under the 1981 whānau arrangement.",
   "names": [
    {
     "name": "Arama or Hone Tiaki Arama Taniora",
@@ -135964,6 +136045,147 @@
     "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
     "tupuna_id": "T132",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Rapi Pourewa",
+    "role": "successor 1974",
+    "sex": "m",
+    "shares": ".286"
+   },
+   {
+    "name": "Winnie Simmonds",
+    "role": "successor 1976",
+    "sex": "f",
+    "shares": ".286"
+   },
+   {
+    "name": "Laura Tasker",
+    "role": "vestee 1977",
+    "sex": "f",
+    "shares": ".285"
+   },
+   {
+    "name": "Ernest Felix Davis",
+    "role": "vestee 1991",
+    "sex": "m",
+    "shares": ".285"
+   },
+   {
+    "name": "Betty or Erihapeti Arama or Hori",
+    "role": "successor 1981",
+    "sex": "f",
+    "shares": ".143"
+   },
+   {
+    "name": "Matiu Pereme",
+    "role": "successor 1986",
+    "sex": "m",
+    "shares": ".095"
+   },
+   {
+    "name": "Waka Wright",
+    "role": "successor 1986",
+    "sex": "m",
+    "shares": ".016"
+   },
+   {
+    "name": "Ted Wright",
+    "role": "successor 1986",
+    "sex": "m",
+    "shares": ".016"
+   },
+   {
+    "name": "Bob Wright",
+    "role": "successor 1986",
+    "sex": "m",
+    "shares": ".016"
+   },
+   {
+    "name": "Babe Harris",
+    "role": "successor 1986",
+    "sex": "f",
+    "shares": ".016"
+   },
+   {
+    "name": "Hoana Waitai",
+    "role": "successor 1986",
+    "sex": "f",
+    "shares": ".015"
+   },
+   {
+    "name": "Hinemoa Taylor",
+    "role": "successor 1986",
+    "sex": "f",
+    "shares": ".048"
+   },
+   {
+    "name": "Pereeme Poata",
+    "role": "successor 1986",
+    "sex": "m",
+    "shares": ".048"
+   },
+   {
+    "name": "Mavis Attenborough",
+    "role": "successor 1986",
+    "sex": "f",
+    "shares": ".048"
+   },
+   {
+    "name": "Cindy Baker",
+    "role": "vestee 1987",
+    "sex": "f",
+    "shares": ".572"
+   },
+   {
+    "name": "Maude King",
+    "role": "life interest 1987",
+    "sex": "f",
+    "shares": ".071"
+   },
+   {
+    "name": "Hiki King",
+    "role": "remainderman 1987",
+    "sex": "m"
+   },
+   {
+    "name": "Hine King",
+    "role": "remainderman 1987",
+    "sex": "f"
+   },
+   {
+    "name": "Waiheke Bailey",
+    "role": "remainderman 1987",
+    "sex": "f"
+   },
+   {
+    "name": "Ellie Edwards",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".065"
+   },
+   {
+    "name": "Martha Rawhiti",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".065"
+   },
+   {
+    "name": "Racheal Mathews",
+    "role": "successor 1992",
+    "sex": "f",
+    "shares": ".065"
+   },
+   {
+    "name": "Rauna Henry",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".065"
+   },
+   {
+    "name": "Henry Henry",
+    "role": "successor 1992",
+    "sex": "m",
+    "shares": ".066"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
