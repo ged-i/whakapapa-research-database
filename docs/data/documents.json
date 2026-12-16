@@ -115945,7 +115945,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Omaunu",
-  "title": "Omaunu 1A — list of owners (Pātaka Whenua doc 1448915)",
+  "title": "Omaunu No 1A — schedules of successors 1898–1940: Hora Ururoa, Kino Ururoa, Pera Nganiho (Ngamoho?), Kiri Ururoa (→ Flavell children), Maki Paora Heke, Haki Reweti, Paora Heke, William Flavell, Ellen and Thomas Snowden, Hone Hare Reweti, Marion Snowden",
   "blocks_recorded": [
    "Omaunu 1A"
   ],
@@ -115955,15 +115955,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Omaunu_1A_Historic_ownership_schedule_Document-1448915.pdf",
   "drive_id": "1lWPRZZDbuuYCsRejPQD6NAjspqMxslwW",
   "file_size": 760816,
   "url": "https://drive.google.com/file/d/1lWPRZZDbuuYCsRejPQD6NAjspqMxslwW/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Successions on Omaunu 1A in the Ururoa, Heke, Reweti, Nganiho/Kainamu (trustee Nganiho Kainamu), Flavell and Snowden families, 1898–1940. No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -116380,7 +116380,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Omaunu",
-  "title": "Omaunu 1B2B — list of owners (Pātaka Whenua doc 1448922)",
+  "title": "Omaunu 1B2B / 1B3B — schedules of successors: Keepa Pepe (1915) → Wiremu Keepa; Hemi Tupe (1923) → Piriku Tupe and Nau Tupe; Tawaka Nehua alias Tawaka Hohaia (1916) → Tita Nehua and others; Henare Hohepa (1915) → Ngahuka Henare Hohepa; Puke Maaka (1916) and Ani Maaka (1912) → Tupe, Poata, Pourewa Puke, Maaka, Toia, Pomare families (1932); Wini Hongi alias Wini Tuta (d. 1924) → Ria Hare Mohi, Hirawani and Naini Tuta Rewha, Paea Netana, Taurangi Henare Tenana, Horima and Tia Kuru Warana",
   "blocks_recorded": [
    "Omaunu 1B2B"
   ],
@@ -116390,16 +116390,25 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Omaunu_1B2B_Historic_ownership_schedule_Document-1448922.pdf",
   "drive_id": "1K1VJS59P_-Ay7FreSJkoBEE32PsF3iVL",
   "file_size": 671089,
   "url": "https://drive.google.com/file/d/1K1VJS59P_-Ay7FreSJkoBEE32PsF3iVL/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Successions on Omaunu 1B2B and 1B3B (1915–1932). Includes Wini Hongi alias Wini Tuta (d. 1924), whose seven successors are the 1927 owners of Omaunu 1B3B (doc 1448990); compare Maraea Hongi (d. 1896) → Maraea Wini Tuta on Omaunu 1B (doc 1448916). The Hongi name here is not shown to link to Hāre Hongi Hika’s line. No names of our tupuna identified.",
+  "names": [
+   {
+    "name": "Wini Hongi alias Wini Tuta",
+    "role": "deceased (1924)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Hongi name — link not shown"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -126680,28 +126689,99 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Te Pupuke J Residue",
-  "title": "Te Pupuke J Residue — list of owners (Pātaka Whenua doc 1285475)",
+  "title": "Te Pupuke Pt J Residue (partition 21 Dec 1988; 2.2281 ha; 9.178 shares) — owners: Ani Wiremu Tangata 3.333, Peti (Betty, Erihapeti) Arama or Hori 1.667, Mereana and Toetoe Whitinui 1.667 each, the Arama/Adams/Wano grandchildren; later orders (1990–1993)",
   "blocks_recorded": [
    "Te Pupuke J Residue"
   ],
   "block_ids": [
    "30581"
   ],
-  "record_date": "",
+  "record_date": "1988-12-21",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Te_Pupuke_J_Residue_Historic_ownership_schedule_Document-1285475.pdf",
   "drive_id": "1ALII8bwrY_MvLxTnaSlD8BcauokQKxhu",
   "file_size": 541863,
   "url": "https://drive.google.com/file/d/1ALII8bwrY_MvLxTnaSlD8BcauokQKxhu/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Owners after the partition of 21 Dec 1988: (1) Ani Wiremu Tangata 3.333; (2) Charlie Arama .083; (3) Andrew Arama .083; (4) Hana Wano .083; (5) Kena Arama .083; (6) Lucy Arama .083; (7) Mereana Whitinui 1.667; (8) Makura Arama .083; (9) Mike Arama .083; (10) Nick Adams .083; (11) Nora Pearson .167; (12) Oliver Wano .167; (13) Pecora(?) Arama .223; (14) Peti or Betty or Erihapeti Arama or Hori .083?; (15) Toetoe Whitinui 1.667; (16) John Jacob Adams 1.207 — total 9.178. So in 1988 Te Pupuke J Residue was still held in the 1949 shares (Ani and Peti 1/3 between them, Mereana and Toetoe 1/6 each), with Peti’s line partly succeeded to by her Arama/Adams/Wano grandchildren. Toetoe Whitinui (deceased) → his widow for life with remainder to nine Whitinui children (2 Aug 1990; recent, not named). Makura Arama or Makura Albert Cassidy Arama (deceased) → executors (1993), then three successors including Christine Anne Arama and Jason Arama (recent). Relevant to the 2026 succession: Ani Wiremu Tangata’s 3.333 was still in her name. Recent owners outside the database not named.",
+  "names": [
+   {
+    "name": "Ani Wiremu Tangata",
+    "role": "owner 3.333 (1988)",
+    "sex": "f",
+    "tupuna_id": "T085",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peti or Betty or Erihapeti Arama",
+    "role": "owner (1988)",
+    "sex": "f",
+    "tupuna_id": "T004",
+    "confidence": "likely"
+   },
+   {
+    "name": "Mereana Whitinui",
+    "role": "owner 1.667",
+    "sex": "f",
+    "tupuna_id": "T087",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toetoe Whitinui",
+    "role": "owner 1.667; deceased by 1990",
+    "sex": "m",
+    "tupuna_id": "T086",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Makura Arama",
+    "role": "owner .083; deceased (1993)",
+    "sex": "m",
+    "tupuna_id": "T065",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Charlie Arama",
+    "role": "owner .083",
+    "sex": "m",
+    "tupuna_id": "T067",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Andrew Arama",
+    "role": "owner .083",
+    "sex": "m",
+    "tupuna_id": "T145",
+    "confidence": "likely"
+   },
+   {
+    "name": "Mike Arama",
+    "role": "owner .083",
+    "sex": "m",
+    "tupuna_id": "T143",
+    "confidence": "likely"
+   },
+   {
+    "name": "Christine Anne Arama",
+    "role": "executor and successor to Makura (1993)",
+    "sex": "f",
+    "tupuna_id": "T068",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jason Arama",
+    "role": "successor to Makura (1993)",
+    "sex": "m",
+    "tupuna_id": "T070",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128740,7 +128820,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waikukupa D2",
-  "title": "Waikukupa D2 — list of owners (Pātaka Whenua doc 1270526)",
+  "title": "Waikukupa D2 (28a 3r 38p = 11.7089 ha; 35.062 shares) — list of 16 owners and orders to 1997",
   "blocks_recorded": [
    "Waikukupa D2"
   ],
@@ -128752,15 +128832,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Waikukupa_D2_Historic_ownership_schedule_Document-1270526.pdf",
   "drive_id": "1n6mAtLi6CmOH1UUBr6hP3T8LS-S5Evpk",
   "file_size": 736311,
   "url": "https://drive.google.com/file/d/1n6mAtLi6CmOH1UUBr6hP3T8LS-S5Evpk/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Owners: Hapeta Hone Haimona, Eruera(?) Ururoa(?) Puru, Keti Tane, Hanga Morewa Ihaia, Moerua Pomare, Mine Hemi, Miriama Morewa Ihaia, Moeroa Lewis(?), Rotohi Morewa Ihaia, Kawati Pomare, Mehe(?) Hemi, Te Opatahi Morewa Ihaia, Te Owai Tane, Patungahere Hare Kainamu, Rangitere(?) Era Hohua (Rita Nathan Dryer?), Tutete Andrew Hikuwai — and later orders (Kaianui/Eruera, Papa families; recent). No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -128800,26 +128880,49 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waikukupa",
-  "title": "Waikukupa D — list of owners (Pātaka Whenua doc 1428337)",
+  "title": "Waikukupa D — schedules of successors: Kainamu Whatua (Pumipi) (d. 7 Aug 1919) → Whitinui Pumipi 1/2 and the Hare Kainamu children (20 Oct 1920; trustee Whitinui Pumipi); Te Rahui Pumipi (1918); Whitinui Pumipi (d. 1 Dec 1930) → Mereana and Toetoe Whitinui (22 Sep 1933); Harata Pumipi (1915); Hare Pumipi (1920)",
   "blocks_recorded": [
    "Waikukupa D"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1933-09-22",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 58/19; N 64A/271; N 66A/103",
+  "pages": 3,
   "page_range": "",
   "file_name": "Waikukupa_D_Historic_ownership_schedule_Document-1428337.pdf",
   "drive_id": "18FGQxMgL_CEIIa5r64YjkdcZbJLlalV6",
   "file_size": 556382,
   "url": "https://drive.google.com/file/d/18FGQxMgL_CEIIa5r64YjkdcZbJLlalV6/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Kainamu Whatua (also Kainamu Pumipi), died 7 Aug 1919 → Whitinui Pumipi m 1/2, Waihemonga Stirling f, Ururoa Hare Kainamu m 18, Matekino Hare Kainamu f, Patungahere Hare Kainamu f 1/8 each (20 Oct 1920; trustee Whitinui Pumipi). Te Rahui Pumipi (d. 16 Apr 1918) → Ngahere Hone Haimona, Te Owai Tane, Keti Tane (10 Mar 1921). Whitinui Pumipi (N 64A/271, d. 1 Dec 1930) → Mereana Whitinui and Toetoe Whitinui, equally (22 Sep 1933). Harata Pumipi (d. 1915; N 66A/103, 29 Feb 1932) → Moerua(?) Morunga(?), Mereana, Kokiti(?), Te Okahuli(?) and Nanga(?) Pomare(?); Hare Pumipi (1920) → Harata Era Hohua(?); Ngahere te Tane → Hapeta Hone Haimona (1957). Gives the grandfather of Toetoe and Mereana Whitinui as Kainamu Whatua alias Kainamu Pumipi (d. 7 Aug 1919).",
+  "names": [
+   {
+    "name": "Mereana Whitinui",
+    "role": "successor 1/2 (1933)",
+    "sex": "f",
+    "tupuna_id": "T087",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toetoe Whitinui",
+    "role": "successor 1/2 (1933)",
+    "sex": "m",
+    "tupuna_id": "T086",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Whitinui Pumipi",
+    "role": "successor 1/2 (1920); deceased 1 Dec 1930",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "father of T086/T087"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128999,7 +129102,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waikukupa",
-  "title": "Waikukupa G — list of owners (Pātaka Whenua doc 1428345)",
+  "title": "Waikukupa G — schedules of successors: Marara Hone Pihema (d. 1913?) → the Peita children (6 Mar 1916; trustee Peita Hami); Te Haunga(?) Hori (1932); Kawe Peita (1924); Hariata Tauroa (1936); Hana Ti(?) (1940) and others",
   "blocks_recorded": [
    "Waikukupa G"
   ],
@@ -129011,15 +129114,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Waikukupa_G_Historic_ownership_schedule_Document-1428345.pdf",
   "drive_id": "1cRXAq4iTo-K4qonrYIhcKccnrP3-22yQ",
   "file_size": 520636,
   "url": "https://drive.google.com/file/d/1cRXAq4iTo-K4qonrYIhcKccnrP3-22yQ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Successions on Waikukupa G in the Pihema/Peita, Tauroa, Radich, Hepetema and related families (1916–1959). No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
