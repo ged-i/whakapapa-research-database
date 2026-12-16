@@ -120355,27 +120355,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "PAIHIA 1D1B1 — list of owners (Pātaka Whenua doc 1280318)",
+  "title": "Paihia 1D1B1 — schedule of ownership orders after partition of 11 Dec 1992 (8,479 m², 10.490 shares; one owner)",
   "blocks_recorded": [
    "PAIHIA 1D1B1"
   ],
   "block_ids": [
    "30798"
   ],
-  "record_date": "",
+  "record_date": "1992-12-11",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "PAIHIA_1D1B1_Historic_ownership_schedule_Document-1280318.pdf",
   "drive_id": "1CqHikh853Y8qkDq0MoNzp6UaPZRVHsve",
   "file_size": 146408,
   "url": "https://drive.google.com/file/d/1CqHikh853Y8qkDq0MoNzp6UaPZRVHsve/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Paihia 1D1B1 was created by partition order of 11 Dec 1992 (8,479 m²; 10.490 shares) and vested in one recent owner (not named here). No historical names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133053,7 +133053,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Paihia",
-  "title": "Paihia 1D1C2 — historic memorial schedule (Pātaka Whenua doc 1280323)",
+  "title": "Paihia 1D1C2 — memorial schedule (unsurveyed 2 roods; 1940 roadway; 1981 road proclamations)",
   "blocks_recorded": [
    "Paihia 1D1C2"
   ],
@@ -133065,15 +133065,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Paihia_1D1C2_Historic_memorial_schedule_Document-1280323.pdf",
   "drive_id": "1rLF0kQ-PTMva5wElOjOcLpbWFjdNaz8V",
   "file_size": 372591,
   "url": "https://drive.google.com/file/d/1rLF0kQ-PTMva5wElOjOcLpbWFjdNaz8V/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule: Paihia 1D1C2, unsurveyed 0a 2r 0p (0.2023 ha); gazetted s 23/29 (25 Sep 1930); roadway laid off over 1D1C2 (22 Aug 1940, HK 17/336); valuations 1971–1981; s 421/53 recommendation for proclamation of a roadway as public road and s 418/53 roadway (1981). No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133579,28 +133579,43 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1G — list of owners (Pātaka Whenua doc 1284646)",
+  "title": "Paihia 1D1G — compiled list of owners as at 4 Feb 1959 (26 owners; 60 acres; 64.584 shares) and later orders",
   "blocks_recorded": [
    "Paihia 1D1G"
   ],
   "block_ids": [
    "31113"
   ],
-  "record_date": "",
+  "record_date": "1959-02-04",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Paihia_1D1G_Historic_ownership_schedule_Document-1284646.pdf",
   "drive_id": "1lO6QveHSK7wfIHBUIFA9SmI-6_s7_lYz",
   "file_size": 874528,
   "url": "https://drive.google.com/file/d/1lO6QveHSK7wfIHBUIFA9SmI-6_s7_lYz/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Paihia 1D1G (60a 0r 0p = 24.2811 ha; 64.584 shares). The 1959 list of 26 owners is mainly the Hohepa Riki children (Eparaima, Kata, Kereama, Pateriki, Puhirere, Te Rua — 3.762 each), the Pirini family (Paraihe, Pio, Tamaho Wharemate, Wiremu), the te Waru/Witana, Hunia, Topia, Peita, Wiremu and Waipouri families, and Hone Tame Matiu (2.375). Later pages (1972 onward) record further successions; page 1 only itemised. Possible links: Hone Tame Matiu and “Peri Wiremu” (5.750) — not established.",
+  "names": [
+   {
+    "name": "Hone Tame Matiu",
+    "role": "owner 2.375 (1959)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "possible"
+   },
+   {
+    "name": "Peri Wiremu",
+    "role": "owner (1959)",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "compare Wiremu Peri (T074) — probably a different, earlier person"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133641,28 +133656,60 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1G — list of owners (Pātaka Whenua doc 1488174)",
+  "title": "Paihia 1D1G — succession order schedule 1929–1959 (te Waru, Hohepa Riki, Pirini, Hunia families)",
   "blocks_recorded": [
    "Paihia 1D1G"
   ],
   "block_ids": [
    "31113"
   ],
-  "record_date": "",
+  "record_date": "1952-03-28",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 10/55–56; HK 12/232; CB 7/174; M 10/193, 228; HK 11/40; HK 24/158; HK 25/307; HK 26/391–392; HK 27/267; HK 28/265; HK 29/90",
+  "pages": 3,
   "page_range": "",
   "file_name": "Paihia_1D1G_Historic_ownership_schedule_Document-1488174.pdf",
   "drive_id": "1lDqd-aBYjQNA4ZG5sB1A2UpInU2uFMzq",
   "file_size": 740651,
   "url": "https://drive.google.com/file/d/1lDqd-aBYjQNA4ZG5sB1A2UpInU2uFMzq/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession schedule for Paihia 1D1G. Korowe Henare or Te Waru Henare (1923) and Pouaka te Waru (1918, 1931) → the te Waru children (1929–1934); Rihari Hohepa (1916; M 10/193) → Hohepa Riki and Hare Hohepa (13 May 1940); Te Pirini (1927; M 10/228) → Wharemate, Paraihe, Wiremu and Pio Pirini and others (13 May 1940); Tamati Hunia (July 1928) → Hikana and Raiha Hunia (1942); Hohepa Riki, died 25 Oct 1950 (HK 24/158), and his wife Mere Hohepa @ Mere Riki → their nine children Kereama, Eparaima, Puhirere, Rihari, Pateriki, Terua, Kata, Matire and Hone Tame Matiu (28 Mar 1952); later vesting orders (1955–1959) among the Hohepa Riki children; Maata te Waru alias Maata Pakihi Peita → Hihiria Pakihi Peita (1951); Wharemate Pirini → Tamaho Wharemate Pirini (1953); Ritete Waipouri → Wiremu Ritete Waipouri (1959).",
+  "names": [
+   {
+    "name": "Hohepa Riki",
+    "role": "successor to Rihari Hohepa (1940); deceased 25 Oct 1950",
+    "sex": "m",
+    "tupuna_id": "T137",
+    "confidence": "likely"
+   },
+   {
+    "name": "Rihari Hohepa",
+    "role": "deceased (1916)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "father of Hohepa Riki?"
+   },
+   {
+    "name": "Paraihe Pirini",
+    "role": "successor to Te Pirini (1940)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Pirini/Paraihe names — compare Pirini Peri Paraihe (T029); not established"
+   },
+   {
+    "name": "Hone Tame Matiu",
+    "role": "one of Hohepa Riki’s nine successors (1952)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Tame Matiu name — compare Tame Rihari Matiu (T025)"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
