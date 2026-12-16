@@ -126495,26 +126495,192 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4 — list of owners (Pātaka Whenua doc 1492791)",
+  "title": "Waihapa No 2B No 4 — succession to TANIORA RIHARI (N 60/184, 1921), order 30 May 1927: Rihari and Taniora Taniora 1/6 each, and the children of Arama, Hoana, Hetaraka and Matire",
   "blocks_recorded": [
    "Waihapa 2B4"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1927-05-30",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 60/184 (1921); N 15/140",
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B4_Historic_ownership_schedule_Document-1492791.pdf",
   "drive_id": "1wl6uScs72Q4HyHcyb6TFP6CVmsIFkTqF",
   "file_size": 174514,
   "url": "https://drive.google.com/file/d/1wl6uScs72Q4HyHcyb6TFP6CVmsIFkTqF/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession order schedule for Waihapa No 2B No 4. Taniora Rihari, deceased (N 60/184, 1921), order dated 30 May 1927: Rihari Taniora (1/6) and Taniora Taniora (1/6); Arama Taniora’s eight children (1/48 each — Pepe, Mane, Mio, Arama, Raiha (15), Wiremu, Taitimu (13), Rirena (12)); Hoana’s four (Werahiko, Te Uinga, Mori, Peka; 1/24 each); Hetaraka’s seven (1/42 each); and Matire’s four (1/24 each). This is Taniora Rihari’s own succession: he had died by 1921, and his estate went in sixths to two surviving sons and the issue of four deceased children. It confirms that the 1932 “Himi Taniora” successions (Mangaiti 3B, Taupo 23C) were for his son Himi, not for him (D032). “Taniora Taniora” is Manga Taniora Rihari (doc 1492794). A later entry (N 15/140, 14 Feb 1941) records an owner by purchase. Ages are partly legible.",
+  "names": [
+   {
+    "name": "Taniora Rihari",
+    "role": "deceased (N 60/184, 1921)",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed",
+    "note": "died by 1921; succession order 30 May 1927"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "successor 1/6",
+    "sex": "m",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taniora Taniora",
+    "role": "successor 1/6",
+    "sex": "m",
+    "tupuna_id": "T091",
+    "confidence": "likely",
+    "note": "= Manga Taniora Rihari: the Waihapa 2B4B schedule (doc 1492794) reads “Manga Taniora Rihari or Taniora Taniora”"
+   },
+   {
+    "name": "Pepe Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T104",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mio Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T108",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T105",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T106",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taitimu Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama",
+    "role": "successor 1/48 (for Arama Taniora, deceased)",
+    "tupuna_id": "T109",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Hoana",
+    "role": "successor 1/24 (for Hoana)",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Hoana",
+    "role": "successor 1/24 (for Hoana)",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Hoana",
+    "role": "successor 1/24 (for Hoana)",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Hoana",
+    "role": "successor 1/24 (for Hoana)",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Moki Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T096",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T097",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pera Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T098",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T099",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Marara Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T100",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Himi Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T101",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Puti Hetaraka",
+    "role": "successor 1/42 (for Hetaraka Taniora, deceased)",
+    "tupuna_id": "T102",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Miria Matire",
+    "role": "successor 1/24 (for Matire)",
+    "tupuna_id": "T118",
+    "confidence": "likely",
+    "note": "the Hamuera Herewini children, named here with their mother’s name; first names partly uncertain"
+   },
+   {
+    "name": "Hare Matire",
+    "role": "successor 1/24 (for Matire)",
+    "tupuna_id": "T119",
+    "confidence": "likely",
+    "note": "the Hamuera Herewini children, named here with their mother’s name; first names partly uncertain"
+   },
+   {
+    "name": "Te Uinga Matire",
+    "role": "successor 1/24 (for Matire)",
+    "tupuna_id": "T121",
+    "confidence": "likely",
+    "note": "the Hamuera Herewini children, named here with their mother’s name; first names partly uncertain"
+   },
+   {
+    "name": "Wire Matire",
+    "role": "successor 1/24 (for Matire)",
+    "tupuna_id": "T120",
+    "confidence": "likely",
+    "note": "the Hamuera Herewini children, named here with their mother’s name; first names partly uncertain"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -126524,25 +126690,25 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4 — court order (Pātaka Whenua doc 1316404)",
+  "title": "Waihapa No 2B No 4 — charging order for cost of survey, Kāeo, 16 Mar 1916 (£6 17s 2d)",
   "blocks_recorded": [
    "Waihapa 2B4"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1916-03-16",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B4_Order_Document-1316404.pdf",
   "drive_id": "1GRi0406mD45DShg7gqmcf3G76HNV2AQP",
   "file_size": 90635,
   "url": "https://drive.google.com/file/d/1GRi0406mD45DShg7gqmcf3G76HNV2AQP/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Survey-cost charging order on Waihapa No 2B No 4: £6 17s 2d with interest from 3 Jan 1913. Two copies exist (docs 1316404, 1316406). No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -126553,25 +126719,25 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4 — court order (Pātaka Whenua doc 1316406)",
+  "title": "Waihapa No 2B No 4 — charging order for cost of survey, Kāeo, 16 Mar 1916 (£6 17s 2d)",
   "blocks_recorded": [
    "Waihapa 2B4"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1916-03-16",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B4_Order_Document-1316406.pdf",
   "drive_id": "1gnpNdt856K31A08P5C6q4I2ZAQRodRlk",
   "file_size": 95748,
   "url": "https://drive.google.com/file/d/1gnpNdt856K31A08P5C6q4I2ZAQRodRlk/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Survey-cost charging order on Waihapa No 2B No 4: £6 17s 2d with interest from 3 Jan 1913. Two copies exist (docs 1316404, 1316406). No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -140492,28 +140658,211 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4B — list of owners (Pātaka Whenua doc 1271599)",
+  "title": "Waihapa 2B4B — list of owners as at 16 Mar 1962 (20 owners) and orders 1975–1992",
   "blocks_recorded": [
    "Waihapa 2B4B"
   ],
   "block_ids": [
    "29484"
   ],
-  "record_date": "",
+  "record_date": "1962-03-16",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Waihapa_2B4B_Historic_ownership_schedule_Document-1271599.pdf",
   "drive_id": "1pjlHoPI-D11w59T2fF1Zxn0dVTGNgFmF",
   "file_size": 786810,
   "url": "https://drive.google.com/file/d/1pjlHoPI-D11w59T2fF1Zxn0dVTGNgFmF/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Waihapa 2B4B (24a 0r 16.5p = 9.7541 ha; 10.000 shares). The 1962 list has 20 owners, all Taniora Rihari’s descendants: Rihari Taniora 1.667, Matiu Werahiko Pereme 1.994, Ripeka Rose Rihari @ Mrs Conrad 1.035, Maria Mandy Rihari @ Mrs Rapana .632, the Arama Taniora children (.208 each), Hetaraka’s (.238), Hoana’s and Matire’s (.417). Later orders: Puti Hetaraka → Maki Hetaraka Taniora (1976); Matiu Werahiko Pereme → a successor (1975); Taitimu Arama (Tim Adams) → Annie Theresa Waipouri as executrix, then Rose Adams, Hinemoa Adams and Annie Theresa Waipouri (1979–80); Mori Mane Tarapatiki → six Matiu Heta successors (1977); Wiremu Arama or Wiremu Arama Taniora → Betty or Erihapeti Arama or Hori, solely (1 Mar 1981) — confirming that “Betty Arama” who succeeded Wiremu is T005 Betty Hori; Mane Arama Taniora or Monday Adams → Sarah Waikato and the seven Adams siblings; Maria Mandy Rihari → one successor (1985); Hoana Hetaraka or Hoana Henry → five successors (1992). Post-1960 successors not already in the database are counted, not named.",
+  "names": [
+   {
+    "name": "Herewini Matire",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T120",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Himi Hetaraka",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T101",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Hetaraka",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T097",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Maudy Rihari @ Mrs Rapana",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T093",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mio Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T108",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Hoana",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Hoana",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pepe Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T104",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Puti Hetaraka",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T102",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T106",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T109",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taitimu Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Matire",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T121",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Hoana",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wire Matire",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T119",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Betty or Erihapeti Arama or Hori",
+    "role": "sole successor to Wiremu Arama or Wiremu Arama Taniora (1 Mar 1981)",
+    "sex": "f",
+    "tupuna_id": "T005",
+    "confidence": "confirmed",
+    "note": "“Hori” confirms T005 Betty Hori"
+   },
+   {
+    "name": "Annie Theresa Waipouri",
+    "role": "executrix of Taitimu Arama (Tim Adams), then successor",
+    "tupuna_id": "T124",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rose Adams",
+    "role": "successor to Taitimu Arama",
+    "tupuna_id": "T122",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hinemoa Adams",
+    "role": "successor to Taitimu Arama",
+    "tupuna_id": "T123",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Sarah Waikato",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T125",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "William Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T126",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peter Moses Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T127",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Joseph Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T128",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Nicholas Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T129",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Moses",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T130",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Albert Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T131",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jacob Adams",
+    "role": "successor to Mane Arama Taniora or Monday Adams (.026 each)",
+    "tupuna_id": "T132",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -140523,28 +140872,64 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4B — list of owners (Pātaka Whenua doc 1492794)",
+  "title": "Waihapa 2B4B — succession and vesting schedule: 1947 vesting in Werahiko Pereme; “Manga Taniora Rihari or Taniora Taniora” to Maria Mandy Rihari and Ripeka Rose Rihari (1962)",
   "blocks_recorded": [
    "Waihapa 2B4B"
   ],
   "block_ids": [
    "29484"
   ],
-  "record_date": "",
+  "record_date": "1947-08-06",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 36/144; N 83/103; N 88/126",
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B4B_Historic_ownership_schedule_Document-1492794.pdf",
   "drive_id": "1BloXr_bg_pBM1B6ooyjyz_UFSEl2xMwd",
   "file_size": 156119,
   "url": "https://drive.google.com/file/d/1BloXr_bg_pBM1B6ooyjyz_UFSEl2xMwd/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Waihapa 2B4B schedule. Vesting order 6 Aug 1947 (N 36/144): all the interests of Arama Arama, Hone Hetaraka, Moki and Marara Hetaraka, Miria Matire, Pera Hetaraka and Te Uinga Hoana vested in Werahiko Pereme (by purchase or exchange); later the whole of Werahiko Pereme’s interests vested in Matiu Werahiko Pereme (N 83/103). Succession vesting order (N 88/126, 16 Mar 1962): Manga Taniora Rihari or Taniora Taniora → Maria Mandy Rihari (Mrs Rapana) and Ripeka Rose Rihari (Mrs Conrad). Shows that Manga Taniora Rihari was also called Taniora Taniora.",
+  "names": [
+   {
+    "name": "Manga Taniora Rihari or Taniora Taniora",
+    "role": "deceased (succession 1962)",
+    "sex": "m",
+    "tupuna_id": "T091",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Mandy Rihari (Mrs Rapana)",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "T093",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ripeka Rose Rihari (Mrs Conrad)",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "a second daughter of Manga Taniora Rihari, not yet in the database"
+   },
+   {
+    "name": "Werahiko Pereme",
+    "role": "vestee 1947",
+    "sex": "m",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama Arama",
+    "role": "interest vested 1947",
+    "tupuna_id": "T105",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -140554,28 +140939,58 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waihapa",
-  "title": "Waihapa 2B4B — list of owners (Pātaka Whenua doc 1493032)",
+  "title": "Waihapa 2B4B — schedule of ownership orders: Werahiko Pereme (1947), Matiu Werahiko Pereme (1955), Taniora Taniora’s 1.667 to Maria Mandy and Ripeka Rose Rihari (1962)",
   "blocks_recorded": [
    "Waihapa 2B4B"
   ],
   "block_ids": [
    "29484"
   ],
-  "record_date": "",
+  "record_date": "1962-03-16",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 36/144; N 83/103; N 88/126",
+  "pages": 2,
   "page_range": "",
   "file_name": "Waihapa_2B4B_Historic_ownership_schedule_Document-1493032.pdf",
   "drive_id": "1CIRxbt7P-8hn58RIFyJm47y8_pR7oMJp",
   "file_size": 382536,
   "url": "https://drive.google.com/file/d/1CIRxbt7P-8hn58RIFyJm47y8_pR7oMJp/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Typed and copied schedule (two copies) for Waihapa 2B4B (4a 0r 16.5p; 10.000 shares): Werahiko Pereme 1.994 under the 1947 vesting order; his interest to Matiu Werahiko Pereme (N 83/103, 9 Sep 1955); Taniora Taniora (list 20, 1.667; N 88/126, 16 Mar 1962) → Maria Mandy Rihari @ Mrs Rapana (.632) and Ripeka Rose Rihari @ Mrs Conrad (1.035).",
+  "names": [
+   {
+    "name": "Taniora Taniora",
+    "role": "deceased owner 1.667 (1962)",
+    "sex": "m",
+    "tupuna_id": "T091",
+    "confidence": "confirmed",
+    "note": "= Manga Taniora Rihari"
+   },
+   {
+    "name": "Maria Mandy Rihari @ Mrs Rapana",
+    "role": "successor .632",
+    "sex": "f",
+    "tupuna_id": "T093",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ripeka Rose Rihari @ Mrs Conrad",
+    "role": "successor 1.035",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Werahiko Pereme",
+    "role": "owner 1.994 (1947)",
+    "sex": "m",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
