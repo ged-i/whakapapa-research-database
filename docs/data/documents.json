@@ -128715,8 +128715,20 @@
   "url": "https://drive.google.com/file/d/1VHyVTor2yY9AXqv198b58DPpd5IQrckx/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Te Pupuke J1 (2,000 m²; 1 share): the sole owner under the 1988 partition transferred to himself and a second person jointly (30 Mar 1989). Recent owners, not named. Te Pupuke J1 remained Māori land in 1989.",
-  "names": [],
+  "summary": "Te Pupuke J1 (2,000 m²; 1 share), created by the partition order of 21 Dec 1988 and vested in Jacob John Adams (m) solely. Jacob John Adams (list no. 1; R11/1137, C.056139.3, order J.F.H./64, 30 Mar 1989) → Jacob John Adams and Anne Philomena Adams jointly (joint family home). Te Pupuke J1 was still Māori land in 1989.",
+  "names": [
+   {
+    "name": "Jacob John Adams",
+    "role": "sole owner 1988; joint owner 1989",
+    "sex": "m",
+    "shares": "1.000"
+   },
+   {
+    "name": "Anne Philomena Adams",
+    "role": "joint owner 1989",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128746,8 +128758,14 @@
   "url": "https://drive.google.com/file/d/1wopLGXzrzdUT6-r7SYyiapR56Si2TAY3/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Te Pupuke J1 was created by the partition order of 21 Dec 1988 (2,000 m²) and vested in one recent owner solely (not named here; post-1960 owner not in the database). Bears on discrepancy D031/Te Pupuke J (the 1911 sale vs the 1949 succession): this part of Te Pupuke J remained Māori land into 1988.",
-  "names": [],
+  "summary": "Te Pupuke J1 was created by the partition order of 21 Dec 1988 (2,000 m²) and vested in Jacob John Adams (m) solely. This bears on D031 (Te Pupuke J, the 1911 sale vs the 1949 succession): this part of Te Pupuke J was still Māori land in 1988.",
+  "names": [
+   {
+    "name": "Jacob John Adams",
+    "role": "sole owner 1988",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -128839,7 +128857,7 @@
   "url": "https://drive.google.com/file/d/1ALII8bwrY_MvLxTnaSlD8BcauokQKxhu/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Owners after the partition of 21 Dec 1988: (1) Ani Wiremu Tangata 3.333; (2) Charlie Arama .083; (3) Andrew Arama .083; (4) Hana Wano .083; (5) Kena Arama .083; (6) Lucy Arama .083; (7) Mereana Whitinui 1.667; (8) Makura Arama .083; (9) Mike Arama .083; (10) Nick Adams .083; (11) Nora Pearson .167; (12) Oliver Wano .167; (13) Pecora(?) Arama .223; (14) Peti or Betty or Erihapeti Arama or Hori .083?; (15) Toetoe Whitinui 1.667; (16) John Jacob Adams 1.207 — total 9.178. So in 1988 Te Pupuke J Residue was still held in the 1949 shares (Ani and Peti 1/3 between them, Mereana and Toetoe 1/6 each), with Peti’s line partly succeeded to by her Arama/Adams/Wano grandchildren. Toetoe Whitinui (deceased) → his widow for life with remainder to nine Whitinui children (2 Aug 1990; recent, not named). Makura Arama or Makura Albert Cassidy Arama (deceased) → executors (1993), then three successors — Christine Anne Arama 0.028, Hannah Margaret Adams 0.028 and Jason Arama 0.027 (list nos. 19–21). Relevant to the 2026 succession: Ani Wiremu Tangata’s 3.333 was still in her name. Recent owners outside the database not named.",
+  "summary": "Owners after the partition of 21 Dec 1988: (1) Ani Wiremu Tangata 3.333; (2) Charlie Arama .083; (3) Andrew Arama .083; (4) Hana Wano .083; (5) Kena Arama .083; (6) Lucy Arama .083; (7) Mereana Whitinui 1.667; (8) Makura Arama .083; (9) Mike Arama .083; (10) Nick Adams .083; (11) Nora Pearson .167; (12) Oliver Tane .167; (13) Petera Arama .223; (14) Peti or Betty or Erihapeti Arama or Hori .083?; (15) Toetoe Whitinui 1.667; (16) John Jacob Adams 1.207 — total 9.178. So in 1988 Te Pupuke J Residue was still held in the 1949 shares (Ani and Peti 1/3 between them, Mereana and Toetoe 1/6 each), with Peti’s line partly succeeded to by her Arama/Adams/Wano grandchildren. Toetoe Whitinui (deceased; list no. 15, 1.667; 33 Whakatāne 50, s 78A/67, 2 Aug 1990) → no. 17 Nellie Matia, for life or widowhood, with remainder equally to William Waenga, Joyce, Margaret, Maggie, Whiti, Joe, Elizabeth and Corrine Whitinui, and Bella Mae. Makura Arama or Makura Albert Cassidy Arama (deceased; list no. 8, .083; 8 RGTO 120, s 81/67) → Christine Anne Arama and Devon Ellis McDonald as executors (20 Apr 1993), then three successors — Christine Anne Arama 0.028, Hannah Margaret Adams 0.028 and Jason Arama 0.027 (list nos. 19–21). Relevant to the 2026 succession: Ani Wiremu Tangata’s 3.333 was still in her name.",
   "names": [
    {
     "name": "Ani Wiremu Tangata",
@@ -128918,6 +128936,60 @@
     "tupuna_id": "T069",
     "confidence": "confirmed",
     "note": "list no. 20"
+   },
+   {
+    "name": "Nellie Matia",
+    "role": "life interest 1990",
+    "sex": "f"
+   },
+   {
+    "name": "William Waenga Whitinui",
+    "role": "remainderman 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Joyce Whitinui",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Margaret Whitinui",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Maggie Whitinui",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Whiti Whitinui",
+    "role": "remainderman 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Joe Whitinui",
+    "role": "remainderman 1990",
+    "sex": "m"
+   },
+   {
+    "name": "Elizabeth Whitinui",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Corrine Whitinui",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Bella Mae",
+    "role": "remainderman 1990",
+    "sex": "f"
+   },
+   {
+    "name": "Devon Ellis McDonald",
+    "role": "executor of Makura Arama 1993"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -128949,7 +129021,7 @@
   "url": "https://drive.google.com/file/d/1VNgTG7UBsZgdbaRVWIyduaar9Prp2sLv/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Owners as at 20 Jul 1949: (1) Ani Wiremu Tangata F(d) 3.333; (2) Mereana Whitinui 1.667; (3) Peti Wiremu Tangata 3.333; (4) Toetoe Whitinui 1.667. Peti, entered as “Peti or Whare(?) Arama Taniora or Peti Wiremu Tangata” (list 3, 3.333), succeeded by order under s 136/53 dated 7 Jul 1981 by 27 successors (mostly 1/40 each — her Adams, Arama, Wano, Tane, Moses and other grandchildren; recent, not named). From 1985 a series of s 213 vesting orders consolidated many of these small shares in one recent owner. Confirms that Peti Wiremu Tangata was known as Peti Arama Taniora (wife of Arama Taniora, T002), and that Ani’s 3.333 remained unsucceeded (she is marked deceased).",
+  "summary": "Te Pupuke J (Residue) (6a 3r 10.7p = 2.7586 ha; 10 shares). Owners as at 20 Jul 1949: (1) Ani Wiremu Tangata F(d) 3.333; (2) Mereana Whitinui 1.667; (3) Peti Wiremu Tangata 3.333; (4) Toetoe Whitinui 1.667. Peti, entered as 'Peti or Whare(?) Arama Taniora or Peti Wiremu Tangata' (list no. 3, 3.333; KT2/146, s 136/53, 7 Jul 1981), was succeeded by 27 people: at 1/40 (.083) — 5 Peter Adams, 6 Joseph Adams, 7 Nick Adams (address unknown), 8 Albert Adams, 9 Maria Moses, 10 William Adams, 11 Sarah Waikato, 12 Jacob Adams, 13 Kena Arama (address unknown), 14 Peti or Betty or Erihapeti Arama or Hori, 15 Andrew Arama, 16 Hana Wano, 17 Makura Arama, 18 Charlie Arama, 19 Lucy Arama and 20 Mike Arama; at 1/15 (.223) — 21 Petera Arama, 22 Fanny Toetoe and 23 Te Awe Herewini; at 1/20 (.167) — 24 Violet Rapana, 25 Oliver Tane, 26 Nora Pearson, 27 Mavis Masutama, 28 Annie Teresa Waipouri, 29 Hinemoa Elsie Adams, 30 Rosie Vakapuna and 31 Hongi Hika Adams. In 1985–86 (AT17/132 and 164; s 213/53 vesting orders, 25–27 Nov 1985) the shares of Sarah Waikato, Violet Rapana, Hongi Hika Adams, Albert Adams, Hinemoa Adams, Te Awe Herewini, Annie Teresa Waipouri, Maria Moses, Fanny Toetoe, William Adams, Joseph Adams, Rosie Vakapuna, Mavis Masutama and Peter Adams were vested in Jacob John Adams, bringing him to 2.029 (nos. 32–45; entered 1986–87). This confirms that Peti Wiremu Tangata was known as Peti Arama Taniora (wife of Arama Taniora, T002), and that Ani's 3.333 was never succeeded (she is marked deceased). The groupings reflect Peti's children's lines: 1/40 each to the children of Mane (Adams) and of Wiremu (Arama), 1/15 each to Taitimu's line, and 1/20 each to another line.",
   "names": [
    {
     "name": "Ani Wiremu Tangata",
@@ -128978,6 +129050,172 @@
     "sex": "m",
     "tupuna_id": "T086",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Peter Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Joseph Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Nick Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Albert Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Maria Moses",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".083"
+   },
+   {
+    "name": "William Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Sarah Waikato",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".083"
+   },
+   {
+    "name": "Jacob John Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": "2.029"
+   },
+   {
+    "name": "Kena Arama",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Peti or Betty or Erihapeti Arama or Hori",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".083"
+   },
+   {
+    "name": "Andrew Arama",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Hana Wano",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".083"
+   },
+   {
+    "name": "Charlie Arama",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Lucy Arama",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".083"
+   },
+   {
+    "name": "Mike Arama",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".083"
+   },
+   {
+    "name": "Petera Arama",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".223"
+   },
+   {
+    "name": "Fanny Toetoe",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".223"
+   },
+   {
+    "name": "Te Awe Herewini",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".223"
+   },
+   {
+    "name": "Violet Rapana",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".167"
+   },
+   {
+    "name": "Oliver Tane",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".167"
+   },
+   {
+    "name": "Nora Pearson",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".167"
+   },
+   {
+    "name": "Mavis Masutama",
+    "role": "successor to Peti 1981",
+    "sex": "f",
+    "shares": ".167"
+   },
+   {
+    "name": "Hongi Hika Adams",
+    "role": "successor to Peti 1981",
+    "sex": "m",
+    "shares": ".167"
+   },
+   {
+    "name": "Makura Arama",
+    "role": "successor to Peti 1981",
+    "tupuna_id": "T065",
+    "confidence": "confirmed",
+    "shares": ".083"
+   },
+   {
+    "name": "Annie Teresa Waipouri",
+    "role": "successor to Peti 1981",
+    "tupuna_id": "T124",
+    "confidence": "confirmed",
+    "shares": ".167"
+   },
+   {
+    "name": "Hinemoa Elsie Adams",
+    "role": "successor to Peti 1981",
+    "tupuna_id": "T123",
+    "confidence": "confirmed",
+    "shares": ".167"
+   },
+   {
+    "name": "Rosie Vakapuna",
+    "role": "successor to Peti 1981",
+    "tupuna_id": "T122",
+    "confidence": "confirmed",
+    "shares": ".167"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
