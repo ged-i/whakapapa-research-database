@@ -126054,27 +126054,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Te Pupuke J1",
-  "title": "Te Pupuke J1 — list of owners (Pātaka Whenua doc 1285470)",
+  "title": "Te Pupuke J1 — schedule of ownership orders from the 21 Dec 1988 partition; 1989 transfer to joint owners",
   "blocks_recorded": [
    "Te Pupuke J1"
   ],
   "block_ids": [
    "30672"
   ],
-  "record_date": "",
+  "record_date": "1989-03-30",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Te_Pupuke_J1_Historic_ownership_schedule_Document-1285470.pdf",
   "drive_id": "1VHyVTor2yY9AXqv198b58DPpd5IQrckx",
   "file_size": 260323,
   "url": "https://drive.google.com/file/d/1VHyVTor2yY9AXqv198b58DPpd5IQrckx/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Te Pupuke J1 (2,000 m²; 1 share): the sole owner under the 1988 partition transferred to himself and a second person jointly (30 Mar 1989). Recent owners, not named. Te Pupuke J1 remained Māori land in 1989.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -126085,27 +126085,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Te Pupuke J1",
-  "title": "Te Pupuke J1 — list of owners (Pātaka Whenua doc 1506529)",
+  "title": "Te Pupuke J1 — partition order dated 21 Dec 1988 (2,000 m²): one owner, sole",
   "blocks_recorded": [
    "Te Pupuke J1"
   ],
   "block_ids": [
    "30672"
   ],
-  "record_date": "",
+  "record_date": "1988-12-21",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Te_Pupuke_J1_Historic_ownership_schedule_Document-1506529.pdf",
   "drive_id": "1wopLGXzrzdUT6-r7SYyiapR56Si2TAY3",
   "file_size": 159224,
   "url": "https://drive.google.com/file/d/1wopLGXzrzdUT6-r7SYyiapR56Si2TAY3/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Te Pupuke J1 was created by the partition order of 21 Dec 1988 (2,000 m²) and vested in one recent owner solely (not named here; post-1960 owner not in the database). Bears on discrepancy D031/Te Pupuke J (the 1911 sale vs the 1949 succession): this part of Te Pupuke J remained Māori land into 1988.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -134693,28 +134693,57 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pokaka",
-  "title": "Pokaka A — list of owners (Pātaka Whenua doc 1285988)",
+  "title": "Pokaka A (49a 3r 35p = 20.2216 ha; 19 shares) — compiled list of owners as at 1 Nov 1961 (50 owners) and orders to 1997",
   "blocks_recorded": [
    "Pokaka A"
   ],
   "block_ids": [
    "30694"
   ],
-  "record_date": "",
+  "record_date": "1961-11-01",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 13,
   "page_range": "",
   "file_name": "Pokaka_A_Historic_ownership_schedule_Document-1285988.pdf",
   "drive_id": "11MnPggWsVLOmDDPcFligH4MclWrHLcHw",
   "file_size": 2622911,
   "url": "https://drive.google.com/file/d/11MnPggWsVLOmDDPcFligH4MclWrHLcHw/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Compiled list of 50 owners as at 1 Nov 1961 (19.000 shares) with a 1962 duplicate schedule and orders to 1997 (list nos. 51–114). Our whānau on the 1961 list: no. 2 Ani Wiremu Tangata F(d) .333 (marked deceased); no. 35 Peti Wiremu Tangata F .333; no. 44 Toetoe Whitinui M .167; no. 26 Mereana Whitinui F .167 — the 1949 succession to Tura Wiremu (doc 1475672). No later order is entered for Ani’s or Peti’s .333 (both still in their names on this schedule). Toetoe Whitinui (list 44) was later succeeded by one successor (Te Whakatohea/order 1991; recent, not named) — so Toetoe Whitinui died before 1991. Other owners (Rurawhe, Toetoe, Manuera Wiripo, Tau Hapa, Tuta Rewha, Hone Hemi, Kowhai/Tangiwai, Mita Mio, Hawkins, Reweti/Downes families) not itemised.",
+  "names": [
+   {
+    "name": "Ani Wiremu Tangata",
+    "role": "owner .333 (1961, marked deceased)",
+    "sex": "f",
+    "tupuna_id": "T085",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peti Wiremu Tangata",
+    "role": "owner .333 (1961)",
+    "sex": "f",
+    "tupuna_id": "T004",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toetoe Whitinui",
+    "role": "owner .167 (1961); deceased by 1991",
+    "sex": "m",
+    "tupuna_id": "T086",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Whitinui",
+    "role": "owner .167 (1961)",
+    "sex": "f",
+    "tupuna_id": "T087",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -134807,28 +134836,78 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pokaka",
-  "title": "Pokaka A — list of owners (Pātaka Whenua doc 1475672)",
+  "title": "Pokaka A (49a 2r 35p; 19 shares) — schedule of ownership orders 1932–1961, list nos. 20–73: includes Tura Wiremu (list no. 17, 1 share) to Ani, Peti, Toetoe and Mereana (20 Jul 1949)",
   "blocks_recorded": [
    "Pokaka A"
   ],
   "block_ids": [
    "30694"
   ],
-  "record_date": "",
+  "record_date": "1949-07-20",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 77/397",
+  "pages": 4,
   "page_range": "",
   "file_name": "Pokaka_A_Historic_ownership_schedule_Document-1475672.pdf",
   "drive_id": "1ynqGXlc8doq2qp90jAg1EI4xsOft8M-E",
   "file_size": 1202053,
   "url": "https://drive.google.com/file/d/1ynqGXlc8doq2qp90jAg1EI4xsOft8M-E/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Pokaka A (49a 2r 35p; 19.000 shares), schedule of ownership orders. Includes: transferor TURA WIREMU, list no. 17, 1.000 share, N 77/397, order 20 Jul 1949 → (61) Ani Wiremu Tangata f 1/3 .333, (62) Peti f 1/3 .333, (63) Toetoe Whitinui m 1/6 .167, (64) Mereana f 1/6 .167. Mereana Paora, list no. 6, 1.000 → Moana Mita Mio (27 Sep 1957, N 84/338). Harata Hongi (Mrs Davis), list no. 5, 1.000 → Māori Trustee → Ani Mei Hapa (1958). Others: Kati Poni, Moeke Tau, Raiha Reweti (Mrs Downes), Mita Mio, Wini Tau, Hone Tame (Rurawhe), Riteti Toetoe, Hera Moki Taniwha, Brittania Downes, Tame Manuera Wiripo, Noki Tuaunu, Waina Keti Poni, Peipi Poni, Ngaronoa Ngaro Mio, Hau Toetoe. Confirms the deceased in the 1949 order on this block as Tura Wiremu (D035).",
+  "names": [
+   {
+    "name": "Tura Wiremu",
+    "role": "owner list no. 17, 1.000 share; succession 20 Jul 1949",
+    "sex": "f",
+    "tupuna_id": "T007",
+    "confidence": "likely"
+   },
+   {
+    "name": "Ani Wiremu Tangata",
+    "role": "successor .333 (list 61)",
+    "sex": "f",
+    "tupuna_id": "T085",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peti (Wiremu Tangata)",
+    "role": "successor .333 (list 62)",
+    "sex": "f",
+    "tupuna_id": "T004",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toetoe Whitinui",
+    "role": "successor .167 (list 63)",
+    "sex": "m",
+    "tupuna_id": "T086",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana (Whitinui)",
+    "role": "successor .167 (list 64)",
+    "sex": "f",
+    "tupuna_id": "T087",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Paora",
+    "role": "owner list no. 6, 1.000; succeeded 1957",
+    "sex": "f",
+    "tupuna_id": "T090",
+    "confidence": "possible"
+   },
+   {
+    "name": "Harata Hongi (Mrs Davis)",
+    "role": "owner list no. 5, 1.000",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "possible"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
