@@ -119079,7 +119079,7 @@
   "url": "https://drive.google.com/file/d/1A0p48q_nkLptTcAk5Nxw4fjJSvv1PGlW/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Typed copy of the 16 Mar 1962 compiled list of 33 owners (same as doc 1439359) followed by later orders. From the late 1960s many shares were converted and vested in the Māori Trustee (s 137/53 and s 152/53), including those of Maria Mandy Rihari @ Mrs Rapana (1968), Hemoata Hoera Hemi (1970), Arihia Wirihana Tomo (1971) and Hera Ritete (1972), with the Māori Trustee’s holdings then sold to a single private purchaser (1972–1973); Te Werahiko Pereme Kini’s share passed to Matiu Pereme (1971). Pages 4–9 continue the later dealings and are not itemised here (post-1960 owners not already in the database are not named). SECOND PASS: Searched in full (text layer, 9 pages): the Arama Taniora children (Mio, Peepi, Raiha, Rirena, etc.), Rihari Taniora and Mita Heremaia Kingi as already recorded. (Typed-list OCR can miss a garbled name; handwritten pages, if any, were not OCR-searchable.)",
+  "summary": "Typed copy of the 16 Mar 1962 compiled list of 33 owners (same as doc 1439359) followed by later orders. From the late 1960s many shares were converted and vested in the Māori Trustee (s 137/53 and s 152/53), including those of Maria Mandy Rihari @ Mrs Rapana (1968), Hemoata Hoera Hemi (1970), Arihia Wirihana Tomo (1971) and Hera Ritete (1972), with the Māori Trustee’s holdings then sold to a single private purchaser (1972–1973); Te Werahiko Pereme Kini’s share passed to Matiu Pereme (1971). Pages 4–9 (schedule of ownership orders, 1973–1988), read in full: (1) Transfers to Wikitoria Nankivell (f), 1973 (KT8/110, 167; s 213/53, 16 Jul and 8 Oct 1973), of the shares of Moki Hetaraka Taniora (.511), Hoana Hetaraka Taniora (.510), Te Hape or Hone Hetaraka Taniora and Mautini Wirihana Tomo (1.304), Te Kui or Marara Hetaraka Taniora, Mita Heremaia Kingi and Himi Hetaraka Taniora (2.806), Tupakongia Heremaia Kingi (1.785) and Matiu Pereme (.893), bringing her to 18.127. (2) Wikitoria Nankivell (deceased; RW1/275, 23 Dec 1974) → Hector Clarke Nankivell as administrator; then (KL9/30, 17 Mar 1975) → Mary Tangiwai Kare(?) and Anne Forsdyke(?) 1/2 each (18.127; partly struck; an s 452/53 application was lodged in 1984). (3) Ngatoka Hii Taniora (.595; AT6/383–4, SVO 28 Apr 1975) → Hare Hare Atama or Charles Adams, solely. (4) Hauraki Hii Taniora (.595; KT9/171, 1 Aug 1975) → Hilda Elizabeth Shepherd, solely. (5) Puti Hetaraka Taniora or Puti Hetaraka (.510; KT9/304–5, SVO 9 Feb 1976) → Jim Peters (m), solely. (6) Erina Taniora or Erina Hii Taniora (.595; SVO 18 Jan 1977) → Christopher Witana (m, b. 1961), solely. (7) Meri Mane Tarapatiki (.893; AT8/284–5, SVO 22 Nov 1976) → Hoana Korina (f), solely. (8) Taitimu Arama or Taitimu (Wereta) Arama Taniora or Tim Adams (.446; RW2/283, order 81/67, 9 Oct 1979) → Annie Theresa Waipouri as executrix; then (RW2/312, 81A/67, 18 Apr 1980) → Rosie Adams .149, Hinemoa Adams .149 and Annie Theresa Waipouri .148, equally. (9) Wiremu Arama or Wiremu Arama Taniora (.447; AT12/232–3, order 136/53, 1 Jul 1981) → Betty or Erihapeti Arama or Hori, solely. (10) Mama Hii Taniora (.595; KT19/333, order 213/53, 2 Aug 1982) → Hilda Elizabeth Shepherd, solely (now 4.762 in total). (11) Mane Arama Taniora or Mane Arama or Monday Adams (.447; AT14/353, order 136/53, 25 Mar 1983) → Sarah Waikato (f), William Adams, Peter Moses Adams, Joseph Adams, Nicholas Adams, Maria Moses (f), Albert Adams and Jacob Adams, equally (.056 each; Peter .055). (12) Pera Hetaraka Taniora (.510; Whanganui 150/10, s 136/53, 16 Apr 1986) → Mary Veronica Hape, Bella Barbara Roycroft, Irene Bernadette Manuel, Amiria Teresa Nitana(?), Elizabeth Therese Popata, Anita Maria Baker, James Julian Peters, Andrew Richard Michael Peters, Rose Marie McDonald, Benedict John Peters, Joseph Anthony Peters and Dorothy Peters, 1/12 each (.043/.042). (13) Hare Atama or Charles Adams (.595; 1 AT 239, order 378A/67, 18 Mar 1987) → Iritana Adams (f), solely; Iritana Edith Adams (list no. 82, .595; 13 AT 70, s 213/53, 19 Mar 1988) → Christopher R. Adams (m), solely (entered 1998). Otangaroa 1C3B1 is one of the five blocks Betty took under the 1981 whānau arrangement (direct_line.json: 'left').",
   "names": [
    {
     "name": "Maria Mandy Rihari @ Mrs Rapana",
@@ -119092,6 +119092,243 @@
     "role": "owner .893, deceased; succession 2 Aug 1971",
     "tupuna_id": "T110",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Wikitoria Nankivell",
+    "role": "transferee 1973 (18.127); deceased 1974",
+    "sex": "f",
+    "shares": "18.127"
+   },
+   {
+    "name": "Hector Clarke Nankivell",
+    "role": "administrator 1974",
+    "sex": "m"
+   },
+   {
+    "name": "Mary Tangiwai Kare(?)",
+    "role": "vestee 1975 (1/2)",
+    "sex": "f"
+   },
+   {
+    "name": "Anne Forsdyke(?)",
+    "role": "vestee 1975 (1/2)",
+    "sex": "f"
+   },
+   {
+    "name": "Hare Hare Atama or Charles Adams",
+    "role": "successor 1975 (Ngatoka Hii Taniora)",
+    "sex": "m",
+    "shares": ".595"
+   },
+   {
+    "name": "Hilda Elizabeth Shepherd",
+    "role": "successor 1975 and 1982",
+    "sex": "f",
+    "shares": "4.762"
+   },
+   {
+    "name": "Jim Peters",
+    "role": "successor 1976 (Puti Hetaraka Taniora)",
+    "sex": "m",
+    "shares": ".510"
+   },
+   {
+    "name": "Christopher Witana",
+    "role": "successor 1977 (Erina Hii Taniora)",
+    "sex": "m",
+    "shares": ".595"
+   },
+   {
+    "name": "Hoana Korina",
+    "role": "successor 1976 (Meri Mane Tarapatiki)",
+    "sex": "f",
+    "shares": ".893"
+   },
+   {
+    "name": "Taitimu Arama or Tim Adams",
+    "role": "deceased by 1979",
+    "sex": "m",
+    "shares": ".446",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Annie Theresa Waipouri",
+    "role": "executrix; successor 1980",
+    "sex": "f",
+    "shares": ".148",
+    "tupuna_id": "T124",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rosie Adams",
+    "role": "successor 1980",
+    "sex": "f",
+    "shares": ".149",
+    "tupuna_id": "T122",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hinemoa Adams",
+    "role": "successor 1980",
+    "sex": "f",
+    "shares": ".149",
+    "tupuna_id": "T123",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama Taniora",
+    "role": "deceased; succeeded 1981",
+    "sex": "m",
+    "shares": ".447",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Betty or Erihapeti Arama or Hori",
+    "role": "successor 1981",
+    "sex": "f",
+    "shares": ".447"
+   },
+   {
+    "name": "Mane Arama Taniora or Monday Adams",
+    "role": "deceased; succeeded 1983",
+    "sex": "m",
+    "shares": ".447",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Sarah Waikato",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "f",
+    "shares": ".056"
+   },
+   {
+    "name": "William Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".056"
+   },
+   {
+    "name": "Peter Moses Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".055"
+   },
+   {
+    "name": "Joseph Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".056"
+   },
+   {
+    "name": "Nicholas Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".056"
+   },
+   {
+    "name": "Maria Moses",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "f",
+    "shares": ".056"
+   },
+   {
+    "name": "Albert Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".056"
+   },
+   {
+    "name": "Jacob Adams",
+    "role": "successor 1983 (Mane Arama Taniora)",
+    "sex": "m",
+    "shares": ".056"
+   },
+   {
+    "name": "Mary Veronica Hape",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Bella Barbara Roycroft",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Irene Bernadette Manuel",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Amiria Teresa Nitana",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Elizabeth Therese Popata",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Anita Maria Baker",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "James Julian Peters",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "m",
+    "shares": "1/12"
+   },
+   {
+    "name": "Andrew Richard Michael Peters",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "m",
+    "shares": "1/12"
+   },
+   {
+    "name": "Rose Marie McDonald",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Benedict John Peters",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "m",
+    "shares": "1/12"
+   },
+   {
+    "name": "Joseph Anthony Peters",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "m",
+    "shares": "1/12"
+   },
+   {
+    "name": "Dorothy Peters",
+    "role": "successor 1986 (Pera Hetaraka Taniora)",
+    "sex": "f",
+    "shares": "1/12"
+   },
+   {
+    "name": "Iritana Edith Adams",
+    "role": "successor 1987; deceased by 1988",
+    "sex": "f",
+    "shares": ".595"
+   },
+   {
+    "name": "Christopher R. Adams",
+    "role": "successor 1988",
+    "sex": "m",
+    "shares": ".595"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -120739,8 +120976,87 @@
   "url": "https://drive.google.com/file/d/1NUleuPaHkyMbvgzf5Lq9mSR0rBvOf31D/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Partition order 17 Aug 1917 (0.8093 ha; 120 shares): twelve recent owners of the Johnson family at 10.000 each (1994), with a 1996 executorship and transfer. No names of our tupuna; recent owners not itemised.",
-  "names": [],
+  "summary": "Owhata A (partition order 17 Aug 1917; 0.8093 ha; 120 shares), register dated 20 May 1994. Twelve owners at 10.000 each: Ena Anne Cairns, Sonny Wiremu Johnson, Lorraine Smith, Jack Hiriwa Johnson, Hiri William Johnson, Angela Ngahuia Heremaia, Miriana White, Ada Toia, Hera George, Nellie Hemoata Johnson, Colin Johnson and Robin Te Uwhinga Johnson. Nellie Hemoata Johnson (deceased; list no. 10; 9 RGTO 6, s 81/67, 14 Aug 1996) → Hiri William Johnson and Colin Johnson as executors of her estate (no. 13), then by transfer from the executors → no. 14 John Stacy Richard Johnson (10.000). No names of our tupuna.",
+  "names": [
+   {
+    "name": "Ena Anne Cairns",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Sonny Wiremu Johnson",
+    "role": "owner 1994",
+    "sex": "m",
+    "shares": "10.000"
+   },
+   {
+    "name": "Lorraine Smith",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Jack Hiriwa Johnson",
+    "role": "owner 1994",
+    "sex": "m",
+    "shares": "10.000"
+   },
+   {
+    "name": "Hiri William Johnson",
+    "role": "owner 1994; executor",
+    "sex": "m",
+    "shares": "10.000"
+   },
+   {
+    "name": "Angela Ngahuia Heremaia",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Miriana White",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Ada Toia",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Hera George",
+    "role": "owner 1994",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Nellie Hemoata Johnson",
+    "role": "owner 1994 (deceased by 1996)",
+    "sex": "f",
+    "shares": "10.000"
+   },
+   {
+    "name": "Colin Johnson",
+    "role": "owner 1994; executor",
+    "sex": "m",
+    "shares": "10.000"
+   },
+   {
+    "name": "Robin Te Uwhinga Johnson",
+    "role": "owner 1994",
+    "sex": "m",
+    "shares": "10.000"
+   },
+   {
+    "name": "John Stacy Richard Johnson",
+    "role": "transferee 1996",
+    "sex": "m",
+    "shares": "10.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -121328,8 +121644,15 @@
   "url": "https://drive.google.com/file/d/1CqHikh853Y8qkDq0MoNzp6UaPZRVHsve/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Paihia 1D1B1 was created by partition order of 11 Dec 1992 (8,479 m²; 10.490 shares) and vested in one recent owner (not named here). No historical names.",
-  "names": [],
+  "summary": "Paihia 1D1B1 was created by the partition order of 11 Dec 1992 (8,479 m²; 10.490 shares). Owner as at 11 Dec 1992: Thomas Matthew Waipouri, solely (10.490). No historical names.",
+  "names": [
+   {
+    "name": "Thomas Matthew Waipouri",
+    "role": "sole owner 1992",
+    "sex": "m",
+    "shares": "10.490"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123481,8 +123804,15 @@
   "url": "https://drive.google.com/file/d/1RK7h67M1pHyPvBxSEtSMWilyMOZC8x58/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Pakinga C1A was created by the partition order of 14 Aug 1989 (9,650 m²; 10.000 shares) and vested in a single recent owner (not named). No historical names.",
-  "names": [],
+  "summary": "Pakinga C1A was created by the partition order of 14 Aug 1989 (9,650 m²; 10.000 shares) and vested in Haare Williams (m) solely (10.000). No historical names.",
+  "names": [
+   {
+    "name": "Haare Williams",
+    "role": "sole owner 1989",
+    "sex": "m",
+    "shares": "10.000"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123543,7 +123873,7 @@
   "url": "https://drive.google.com/file/d/16Ot3V_b0QYF98MpDC-88JEgi5uvbu-HD/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Pakinga C1B after the partition order of 14 Aug 1989 (3.8721 ha; 8.001 shares): 15 owners, mainly Arapeta Peri Paraihe’s nine children (Alfred, Annette, Anthony, Frances, Henry, Jane Takurua, John, Richard and Wiremu Peri (Paraihe), .247 each, Wiremu .555), Robert James Perry (.555) and Lila May Perry or Mrs John Klaricich (.556), Wiremu Pirini (1.334), Ani Ranier Campbell (1.111), Heke Toro Henare Hamahona (1.111; to a whānau trust, 1997) and a life interest with remainders. Recent owners outside the database not itemised.",
+  "summary": "Pakinga C1B after the partition order of 14 Aug 1989 (3.8721 ha; 8.001 shares), 15 owners: 1 Ani Ranier Campbell 1.111; 2 Alfred, 3 Annette, 4 Anthony and 5 Frances Peri (Paraihe) .247 each; 6 Heke Toro Henare Hamahona 1.111; 7 Henry Peri (Paraihe) .247; 8 Iris Rose Samson for a life interest (1.112), with remainder to Raymond, Dennis, Isabel, Vivienne Frances, Mary, Lesley Noel, Catherine, Anthony, Iris Rose (jnr) and Margaret Samson; 9 Jane Takurua .247; 10 John Peri (Paraihe) .246; 11 Lila May Perry or Mrs John Klaricich .556; 12 Richard Peri (Paraihe) .247; 13 Robert James Perry .555; 14 Wiremu Peri (Paraihe) .247; 15 Wiremu Pirini 1.334. Heke Toro Henare Hamahona (list no. 6, 1.111) → no. 16 Heke Toro Henare Hamahona Whānau Trust (s 214/93 and 222/93, 1997), with Kenneth John Samson, Wayne Christopher Samson and Ivan Douglas Samson as trustees. Arapeta Peri Paraihe's children hold here (the Peri line, not Hannah's direct line).",
   "names": [
    {
     "name": "Robert James Perry",
@@ -123604,6 +123934,103 @@
     "role": "owner .246",
     "tupuna_id": "T079",
     "confidence": "confirmed"
+   },
+   {
+    "name": "Ani Ranier Campbell",
+    "role": "owner 1989",
+    "sex": "f",
+    "shares": "1.111"
+   },
+   {
+    "name": "Heke Toro Henare Hamahona",
+    "role": "owner 1989 (deceased by 1997)",
+    "sex": "m",
+    "shares": "1.111"
+   },
+   {
+    "name": "Iris Rose Samson",
+    "role": "life interest 1989",
+    "sex": "f",
+    "shares": "1.112"
+   },
+   {
+    "name": "Raymond Samson",
+    "role": "remainderman"
+   },
+   {
+    "name": "Dennis Samson",
+    "role": "remainderman"
+   },
+   {
+    "name": "Isabel Samson",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Vivienne Frances Samson",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Mary Samson",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Lesley Noel Samson",
+    "role": "remainderman"
+   },
+   {
+    "name": "Catherine Samson",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Anthony Samson",
+    "role": "remainderman",
+    "sex": "m"
+   },
+   {
+    "name": "Iris Rose Samson (Jnr)",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Margaret Samson",
+    "role": "remainderman",
+    "sex": "f"
+   },
+   {
+    "name": "Lila May Perry or Mrs John Klaricich",
+    "role": "owner 1989",
+    "sex": "f",
+    "shares": "0.556"
+   },
+   {
+    "name": "Wiremu Pirini",
+    "role": "owner 1989",
+    "sex": "m",
+    "shares": "1.334"
+   },
+   {
+    "name": "Heke Toro Henare Hamahona Whānau Trust",
+    "role": "vestee 1997",
+    "shares": "1.111"
+   },
+   {
+    "name": "Kenneth John Samson",
+    "role": "trustee 1997",
+    "sex": "m"
+   },
+   {
+    "name": "Wayne Christopher Samson",
+    "role": "trustee 1997",
+    "sex": "m"
+   },
+   {
+    "name": "Ivan Douglas Samson",
+    "role": "trustee 1997",
+    "sex": "m"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
