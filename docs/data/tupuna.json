@@ -12935,6 +12935,17 @@
         "documents": "1374249; 1428337",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "RN002",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "—",
+        "proposed": "died before 13 Feb 1992 (her will was proved at Auckland on that date; Waikukupa D1 passed under it)",
+        "evidence": "Waikukupa D1 memorial schedule",
+        "documents": "1428399",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
