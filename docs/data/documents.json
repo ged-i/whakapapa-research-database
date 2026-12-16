@@ -126748,26 +126748,56 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Waihapa",
-  "title": "Waihapa 2B — list of owners (Pātaka Whenua doc 1492786)",
+  "title": "Waihapa No 2B — succession schedule: Maata Uruoa alias Mata Paora (d. 1904) to Waikere Heke, Rika Heke and Taniora Rihari (1909); Rika Heke (1932)",
   "blocks_recorded": [
    "Waihapa 2B"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
+  "record_date": "1909-11-30",
+  "effective_date": "1904",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 58/219",
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B_Historic_ownership_schedule_Document-1492786.pdf",
   "drive_id": "1X6Qel6xOXlKQo2j8V1N0habqy_K1_rIU",
   "file_size": 183497,
   "url": "https://drive.google.com/file/d/1X6Qel6xOXlKQo2j8V1N0habqy_K1_rIU/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession schedule for Waihapa No 2B. Maata Uruoa alias Mata Paora (died 1904) → Waikere Heke (m), Rika Heke (m) and Taniora Rihari (m), equally (30 Nov 1909). Rika Heke (died 14 Nov 1926?; N 58/219, 15 Mar 1932) → nine children (Hone Rika Heke, Raiha, Wiremu, Miki, Henare, Pine, Huhana 18, Hirane 16) 1/9 and grandchildren 1/54. Taniora Rihari succeeding with the Heke brothers suggests he was closely related to Maata Uruoa (perhaps her son or nephew); the relationship is not stated.",
+  "names": [
+   {
+    "name": "Maata Uruoa alias Mata Paora",
+    "role": "deceased (1904)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Taniora Rihari is one of her three successors — a possible parent or close relative; not stated. Compare Harata (T168), recorded as his mother."
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Waikere Heke",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Rika Heke",
+    "role": "successor 1/3; deceased by 1932",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -126777,26 +126807,55 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Waihapa",
-  "title": "Waihapa 2B — court order (Pātaka Whenua doc 1521119)",
+  "title": "Waihapa No 2B — succession to Maata Uruoa alias Mata Paora, Mangonui, 30 Nov 1909: Waikere Heke, Rika Heke and Taniora Rihari",
   "blocks_recorded": [
    "Waihapa 2B"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1909-11-30",
+  "effective_date": "1904",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B_Order_Document-1521119.pdf",
   "drive_id": "14zwoKkCwb9HTz7L1_o07F1tZjRidwvUB",
   "file_size": 139319,
   "url": "https://drive.google.com/file/d/14zwoKkCwb9HTz7L1_o07F1tZjRidwvUB/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order (Native Land Court Act 1894) determining that Waikere Heke (m), Rika Heke (m) and Taniora Rihari (m) succeed equally to Maata Uruoa alias Mata Paora, deceased, in Waihapa No 2B, from 1904. Two copies exist (docs 1521119, 1521120).",
+  "names": [
+   {
+    "name": "Maata Uruoa alias Mata Paora",
+    "role": "deceased",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Waikere Heke",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Rika Heke",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -126806,26 +126865,55 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Waihapa",
-  "title": "Waihapa 2B — court order (Pātaka Whenua doc 1521120)",
+  "title": "Waihapa No 2B — succession to Maata Uruoa alias Mata Paora, Mangonui, 30 Nov 1909: Waikere Heke, Rika Heke and Taniora Rihari",
   "blocks_recorded": [
    "Waihapa 2B"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1909-11-30",
+  "effective_date": "1904",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Waihapa_2B_Order_Document-1521120.pdf",
   "drive_id": "1gK-5lodJ6E0U8ZbxzYP6Xp-tn4Fl3NAE",
   "file_size": 143145,
   "url": "https://drive.google.com/file/d/1gK-5lodJ6E0U8ZbxzYP6Xp-tn4Fl3NAE/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order (Native Land Court Act 1894) determining that Waikere Heke (m), Rika Heke (m) and Taniora Rihari (m) succeed equally to Maata Uruoa alias Mata Paora, deceased, in Waihapa No 2B, from 1904. Two copies exist (docs 1521119, 1521120).",
+  "names": [
+   {
+    "name": "Maata Uruoa alias Mata Paora",
+    "role": "deceased",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Waikere Heke",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Rika Heke",
+    "role": "successor 1/3",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133151,7 +133239,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1E1 — list of owners (Pātaka Whenua doc 1284637)",
+  "title": "Paihia 1D1E1 — list of 31 owners (2a 0r 0p; 216.666 shares) and schedule of ownership orders to 1995",
   "blocks_recorded": [
    "Paihia 1D1E1"
   ],
@@ -133163,16 +133251,192 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Paihia_1D1E1_Historic_ownership_schedule_Document-1284637.pdf",
   "drive_id": "1nYiDQKkav9t1l_z9Oxg8XXUl_2-VTlKb",
   "file_size": 1171668,
   "url": "https://drive.google.com/file/d/1nYiDQKkav9t1l_z9Oxg8XXUl_2-VTlKb/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Paihia 1D1E1 (2 acres = 0.8093 ha; 216.666 shares). The owner list (31) includes most of the Rihari Matiu–Matiu Wiripo and Peri Paraihe lines: Arapeta, Hone and Te Okena Piriparaihe; Hira and Rata Rihari Matiu; Rirena Rihari Matiu or Rirena Arana (5.317); Iwa, Mane, Manuera, Pateriki, Takuira, Toma and Topia Atama; Pita, Takuira and Rihipeti Manihera; Reta Waipouri and Wiremu Matui — with the Maihi, Maunsell, Taitimu, Spicer, Wihone and Hapakuku families. Later orders: Rirena Rihari Matiu (Rirena Arama)’s 5.317 to Michael Arama, solely (c. 1981; KT 12/360); Arapeta Peri Paraihe or Albert Peri → Public Trustee as administrator → his nine children (Henry, Richard, Frances, Wiremu, Jane Takurua, Annette, Alfred, Anthony, John Peri (Paraihe), .591 each, 1982); Matiu Maihi, the Manihera shares, Erina Kurawhe/Rudolph, Hini and Hone Wikitaringi Taitimu, Pateriki Atama (administratrix appointed 1990), Rata Rihari Matiu (1964) and Keti Spicer (1995) to their successors. Post-1960 successors not already in the database are counted, not named.",
+  "names": [
+   {
+    "name": "Arapeta Piriparaihe",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T030",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hira Rihari Matiu",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T062",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Piriparaihe",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T027",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Iwa Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T055",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T050",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Manuera Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T054",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Okena Piriparaihe",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T028",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pateriki Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T053",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pita Manihera",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T056",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rata Rihari Matiu",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T063",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Reta Waipouri",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T142",
+    "confidence": "likely"
+   },
+   {
+    "name": "Rihipeti Manihera",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T058",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Rihari Matiu or Rirena Arana",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T901",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Takuira Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T051",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Takuira Manihera",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T057",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Toma Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T049",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Topia Atama",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T052",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Matui",
+    "role": "owner (list of 31)",
+    "tupuna_id": "T141",
+    "confidence": "likely"
+   },
+   {
+    "name": "Michael Arama",
+    "role": "sole successor to Rirena Rihari Matiu (Rirena Arama), list 25, 5.317 (c. 1981)",
+    "sex": "m",
+    "tupuna_id": "T143",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arapeta Peri Paraihe or Albert Peri",
+    "role": "deceased; Public Trustee as administrator, then nine successors (1982)",
+    "tupuna_id": "T030",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Henry Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T071",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Richard Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T072",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Frances Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T073",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T074",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jane Takurua",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T075",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Annette Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T076",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Alfred Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T077",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Anthony Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T078",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "John Peri (Paraihe)",
+    "role": "successor to Arapeta Peri Paraihe, .591",
+    "tupuna_id": "T079",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
