@@ -118254,28 +118254,200 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Otangaroa",
-  "title": "Otangaroa 1C3B1 — list of owners (Pātaka Whenua doc 1439316)",
+  "title": "Otangaroa 1C3B1 — succession order schedule, 29 Feb 1932: Hetaraka (d. 1922), Arama (d. “1920”), Hoana (d. 1925) and Heremaia Hepi Kingi (d. 1918); Te Rina Hoera; Ritete Toetoe (1944); Manga (1962)",
   "blocks_recorded": [
    "Otangaroa 1C3B1"
   ],
   "block_ids": [
    "31124"
   ],
-  "record_date": "",
+  "record_date": "1932-02-29",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 66A/100, 101, 119; K 24/119; N 88/126",
+  "pages": 2,
   "page_range": "",
   "file_name": "Otangaroa_1C3B1_Historic_ownership_schedule_Document-1439316.pdf",
   "drive_id": "1YY5V1kn0y8Nae6NDDAqz6o6-028QhtYF",
   "file_size": 463919,
   "url": "https://drive.google.com/file/d/1YY5V1kn0y8Nae6NDDAqz6o6-028QhtYF/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession schedule for Otangaroa 1C3B1, all 29 Feb 1932 unless stated: Hetaraka Taniora (died 1922) → his seven children, with birth years noted for Maki (1907), Hoana (1916), Himi (1920) and three others in the 1920s, and “Te Rahera Hetaraka Taniora” written beside them (probably their mother, T095); Arama Taniora (“1920”) → his eight children, with “Te Peti Wiremu Tangata” written beside them (their mother); Hoana Taniora (died 1925) → Werahiko Pereene Kini, Te Uinga, Mori Mane Tarapatiki, Peka Toma Ngarangi; Heremaia Hepi Kingi (died 1918) → Mita and Tupakongia Heremaia Kingi; Te Rina Hoera (died 1900; N 66A/119) → Ngatoka Hii Taniora and seven others; Ritete Toetoe (died 1942; K 24/119, 6 Jun 1944) → Hera and Keti Ritete. Page 2: Manga Taniora Rihari → Maria Mandy Rihari (Mrs Rapana), sole (N 88/126). The “1920” beside Arama Taniora conflicts with his 1915 death certificate.",
+  "names": [
+   {
+    "name": "Hetaraka Taniora",
+    "role": "deceased (d. 1922)",
+    "tupuna_id": "T094",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maki Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T096",
+    "confidence": "confirmed",
+    "note": "b. 1907"
+   },
+   {
+    "name": "Hoana Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T097",
+    "confidence": "confirmed",
+    "note": "b. 1916"
+   },
+   {
+    "name": "Pera Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T098",
+    "confidence": "confirmed",
+    "note": ""
+   },
+   {
+    "name": "Te Hape or Hone Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T099",
+    "confidence": "confirmed",
+    "note": "b. 1925(?)"
+   },
+   {
+    "name": "Te Kui or Marara Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T100",
+    "confidence": "confirmed",
+    "note": "b. 1927(?)"
+   },
+   {
+    "name": "Himi Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T101",
+    "confidence": "confirmed",
+    "note": "b. 1920"
+   },
+   {
+    "name": "Puti Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, 1/7",
+    "tupuna_id": "T102",
+    "confidence": "confirmed",
+    "note": "b. 1928(?)"
+   },
+   {
+    "name": "Te Rahera Hetaraka Taniora",
+    "role": "named beside Hetaraka’s children (probably their mother)",
+    "tupuna_id": "T095",
+    "confidence": "possible"
+   },
+   {
+    "name": "Arama Taniora",
+    "role": "deceased — “1920” written beside his name",
+    "tupuna_id": "T002",
+    "confidence": "confirmed",
+    "note": "conflicts with the 1915 death certificate; “1920” may be a date of something else"
+   },
+   {
+    "name": "Mane Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peepi Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T104",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama or Honetiaki Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T105",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T106",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taitimu or Wereta Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mio Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T108",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama Taniora",
+    "role": "successor to Arama Taniora, 1/8",
+    "tupuna_id": "T109",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Peti Wiremu Tangata",
+    "role": "named beside Arama Taniora’s children (their mother)",
+    "tupuna_id": "T004",
+    "confidence": "likely"
+   },
+   {
+    "name": "Hoana Taniora",
+    "role": "deceased (d. 1925)",
+    "tupuna_id": "T154",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "successor to Hoana Taniora, 1/4",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "successor to Hoana Taniora, 1/4",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Mane Tarapatiki",
+    "role": "successor to Hoana Taniora, 1/4",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "successor to Hoana Taniora, 1/4",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Heremaia Hepi Kingi",
+    "role": "deceased (d. 1918)",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "father of Mita and Tupakongia Heremaia Kingi (T114, T115)"
+   },
+   {
+    "name": "Mita Heremaia Kingi",
+    "role": "successor 1/2",
+    "tupuna_id": "T114",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Tupakongia Heremaia Kingi",
+    "role": "successor 1/2",
+    "tupuna_id": "T115",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -118285,28 +118457,167 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Otangaroa",
-  "title": "Otangaroa 1C3B1 — list of owners (Pātaka Whenua doc 1439359)",
+  "title": "Otangaroa 1C3B1 — compiled list of owners as at 16 Mar 1962 (33 owners; 33a 3r 38p; 35.714 shares) and 1932 schedule",
   "blocks_recorded": [
    "Otangaroa 1C3B1"
   ],
   "block_ids": [
    "31124"
   ],
-  "record_date": "",
+  "record_date": "1962-03-16",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Otangaroa_1C3B1_Historic_ownership_schedule_Document-1439359.pdf",
   "drive_id": "1xNFE0Cq5aJGJ78OuKbbU6Lm7l9u0ip3C",
   "file_size": 683774,
   "url": "https://drive.google.com/file/d/1xNFE0Cq5aJGJ78OuKbbU6Lm7l9u0ip3C/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Compiled list of owners as at 16 Mar 1962 for Otangaroa 1C3B1 (33a 3r 38p; 35.714 shares), with the 1932 schedule of ownership orders behind it. The owners are Taniora Rihari’s descendants — the eight Arama Taniora children (.446/.447), the seven Hetaraka children (.510/.511), Hoana Taniora’s four (.893), Mita and Tupakongia Heremaia Kingi (1.786/1.785), Rihari Taniora (3.572) and Maria Mandy Rihari @ Mrs Rapana (3.572, from Manga) — plus Te Rina Hoera’s successors (the Hii Taniora, Hoera Hemi and Wirihana Tomo group) and Hera (2.381) and Keti Ritete (3.571). Original 1932 shares: Arama, Hetaraka, Hoana and Heremaia Hepi Kingi 3.571 each; Manga and Rihari 3.572; Te Rina Hoera and Ritete Toetoe 7.143. The “Hii Taniora” successors (Ngatoka, Erina, Hauraki, Mama) are not yet placed in our whakapapa.",
+  "names": [
+   {
+    "name": "Rihari Taniora",
+    "role": "owner 3.572 (1962 list)",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Mandy Rihari @ Mrs Rapana",
+    "role": "owner 3.572 (from Manga Taniora)",
+    "tupuna_id": "T093",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peepi Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T104",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama or Honetiaki Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T105",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T106",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taitimu or Wereta Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mio Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T108",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T109",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maki Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T096",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T097",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pera Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T098",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Hape or Hone Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T099",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Kui or Marara Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T100",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Himi Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T101",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Puti Hetaraka Taniora",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T102",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Mane Tarapatiki",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mita Heremaia Kingi",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T114",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Tupakongia Heremaia Kingi",
+    "role": "owner (1962 list)",
+    "tupuna_id": "T115",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -118409,26 +118720,108 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Otangaroa",
-  "title": "Otangaroa 1C3 — list of owners (Pātaka Whenua doc 1439314)",
+  "title": "Otangaroa No 1C No 3 — succession order schedule: Arama te Puhi (d. April 1898) to Hone Tiaki (1/2) and Raiha’s children (1/16 each), 26 Mar 1915; Horiana Motio; others",
   "blocks_recorded": [
    "Otangaroa 1C3"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1915-03-26",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Otangaroa_1C3_Historic_ownership_schedule_Document-1439314.pdf",
   "drive_id": "1tFuQs2gipfFf-Ou75qvJSJdtACAMVQk8",
   "file_size": 488386,
   "url": "https://drive.google.com/file/d/1tFuQs2gipfFf-Ou75qvJSJdtACAMVQk8/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Succession schedule for Otangaroa 1C No 3. Key entry (26 Mar 1915): Arama te Puhi, died April 1898 → Hone Tiaki (m, 1/2) and, 1/16 each, Himi, Hetaraka, Hoana, Arama, Rihari and Manga Taniora and Heremaia Hepi Kingi — so half went to Hone Tiaki (probably Arama te Puhi’s son, Raiha’s brother) and half to Raiha’s line. Other entries: Ria Hare Hongi (alias Kia Hare Kawhai?, d. 10 Jan 1893) → Moka Hare Kawhai, Mereana Hami, Te Taura Hare Kawhai, Kahutaha Hare (7 Nov 1901); Horiana Motio (d. 16 Sep 1897) → Poni Rewharewha, Huia Taane, Ngahuruangi Toetoe, Ritete, Arihia Hemi Rawhi (d), Te Rina Hoera (d), Puru Toetoe (d), 1/7 each (11 Aug 1915); Mairata Kahutaha (1904), Arihia Hemi Rawhi (14 Jul 1909), Puru Rewharewha alias Puru Toetoe (1917) and Moharaka Moka (1917) → their families (7 Mar 1918); exchange order 4 Mar 1919. The April 1898 death date conflicts with 17 May 1895 on the Mangaiti No 1 schedule (D033).",
+  "names": [
+   {
+    "name": "Arama te Puhi",
+    "role": "deceased — “April 1898”",
+    "tupuna_id": "T148",
+    "confidence": "confirmed",
+    "note": "conflicts with died 17 May 1895 on the Mangaiti No 1 schedule — see D033"
+   },
+   {
+    "name": "Hone Tiaki",
+    "role": "successor 1/2",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "probably a son of Arama te Puhi (Raiha’s brother); also an 1873 grantee of Mangaiti No 3"
+   },
+   {
+    "name": "Himi Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T155",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hetaraka Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T094",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T154",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arama Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T002",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Manga Taniora",
+    "role": "successor 1/16",
+    "tupuna_id": "T091",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Heremaia Hepi Kingi",
+    "role": "successor 1/16",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "takes a grandchild’s share with Raiha’s children — perhaps for a child of Raiha (not stated)"
+   },
+   {
+    "name": "Ria Hare Hongi",
+    "role": "deceased (alias Kia Hare Kawhai?), d. 10 Jan 1893",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Hare Hongi name — possible link to Hāre Hongi Hika (T016); reading uncertain"
+   },
+   {
+    "name": "Horiana Motio",
+    "role": "deceased — “16.9.97”",
+    "tupuna_id": "T151",
+    "confidence": "confirmed",
+    "note": "successors incl. Poni Rewharewha, Ngahuruangi Toetoe, Ritete, Arihia Hemi Rawhi (d), Te Rina Hoera (d), Puru Toetoe (d); the database has her died 1915, which is probably the order date"
+   },
+   {
+    "name": "Poni Rewharewha",
+    "role": "successor to Horiana Motio, 1/7",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "also co-administrator of Arama Patara’s estate, 1898"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
