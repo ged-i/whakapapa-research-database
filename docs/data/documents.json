@@ -122439,26 +122439,137 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Paihia",
-  "title": "Paihia 1D1E — list of owners (Pātaka Whenua doc 1488889)",
+  "title": "Paihia 1D1E (216.666 shares) — list of owners as at 28 Mar 1962 and the succession to Matiu Wiripo, SVO 3 Mar 1970 (KT6/127–131): his 111.666 to 18 successors including Rirena Rihari Matiu or Rirena Arama 5.317 (two copies)",
   "blocks_recorded": [
    "Paihia 1D1E"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1970-03-03",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Paihia_1D1E_Historic_ownership_schedule_Document-1488889.pdf",
   "drive_id": "12-y8JL5JYRojwnhLSHSejLLtBTEejNvD",
   "file_size": 460351,
   "url": "https://drive.google.com/file/d/12-y8JL5JYRojwnhLSHSejLLtBTEejNvD/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "The 1962 list of 14 owners of Paihia 1D1E: Iwa, Mane, Manuera, Pateriki, Takuira, Toma and Topia Atama; Katarina, Nikora, Pita, Rihipeti, Takuira and Wati Manihera (2.142–15.000); and no. 5 Matiu Wiripo, 111.666 — more than half the block. Matiu Wiripo (deceased; KT6/127–131, SVO 3 Mar 1970) → 15 Wiremu Maihi (m 31) 7.976, 16 Reta Waipouri (f 22) 7.976, 17 Peter Maunsell (m 26) 7.976, 18 Douglas Maunsell (m 3) 7.976, 19 Arapeta Piriparaihe (m) 5.317, 20 Te Okena Piriparaihe (m) 5.318, 21 Hone Piriparaihe (m) 5.318, **22 Rirena Rihari Matiu or Rirena Arama (f) 5.317**, 23 Rata Rihari Matiu (25?) 5.317, 24 Hira Rihari Matiu (f) 5.318, 25 Erina Rurawhe (Rudolph) (f) 7.976, 26 Anaru Maihi (m) 2.659, 27 Matiu Maihi (m) 2.659, 28 Keti Spicer (f) 2.659, 29 Himi Wikitaringi Taitimu (m) 7.976, 30 Makere Wihone (f) 7.976, 31 Pako Ratana Hapakuku (m) 7.976 and 32 Hone Wikitaringi Taitimu (m) 7.976. This is where the six equal 5.317/5.318 shares in Paihia 1D1E1/1D1E2 came from: the Peri Paraihe sons by Ruhia Matiu Wiripo (Arapeta, Te Okena, Hone) and Rihari Matiu's children (Rirena, Rata, Hira) each took 5.317 from Matiu Wiripo — confirming that both Ruhia and Rihari Matiu were Matiu Wiripo's children. Rirena's 5.317 is the share that, after the 1D1E partition, passed under her 1981 will to Michael Arama (1D1E1) and via Makura to Hannah (1D1E2).",
+  "names": [
+   {
+    "name": "Matiu Wiripo",
+    "role": "deceased; succeeded 1970",
+    "sex": "m",
+    "shares": "111.666"
+   },
+   {
+    "name": "Rirena Rihari Matiu or Rirena Arama",
+    "role": "successor 1970",
+    "sex": "f",
+    "shares": "5.317",
+    "tupuna_id": "T901",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rata Rihari Matiu",
+    "role": "successor 1970",
+    "sex": "m",
+    "shares": "5.317"
+   },
+   {
+    "name": "Hira Rihari Matiu",
+    "role": "successor 1970",
+    "sex": "f",
+    "shares": "5.318"
+   },
+   {
+    "name": "Arapeta Piriparaihe",
+    "role": "successor 1970",
+    "sex": "m",
+    "shares": "5.317",
+    "tupuna_id": "T030",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Okena Piriparaihe",
+    "role": "successor 1970",
+    "sex": "m",
+    "shares": "5.318",
+    "tupuna_id": "T028",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Piriparaihe",
+    "role": "successor 1970",
+    "sex": "m",
+    "shares": "5.318",
+    "tupuna_id": "T027",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Maihi",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Reta Waipouri",
+    "role": "successor 1970",
+    "sex": "f"
+   },
+   {
+    "name": "Peter Maunsell",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Douglas Maunsell",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Erina Rurawhe (Rudolph)",
+    "role": "successor 1970",
+    "sex": "f"
+   },
+   {
+    "name": "Anaru Maihi",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Matiu Maihi",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Keti Spicer",
+    "role": "successor 1970",
+    "sex": "f"
+   },
+   {
+    "name": "Himi Wikitaringi Taitimu",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Makere Wihone",
+    "role": "successor 1970",
+    "sex": "f"
+   },
+   {
+    "name": "Pako Ratana Hapakuku",
+    "role": "successor 1970",
+    "sex": "m"
+   },
+   {
+    "name": "Hone Wikitaringi Taitimu",
+    "role": "successor 1970",
+    "sex": "m"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },

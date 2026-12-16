@@ -721,6 +721,19 @@
         ],
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T901-RN2",
+        "kind": "land / relationship",
+        "field": "land",
+        "current": "—",
+        "proposed": "see evidence",
+        "evidence": "Paihia 1D1E: Matiu Wiripo's 111.666 → (KT6/127–131, SVO 3 Mar 1970) 18 successors including Rirena Rihari Matiu or Rirena Arama 5.317, and her siblings Rata and Hira Rihari Matiu (5.317/5.318) alongside Arapeta, Te Okena and Hone Piriparaihe (Ruhia's sons). Origin of Rirena's 1D1E1/1D1E2 interest.",
+        "documents": [
+          "1488889"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -6378,6 +6391,19 @@
         "evidence": "In the same Paihia 1D1L/1D1M schedule, Iri Tamaho Maika's 1974 successors are Edward Taitimu, Mereana Poa, Riperata Ratahi, Pirini Taitimu and Jacob Taitimu — the same Poa/Ratahi pair who took 'Ruhia Taitimu or Ruhia Peri Matiu''s 32.94 in 1962. Ruhia's 1962 successors therefore look like Taitimu family, not Peri's children. Check KT4/97.",
         "documents": [
           "1445378"
+        ],
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "T023-RN3",
+        "kind": "land / relationship",
+        "field": "land; parents",
+        "current": "—",
+        "proposed": "see evidence",
+        "evidence": "Paihia 1D1E 1970 succession to Matiu Wiripo gives equal 5.317/5.318 shares to Ruhia's three sons (Arapeta, Te Okena, Hone Piriparaihe) and Rihari Matiu's three children — consistent with Ruhia Matiu Wiripo being Matiu Wiripo's daughter.",
+        "documents": [
+          "1488889"
         ],
         "status": "proposed — not applied",
         "date": "2026-12-17"
