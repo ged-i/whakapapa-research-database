@@ -117246,25 +117246,25 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Omaunu",
-  "title": "Omaunu 2A — list of owners (Pātaka Whenua doc 1448930)",
+  "title": "Omaunu 2A (45a 2r 17p; 10 shares) — list of owners as at 6 Nov 1961 (Tauroa, Hepetema, Waikeri, Kuku, Radich families) and schedule of ownership orders 1940–1969",
   "blocks_recorded": [
    "Omaunu 2A"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1961-11-06",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Omaunu_2A_Historic_ownership_schedule_Document-1448930.pdf",
   "drive_id": "1S05XHyG_oQK_Xco9mwjhoAgBTbUHEzLN",
   "file_size": 777380,
   "url": "https://drive.google.com/file/d/1S05XHyG_oQK_Xco9mwjhoAgBTbUHEzLN/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Hemaima(?) Pifoma → Hariata Tauroa sole (1928?); Hariata Tauroa (N 71/370?, 4 Nov 1940) → Puke, Rapi, Matarai, Wairongoa, Ngarui, Hira, Raiha and Rihari Tauroa/Kuku and the Hepetema children; later orders to 1969. No names of our tupuna.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -123012,7 +123012,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pokaka B2",
-  "title": "Pokaka B2 — list of owners (Pātaka Whenua doc 1475582)",
+  "title": "Pokaka B2 (40a 3r 20p; 9.995 shares) — list of 25 owners (before the 1983 partition) incl. Wiremu Tangiwhare 1.000, and orders 1972–1985",
   "blocks_recorded": [
    "Pokaka B2"
   ],
@@ -123022,16 +123022,24 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Pokaka_B2_Historic_ownership_schedule_Document-1475582.pdf",
   "drive_id": "1E0V0xmhTb0XogfcuQKC7R6LfAfQTUzjO",
   "file_size": 1166769,
   "url": "https://drive.google.com/file/d/1E0V0xmhTb0XogfcuQKC7R6LfAfQTUzjO/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Typed list of 25 owners (Keina Poata/Tari, Tahere, Rika Heke, Te Awaroa Heke, Rogers, Pullen, Redden, Putete, Paora Patete Heke, Reweti, Karena, and (25) Wiremu Tangiwhare 1.000 — trustee for one owner: Māori Trustee), with later succession and vesting orders 1972–1985 (Heke, Hughes/Reweti, Paora, Hall, Holmes families; recent). No later order touches Wiremu Tangiwhare’s 1.000 — consistent with Pokaka B2B (docs 1475594, 1285995) and the 2026 succession.",
+  "names": [
+   {
+    "name": "Wiremu Tangiwhare",
+    "role": "owner 1.000",
+    "sex": "m",
+    "tupuna_id": "T006",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123070,26 +123078,34 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pokaka",
-  "title": "Pokaka B — list of owners (Pātaka Whenua doc 1475573)",
+  "title": "Pokaka B (51a 3r 33p; 14 shares) — succession order schedules (1932–1966) and compiled list of 46 owners as at 6 Nov 1961, incl. (46) Wiremu Tangiwhare 1.000",
   "blocks_recorded": [
    "Pokaka B"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1961-11-06",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 7,
   "page_range": "",
   "file_name": "Pokaka_B_Historic_ownership_schedule_Document-1475573.pdf",
   "drive_id": "1IsdZdQEZbKzl8DCYks8otgDgSSSnJbsS",
   "file_size": 1841627,
   "url": "https://drive.google.com/file/d/1IsdZdQEZbKzl8DCYks8otgDgSSSnJbsS/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Succession schedules for Pokaka B: Te Waikeri Heke (1923; 29 Feb 1932) → Maraea Waikeri Heke and four siblings; Hone Poroua (1926) → the Hohepa Tahere and Rawiri family; Pokai Kiwa (1930) → Taepa Wi Karena; Rika Heke (1930; 1939) → the Rika Heke, Ngakope Tauroa and Hetekia Heke families; Kaawa(?) Hone (1917) → Taurohi Heke and others; Ngatai Tahere (1931); later vestings 1954–1966. Compiled list of 46 owners as at 6 Nov 1961 including (45) Wiremu Pere Rika Heke and (46) Wiremu Tangiwhare 1.000. No order touches Wiremu Tangiwhare’s share.",
+  "names": [
+   {
+    "name": "Wiremu Tangiwhare",
+    "role": "owner 1.000 (1961 list)",
+    "sex": "m",
+    "tupuna_id": "T006",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123099,7 +123115,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Pokaka",
-  "title": "Pokaka B — list of owners (Pātaka Whenua doc 1475897)",
+  "title": "Pokaka B (51a 3r 33p; 14 shares) — schedule of 46 owners (incl. (46) Wiremu Tangiwhare 1.000) and orders 1950s–1975",
   "blocks_recorded": [
    "Pokaka B"
   ],
@@ -123109,16 +123125,24 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 6,
   "page_range": "",
   "file_name": "Pokaka_B_Historic_ownership_schedule_Document-1475897.pdf",
   "drive_id": "1vyLzYBEHd1--j-vhEnPP8486F2KECjQ-",
   "file_size": 1485932,
   "url": "https://drive.google.com/file/d/1vyLzYBEHd1--j-vhEnPP8486F2KECjQ-/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Typed schedule of 46 owners of Pokaka B (Tahere, Keina Poata/Tari, Heketoro/Hetekia Heke, Rika, Hohepa Tahere, Te Awaroa Heke, Rogers, Pullen, Putete, Hughes, Reweti, Korewha, Waikeri Heke families; (46) Wiremu Tangiwhare 1.000; Māori Trustee trustee for one owner), with later orders (Heke, Karena, Redden, Broughton families; 1950s–1975). No order affects Wiremu Tangiwhare’s share. Recent owners not itemised.",
+  "names": [
+   {
+    "name": "Wiremu Tangiwhare",
+    "role": "owner 1.000",
+    "sex": "m",
+    "tupuna_id": "T006",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
