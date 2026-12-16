@@ -133143,7 +133143,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Tauaki",
-  "title": "Tauaki — historic memorial schedule (Pātaka Whenua doc 1282700)",
+  "title": "Tauaki — memorial schedule: set apart in 1974 as a Māori reservation for the descendants of Te Puhi, Ngahuruhuru and Te Ara",
   "blocks_recorded": [
    "Tauaki"
   ],
@@ -133155,16 +133155,37 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Tauaki_Historic_memorial_schedule_Document-1282700.pdf",
   "drive_id": "1iOnL0CTqrAgNy9dSuzpdbARgbEptt_51",
   "file_size": 940208,
   "url": "https://drive.google.com/file/d/1iOnL0CTqrAgNy9dSuzpdbARgbEptt_51/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Memorial schedule for Tauaki (65 acres, plan 6722, Blk VIII Kāeo SD). Subject to Part I of the Native Land Settlement Act 1907 (NZG 9 Sep 1909); revested in the beneficial owners 18 Sep 1958 (N 85/361); consolidation orders 1966 and 1970 (KT 4/77, KT 6/186); recommendation 1 Apr 1973 that it be set apart as a Māori reservation (s 439/1953), and by NZ Gazette No 86, p 1869 (5 Sep 1974) the Tauaki block was set apart as a Māori reservation for the descendants of Te Puhi, Ngahuruhuru and Te Ara. Trustees appointed 1976 and replaced 1986; a whānau trust order of 14 Oct 1993 (21 KH 101–107); valuation roll describes it as an ancient burial ground. This is the first Court record found naming Te Puhi, Ngahuruhuru and Te Ara together as the tūpuna of Tauaki — Harris (Wai 1040 #E32, p 151) has Te Puhi, Te Ara and Ngahuruhuru as sons of Te Uinga and Patungahere — and bears on the open questions of Tahāwai’s father and Hori Te Ara (T166). Wāhi tapu: not to be mapped beyond block level.",
+  "names": [
+   {
+    "name": "Te Puhi",
+    "role": "eponymous tupuna named in the 1974 reservation",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Ngāti Uru rangatira; see open question on Tahāwai’s father"
+   },
+   {
+    "name": "Ngahuruhuru",
+    "role": "eponymous tupuna named in the 1974 reservation",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Te Ara",
+    "role": "eponymous tupuna named in the 1974 reservation",
+    "tupuna_id": "T166",
+    "confidence": "possible",
+    "note": "Hori Te Ara (T166) is probably the Te Ara who was Te Puhi’s brother — not proven"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -133174,7 +133195,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Tauaki",
-  "title": "Tauaki — record sheet (Pātaka Whenua doc 1282696)",
+  "title": "Tauaki — record sheet (65 acres; order 18 Sep 1958)",
   "blocks_recorded": [
    "Tauaki"
   ],
@@ -133186,15 +133207,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Tauaki_Historic_record_sheet_Document-1282696.pdf",
   "drive_id": "1w_qS4LD_2VRSv0mtJDx_5-ApsEbiRatV",
   "file_size": 289113,
   "url": "https://drive.google.com/file/d/1w_qS4LD_2VRSv0mtJDx_5-ApsEbiRatV/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Record sheet: Tauaki, 65a 0r 0p (26.3095 ha), date of order 18 Sep 1958; no subdivisions. No names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133205,7 +133226,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Tauaki",
-  "title": "Tauaki — record sheet (Pātaka Whenua doc 1526193)",
+  "title": "Tauaki — block order file cover",
   "blocks_recorded": [
    "Tauaki"
   ],
@@ -133217,15 +133238,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Tauaki_Historic_record_sheet_Document-1526193.pdf",
   "drive_id": "1pXP8BNXMewNU5hu9drx0RViPIE34SI29",
   "file_size": 231660,
   "url": "https://drive.google.com/file/d/1pXP8BNXMewNU5hu9drx0RViPIE34SI29/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Cover of the Tauaki block order file (1267), listing the order of papers. No names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133236,27 +133257,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Tauaki",
-  "title": "Tauaki — court order (Pātaka Whenua doc 1526309)",
+  "title": "Tauaki — succession to Maata Tomo, Kāeo, 8 Mar 1918",
   "blocks_recorded": [
    "Tauaki"
   ],
   "block_ids": [
    "30487"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1918-03-08",
+  "effective_date": "1917-01-27",
+  "court": "Native Land Court, Kāeo",
+  "judge": "A. G. Holland J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Tauaki_Order_Document-1526309.pdf",
   "drive_id": "1OgmGtuG7VvrMoEZaRQKEHJLAHao5QzCs",
   "file_size": 107955,
   "url": "https://drive.google.com/file/d/1OgmGtuG7VvrMoEZaRQKEHJLAHao5QzCs/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Succession to Maata Tomo, deceased, in Tauaki from 27 Jan 1917: Tare, Porotihi, Iro, Mere, Te Wirihana and Mane Tomo (1/7 each) and the minors Riria (9), Mata (7) and Te Auraki Mahe (6) (1/21 each). Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -133267,27 +133288,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Tauaki",
-  "title": "Tauaki — court order (Pātaka Whenua doc 1526311)",
+  "title": "Tauaki — trustee order, Kāeo, 8 Mar 1918: Te Wirihana Tomo trustee for the Mahe minors",
   "blocks_recorded": [
    "Tauaki"
   ],
   "block_ids": [
    "30487"
   ],
-  "record_date": "",
+  "record_date": "1918-03-08",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "A. G. Holland J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Tauaki_Order_Document-1526311.pdf",
   "drive_id": "1sFMGLeCq9Lcbs-YyVT-yNlqxzBnZd2s0",
   "file_size": 101721,
   "url": "https://drive.google.com/file/d/1sFMGLeCq9Lcbs-YyVT-yNlqxzBnZd2s0/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Trustee order: Te Wirihana Tomo appointed trustee for Riria Mahe (f, 9), Mata Mahe (f) and Te Auraki Mahe (f, 6) in the interests they took in Tauaki as successors to Maata Tomo. Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
