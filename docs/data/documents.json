@@ -134705,7 +134705,7 @@
   "url": "https://drive.google.com/file/d/1_auC-mnOSacKjXmEX4ROh0klxaZ-t0hB/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Compiled list of 19 owners as at 8 May 1958 (20.000 shares), mainly the Kamira, Matini, Kendall, Tahana and Wharewaka Topia families: Hami, Hiki, Hone, Ngati (Heni) and Puti Wharewaka Topia .200 each (the 1/5 shares of Rena Wharewaka alias Minaha Wharewaka’s 1.000). Later orders 1965–1996 concern the Kamira, Kendall and Tahana shares only; no order for the Wharewaka Topia shares appears. Recent owners not itemised.",
+  "summary": "Compiled list of 19 owners as at 8 May 1958 (20.000 shares), mainly the Kamira, Matini, Kendall, Tahana and Wharewaka Topia families: Hami, Hiki, Hone, Ngati (Heni) and Puti Wharewaka Topia .200 each (the 1/5 shares of Rena Wharewaka alias Minaha Wharewaka’s 1.000). Later orders 1965–1996 concern the Kamira, Kendall and Tahana shares only; no order for the Wharewaka Topia shares appears. Orders: Kare Karu Kamira @ Mrs Herbert Anaru (1.000; R3/4, SVO 10 Nov 1965) → Zita Joyce Rapana (Mrs), solely. Georgina Kendall or Georgina Mary Kendall or Mrs Dysart (.275; WK66/5, SVO 1969) → Ken Dysart, solely, with Dawn and Reg Dysart as trustees. William George Kendall (.275; SVO 1973) → Pomare Nauwaka(?) Kendall. Sarah Kendall (.278; 1974) → Arthur William Geoffrey McKay(?). Akata Tahana or Agatha or Mrs Wiremu Tahana (1.000; SVO 29 Apr 1977) → Patrick F., Cyril, Matthew P. and Philip Campbell, 1/4 each. Eruera Kanara or Edwin George Kendall (.277; 1 Jul 1977) → Edward Whitiwa Kendall. Karu Ngawati Kamira (1.000) → Patrick Kamira (Campbell) as administrator, then to Patrick Campbell, Neta Pettifer, Katerina Swann and Rana Poreo(?), 1/4 each. Kathleen Kendall (.277; s 34(10)/53, 4 Mar 1985) → Gifford Thomas Wilkinson, Mabel Evelyn Mockett, Iris Lorna McLaren, Basil Heaton Wilkinson, Dudley Ian Wilkinson, Joan Mavis Palmer, Kendall Keith Wilkinson, Janice Kay Firth and Jacqueline Beetham (1/9 each), and Simon, Victoria (Baird), Nicholas and Harvey Vivian (1/45 each). Neta Pettifer (.250; 8 RGTO 174, s 81/67, 15 Jun 1994) → Public Trustee as administrator, then → Ronald Evan Pettifer (1994). Robert Reid (.278; 5 AT(S) 98, s 222/93, 3 Dec 1996) → Robert Paparangi and Annie Reid Whānau Trust, trustees Karen Dawn Dickson, Noira Jean Taylor and Michael James Taylor.",
   "names": [
    {
     "name": "Hone Wharewaka Topia",
@@ -134713,6 +134713,138 @@
     "sex": "m",
     "tupuna_id": "T156",
     "confidence": "likely"
+   },
+   {
+    "name": "Zita Joyce Rapana",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Ken Dysart",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Dawn Dysart",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Reg Dysart",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Pomare Nauwaka Kendall",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Arthur William Geoffrey McKay",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Patrick F. Campbell",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Cyril Campbell",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Matthew P. Campbell",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Philip Campbell",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Edward Whitiwa Kendall",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Patrick Kamira (Campbell)",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Neta Pettifer",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Katerina Swann",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Rana Poreo",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Gifford Thomas Wilkinson",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Mabel Evelyn Mockett",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Iris Lorna McLaren",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Basil Heaton Wilkinson",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Dudley Ian Wilkinson",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Joan Mavis Palmer",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Kendall Keith Wilkinson",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Janice Kay Firth",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Jacqueline Beetham",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Simon Vivian",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Victoria Baird",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Nicholas Vivian",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Harvey Vivian",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Ronald Evan Pettifer",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Robert Paparangi and Annie Reid Whānau Trust",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Karen Dawn Dickson",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Noira Jean Taylor",
+    "role": "successor / vestee / trustee 1965–1996"
+   },
+   {
+    "name": "Michael James Taylor",
+    "role": "successor / vestee / trustee 1965–1996"
    }
   ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
@@ -135648,8 +135780,37 @@
   "url": "https://drive.google.com/file/d/1hUCCnGTePTl52udiAYyOM4hOTOuXFG9-/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Later memorial schedule for Mangaiti 1A1 (4.8562 ha, CT 695/29): order vesting freehold land (s 438(1)/53) and order changing status of general land (s 433A/53), both 13 May 1992 (17 KT 255–256); a trust order (s 438(5)/53) of the same date constituting the Ngā Uri o Ngāti Pākahi Trust; a Housing Corporation charge (1992); 1992–1995 valuations. Relevant context: Ngāti Pākahi is the hapū recorded for Arama Taniora through his mother. Recent owners not itemised.",
-  "names": [],
+  "summary": "Later memorial schedule for Mangaiti 1A1 (4.8562 ha, CT 695/29). Order vesting freehold land (s 438(1)/53, 13 May 1992; 17 KT 255–256) in (1) Nicholas Smith, (2) Doreen May Smith-Renata, (3) Bryce Smith, (4) Te Warama Renata and (5) Laura Ann Smith. Order changing the status of general land (s 433A/53), same date. Trust order (s 438(5)/53), same date: to be known as the Ngā Uri o Ngāti Pākahi Trust. Memorial of a charge to the Housing Corporation of New Zealand for $63,7xx (4 Dec 1992). Valuations 1992–95 (occupier Doreen May Smith, Whangārei; then Ngā Uri a Ngāti Pākahi Trust, Hamilton). Relevant context: Ngāti Pākahi is the hapū recorded for Arama Taniora through his mother.",
+  "names": [
+   {
+    "name": "Nicholas Smith",
+    "role": "owner 1992",
+    "sex": "m"
+   },
+   {
+    "name": "Doreen May Smith-Renata",
+    "role": "owner 1992; purchaser 1975",
+    "sex": "f"
+   },
+   {
+    "name": "Bryce Smith",
+    "role": "owner 1992",
+    "sex": "m"
+   },
+   {
+    "name": "Te Warama Renata",
+    "role": "owner 1992"
+   },
+   {
+    "name": "Laura Ann Smith",
+    "role": "owner 1992",
+    "sex": "f"
+   },
+   {
+    "name": "Ngā Uri o Ngāti Pākahi Trust",
+    "role": "trust 1992"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -135679,8 +135840,14 @@
   "url": "https://drive.google.com/file/d/1aRB6xd5l1buEH26b9oUeOq1hk5voxz5U/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Memorial schedule: 12a 0r 0p, plan 8989, with a right of way over Mangaiti 1A2 to the Mangaiti creek; gazetted s 23/29 (25 Sep 1930) and included in the Mangonui Development Scheme (16 Sep 1937). Notes that ownership changes since the Tana Kingi purchase were recorded by the DLR (1962). Orders 1946–1974; alienation by transfer from the Māori Trustee for $460 (14 Mar 1975), and the land declared European; released from Part 24 of the 1953 Act (4 Sep 1975); roadway laid out (s 418/53, 1981). Recent owners not itemised.",
-  "names": [],
+  "summary": "Memorial schedule: 12a 0r 0p, plan 8989, with a right of way over Mangaiti 1A2 to the Mangaiti creek; gazetted s 23/29 (25 Sep 1930) and included in the Mangonui Development Scheme (16 Sep 1937). Notes that ownership changes since the Tana Kingi purchase were recorded by the DLR (1962). Lease noted (purpose: T. Kingi, 1973). Order under s 319/53 confirming a resolution of assembled owners that Mangaiti 1A1 be sold to Doreen May Smith of Kaitaia. Alienation by transfer by way of sale from the Māori Trustee to Doreen May Smith for $460 (14 Mar 1975), and the land declared European; released from Part 24 of the 1953 Act (4 Sep 1975); roadway laid out over Mangaiti 2C, 5C, 5D, 1B2, 1A1 and part Lot 1 DP 31366 (s 418/53, 1981).",
+  "names": [
+   {
+    "name": "Doreen May Smith",
+    "role": "purchaser 1975",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -135710,8 +135877,33 @@
   "url": "https://drive.google.com/file/d/1kDnANX2C8IOQbisIT3zYlZd25kTgWfFM/view",
   "source_id": "S07",
   "status": "transcribed",
-  "summary": "Later ownership schedule for Mangaiti 1A1 (4.8562 ha, 1.000 share) listing five owners of one recent family as joint tenants (orders s 438(1)/(2) 1953; 17 KT 255–256; 13 May 1972; 1998). No names from our lines; recent owners not itemised for privacy.",
-  "names": [],
+  "summary": "Later ownership schedule for Mangaiti 1A1 (4.8562 ha; 1.000 share): Nicholas Smith, Doreen May Smith-Renata, Bryce Smith, Te Warama Renata and Laura Ann Smith as joint tenants (s 438(1) and (2)/53; 17 KT 255–256; 13 May 1992; entered 1998). No names from our lines.",
+  "names": [
+   {
+    "name": "Nicholas Smith",
+    "role": "joint tenant 1992",
+    "sex": "m"
+   },
+   {
+    "name": "Doreen May Smith-Renata",
+    "role": "joint tenant 1992",
+    "sex": "f"
+   },
+   {
+    "name": "Bryce Smith",
+    "role": "joint tenant 1992",
+    "sex": "m"
+   },
+   {
+    "name": "Te Warama Renata",
+    "role": "joint tenant 1992"
+   },
+   {
+    "name": "Laura Ann Smith",
+    "role": "joint tenant 1992",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
