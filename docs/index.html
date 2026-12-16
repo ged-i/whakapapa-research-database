@@ -287,6 +287,14 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 .basemap button.on{background:var(--ink);color:var(--bone)}
 .basemap #bmWhenua{border-left:1px solid #d9d5cb}
 .basemap #bmWhenua.on{background:#8b5a2b;color:#fff}
+.basemap #bmOpp{border-left:1px solid #d9d5cb}
+.basemap #bmOpp.on{background:#7cc6f2;color:#08324a}
+.opplegend{position:absolute;z-index:500;right:12px;bottom:118px;background:#fff;border:1px solid #d9d5cb;border-radius:8px;padding:8px 10px;font:12px/1.35 system-ui,sans-serif;max-width:280px;color:#1d2b26;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.opplegend h4{margin:0 0 4px;font-size:12.5px}.opplegend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:5px}
+.opplegend ul{margin:4px 0 0;padding:0;list-style:none}.opplegend li{margin:2px 0}
+.opplegend .nomap{margin-top:6px;color:#555}.opplegend button{background:none;border:0;padding:0;color:#08548a;text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
+.opppop h4{margin:0 0 4px;font-size:14px}.opppop .st{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;background:#7cc6f2;color:#08324a;margin-bottom:4px}
+.opppop p{margin:4px 0;font-size:12.5px}.opppop .k{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:.03em;margin-top:6px}
 .whenua-find{margin:-4px 22px 10px}
 .whenua-find input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #8b5a2b;background:var(--ink-2);color:var(--bone)}
 .whenua-hint{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:800;background:rgba(245,244,240,.92);color:#4c5553;padding:5px 12px;border-radius:8px;font-size:12px}
@@ -420,8 +428,9 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 <main id="map" role="region" aria-label="Map of marae"></main>
 
 <div class="basemap" role="group" aria-label="Basemap">
-  <button id="bmLight">Map</button><button id="bmSat" class="on">Satellite</button><button id="bmWhenua" title="Māori land blocks (Māori Land Court, 2017)">Whenua</button>
+  <button id="bmLight">Map</button><button id="bmSat" class="on">Satellite</button><button id="bmWhenua" title="Māori land blocks (Māori Land Court, 2017)">Whenua</button><button id="bmOpp" title="Blocks where Hannah Margaret Arama holds a share or may be able to succeed">Hannah's land</button>
 </div>
+<div id="oppLegend" class="opplegend" hidden></div>
 <div class="credit">Marae points and iwi areas of interest from <a href="https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about" target="_blank" rel="noopener">Te Puni Kōkiri</a> (CC BY 4.0), loaded live. Iwi and organisation details from <a href="https://www.tkm.govt.nz/" target="_blank" rel="noopener">Te Kāhui Māngai</a>. Areas of interest are indicative only.</div>
 <div id="loading" class="loading">Loading marae…</div>
 
@@ -475,6 +484,36 @@ sat.addTo(map); labels.addTo(map); roheLayer.addTo(map); blockLayer.addTo(map); 
 document.getElementById('bmLight').onclick = e=>{map.removeLayer(sat);light.addTo(map);labels.addTo(map);toggleBm(e.target)};
 document.getElementById('bmSat').onclick   = e=>{map.removeLayer(light);sat.addTo(map);labels.addTo(map);toggleBm(e.target)};
 document.getElementById('bmWhenua').onclick = e=>{ whenuaOn=!whenuaOn; e.target.classList.toggle('on',whenuaOn); document.getElementById('whenuaFind').hidden=!whenuaOn; if(whenuaOn&&!blockIndex) loadBlockIndex(); updateWhenua(); };
+
+// ---- Hannah's land: current holdings and succession opportunities (light blue) ----
+const oppLayer=L.layerGroup(); let oppOn=false;
+const OPP_ST={held:'Hannah holds a share now',court:'Before the court now',inline:'Possible succession — check needed'};
+const OPP_STYLE={held:{color:'#1f7fbf',weight:3,fillColor:'#7cc6f2',fillOpacity:.55},court:{color:'#1f7fbf',weight:2.5,dashArray:'6 4',fillColor:'#7cc6f2',fillOpacity:.45},inline:{color:'#5aa9d6',weight:2,dashArray:'2 4',fillColor:'#bfe3f8',fillOpacity:.40}};
+function oppEntries(){ return (directCfg&&directCfg.land||[]).filter(x=>OPP_ST[x.status]); }
+function oppPopup(x,name){ const L=lineOf(x.line);
+  return `<div class="opppop"><h4>${esc(name||x.block)}</h4><span class="st">${esc(OPP_ST[x.status])}</span>
+  <div class="k">Line</div><p>${esc(L.label||'')}</p>
+  <div class="k">Current holder (as last recorded)</div><p>${esc(x.holder||'')}</p>
+  <div class="k">Hannah's opportunity</div><p>${esc(x.opportunity||'')}</p>
+  <div class="k">How it came down</div><p>${esc(x.path||'')}</p>
+  <div class="k">Records</div><p>${String(x.docs||'').split(';').map(s=>s.trim()).filter(Boolean).map(s=>/^\d+$/.test(s)?`<a href="#" onclick="showDocument('${s}');return false">${s}</a>`:esc(s)).join(', ')}</p>
+  <p style="color:#777;font-size:11px">${esc(directCfg.disclaimer||'')}</p></div>`; }
+async function drawOpp(fit){ if(!directCfg) directCfg=await fetch('data/direct_line.json').then(r=>r.json()).catch(()=>null); oppLayer.clearLayers(); const xs=oppEntries(); const bounds=[]; const nomap=[];
+  for(const x of xs){ const ids=x.block_ids||[]; if(!ids.length){ nomap.push(x); continue; }
+    for(const id of ids){ const f=await findBlock(id); if(!f) continue; const lyr=L.geoJSON(f,{style:OPP_STYLE[x.status],onEachFeature:(ft,ly)=>{ ly.bindTooltip(`<b>${esc(ft.properties.name||x.block)}</b><br>${esc(OPP_ST[x.status])}`,{className:'blabel',sticky:true}); ly.bindPopup(oppPopup(x,ft.properties.name),{maxWidth:340}); }}).addTo(oppLayer); bounds.push(lyr.getBounds()); } }
+  const lg=document.getElementById('oppLegend'); const n=s=>xs.filter(x=>x.status===s).length;
+  lg.innerHTML=`<h4>Hannah Margaret Arama — land</h4><ul>
+   <li><span class="sw" style="background:#7cc6f2;border:2px solid #1f7fbf"></span>${esc(OPP_ST.held)} (${n('held')})</li>
+   <li><span class="sw" style="background:#7cc6f2;border:2px dashed #1f7fbf"></span>${esc(OPP_ST.court)} (${n('court')})</li>
+   <li><span class="sw" style="background:#bfe3f8;border:2px dotted #5aa9d6"></span>${esc(OPP_ST.inline)} (${n('inline')})</li></ul>
+   ${nomap.length?`<div class="nomap">Not on the 2017 map (no current parcel): ${nomap.map(x=>`<button onclick="oppDetail(${JSON.stringify(x.block)})">${esc(x.block)}</button>`).join(', ')}</div>`:''}
+   <div class="nomap">Click a block for its holder and route. <button onclick="setTab('tupuna');setTupView('lines')">Full list</button></div>`;
+  lg.hidden=false;
+  if(fit&&bounds.length){ let b=bounds[0]; bounds.slice(1).forEach(x=>b.extend(x)); map.fitBounds(b.pad(.2),{maxZoom:14}); } }
+window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
+document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); document.getElementById('oppLegend').hidden=true; } };
+window.showOppOnMap=function(){ if(!oppOn) document.getElementById('bmOpp').click(); else drawOpp(true); };
+
 function toggleBm(b){['bmLight','bmSat'].forEach(id=>document.getElementById(id).classList.toggle('on',document.getElementById(id)===b))}
 
 const cluster = L.markerClusterGroup({maxClusterRadius:38, disableClusteringAtZoom:11, showCoverageOnHover:false, spiderfyOnMaxZoom:true});
@@ -1229,7 +1268,7 @@ function renderLines(body){
   body.innerHTML=viewSwitch()+`<div class="dlhead"><div class="k">Subject</div><button class="dlsubj" onclick="selectTupuna('${esc(sub.tupuna_id)}')">${esc(directCfg.subject_label)}</button><div class="hint">${esc(directCfg.subject_note)} · parent: ${par.map(p=>`<button class="lnk" onclick="selectTupuna('${esc(p.tupuna_id)}')">${esc(p.name)}</button>`).join(', ')}</div>
     <div class="dlact"><button class="btn quiet small" onclick="exportDirectLine()">Export whakapapa CSV</button><button class="btn quiet small" onclick="exportDirectLand()">Export land CSV</button></div></div>
     <div class="dlcols">${cols}</div>
-    <div class="dlland"><h3>Land Hannah may be entitled to succeed to</h3><div class="hint">${esc(directCfg.disclaimer)}</div>
+    <div class="dlland"><h3>Land Hannah may be entitled to succeed to <button class="btn quiet small" onclick="showOppOnMap()">Show on map</button></h3><div class="hint">${esc(directCfg.disclaimer)}</div>
     <div class="lfilt">${[['all','All'],['wiremu','Wiremu line'],['rirena','Rirena line']].map(([k,l])=>`<button class="${landFilter===k?'on':''}" onclick="setLandFilter('${k}')">${l}</button>`).join('')}</div>
     ${landHtml}
     ${una.length?`<details class="litem una"><summary><b>${esc(st.unassessed)}</b><span>${una.length} block${una.length===1?'':'s'} — mostly older interests that passed to the wider whānau</span></summary>${una.map(u=>`<p><b>${esc(u.block)}</b> — ${u.names.map(esc).join(', ')}</p>`).join('')}</details>`:''}</div>`;
