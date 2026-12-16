@@ -122880,28 +122880,51 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3B1B1B",
-  "title": "Rotokakahi A3B1B1B — court order (Pātaka Whenua doc 1491922)",
+  "title": "Rotokakahi A3B1B1B — trustee order, Pawarenga, 25 Sep 1936: Rirena Arama trustee for Whina Rihari Matiu (18), successor to Peri Paraihe alias Kaperiere Paraihe",
   "blocks_recorded": [
    "Rotokakahi A3B1B1B"
   ],
   "block_ids": [
    "30211"
   ],
-  "record_date": "",
+  "record_date": "1936-09-25",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Pawarenga (Tokerau District)",
+  "judge": "F. O. V. Acheson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B1B_Order_Document-1491922.pdf",
   "drive_id": "1zYeKxXn5bDLZv_OfhpJCR5-0QyLDziAZ",
   "file_size": 69435,
   "url": "https://drive.google.com/file/d/1zYeKxXn5bDLZv_OfhpJCR5-0QyLDziAZ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order (Part X, Native Land Act 1931): Rirena Arama (f) appointed trustee for her sister Whina Rihari Matiu (f, 18) in the interest Whina took by succession to Peri Paraihe alias Kaperiere Paraihe, deceased. Whina born c. 1918.",
+  "names": [
+   {
+    "name": "Rirena Arama",
+    "role": "trustee",
+    "sex": "f",
+    "tupuna_id": "T901",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Whina Rihari Matiu",
+    "role": "minor successor",
+    "sex": "f",
+    "age": "18",
+    "tupuna_id": "T026",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peri Paraihe alias Kaperiere Paraihe",
+    "role": "deceased",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -122911,28 +122934,67 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3B1B1B",
-  "title": "Rotokakahi A3B1B1B — court order (Pātaka Whenua doc 1491923)",
+  "title": "Rotokakahi A3B1B1B — trustee order, Pawarenga, 25 Sep 1936: Ria Hone Wharewaka trustee for Rawiri (15), Ngarimu (9) and Hone Okena Peri (13), successors to Peri Paraihe alias Kaperiere Paraihe",
   "blocks_recorded": [
    "Rotokakahi A3B1B1B"
   ],
   "block_ids": [
    "30211"
   ],
-  "record_date": "",
+  "record_date": "1936-09-25",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Pawarenga (Tokerau District)",
+  "judge": "F. O. V. Acheson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B1B_Order_Document-1491923.pdf",
   "drive_id": "1yg2USmc2K-kslhgUDmosr_vjojrkpZN_",
   "file_size": 68651,
   "url": "https://drive.google.com/file/d/1yg2USmc2K-kslhgUDmosr_vjojrkpZN_/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order (Part X, Native Land Act 1931): Ria Hone Wharewaka (f) appointed trustee for Rawiri Okena Peri (m 15), Ngarimu Okena Peri (f 9) and Hone Okena Peri (m 13) in the interests they took by succession to Peri Paraihe alias Kaperiere Paraihe, deceased. The children were born c. 1921–1927.",
+  "names": [
+   {
+    "name": "Ria Hone Wharewaka",
+    "role": "trustee",
+    "sex": "f",
+    "tupuna_id": "T024",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rawiri Okena Peri",
+    "role": "minor successor",
+    "sex": "m",
+    "age": "15",
+    "tupuna_id": "T031",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ngarimu Okena Peri",
+    "role": "minor successor",
+    "sex": "f",
+    "age": "9",
+    "tupuna_id": "T032",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Okena Peri",
+    "role": "minor successor",
+    "sex": "m",
+    "age": "13",
+    "tupuna_id": "T033",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peri Paraihe alias Kaperiere Paraihe",
+    "role": "deceased",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -129825,27 +129887,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517190)",
+  "title": "Whakakoro F Sec 4 — succession: Hera Rikihana to Eruera Rikihana, Opononi, 25 Jan 1918",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1918-01-25",
+  "effective_date": "1889-08-15",
+  "court": "Native Land Court, Opononi",
+  "judge": "C. E. MacCormick J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517190.pdf",
   "drive_id": "17a6JvL6MFQ0YjUV_VcNzcvnJylw2NVSI",
   "file_size": 106120,
   "url": "https://drive.google.com/file/d/17a6JvL6MFQ0YjUV_VcNzcvnJylw2NVSI/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Eruera Rikihana (m) succeeds to Hera Rikihana, deceased, from 15 Aug 1889. Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129856,27 +129918,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517194)",
+  "title": "Whakakoro F Section 4 — succession: Ripeka Rikihana to Timoti Rikihana, Opononi, 25 Jan 1918",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1918-01-25",
+  "effective_date": "1901-07-12",
+  "court": "Native Land Court, Opononi",
+  "judge": "C. E. MacCormick J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517194.pdf",
   "drive_id": "1EsG8567lXU5N4_JIx0XowRXTtCEm6y1R",
   "file_size": 105513,
   "url": "https://drive.google.com/file/d/1EsG8567lXU5N4_JIx0XowRXTtCEm6y1R/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Timoti Rikihana (m) succeeds to Ripeka Rikihana, deceased, from 12 Jul 1901. Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129918,28 +129980,47 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517789)",
+  "title": "Whakakoro F Sec 4 — succession to Hone Paraihe, Opononi, 28 Apr 1914 (typed copy)",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1914-04-28",
+  "effective_date": "1898",
+  "court": "Native Land Court, Opononi",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517789.pdf",
   "drive_id": "1dJvEb9zVKkB30gGsER5YNhN6lb-FBaCo",
   "file_size": 142674,
   "url": "https://drive.google.com/file/d/1dJvEb9zVKkB30gGsER5YNhN6lb-FBaCo/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Typed copy of the order in doc 1517805: Peri Paraihe and Mereana Pirini 1/3 each; Ani, Hamahona, Mereana and Rirena Amuketi (20) 1/12 each; from 1898.",
+  "names": [
+   {
+    "name": "Hone Paraihe",
+    "role": "deceased",
+    "tupuna_id": "T034",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peri Paraihe",
+    "role": "successor 1/3",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Pirini",
+    "role": "successor 1/3",
+    "tupuna_id": "T035",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -130031,27 +130112,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Whakakoro F4",
-  "title": "Whakakoro F4 — court order (Pātaka Whenua doc 1517820)",
+  "title": "Whakakoro F Sec 4 — succession to Hone Tana Papahia, Opononi, 7 May 1914: the Tipene family",
   "blocks_recorded": [
    "Whakakoro F4"
   ],
   "block_ids": [
    "29100"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1914-05-07",
+  "effective_date": "1912-02-09",
+  "court": "Native Land Court, Opononi",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Whakakoro_F4_Order_Document-1517820.pdf",
   "drive_id": "19Rtb6LbqIyPDKBIobODoXqPsQtDN9Wbq",
   "file_size": 110144,
   "url": "https://drive.google.com/file/d/19Rtb6LbqIyPDKBIobODoXqPsQtDN9Wbq/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Succession to Hone Tana Papahia, deceased, from 9 Feb 1912: Kahi Tipene, Ihapera Rapata Riwhi, Merepaea Wiremu Hare Tana, Mihi Kakuere, Wi Tipene, Peri Tipene and Te Ruki Tipene, equally. Not our line.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
