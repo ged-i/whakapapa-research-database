@@ -384,5 +384,15 @@
     "hypothesis": "“1920” may be the death year entered by the clerk from evidence given in 1932, or a misreading of the year of an earlier event; the 1915 date should be checked against its source (death registration). N 66A/100 should be read (it is also cited for “Himi Taniora, 1918”).",
     "status": "open",
     "note": "No change proposed until the minute and death record are compared."
+  },
+  {
+    "disc_id": "D037",
+    "tupuna_id": "T134",
+    "title": "Pio and Rirena Amuketi: death dates",
+    "side_a": "Database: Pio Amuketi aged 10 in Oct 1906 (Rotokakahi A3B); aged 8 at the Hone Paraihe succession (Whakakoro B, read as 5 Jun 1905); not among the 1914 Whakakoro F4 successors. Rirena Amuketi still on the c. 1988 Whakakoro F4 list.",
+    "side_b": "Whakakoro B2C succession schedule (doc 1517412): Pio Amuketi died 10 Oct 1903 (as written); Rirena Amuketi died 29 Dec 1918; both succeeded 17 Aug 1920 by Hamahona Amuketi, Ani Proctor and Mereana Ramera.",
+    "hypothesis": "Pio’s year is probably 1908 misread or miswritten as 1903 (he was alive in 1906 and absent in 1914). Rirena died 1918; her name stayed on the Whakakoro F4 list because no succession was made there.",
+    "status": "open",
+    "note": "Proposed: T134 died c. 1908 (10 Oct, year uncertain); T039 died 1918-12-29."
   }
 ]
