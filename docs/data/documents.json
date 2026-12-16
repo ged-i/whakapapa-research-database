@@ -112027,9 +112027,9 @@
     "name": "Hoana Taniora",
     "role": "owner (no. 14)",
     "sex": "f",
-    "tupuna_id": "",
-    "confidence": "possible",
-    "note": "possibly Hoana Pereme (T154), named among Raiha Taniora’s children"
+    "tupuna_id": "T154",
+    "confidence": "likely",
+    "note": "Hoana Taniora alias Hoana Pereene (T154), Raiha’s daughter, d. 1925 (Taupo 20A, doc 1527254)"
    },
    {
     "name": "Hetaraka Taniora",
@@ -124147,7 +124147,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Taupo",
-  "title": "Taupo 20A — historic memorial schedule (Pātaka Whenua doc 1282773)",
+  "title": "Taupo 20A — memorial schedule (survey; 1919 right of way; 1930 gazette; 1974 trust)",
   "blocks_recorded": [
    "Taupo 20A"
   ],
@@ -124159,15 +124159,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Taupo_20A_Historic_memorial_schedule_Document-1282773.pdf",
   "drive_id": "13FGkSrykrjOi_57Ihwo3bYsp_T-K80RO",
   "file_size": 614008,
   "url": "https://drive.google.com/file/d/13FGkSrykrjOi_57Ihwo3bYsp_T-K80RO/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "partly transcribed",
+  "summary": "Memorial schedule for Taupo 20A (84a 2r 33p = 34.2793 ha, plan 10410). Order of 1 Mar 1919 (N 57/271–273) for a right of private access over Taupo 20A and 20B, 20 links wide along the existing native track, in favour of the owners of 19B and 19C (s 49/50 NLA Act 1913); gazetted s 23/29 (25 Sep 1930); the same 1974 s 438 trust (later terminated) as Taupo 23C. Pages 2–3 (valuations) not itemised.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -124178,28 +124178,65 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Taupo",
-  "title": "Taupo 20A — list of owners (Pātaka Whenua doc 1282772)",
+  "title": "Taupo 20A — list of owners as at 12 Jan 1954 (16 owners) and schedule of ownership orders to 1995",
   "blocks_recorded": [
    "Taupo 20A"
   ],
   "block_ids": [
    "28888"
   ],
-  "record_date": "",
+  "record_date": "1954-01-12",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Taupo_20A_Historic_ownership_schedule_Document-1282772.pdf",
   "drive_id": "1gnb9XFQ1-jLq2bAQBqkpMTbBiLDa8woW",
   "file_size": 1269938,
   "url": "https://drive.google.com/file/d/1gnb9XFQ1-jLq2bAQBqkpMTbBiLDa8woW/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "partly transcribed",
+  "summary": "Taupo 20A (84a 2r 33p = 34.2793 ha; 80.000 shares). The 1954 list has 16 owners: the Nahi Tukariri family (Aneta @ Mrs Hokai, Ema @ Mrs Chellew, Hohepa, Keepa Manu, Makarena @ Mrs Samuels, Ngamihimihi, Pereni), Ihapera (Shapera) Manuera 10.000, Makareta Henare 10.000, Makareta Hohepa, Mariana Aperahama 5.000, Putete Heke 30.000, and Hoana Taniora’s four children — Mori Mane Tarapatiki, Peka Toma Ngarangi, Te Uinga Pereene Kini and Werahiko Pereene Kini (1.250 each). Later orders (1964–1995) pass Putete Heke’s 30.000 to two Heke children, the Pereene Kini/Tarapatiki shares to their successors (1971, 1976), and Makareta Henare’s 10.000 to eleven Henare Matiu siblings (s 78A/67, 1980s), with further successions and a 1995 whānau trust. Possible but unestablished connections: Putete Heke (cf. Matire Putete, T153) and the Henare Matiu / “Matiu or Mathews” successors (cf. the Rihari Matiu line). Post-1960 successors not already in the database are counted, not named.",
+  "names": [
+   {
+    "name": "Mori Mane Tarapatiki",
+    "role": "owner 1.250 (1954)",
+    "sex": "f",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "owner 1.250 (1954)",
+    "sex": "f",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "owner 1.250 (1954)",
+    "sex": "f",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "owner 1.250 (1954); deceased by 1971",
+    "sex": "m",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Putete Heke",
+    "role": "owner 30.000 (1954), deceased by 1964",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Putete name — compare Matire Putete (T153); not established"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -124209,28 +124246,80 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Taupo",
-  "title": "Taupo 20A — list of owners (Pātaka Whenua doc 1527254)",
+  "title": "Taupo No 20A — succession order schedule: Hoana Taniora alias Hoana Pereene (d. 1925) to her four children (29 Feb 1932); Wiriha Rangi (1952); Mereana Wiripo (1954)",
   "blocks_recorded": [
    "Taupo 20A"
   ],
   "block_ids": [
    "28888"
   ],
-  "record_date": "",
+  "record_date": "1932-02-29",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 66/101; N 80/281; N 81/240",
+  "pages": 1,
   "page_range": "",
   "file_name": "Taupo_20A_Historic_ownership_schedule_Document-1527254.pdf",
   "drive_id": "1DSg_r8MIN8tc2d8u50lSSus5oUlvK4VA",
   "file_size": 176141,
   "url": "https://drive.google.com/file/d/1DSg_r8MIN8tc2d8u50lSSus5oUlvK4VA/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession schedule for Taupo No 20A. (1) Hoana Taniora alias Hoana Pereene, died 1925 (N 66/101, 29 Feb 1932) → Werahiko Pereene Kini (m), Te Uinga Pereene Kini (f), Mori Mane Tarapatiki (f) and Peka Toma Ngarangi (f), 1/4 each. (2) Ziro(?) alias Wiriha Rangi alias Wiriha Tukariri (N 80/281, 30 Jul 1952) → seven Tukariri/Hokai successors equally. (3) Te Ao Ruinga alias Te Ao Wiripo alias Mereana Wiripo (N 81/240; died 15 Aug 1938) → Shapera Manuera (f), solely, 12 Jan 1954. Key result: Hoana Taniora = Hoana Pereene (Pereme), Raiha Taniora’s daughter (T154), who died in 1925.",
+  "names": [
+   {
+    "name": "Hoana Taniora alias Hoana Pereene",
+    "role": "deceased (d. 1925)",
+    "sex": "f",
+    "tupuna_id": "T154",
+    "confidence": "confirmed",
+    "note": "same person as Hoana Pereme in the 1898 Mangaiti No 3 succession to Raiha Taniora"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "successor 1/4",
+    "sex": "m",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "successor 1/4",
+    "sex": "f",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Mane Tarapatiki",
+    "role": "successor 1/4",
+    "sex": "f",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "successor 1/4",
+    "sex": "f",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Ao Ruinga alias Te Ao Wiripo alias Mereana Wiripo",
+    "role": "deceased (d. 15 Aug 1938)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Wiripo name — possible connection to the Matiu Wiripo line; not established"
+   },
+   {
+    "name": "Shapera Manuera",
+    "role": "sole successor to Mereana Wiripo (1954)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -124240,28 +124329,71 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Taupo",
-  "title": "Taupo 20A — list of owners (Pātaka Whenua doc 1527433)",
+  "title": "Taupo 20A — schedule of ownership orders (84a 2r 32p; 80 shares): Hoana Taniora’s 5.000 to her four children, 1932",
   "blocks_recorded": [
    "Taupo 20A"
   ],
   "block_ids": [
    "28888"
   ],
-  "record_date": "",
+  "record_date": "1932-02-29",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "N 66/101; N 88/281; N 81/240",
+  "pages": 1,
   "page_range": "",
   "file_name": "Taupo_20A_Historic_ownership_schedule_Document-1527433.pdf",
   "drive_id": "1FvZbplh-HSJVi5xxSLn73THFdKZIcPVC",
   "file_size": 219769,
   "url": "https://drive.google.com/file/d/1FvZbplh-HSJVi5xxSLn73THFdKZIcPVC/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Schedule of ownership orders for Taupo 20A (84a 2r 32p; 80.000 shares). Hoana Taniora (list 1, 5.000; N 66/101, 29 Feb 1932) → Werahiko Pereene Kini, Te Uinga, Mori Mane Tarapatiki and Peka Toma Ngarangi, 1.250 each. Wiriha Rangi (list 7, 10.000; N 88/281, 30 Jul 1952) → seven Tukariri/Hokai/Samuels successors, 1.428–1.429 each. Mereana Wiripo (list 3, 10.000; N 81/240, 12 Jan 1954) → Shapera Manuera (f), 10.000.",
+  "names": [
+   {
+    "name": "Hoana Taniora",
+    "role": "owner, list 1 (5.000), deceased",
+    "sex": "f",
+    "tupuna_id": "T154",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "successor 1.250",
+    "sex": "m",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "successor 1.250",
+    "sex": "f",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Mane Tarapatiki",
+    "role": "successor 1.250",
+    "sex": "f",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "successor 1.250",
+    "sex": "f",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mereana Wiripo",
+    "role": "owner, list 3 (10.000), deceased",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -124271,27 +124403,27 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Taupo",
-  "title": "Taupo 20A — court order (Pātaka Whenua doc 1525350)",
+  "title": "Taupo No 20A — charging order for cost of survey, Kāeo, 14 Mar 1918 (84a 2r 33p; £11 12s 6d)",
   "blocks_recorded": [
    "Taupo 20A"
   ],
   "block_ids": [
    "28888"
   ],
-  "record_date": "",
+  "record_date": "1918-03-14",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo",
+  "judge": "A. G. Holland J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Taupo_20A_Order_Document-1525350.pdf",
   "drive_id": "1RiL1TnvTHvwN9GALBJ0dIq2ZFwTHj4an",
   "file_size": 127536,
   "url": "https://drive.google.com/file/d/1RiL1TnvTHvwN9GALBJ0dIq2ZFwTHj4an/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Survey-cost charging order on Taupo No 20A (84 acres 2 roods 33 perches): £11 12s 6d with interest from 14 Nov 1916. No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
