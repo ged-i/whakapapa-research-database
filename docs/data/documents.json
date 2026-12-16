@@ -122849,28 +122849,103 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Rotokakahi A3B1B1B",
-  "title": "Rotokakahi A3B1B1B — court order (Pātaka Whenua doc 1491920)",
+  "title": "Rotokakahi A3B1B1B — succession to Peri Paraihe alias Kaperiere Paraihe (d. 7 Sep 1929), Pawarenga, 25 Sep 1936: his five lines",
   "blocks_recorded": [
    "Rotokakahi A3B1B1B"
   ],
   "block_ids": [
    "30211"
   ],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1936-09-25",
+  "effective_date": "1929-09-07",
+  "court": "Native Land Court, Pawarenga (Tokerau District)",
+  "judge": "F. O. V. Acheson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B1B_Order_Document-1491920.pdf",
   "drive_id": "1h3oJuJXIQZGnjCBx_lAFJQhvM1QRL4mp",
   "file_size": 120597,
   "url": "https://drive.google.com/file/d/1h3oJuJXIQZGnjCBx_lAFJQhvM1QRL4mp/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession order (Native Land Act 1931) to Peri Paraihe alias Kaperiere Paraihe, deceased, in Rotokakahi A3B1B1B, as from 7 Sep 1929 (his date of death): Rirena Arama (f), Tame Rihari Matiu (m) and Whina Rihari Matiu (f, 18), 1/15 each [Ruhia’s line]; Ria Hone Wharewaka (f), 1/5; Hone Peri Paraihe (m), 1/5; Rawiri Okena Peri (m 15), Ngarimu Okena Peri (f 9) and Hone Okena Peri (m 13), 1/15 each [Okena’s line]; Arapeta Peri Paraihe (m), 1/5. The shares show five children of Peri Paraihe: Ruhia (deceased, represented by Rirena, Tame and Whina), Ria Hone Wharewaka, Hone Peri, Okena (deceased, represented by his three children) and Arapeta.",
+  "names": [
+   {
+    "name": "Peri Paraihe alias Kaperiere Paraihe",
+    "role": "deceased (d. 7 Sep 1929)",
+    "sex": "m",
+    "tupuna_id": "T021",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama",
+    "role": "successor 1/15 (for her mother Ruhia)",
+    "sex": "f",
+    "tupuna_id": "T901",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Tame Rihari Matiu",
+    "role": "successor 1/15",
+    "sex": "m",
+    "tupuna_id": "T025",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Whina Rihari Matiu",
+    "role": "successor 1/15",
+    "sex": "f",
+    "age": "18",
+    "tupuna_id": "T026",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ria Hone Wharewaka",
+    "role": "successor 1/5",
+    "sex": "f",
+    "tupuna_id": "T024",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Peri Paraihe",
+    "role": "successor 1/5",
+    "sex": "m",
+    "tupuna_id": "T027",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rawiri Okena Peri",
+    "role": "successor 1/15",
+    "sex": "m",
+    "age": "15",
+    "tupuna_id": "T031",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Ngarimu Okena Peri",
+    "role": "successor 1/15",
+    "sex": "f",
+    "age": "9",
+    "tupuna_id": "T032",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hone Okena Peri",
+    "role": "successor 1/15",
+    "sex": "m",
+    "age": "13",
+    "tupuna_id": "T033",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Arapeta Peri Paraihe",
+    "role": "successor 1/5",
+    "sex": "m",
+    "tupuna_id": "T030",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123035,27 +123110,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B2",
-  "title": "Rotokakahi A3B1B2 — list of owners (Pātaka Whenua doc 1279344)",
+  "title": "Rotokakahi A3B1B2 — list of owners as at 4 Feb 1959 (Ritete Waipouri’s family) and orders 1974–1994",
   "blocks_recorded": [
    "Rotokakahi A3B1B2"
   ],
   "block_ids": [
    "30299"
   ],
-  "record_date": "",
+  "record_date": "1959-02-04",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B2_Historic_ownership_schedule_Document-1279344.pdf",
   "drive_id": "1khh0ILjxSwGybJ6QA6W44lQPuFXWN2kC",
   "file_size": 395847,
   "url": "https://drive.google.com/file/d/1khh0ILjxSwGybJ6QA6W44lQPuFXWN2kC/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Rotokakahi A3B1B2 (16a 2r 13p = 6.7101 ha; 20.000 shares): the 1959 list of seven owners — Ritete Waipouri’s children and grandchildren (Amiria Ritete Waipouri @ Mrs Pukeroa, Atama and Elma Himiona Ihaka, Pene Waati Topia, Raiha Ritete Waipouri @ Mrs Cashell, Ringori and Wiremu Ritete Waipouri) — then successions 1974–1994. Not directly our line; recent owners not named.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -123066,28 +123141,37 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B2",
-  "title": "Rotokakahi A3B1B2 — list of owners (Pātaka Whenua doc 1491561)",
+  "title": "Rotokakahi A3B1B2 — succession and ownership schedule: Rena Rapaere (1916) to the Kamira/Hare family; 1940 exchange to Ritete Waipouri; Ritete Waipouri (1959) to his six children",
   "blocks_recorded": [
    "Rotokakahi A3B1B2"
   ],
   "block_ids": [
    "30299"
   ],
-  "record_date": "",
+  "record_date": "1959-02-04",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 10/185; HK 17/310; HK 29/149",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B2_Historic_ownership_schedule_Document-1491561.pdf",
   "drive_id": "15MRv5LRKBQm-VOA18fqTcUPrAlIn6JBz",
   "file_size": 201201,
   "url": "https://drive.google.com/file/d/15MRv5LRKBQm-VOA18fqTcUPrAlIn6JBz/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Rotokakahi A3B1B2 (16a 2r 12p; 20.000 shares). Rena Rapaere @ Waipouri (d. 1916; HK 10/185, 23 Oct 1931) → Hana Hare Kamira, Rawi, Hare, Katarina Wairua Hare and Pita; exchange order 13 Aug 1940 (HK 17/310) vesting all their interests in Ritete Waipouri (20.000); Ritete Waipouri (HK 29/149, 4 Feb 1959) → his children Wiremu Ritete, Rangi, Amiria (Mrs Pakeroa), Raiha (Mrs Boswell), and grandchildren. Not directly our line (Waipouri family). (Docs 1491561, 1491683 are two versions.)",
+  "names": [
+   {
+    "name": "Ritete Waipouri",
+    "role": "owner 20.000 (1940), deceased 1959",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Waipouri family — compare Reta Waipouri (T142), Annie Theresa Waipouri (T124)"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123097,28 +123181,37 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B2",
-  "title": "Rotokakahi A3B1B2 — list of owners (Pātaka Whenua doc 1491683)",
+  "title": "Rotokakahi A3B1B2 — succession and ownership schedule: Rena Rapaere (1916) to the Kamira/Hare family; 1940 exchange to Ritete Waipouri; Ritete Waipouri (1959) to his six children",
   "blocks_recorded": [
    "Rotokakahi A3B1B2"
   ],
   "block_ids": [
    "30299"
   ],
-  "record_date": "",
+  "record_date": "1959-02-04",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 10/185; HK 17/310; HK 29/149",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B2_Historic_ownership_schedule_Document-1491683.pdf",
   "drive_id": "1f9OxAbtYZZzsA4kQMfIZ-0rHifet8W9z",
   "file_size": 247612,
   "url": "https://drive.google.com/file/d/1f9OxAbtYZZzsA4kQMfIZ-0rHifet8W9z/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Rotokakahi A3B1B2 (16a 2r 12p; 20.000 shares). Rena Rapaere @ Waipouri (d. 1916; HK 10/185, 23 Oct 1931) → Hana Hare Kamira, Rawi, Hare, Katarina Wairua Hare and Pita; exchange order 13 Aug 1940 (HK 17/310) vesting all their interests in Ritete Waipouri (20.000); Ritete Waipouri (HK 29/149, 4 Feb 1959) → his children Wiremu Ritete, Rangi, Amiria (Mrs Pakeroa), Raiha (Mrs Boswell), and grandchildren. Not directly our line (Waipouri family). (Docs 1491561, 1491683 are two versions.)",
+  "names": [
+   {
+    "name": "Ritete Waipouri",
+    "role": "owner 20.000 (1940), deceased 1959",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Waipouri family — compare Reta Waipouri (T142), Annie Theresa Waipouri (T124)"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -123159,27 +123252,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B4B",
-  "title": "Rotokakahi A3B1B4B — list of owners (Pātaka Whenua doc 1279354)",
+  "title": "Rotokakahi A3B1B4B — list of owners as at 16 Sep 1949 (Maika Noa Ritete, sole) and later transfers",
   "blocks_recorded": [
    "Rotokakahi A3B1B4B"
   ],
   "block_ids": [
    "30176"
   ],
-  "record_date": "",
+  "record_date": "1949-09-16",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B4B_Historic_ownership_schedule_Document-1279354.pdf",
   "drive_id": "1AlMriyXZsE0WgmdRV49a_8Y-cNkdr57J",
   "file_size": 159101,
   "url": "https://drive.google.com/file/d/1AlMriyXZsE0WgmdRV49a_8Y-cNkdr57J/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Rotokakahi A3B1B4B (91a 0r 0p = 36.8423 ha; 91.428 shares): sole owner Maika Noa Ritete (1949); later vested in a single owner (1968, N 87/183) and by joint family-home order (1983). No names from our lines after the 1940 exchange (see doc 1491692).",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -123252,28 +123345,50 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Rotokakahi A3B1B4B",
-  "title": "Rotokakahi A3B1B4B — list of owners (Pātaka Whenua doc 1491692)",
+  "title": "Rotokakahi A3B1B4B — ownership schedule: 1940 exchange vesting the interests of Ruhia Peri Matiu and Iri Tamaho Maika in Maika Noa Ritete (91.428 shares)",
   "blocks_recorded": [
    "Rotokakahi A3B1B4B"
   ],
   "block_ids": [
    "30176"
   ],
-  "record_date": "",
+  "record_date": "1940-08-16",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "HK 17/316; HK 22/143",
+  "pages": 1,
   "page_range": "",
   "file_name": "Rotokakahi_A3B1B4B_Historic_ownership_schedule_Document-1491692.pdf",
   "drive_id": "13u0NLvaQA7NVna9a2IaDuqzcWlPcYU4O",
   "file_size": 147216,
   "url": "https://drive.google.com/file/d/13u0NLvaQA7NVna9a2IaDuqzcWlPcYU4O/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Rotokakahi A3B1B4B (91a 1r? ; 91.428 shares). By exchange order of 16 Aug 1940 (HK 17/316) the interests of Ruhia Peri Matiu (45.714) and Iri Tamaho Maika were vested in Maika Noa Ritete (m), who became sole owner (91.428); a further entry (HK 22/143) records Iri Tamaho Maika’s 20.000. So Ruhia (T023) and Iri Tamaho Maika (T083) exchanged out of this block in 1940.",
+  "names": [
+   {
+    "name": "Ruhia Peri Matiu",
+    "role": "owner 45.714; interest exchanged 1940",
+    "sex": "f",
+    "tupuna_id": "T023",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Iri Tamaho Maika",
+    "role": "owner; interest exchanged 1940",
+    "sex": "f",
+    "tupuna_id": "T083",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maika Noa Ritete",
+    "role": "vestee and sole owner (1940)",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
