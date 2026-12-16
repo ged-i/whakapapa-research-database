@@ -114161,7 +114161,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno — record sheet (Pātaka Whenua doc 1374236)",
+  "title": "Kaingapokeno — original block file cover and record sheets (older typed version of doc 1264761)",
   "blocks_recorded": [
    "Kaingapokeno"
   ],
@@ -114171,15 +114171,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 4,
   "page_range": "",
   "file_name": "Kaingapokeno_Historic_record_sheet_Document-1374236.pdf",
   "drive_id": "1L7fDqR7U5bgt37XMkPcO90aSMfcl1QSf",
   "file_size": 709495,
   "url": "https://drive.google.com/file/d/1L7fDqR7U5bgt37XMkPcO90aSMfcl1QSf/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "File cover for MLC file 564 B.I. noting Kaingapokeno Nos 1–4 and their later divisions, followed by the older typed/annotated record sheets (same content as the 1997 record sheet, doc 1264761) and a page listing divisions of 2C, 2C1, 3B and 1. No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129690,7 +129690,7 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1A1 — list of owners (Pātaka Whenua doc 1275178)",
+  "title": "Mangaiti 1A1 — later schedule of ownership orders (4.8562 ha; five owners, 1953–1998)",
   "blocks_recorded": [
    "Mangaiti 1A1"
   ],
@@ -129702,15 +129702,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Mangaiti_1A1_Historic_ownership_schedule_Document-1275178.pdf",
   "drive_id": "1kDnANX2C8IOQbisIT3zYlZd25kTgWfFM",
   "file_size": 173866,
   "url": "https://drive.google.com/file/d/1kDnANX2C8IOQbisIT3zYlZd25kTgWfFM/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Later ownership schedule for Mangaiti 1A1 (4.8562 ha, 1.000 share) listing five owners of one recent family as joint tenants (orders s 438(1)/(2) 1953; 17 KT 255–256; 13 May 1972; 1998). No names from our lines; recent owners not itemised for privacy.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129721,27 +129721,27 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Mangaiti",
-  "title": "Mangaiti 1A1 — list of owners (Pātaka Whenua doc 1446969)",
+  "title": "Mangaiti 1A1 — list of owners as at 19 Feb 1946 (10 owners, Kingi and Nopera families) and later orders",
   "blocks_recorded": [
    "Mangaiti 1A1"
   ],
   "block_ids": [
    "32303"
   ],
-  "record_date": "",
+  "record_date": "1946-02-19",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Mangaiti_1A1_Historic_ownership_schedule_Document-1446969.pdf",
   "drive_id": "1WvaMU6RRp0cIQ537_ofud_18kPFFDzyH",
   "file_size": 418637,
   "url": "https://drive.google.com/file/d/1WvaMU6RRp0cIQ537_ofud_18kPFFDzyH/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Mangaiti 1A1 (12a 0r 0p; 10.000 shares). The 1946 list has ten owners from the Kingi, Nopera, Kareko and Wetere families (Aira Wetere, Arama Kingi, Heremaia Nopera, Meiporo Papa Kareko, Meiporo Nopera, Te Miringa Kingi, Nutana Kingi, Rihi Nopera, Tana Nopera, Tare Olliver Nopera). None of Taniora Rihari’s family is on it, consistent with his interest having been sold to Tana Kingi on 13 Apr 1912 (doc 1446854). Later successions (1972–1974) consolidated the block in one owner. No names from our lines.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129752,7 +129752,7 @@
   "type": "HMS",
   "type_label": "Historic memorial schedule",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3B — historic memorial schedule (Pātaka Whenua doc 1274087)",
+  "title": "Mangaiti 3B — memorial schedule (survey, gazette s 23/29 of 25 Sep 1930, valuations)",
   "blocks_recorded": [
    "Mangaiti 3B"
   ],
@@ -129764,15 +129764,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Mangaiti_3B_Historic_memorial_schedule_Document-1274087.pdf",
   "drive_id": "1IA_yHpjOrEWKZKGz2Jrhq46_2zym28pa",
   "file_size": 223263,
   "url": "https://drive.google.com/file/d/1IA_yHpjOrEWKZKGz2Jrhq46_2zym28pa/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Memorial schedule: surveyed area 3a 1r 12p (1.3455 ha), plan 2322; gazetted subject to s 23/29 on 25 Sep 1930 (NZG 66/2850); special and roll valuations 1971–1991 (LV $4,500 in 1982; $10,000 in 1989). No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
@@ -129783,28 +129783,270 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3B — list of owners (Pātaka Whenua doc 1274086)",
+  "title": "Mangaiti 3B — list of owners as at 16 Mar 1962 (27 owners) and schedule of ownership orders to 1992",
   "blocks_recorded": [
    "Mangaiti 3B"
   ],
   "block_ids": [
    "32923"
   ],
-  "record_date": "",
+  "record_date": "1962-03-16",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 5,
   "page_range": "",
   "file_name": "Mangaiti_3B_Historic_ownership_schedule_Document-1274086.pdf",
   "drive_id": "1y5DafgDvfxsPA8lijAuh_rAwuQ6knZjn",
   "file_size": 808413,
   "url": "https://drive.google.com/file/d/1y5DafgDvfxsPA8lijAuh_rAwuQ6knZjn/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Mangaiti 3B (3a 1r 12p; 1.3455 ha; 7.000 shares). The 16 Mar 1962 list has 27 owners, all from Taniora Rihari’s descendants: the eight Arama Taniora children (.143 each), the Hetaraka Taniora children (.163/.164), Manga’s 1.143 now with Maria Maudy Rihari @ Mrs Rapana, Rihari Taniora Rihari 1.143, the Pereene Kini/Tarapatiki/Ngarangi and Hamuera Herewini groups (.286/.285) and the Heremaia Kingi pair (.071). Later orders 1966–1992 pass these shares to the next generations, including: Taitimu Arama (Tim Adams) → Annie Theresa Waipouri as executrix, then Rose Adams, Hinemoa Adams and Annie Theresa Waipouri; Wiremu Arama Taniora → Betty or Erihapeti Arama (sole); Mane Arama Taniora (Monday Adams) → Sarah Waikato and the seven Adams siblings (MB 94/353, 1953 order); Pera Hetaraka Taniora → her sister Hoana Henry; Werahiko Pereene Kini → Sonny Pereme (1971) → nine successors (1981); Miria and Te Uinga Hamuera Herewini, Mori Mone Tarapatiki, Herewini and Hare Hamuera Herewini, Mita Heremaia Kingi and Hoana Henry → their successors (1958–1992). Privacy: post-1960 successors who are not already in the database are counted here, not named.",
+  "names": [
+   {
+    "name": "Arama or Hone Tiaki Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T105",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Hape or Hone Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T099",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hare or Wire Hamuera Herewini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T119",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Herewini Hamuera Herewini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T120",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Himi Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T101",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T097",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Kui or Marara Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T100",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T103",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Maudy Rihari @ Mrs Rapana",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T093",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mio Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T108",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Miria Hamuera Herewini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T118",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mita Heremaia Kingi",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T114",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Moki Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T096",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mori Mone Tarapatiki",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T112",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peepi Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T104",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T113",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Pera Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T098",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Puti Hetaraka Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T102",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Raiha Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T106",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rihari Taniora Rihari",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T092",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rirena Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T109",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Taitimu or Wereta Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T107",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Tupakongia Heremaia Kingi",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T115",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Hamuera Herewini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T121",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T111",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T110",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Wiremu Arama Taniora",
+    "role": "owner on list as at 16 Mar 1962",
+    "tupuna_id": "T001",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hoana Henry or Hoana Hetaraka Taniora",
+    "role": "successor to her sister Pera Hetaraka Taniora (c. 1966), later deceased (1992 order)",
+    "tupuna_id": "T097",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Annie Theresa Waipouri",
+    "role": "executrix of the estate of Taitimu Arama (Tim Adams), then successor",
+    "tupuna_id": "T124",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rose Adams",
+    "role": "successor to Taitimu Arama, .048",
+    "tupuna_id": "T122",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hinemoa Adams",
+    "role": "successor to Taitimu Arama, .047",
+    "tupuna_id": "T123",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Betty or Erihapeti Arama",
+    "role": "sole successor to Wiremu Arama Taniora",
+    "tupuna_id": "T005",
+    "confidence": "likely",
+    "note": "T005 Betty Hori (Erihapeti Arama); not T004, his mother"
+   },
+   {
+    "name": "Sarah Waikato",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T125",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "William Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T126",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Peter Moses Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T127",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Joseph Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T128",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Nicholas Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T129",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maria Moses",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T130",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Albert Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T131",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Jacob Adams",
+    "role": "successor to Mane Arama Taniora (Monday Adams), 1/8 of .143",
+    "tupuna_id": "T132",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -129814,28 +130056,258 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Mangaiti",
-  "title": "Mangaiti 3B — list of owners (Pātaka Whenua doc 1446870)",
+  "title": "Mangaiti 3B — schedule of ownership orders: 1932 successions to Arama Taniora, Hetaraka Taniora, Himi Taniora, Hoana Pereene and Matire Taniora; 1962 Manga Taniora Rihari",
   "blocks_recorded": [
    "Mangaiti 3B"
   ],
   "block_ids": [
    "32923"
   ],
-  "record_date": "",
+  "record_date": "1932-02-29",
   "effective_date": "",
   "court": "",
   "judge": "",
-  "minute_book": "",
-  "pages": null,
+  "minute_book": "Northern MB 66/100–101 (1932); N 88/126 (1962)",
+  "pages": 3,
   "page_range": "",
   "file_name": "Mangaiti_3B_Historic_ownership_schedule_Document-1446870.pdf",
   "drive_id": "1f1vt1ya1dVQt47RkHfM2RPJR170Ou1rz",
   "file_size": 616531,
   "url": "https://drive.google.com/file/d/1f1vt1ya1dVQt47RkHfM2RPJR170Ou1rz/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Mangaiti 3B (3a 1r 12p; 7.000 shares). Succession orders of 29 Feb 1932 (N 66/100): Arama Taniora’s 1.000 to his eight children (1/8 each: Mane, Pepi, Wiremu, Arama (Hone Tiaki), Raiha, Taitimu (Wereta), Rirena, Mio); Hetaraka Taniora’s 1.000 to his seven children; Himi Taniora’s 1.000 to Manga and Rihari Taniora Rihari (1/7 each), the Hetaraka and Arama grandchildren (1/49, 1/56), the Pereene Kini/Tarapatiki/Ngarangi group (1/28), the Heremaia Kingi pair (1/14) and the Hamuera Herewini four (1/28) — the same pattern as Taniora Rihari’s 1932 Taupo 23C succession, so Himi Taniora here is Taniora Rihari; Hoana Pereene’s 1.000 to Werahiko Pereene Kini, Te Uinga, Mori Mone Tarapatiki and Peka Toma Ngarangi (1/4 each); Matire Taniora’s 1.000 to the four Hamuera Herewini children. 16 Mar 1962 (N 88/126): Manga Taniora Rihari’s 1.143 to Maria Mandy Rihari @ Mrs Rapana. New evidence: Hoana Pereene was the mother of the Pereene Kini group.",
+  "names": [
+   {
+    "name": "Arama Taniora",
+    "role": "deceased owner (list 4, 1.000)",
+    "tupuna_id": "T002",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Mane Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T103",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Pepi Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T104",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Wiremu Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T001",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Arama (Hone Tiaki) Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T105",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Raiha Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T106",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Taitimu (Wereta) Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T107",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Rirena Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T109",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Mio Arama Taniora",
+    "role": "successor to Arama Taniora, .125 (1/8); also 1/56 of Himi Taniora",
+    "tupuna_id": "T108",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Hetaraka Taniora",
+    "role": "deceased owner (list 3, 1.000)",
+    "tupuna_id": "T094",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Maki Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T096",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Hoana Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T097",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Pera Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T098",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Te Hapa (Hone) Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T099",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Te Kui (Marara) Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T100",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Hemi Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T101",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Puti Hetaraka Taniora",
+    "role": "successor to Hetaraka Taniora, .143 (1/7); also 1/49 of Himi Taniora",
+    "tupuna_id": "T102",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Himi Taniora",
+    "role": "deceased owner (list 2, 1.000)",
+    "tupuna_id": "T003",
+    "confidence": "likely",
+    "note": "his successors are exactly Taniora Rihari’s 1932 successors (cf. Taupo 23C, doc 1527268), so Himi Taniora here = Taniora Rihari (alias Himi Taniora Rihari)"
+   },
+   {
+    "name": "Manga Taniora Rihari",
+    "role": "successor to Himi Taniora, 1/7 (total 1.143)",
+    "tupuna_id": "T091",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Rihari Taniora Rihari",
+    "role": "successor to Himi Taniora, 1/7",
+    "tupuna_id": "T092",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Werahiko Pereene Kini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T110",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Te Uinga Pereene Kini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T111",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Mori Mone Tarapatiki",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T112",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Peka Toma Ngarangi",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T113",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Mita Heremaia Kingi",
+    "role": "successor to Himi Taniora, 1/14",
+    "tupuna_id": "T114",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Tupakongia Heremaia Kingi",
+    "role": "successor to Himi Taniora, 1/14",
+    "tupuna_id": "T115",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Miria Hamuera Herewini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T118",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Hare (Wire) Hamuera Herewini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T119",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Herewini Hamuera Herewini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T120",
+    "confidence": "confirmed",
+    "sex": "m"
+   },
+   {
+    "name": "Te Uinga Hamuera Herewini",
+    "role": "successor to Himi Taniora, 1/28",
+    "tupuna_id": "T121",
+    "confidence": "confirmed",
+    "sex": "f"
+   },
+   {
+    "name": "Hoana Pereene",
+    "role": "deceased owner (list 1, 1.000)",
+    "tupuna_id": "T154",
+    "confidence": "likely",
+    "note": "her four successors are Werahiko Pereene Kini, Te Uinga, Mori Mone Tarapatiki and Peka Toma Ngarangi — so Hoana Pereene (Pereme) was their mother and a child of Taniora Rihari"
+   },
+   {
+    "name": "Matire Taniora",
+    "role": "deceased owner (list 7, 1.000)",
+    "tupuna_id": "T117",
+    "confidence": "confirmed",
+    "note": "successors Miria, Hare (Wire), Herewini and Te Uinga Hamuera Herewini, 1/4 each"
+   },
+   {
+    "name": "Maria Mandy Rihari @ Mrs Rapana",
+    "role": "sole successor to Manga Taniora Rihari, 1.143 (16 Mar 1962, N 88/126)",
+    "tupuna_id": "T093",
+    "confidence": "confirmed",
+    "sex": "f"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
