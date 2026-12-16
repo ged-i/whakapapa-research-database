@@ -1,0 +1,157 @@
+{
+  "subject": "T069",
+  "subject_label": "Hannah Margaret Arama",
+  "subject_note": "recorded in court records as Hannah Margaret Adams",
+  "lines": [
+    {
+      "key": "wiremu",
+      "label": "Through Wiremu Arama Taniora",
+      "root": "T001",
+      "colour": "#5fa58a"
+    },
+    {
+      "key": "rirena",
+      "label": "Through Rirena Rihari Matiu",
+      "root": "T901",
+      "colour": "#d9a21b"
+    }
+  ],
+  "statuses": {
+    "held": "Hannah holds a share",
+    "court": "Before the court now",
+    "inline": "Still in the line — succession or check needed",
+    "left": "Left Hannah’s direct line",
+    "unassessed": "Named in records — not yet assessed"
+  },
+  "disclaimer": "Indicative only, from the records read so far. Entitlement to succeed is decided by the Māori Land Court on the evidence before it; this is not legal advice.",
+  "land": [
+    {
+      "block": "Paihia 1D1E2",
+      "line": "rirena",
+      "status": "held",
+      "holder": "Hannah Margaret Adams 0.443",
+      "path": "Rirena Rihari Matiu 5.317 → (will, 20 Oct 1981) Makura Arama 1.329 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama 0.443 each",
+      "docs": "1284640; 1355796"
+    },
+    {
+      "block": "Te Pupuke J Residue",
+      "line": "wiremu",
+      "status": "held",
+      "holder": "Hannah Margaret Adams 0.028",
+      "path": "Wiremu Tangata & Tura → (20 Jul 1949) Peti (Erihapeti) Wiremu Tangata 3.333 → (7 Jul 1981) 27 successors incl. Makura Arama .083 → (20 Apr 1993) Christine Anne Arama 0.028, Hannah Margaret Adams 0.028, Jason Arama 0.027",
+      "docs": "1420582; 1285475"
+    },
+    {
+      "block": "Pokaka B, B2 and B2B; Te Pupuke Church Site & Tapu",
+      "line": "wiremu",
+      "status": "court",
+      "holder": "Wiremu Tangata (Tangiwhare), 1.000 in each — never succeeded until 2026",
+      "path": "Wiremu Tangata (d. 1927) → 2026 succession (Pānui 28, 8 Oct 2026): Erihapeti (Peti) 1/3. Peti’s third then passes to her successors — on the 1981 pattern, through Makura to his children including Hannah.",
+      "docs": "1475582; 1475897; 1475573; 1475594; 1285995; DS-29057"
+    },
+    {
+      "block": "Rotokakahi A3B1B1B",
+      "line": "rirena",
+      "status": "inline",
+      "holder": "Makura Arama 1/8 (1981)",
+      "path": "Rirena’s interest → (will, 20 Oct 1981) 1/8 each to eight children incl. Makura. Makura died 1989; the 1993 vesting seen so far names Paihia 1D1E2 and Te Pupuke J Residue — check whether it also covered this share (if not, it awaits succession to Makura).",
+      "docs": "1355796; 1688373"
+    },
+    {
+      "block": "Owhata C",
+      "line": "rirena",
+      "status": "inline",
+      "holder": "Makura Arama .294 (1981)",
+      "path": "Rirena 2.350 → (20 Oct 1981) eight children .293/.294 each incl. Makura → check whether Makura’s .294 has been succeeded.",
+      "docs": "1280290; 1355796"
+    },
+    {
+      "block": "Te Puna o Hokianga",
+      "line": "rirena",
+      "status": "inline",
+      "holder": "Makura Arama 1/8 (1981)",
+      "path": "Rirena’s interest → (will, 20 Oct 1981) 1/8 each to eight children incl. Makura → check Makura’s succession.",
+      "docs": "1355796"
+    },
+    {
+      "block": "Owhata A (now A1–A3)",
+      "line": "rirena",
+      "status": "inline",
+      "holder": "Rirena Arama .152 (1936) — not in her 1981 schedule",
+      "path": "Peri Paraihe 2.273 → (25 Sep 1936) nine successors incl. Rirena .152. Her 1981 succession lists other blocks only, so this share may never have been succeeded. Check the current Owhata A2 list.",
+      "docs": "1487280; 1487296"
+    },
+    {
+      "block": "Pokaka A",
+      "line": "wiremu",
+      "status": "inline",
+      "holder": "Peti Wiremu Tangata .333 (1961 list)",
+      "path": "Tura’s share → (20 Jul 1949) Ani 1/3, Peti 1/3, Mate’s children 1/6 each. Peti’s .333 is still on the 1961 list; her 1981 succession (as in Te Pupuke J Residue) should carry it to her successors — check.",
+      "docs": "1475561; 1475672; 1285988"
+    },
+    {
+      "block": "Kaingapipiwai 1H",
+      "line": "wiremu",
+      "status": "inline",
+      "holder": "Erihapeti (Peti) Arama .142 (1962)",
+      "path": "Peti owner .142 in 1962 → check whether included in her 1981 succession.",
+      "docs": "1314443; 1361175"
+    },
+    {
+      "block": "Kaingapipiwai No 2 North A",
+      "line": "wiremu",
+      "status": "inline",
+      "holder": "Wiremu Arama 1/56 (1918)",
+      "path": "Taniora Rihari → (8 Mar 1918) grandchildren incl. Wiremu 1/56 (Peti trustee). Not in Wiremu’s 1981 schedule — check whether it is still in his name (it would then go as his other lands did, to Betty Hori, unless the court orders otherwise).",
+      "docs": "1306329"
+    },
+    {
+      "block": "Tauaki; Mangaiti 3B; Otangaroa 1C3B1; Taupo 23C; Waihapa 2B4B",
+      "line": "wiremu",
+      "status": "left",
+      "holder": "Betty (Erihapeti) Hori, solely",
+      "path": "Wiremu Arama’s interests → (1 Jul 1981) Betty Hori solely, under the whānau arrangement recorded on 20 Nov 1980 (Betty took her father’s land; the other children took their mother’s). Tauaki is a Māori reservation for the descendants of Te Puhi, Ngahuruhuru and Te Ara — rights there come by descent, not shares.",
+      "docs": "1355755; 1688373"
+    },
+    {
+      "block": "Paihia 1D1E1",
+      "line": "rirena",
+      "status": "left",
+      "holder": "Michael Arama, solely",
+      "path": "Rirena 5.317 → (c. 1981, KT 12/360) Michael Arama solely, under the same whānau arrangement.",
+      "docs": "1284637"
+    },
+    {
+      "block": "Kaingapokeno 2E1",
+      "line": "wiremu",
+      "status": "left",
+      "holder": "sold",
+      "path": "Arama Taniora → (29 Feb 1932) eight children incl. Wiremu 1/8 → interest sold to Meretiana Roiho; now European land.",
+      "docs": "1374252; 1374582"
+    },
+    {
+      "block": "Whakakoro B2",
+      "line": "rirena",
+      "status": "left",
+      "holder": "general land since 1971",
+      "path": "Rirena 2.222 (incl. Whina’s share, 1970) → declared European land 1971 (CT 21A/1169) — no longer Māori freehold land, so it is outside Māori Land Court succession.",
+      "docs": "1517758"
+    },
+    {
+      "block": "Whirinaki 4A",
+      "line": "rirena",
+      "status": "left",
+      "holder": "sold 1947",
+      "path": "Peri Paraihe 1/15 to Rirena (1936) → whole block sold to Poi Karora, 1947.",
+      "docs": "1493066; 1273227"
+    },
+    {
+      "block": "Pakinga B2A",
+      "line": "rirena",
+      "status": "left",
+      "holder": "exchanged 1940",
+      "path": "Peri Paraihe → (25 Sep 1936) Rirena 1/15 → exchanged 14 Aug 1940 to the Arapeta and Okena Peri lines (what she received in exchange is not yet identified).",
+      "docs": "1396459"
+    }
+  ]
+}

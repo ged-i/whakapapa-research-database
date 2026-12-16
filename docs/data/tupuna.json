@@ -1296,6 +1296,30 @@
         "document_id": "PW-1428316",
         "note": ""
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "died 1915",
+        "proposed": "keep 1915 — the death registration (1915010233: died 27 Jul 1915 at Pupuke, aged 35) outweighs the “1920” written on the 1932 Kaingapokeno 2E1 and Otangaroa 1C3B1 schedules, which is probably a clerk’s error (D036)",
+        "evidence": "BDM death reg. 1915010233 (already on this card); schedules 1374252, 1439316",
+        "documents": "1374252; 1439316",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "RN002",
+        "kind": "Proposed correction",
+        "field": "Birth event",
+        "current": "timeline shows “Birth 1980”, back-dated from “35 years” at death",
+        "proposed": "1880 (death 27 Jul 1915 aged 35) — the 1980 date is a typing slip",
+        "evidence": "death registration 1915010233",
+        "documents": "",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -1773,6 +1797,30 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=110",
         "document_id": "",
         "note": "Horsley, #A57 (2016), p 110"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "died 1922",
+        "proposed": "died by 1921",
+        "evidence": "Waihapa 2B4 order of 30 May 1927 (N 60/184) succeeds him; other orders treat him as dead by 1921",
+        "documents": "1492791",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      },
+      {
+        "note_id": "RN002",
+        "kind": "Proposed correction",
+        "field": "Other names",
+        "current": "includes “Himi Taniora Rihari”",
+        "proposed": "drop that alias — the 1932 Himi Taniora successions belong to his son Himi (T155) (D032)",
+        "evidence": "D032",
+        "documents": "1492791",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -2358,6 +2406,19 @@
         "document_id": "PW-1355385",
         "note": ""
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Land succession",
+        "current": "—",
+        "proposed": "sole successor of Wiremu Arama (T001), 1 Jul 1981, under a whānau arrangement (she took her father’s lands; her siblings took their mother’s)",
+        "evidence": "Order 1 Jul 1981; minute 11 AT 354",
+        "documents": "1355755; 1688373",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -2869,6 +2930,19 @@
         "document_url": "https://drive.google.com/file/d/1mx-U0c95auuH15CYoRGdhxJFQW_Vu1UU/view",
         "document_id": "PW-1306302",
         "note": ""
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "—",
+        "proposed": "died 14 May 1905 (Pokaka A’s 1949 entry says 31 Dec 1910 — D035)",
+        "evidence": "Omaunu No 1B succession, 23 Nov 1905",
+        "documents": "1448916; 1475561",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -3985,6 +4059,19 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
         "document_id": "",
         "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Death and children",
+        "current": "—",
+        "proposed": "died 24 Mar 1897; children per the 1898 order: Hoana Pereme, Himi, Hetaraka, Arama, Rihari, Manga, Matire",
+        "evidence": "Mangaiti No 3 succession, 16 Jul 1898",
+        "documents": "1447010",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -9227,6 +9314,19 @@
         "source_id": "S07",
         "document_id": "PW-1509341"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "—",
+        "proposed": "died 29 Dec 1918",
+        "evidence": "Whakakoro B2C succession, 17 Aug 1920",
+        "documents": "1517412",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -12385,7 +12485,7 @@
   {
     "tupuna_id": "T082",
     "name": "Hana Peri Matiu",
-    "other_names": "Hana Ritete",
+    "other_names": "",
     "born": "",
     "died": "1909",
     "birthplace": "",
@@ -12412,7 +12512,20 @@
         "note": ""
       }
     ],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Other names / parents",
+        "current": "child of Peri Paraihe and Ruhia (inferred)",
+        "proposed": "also called “Hana Ritete”; the same 1929 order sits among the Ritete family, so the Peri–Ruhia parentage is doubtful",
+        "evidence": "Rotokakahi A3B1B4 succession schedule, 3 Jul 1929",
+        "documents": "1491565",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
+    ]
   },
   {
     "tupuna_id": "T083",
@@ -12596,7 +12709,7 @@
     "died": "",
     "birthplace": "",
     "mother": "",
-    "father": "Whitinui Kainamu alias Whitinui Pumipi",
+    "father": "",
     "notes": "Grandchild of Wiremu Tangata (inferred): took 1/6 of his Te Pupuke J interest in 1949 with Mereana Whitinui — the share of a deceased child of Wiremu Tangata who had married a Whitinui. Note the Toetoe name among the 1895 Pokaka owners (Hau, Meti, Retete, Wairua Toetoe). Kaingapokeno 2C2 (docs 1374249, 1374494): with Mereana Whitinui took equally the 15.000 shares of Whitinui Kainamu alias Whitinui Pumipi (died 1 Dec 1930; order 22 Sep 1933, N 64A/271) — so their father was Whitinui Kainamu (Pumipi), son of Kainamu Pumipi (d. 1919); their mother was Mate Wiremu Tangata (2026 court minute).",
     "source": "Māori Land Court records (Pātaka Whenua) — Te Pupuke J succession order schedule (doc 1498426)",
     "identities": [],
@@ -12686,6 +12799,19 @@
         "source_id": "S07",
         "document_id": "PW-1428495"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Father",
+        "current": "—",
+        "proposed": "Whitinui Kainamu alias Whitinui Pumipi of Waiharara (d. 1 Dec 1930); grandfather Kainamu Whatua alias Kainamu Pumipi (d. 7 Aug 1919)",
+        "evidence": "Kaingapokeno 2C2 and Waikukupa D successions (22 Sep 1933)",
+        "documents": "1374249; 1428337",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -12696,7 +12822,7 @@
     "died": "",
     "birthplace": "",
     "mother": "",
-    "father": "Whitinui Kainamu alias Whitinui Pumipi",
+    "father": "",
     "notes": "Grandchild of Wiremu Tangata (inferred): 1/6 of his Te Pupuke J interest, 1949, with Toetoe Whitinui. Kaingapokeno 2C2 (docs 1374249, 1374494): with Toetoe Whitinui took equally the 15.000 shares of Whitinui Kainamu alias Whitinui Pumipi (died 1 Dec 1930; order 22 Sep 1933, N 64A/271) — so their father was Whitinui Kainamu (Pumipi), son of Kainamu Pumipi (d. 1919); their mother was Mate Wiremu Tangata (2026 court minute).",
     "source": "Māori Land Court records (Pātaka Whenua) — Te Pupuke J succession order schedule (doc 1498426)",
     "identities": [],
@@ -12785,6 +12911,19 @@
         "shares": "14.688",
         "source_id": "S07",
         "document_id": "PW-1428495"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Father",
+        "current": "—",
+        "proposed": "Whitinui Kainamu alias Whitinui Pumipi of Waiharara (d. 1 Dec 1930); grandfather Kainamu Whatua alias Kainamu Pumipi (d. 7 Aug 1919)",
+        "evidence": "Kaingapokeno 2C2 and Waikukupa D successions (22 Sep 1933)",
+        "documents": "1374249; 1428337",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -13047,6 +13186,19 @@
         "shares": "1/7",
         "source_id": "S07",
         "document_id": "PW-1428316"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Other names",
+        "current": "—",
+        "proposed": "add “Taniora Taniora” (Manga Taniora Rihari = Taniora Taniora)",
+        "evidence": "Waihapa 2B4 order, 30 May 1927",
+        "documents": "1492791",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -13383,6 +13535,19 @@
         "shares": "1/7",
         "source_id": "S07",
         "document_id": "PW-1428316"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "—",
+        "proposed": "died 1922",
+        "evidence": "Kaingapokeno 2E2 succession schedule (“died 1922”, order 29 Feb 1932)",
+        "documents": "1374253",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -14619,7 +14784,7 @@
     "died": "",
     "birthplace": "",
     "mother": "",
-    "father": "Heremaia Hepi Kingi",
+    "father": "",
     "notes": "One of two who took 1/14 each (one seventh together) of Taniora Rihari's Taupo 23C interest, 1932, with Peti Kingi as trustee; year \"1924\" beside the name (coming of age → born c. 1903). Issue of a deceased child of Taniora Rihari (a daughter married to a Heremaia Kingi?) — not named. On the 2009 list (0.2860 each). Kaingapokeno 4C (doc 1374263): Mita and Tupakongia Heremaia Kingi took 1/2 each of HEREMAIA HEPI KINGI (died 1918; order 29 Feb 1932) — so he was their father. Kaingapokeno 2E2 (doc 1374668): with Renata and Ihaka Kingi they succeeded Hepi Kingi (d. 22 Feb 1950), 1/6 each.",
     "source": "Māori Land Court records (Pātaka Whenua) — Taupo 23C succession order schedule, 29 Feb 1932 (doc 1527268)",
     "identities": [],
@@ -14642,6 +14807,19 @@
         "source_id": "S07",
         "document_id": "PW-1527268"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Father",
+        "current": "—",
+        "proposed": "Heremaia Hepi Kingi (d. 1918)",
+        "evidence": "Kaingapokeno 4C succession, 29 Feb 1932",
+        "documents": "1374263",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -14652,7 +14830,7 @@
     "died": "",
     "birthplace": "",
     "mother": "",
-    "father": "Heremaia Hepi Kingi",
+    "father": "",
     "notes": "One of two who took 1/14 each (one seventh together) of Taniora Rihari's Taupo 23C interest, 1932, with Peti Kingi as trustee; year \"1932\" beside the name (coming of age → born c. 1911). Issue of a deceased child of Taniora Rihari (a daughter married to a Heremaia Kingi?) — not named. On the 2009 list (0.2860 each). Kaingapokeno 4C (doc 1374263): Mita and Tupakongia Heremaia Kingi took 1/2 each of HEREMAIA HEPI KINGI (died 1918; order 29 Feb 1932) — so he was their father. Kaingapokeno 2E2 (doc 1374668): with Renata and Ihaka Kingi they succeeded Hepi Kingi (d. 22 Feb 1950), 1/6 each.",
     "source": "Māori Land Court records (Pātaka Whenua) — Taupo 23C succession order schedule, 29 Feb 1932 (doc 1527268)",
     "identities": [],
@@ -14675,6 +14853,19 @@
         "source_id": "S07",
         "document_id": "PW-1527268"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Father",
+        "current": "—",
+        "proposed": "Heremaia Hepi Kingi (d. 1918)",
+        "evidence": "Kaingapokeno 4C succession, 29 Feb 1932",
+        "documents": "1374263",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -14690,7 +14881,20 @@
     "source": "Māori Land Court records (Pātaka Whenua) — Taupo 23C succession order schedule, 29 Feb 1932 (doc 1527268)",
     "identities": [],
     "events": [],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Relationship",
+        "current": "—",
+        "proposed": "devisee/administratrix of Arama Patara (T148); probably widow of Heremaia Hepi Kingi (d. 1918), father of Mita and Tupakongia",
+        "evidence": "Mangaiti No 1 memos; Kaingapokeno 4C",
+        "documents": "1446980; 1446978; 1374263",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
+    ]
   },
   {
     "tupuna_id": "T117",
@@ -15452,6 +15656,19 @@
         "shares": "1/5",
         "source_id": "S07",
         "document_id": "PW-1509341"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "—",
+        "proposed": "died 10 Oct 1908 (written 1903, but he was alive in Oct 1906) — D037",
+        "evidence": "Whakakoro B2C succession, 17 Aug 1920",
+        "documents": "1517412",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -16658,6 +16875,19 @@
         "document_id": "",
         "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Children",
+        "current": "—",
+        "proposed": "Hone Tiaki took 1/2 of his interest (26 Mar 1915) — probably his son",
+        "evidence": "Otangaroa No 1C No 3 succession",
+        "documents": "1439392",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -17207,6 +17437,19 @@
         "source_id": "S07",
         "document_id": "PW-1439296"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Tauaki",
+        "current": "—",
+        "proposed": "Tauaki set apart 1974 as a Māori reservation for the descendants of Te Puhi, Ngahuruhuru and Te Ara",
+        "evidence": "Tauaki record",
+        "documents": "1282700",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -17553,6 +17796,19 @@
         "source_id": "S07",
         "document_id": "PW-1439296"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Date of death",
+        "current": "died 1915",
+        "proposed": "1898 (16 Sep) or 1915 — two sources disagree; unresolved (D034)",
+        "evidence": "Otangaroa order gives 16 Sep 1898; Waikukupa A schedule gives 1915 (order 16 Mar 1916)",
+        "documents": "1428321",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -17750,6 +18006,19 @@
         "shares": "1/7",
         "source_id": "S07",
         "document_id": "PW-1428316"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Names / death / children",
+        "current": "—",
+        "proposed": "Hoana Taniora = Hoana Pereme / Pereene; died 1925; mother of Werahiko Pereme Kini, Te Uinga, Mori Mane Tarapatiki and Peka Toma Ngarangi (T110–T113)",
+        "evidence": "Waikukupa H2 and Kaingapokeno 2E2 successions of 29 Feb 1932",
+        "documents": "1428347; 1374253",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -17988,6 +18257,19 @@
         "notes": "inferred — Hone Wharewaka trustee for her children; earlier wife",
         "source": "Paihia 1D12, HK 10/186"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Parent",
+        "current": "—",
+        "proposed": "probably a child of Rena (Minaha) Wharewaka (d. 1926)",
+        "evidence": "Whanui 8 succession, 25 May 1936",
+        "documents": "1522711; 1522745",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -18163,7 +18445,7 @@
     "died": "1923",
     "birthplace": "",
     "mother": "",
-    "father": "Ratana Tamaho",
+    "father": "",
     "notes": "Successor (1/2) to Te Paea Haumate in Paihia 1D12, 30 Apr 1917; died 1923; succeeded 23 Oct 1931 (HK 10/186) by Mataki, Merita, Rena, Huria and Perepeti Hone Wharewaka with Hone Wharewaka as trustee — by inference the first wife of Hone Wharewaka (T156), before Ria Hone Wharewaka (T024). Pakinga B2C (docs 1396535, 1396619): “Riha Ratana” succeeded 1/8 of Ratana Tamaho on 1 Nov 1922 (as an adult — she is not among the minors for whom trustees were appointed) and her interest passed by the same order HK 10/186 of 23 Oct 1931 to Mataki, Merita, Rena, Huria and Perepeti Hone Wharewaka — so she was a daughter of Ratana Tamaho; siblings Wiremu, Rehutai, Pirikotaha, Eruini, Tene and Pire Ratana.",
     "source": "Paihia 1D12 (docs 1488209, 1480208)",
     "identities": [
@@ -18238,6 +18520,19 @@
         "relationship": "Child",
         "notes": "stated as successors; parentage inferred",
         "source": "Paihia 1D12, HK 10/186"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "RN001",
+        "kind": "Proposed correction",
+        "field": "Father",
+        "current": "—",
+        "proposed": "Ratana Tamaho; siblings Wiremu, Rehutai, Pirikotaha, Eruini, Tene and Pire Ratana",
+        "evidence": "Pakinga B2C succession, 1 Nov 1922; trustee order",
+        "documents": "1396535; 1396619",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },

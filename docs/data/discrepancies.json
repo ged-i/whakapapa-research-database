@@ -379,10 +379,10 @@
     "disc_id": "D036",
     "tupuna_id": "T002",
     "title": "Arama Taniora: died 1915 or 1920?",
-    "side_a": "Database: Arama Taniora died 1915.",
+    "side_a": "Database: died 1915 — BDM death registration 1915010233: Arama Taniora died 27 Jul 1915 at Pupuke, aged 35.",
     "side_b": "Kaingapokeno 2E1 succession schedule (doc 1374252): “Arama Taniora, N 66A/100, 1920”, order 29 Feb 1932 to his eight children. The 1932 Otangaroa schedule also has “1920” beside his name.",
-    "hypothesis": "“1920” may be the death year entered by the clerk from evidence given in 1932, or a misreading of the year of an earlier event; the 1915 date should be checked against its source (death registration). N 66A/100 should be read (it is also cited for “Himi Taniora, 1918”).",
-    "status": "open",
+    "hypothesis": "The death registration is the primary record; “1920” on the 1932 schedules is most likely a clerk’s error (or the year of some other event). Working view: 1915.",
+    "status": "working",
     "note": "No change proposed until the minute and death record are compared."
   },
   {

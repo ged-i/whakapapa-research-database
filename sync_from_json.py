@@ -29,8 +29,35 @@ def write(title, cols, rows, widths=None):
         t=Table(displayName=title,ref=f"A1:{get_column_letter(len(cols))}{len(rows)+1}"); t.tableStyleInfo=TableStyleInfo(name="TableStyleLight1",showRowStripes=True); ws.add_table(t)
     print(f"{title}: {len(rows)} rows")
 tup = json.loads((D/"tupuna.json").read_text(encoding="utf-8"))
+docs = json.loads((D/"documents.json").read_text(encoding="utf-8")) if (D/"documents.json").exists() else []
 tc=["tupuna_id","name","other_names","born","died","birthplace","mother","father","notes","source"]
-write("Tupuna", tc, [[t.get(c,"") for c in tc] for t in tup], [10,28,24,12,12,26,24,24,50,30])
+rn_txt=lambda t:" | ".join(f"{r['field']}: {r['proposed']} [{r['status']}]" for r in t.get("research_notes",[]))
+write("Tupuna", tc+["research_notes"], [[t.get(c,"") for c in tc]+[rn_txt(t)] for t in tup], [10,28,24,12,12,26,24,24,50,30,50])
+rc=["note_id","tupuna_id","name","kind","field","current","proposed","evidence","documents","status","date"]
+write("Tupuna_Research_Note", rc, [[t["tupuna_id"] if c=="tupuna_id" else t["name"] if c=="name" else r.get(c,"") for c in rc] for t in tup for r in t.get("research_notes",[])], [9,10,26,16,18,30,50,40,20,18,11])
+# Hannah's direct lines (same rules as the map: parents via Mother/Father/Child links)
+cfg_p=D/"direct_line.json"
+if cfg_p.exists():
+    cfg=json.loads(cfg_p.read_text(encoding="utf-8")); by={t["tupuna_id"]:t for t in tup}; par={i:set() for i in by}
+    for t in tup:
+        for l in t.get("links",[]):
+            if l.get("location_type")!="Tupuna" or l.get("location_ref") not in by: continue
+            a,o,r=t["tupuna_id"],l["location_ref"],l.get("relationship")
+            if r in ("Mother","Father"): par[a].add(o)
+            elif r=="Child": par[o].add(a)
+    roots={l["root"]:l["label"] for l in cfg["lines"]}; M={cfg["subject"]:(0,set(roots.values()))}
+    def walk(i,g,line):
+        for p_ in par[i]:
+            ln=line or roots.get(p_); g0,ls=M.get(p_,(g,set())); ls|=({ln} if ln else set(roots.values())); M[p_]=(min(g0,g),ls); walk(p_,g+1,ln)
+    walk(cfg["subject"],1,None)
+    GN=["subject","parent","grandparent","great-grandparent"]+[f"{k}x great-grandparent" for k in range(2,9)]
+    nrec=lambda i:sum(1 for d in docs if any(n.get("tupuna_id")==i for n in d.get("names",[])))
+    write("Direct_Line", ["tupuna_id","name","other_names","generation","relationship_to_subject","line","born","died","parents","court_records","research_notes"],
+        [[i,by[i]["name"],by[i].get("other_names",""),g,GN[g] if g<len(GN) else f"gen {g}","; ".join(sorted(ls)),by[i].get("born",""),by[i].get("died",""),"; ".join(by[x]["name"] for x in par[i]),nrec(i),rn_txt(by[i])] for i,(g,ls) in sorted(M.items(),key=lambda kv:kv[1][0])],
+        [9,28,22,8,20,30,10,12,40,8,50])
+    lab={l["key"]:l["label"] for l in cfg["lines"]}
+    write("Direct_Line_Land", ["block","line","status","current_holder","how_it_came_down","documents"],
+        [[x["block"],lab.get(x["line"],""),cfg["statuses"][x["status"]],x["holder"],x["path"],x["docs"]] for x in cfg["land"]]+[[cfg["disclaimer"],"","","","",""]], [30,28,28,30,70,24])
 lc=["link_id","tupuna_id","location_type","location_ref","location_detail","latitude","longitude","relationship","notes","source","as_recorded","linz_title","shares","source_id"]
 write("Tupuna_Location", lc, [[l.get(c,"") if c!="tupuna_id" else t["tupuna_id"] for c in lc] for t in tup for l in t.get("links",[])], [9,10,14,30,30,11,11,16,40,28,24,12,10,9])
 ic=["identity_id","tupuna_id","name","source_id","date","document_url","note"]

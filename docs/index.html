@@ -314,6 +314,33 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
   #results li button{padding-left:16px;padding-right:16px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.vswitch{display:flex;gap:0;margin:0 22px 12px;border:1px solid var(--ink-3);border-radius:8px;overflow:hidden}
+.vswitch button{flex:1;background:none;border:0;color:var(--mist);padding:8px 10px;font:inherit;font-size:13px;cursor:pointer}
+.vswitch button.on{background:var(--ink-2);color:var(--bone);font-weight:600}
+.dlb{display:inline-block;font-size:11px;line-height:1;padding:3px 6px;margin:0 6px 3px 0;border-radius:4px;border:1px solid var(--c);color:var(--c);font-family:var(--sans);font-weight:600;vertical-align:middle}
+.dlhead{margin:0 22px 14px}.dlhead .k{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--mist)}
+.dlsubj{background:none;border:0;padding:0;color:var(--bone);font-family:var(--serif);font-size:22px;font-weight:600;cursor:pointer;text-align:left}
+.lnk{background:none;border:0;padding:0;color:var(--pounamu-soft);font:inherit;text-decoration:underline;cursor:pointer}
+.dlact{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.dlcols{display:grid;grid-template-columns:1fr;gap:12px;margin:0 22px}
+@media (min-width:1500px){.dlcols{grid-template-columns:1fr 1fr}}
+.dlcol{border-left:4px solid var(--c);background:color-mix(in srgb,var(--c) 7%,transparent);border-radius:0 8px 8px 0;padding:10px 12px}
+.dlcol h3{margin:0 0 6px;color:var(--c);font-size:15px}
+.dlgen{margin-top:8px}.dlgen .gl{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mist);margin-bottom:2px}.dlgen .gl span{text-transform:none;letter-spacing:0}
+.dlrow{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--ink-3);padding:6px 0;color:var(--bone);cursor:pointer}
+.dlrow:hover .nm{color:var(--c)} .dlrow .nm{font-family:var(--serif);font-size:15px;font-weight:600;display:block}
+.dlrow .meta{font-size:12px;color:var(--mist)} .dlrow .pof{display:block;font-size:11px;color:var(--c);opacity:.85} .rnflag{color:var(--kowhai)}
+.dlland{margin:18px 22px 24px}.dlland h3{margin:0 0 4px}
+.lfilt{display:flex;gap:6px;margin:10px 0}.lfilt button{background:none;border:1px solid var(--ink-3);color:var(--mist);border-radius:14px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}.lfilt button.on{color:var(--bone);border-color:var(--bone)}
+.lgrp{margin-top:10px}.lst{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}.lst span{font-weight:400}
+.st-held{color:#7fd18b}.st-court{color:#7fb3ff}.st-inline{color:var(--kowhai)}.st-left{color:var(--mist)}
+.litem{border-left:3px solid var(--c,var(--ink-3));background:var(--ink-2);border-radius:0 6px 6px 0;margin:4px 0;padding:6px 10px}
+.litem summary{cursor:pointer;display:flex;flex-direction:column;gap:1px}.litem summary span{font-size:12px;color:var(--mist)}
+.litem p{margin:6px 0 2px;font-size:13px}.litem .ld button{background:none;border:0;color:var(--pounamu-soft);text-decoration:underline;cursor:pointer;font:inherit;font-size:12px;padding:0}
+.litem.una{--c:var(--ink-3);margin-top:12px}
+.rnbox{border:1px solid var(--kowhai);border-radius:8px;padding:8px 12px;margin:0 0 14px;background:color-mix(in srgb,var(--kowhai) 8%,transparent)}
+.rnbox h3{margin:0 0 6px;font-size:14px;color:var(--kowhai)}.rn{padding:6px 0;border-top:1px solid var(--ink-3);font-size:13px}.rn:first-of-type{border-top:0}.rn .meta{color:var(--mist);font-size:12px}
 </style>
 </head>
 <body>
@@ -494,7 +521,7 @@ async function init(){
     try{ const local=localStorage.getItem(STORE); window._browserTupuna = local ? normalizeTupuna(JSON.parse(local)) : null; }catch{ window._browserTupuna=null; }
     const unsynced = localStorage.getItem(STORE+'.unsynced')==='1';
     tupuna = (unsynced && window._browserTupuna) ? normalizeTupuna(JSON.parse(JSON.stringify(window._browserTupuna))) : normalizeTupuna(tupJ);
-    window._repoTupuna = tupJ; discrepancies = await fetch('data/discrepancies.json').then(r=>r.json()).catch(()=>[]);
+    directCfg = await fetch('data/direct_line.json').then(r=>r.json()).catch(()=>null); window._repoTupuna = tupJ; discrepancies = await fetch('data/discrepancies.json').then(r=>r.json()).catch(()=>[]);
     const connected = await repoLoad(); if(!connected && !unsynced) checkBrowserExtrasSoft(); if(connected) checkBrowserExtras();
     iwiList.forEach(i=>{ iwiIndex.set(norm(i.name), i); });
     features = marae.filter(f=>f.geometry&&f.geometry.coordinates).map(f=>{
@@ -1169,6 +1196,55 @@ function kinLinks(t){ // outbound + inbound tupuna links
 function tupunaRelsFor(t,f){ return [...new Set(t.links.filter(l=>(l.location_type==='Marae'&&maraeForLink(l)===f)||(l.location_type==='Hapū'&&f.hapu.some(h=>hapuKey(h)===hapuKey(l.location_ref)))||(l.location_type==='Waka'&&wakaOf(f).has(l.location_ref))).map(l=>l.relationship+(l.location_type==='Hapū'||l.location_type==='Waka'?` (via ${l.location_ref})`:'')))].join(', '); }
 function linkedMaraeIds(t){ const s=new Set(); t.links.forEach(l=>{ if(l.location_type==='Marae'){ const f=maraeForLink(l); if(f) s.add(f.id);} if(l.location_type==='Hapū'){ const e=hapuIwiIndex.get(hapuKey(l.location_ref)); if(e) e.feats.forEach(f=>s.add(f.id)); } if(l.location_type==='Waka'){ features.forEach(f=>{ if(wakaOf(f).has(l.location_ref)) s.add(f.id); }); } }); return s; }
 
+// ---- Hannah's direct lines ----
+let directCfg=null; let tupView='lines'; let landFilter='all';
+function directLine(){ if(!directCfg) return {map:new Map(),subject:null}; const G=kinGraph(); const S=directCfg.subject; const M=new Map(); if(!G.byId.has(S)) return {map:M,subject:null};
+  const rootLine=new Map(directCfg.lines.map(l=>[l.root,l.key]));
+  M.set(S,{gen:0,lines:new Set(directCfg.lines.map(l=>l.key))});
+  const walk=(id,gen,line)=>{ G.parents.get(id).forEach(p=>{ const ln=line||rootLine.get(p)||null; const e=M.get(p)||{gen,lines:new Set(),childOf:id}; e.gen=Math.min(e.gen??gen,gen); if(ln) e.lines.add(ln); else directCfg.lines.forEach(l=>e.lines.add(l.key)); M.set(p,e); walk(p,gen+1,ln); }); };
+  walk(S,1,null);
+  return {map:M,subject:G.byId.get(S),G}; }
+function lineOf(key){ return (directCfg&&directCfg.lines.find(l=>l.key===key))||{label:key,colour:'#888'}; }
+function dlBadge(id){ const D=directLine(); const e=D.map.get(id); if(!e) return ''; if(e.gen===0) return `<span class="dlb" style="--c:var(--bone)">subject</span>`;
+  return [...e.lines].map(k=>`<span class="dlb" style="--c:${lineOf(k).colour}" title="${esc(lineOf(k).label)}">${esc(k==='wiremu'?'Wiremu line':'Rirena line')} · gen ${e.gen}</span>`).join(''); }
+const GEN_NAME=['','Parent','Grandparent','Great-grandparent','2× great-grandparent','3× great-grandparent','4× great-grandparent','5× great-grandparent','6× great-grandparent'];
+window.setLandFilter=function(k){ landFilter=k; renderTupuna(); };
+window.setTupView=function(v){ tupView=v; selectedTupuna=null; renderTupuna(); drawTupuna(); };
+function viewSwitch(){ return `<div class="vswitch"><button class="${tupView==='lines'?'on':''}" onclick="setTupView('lines')">Hannah’s direct lines</button><button class="${tupView==='all'?'on':''}" onclick="setTupView('all')">All tupuna (${tupuna.length})</button></div>`; }
+function lived(t){ const c=v=>(v||'').replace(/^[-–\s]+$/,'').trim(); const b=c(t.born), d=c(t.died); return b&&d?`${b} – ${d}`:b?`b. ${b}`:d?`d. ${d}`:''; }
+function personRow(t,e,child){ const nd=docsForTupuna(t).length; const nb=t.links.filter(l=>l.location_type==='Block').length; const rn=(t.research_notes||[]).length;
+  return `<button class="dlrow" onclick="selectTupuna('${esc(t.tupuna_id)}')"><span class="nm">${esc(t.name)}</span><span class="meta">${esc([lived(t), nd?`${nd} record${nd===1?'':'s'}`:'', nb?`${nb} block${nb===1?'':'s'}`:''].filter(Boolean).join(' · '))}${rn?` · <span class="rnflag">${rn} note${rn===1?'':'s'}</span>`:''}</span>${child?`<span class="pof">parent of ${esc(child.name)}</span>`:''}</button>`; }
+function renderLines(body){
+  const D=directLine(); if(!D.subject){ body.innerHTML=viewSwitch()+'<div class="empty">The direct-line subject is not in the tupuna list.</div>'; return; }
+  const sub=D.subject; const par=[...D.G.parents.get(sub.tupuna_id)].map(x=>D.G.byId.get(x));
+  const cols=directCfg.lines.map(L=>{ const ids=[...D.map.entries()].filter(([id,e])=>e.gen>=2&&e.lines.has(L.key)&&!(e.lines.size>1)); const gens=[...new Set(ids.map(([,e])=>e.gen))].sort((a,b)=>a-b);
+    const ordered=new Map(); gens.forEach(g=>{ const prev=ordered.get(g-1)||[]; const here=ids.filter(([,e])=>e.gen===g).map(([id,e])=>({t:D.G.byId.get(id),e}));
+      const sx=t=>{ const k=D.G.byId.get(t.tupuna_id); return /mother|wahine/i.test(JSON.stringify((D.G.byId.get(D.map.get(t.tupuna_id).childOf)||{links:[]}).links.filter(l=>l.location_ref===t.tupuna_id).map(l=>l.relationship)))?1:0; };
+      here.sort((a,b)=>{ const ia=prev.findIndex(x=>x.t.tupuna_id===a.e.childOf), ib=prev.findIndex(x=>x.t.tupuna_id===b.e.childOf); return (ia-ib)||(sx(a.t)-sx(b.t))||(yr(a.t)-yr(b.t)); }); ordered.set(g,here); });
+    return `<section class="dlcol" style="--c:${L.colour}"><h3>${esc(L.label)}</h3>${gens.map(g=>`<div class="dlgen"><div class="gl">${esc(GEN_NAME[g]||`gen ${g}`)}s <span>(gen ${g})</span></div>${(ordered.get(g)||[]).map(({t,e})=>personRow(t,e,g>2?D.G.byId.get(e.childOf):null)).join('')}</div>`).join('')}</section>`; }).join('');
+  const st=directCfg.statuses; const land=directCfg.land.filter(x=>landFilter==='all'||x.line===landFilter||x.status===landFilter);
+  const order=['held','court','inline','left'];
+  const landHtml=order.map(s=>{ const xs=land.filter(x=>x.status===s); if(!xs.length) return ''; return `<div class="lgrp"><div class="lst st-${s}">${esc(st[s])} <span>(${xs.length})</span></div>${xs.map(x=>`<details class="litem" style="--c:${lineOf(x.line).colour}"><summary><b>${esc(x.block)}</b><span>${esc(x.holder)}</span></summary><p>${esc(x.path)}</p><p class="ld">${x.docs.split(';').map(s=>s.trim()).filter(Boolean).map(n=>{ const d=documents.find(dd=>String(dd.doc_no)===n||dd.document_id===n); return d?`<button onclick="showDocument('${esc(d.document_id)}')">${esc(n)}</button>`:esc(n); }).join(' · ')}</p></details>`).join('')}</div>`; }).join('');
+  const una=unassessedLand(D);
+  body.innerHTML=viewSwitch()+`<div class="dlhead"><div class="k">Subject</div><button class="dlsubj" onclick="selectTupuna('${esc(sub.tupuna_id)}')">${esc(directCfg.subject_label)}</button><div class="hint">${esc(directCfg.subject_note)} · parent: ${par.map(p=>`<button class="lnk" onclick="selectTupuna('${esc(p.tupuna_id)}')">${esc(p.name)}</button>`).join(', ')}</div>
+    <div class="dlact"><button class="btn quiet small" onclick="exportDirectLine()">Export whakapapa CSV</button><button class="btn quiet small" onclick="exportDirectLand()">Export land CSV</button></div></div>
+    <div class="dlcols">${cols}</div>
+    <div class="dlland"><h3>Land Hannah may be entitled to succeed to</h3><div class="hint">${esc(directCfg.disclaimer)}</div>
+    <div class="lfilt">${[['all','All'],['wiremu','Wiremu line'],['rirena','Rirena line']].map(([k,l])=>`<button class="${landFilter===k?'on':''}" onclick="setLandFilter('${k}')">${l}</button>`).join('')}</div>
+    ${landHtml}
+    ${una.length?`<details class="litem una"><summary><b>${esc(st.unassessed)}</b><span>${una.length} block${una.length===1?'':'s'} — mostly older interests that passed to the wider whānau</span></summary>${una.map(u=>`<p><b>${esc(u.block)}</b> — ${u.names.map(esc).join(', ')}</p>`).join('')}</details>`:''}</div>`;
+}
+function landKey(s){ return (s||'').replace(/^⚠ Weak link — /,'').split(' — ')[0].replace(/\s*\(.*\)$/,'').trim(); }
+function unassessedLand(D){ const covered=directCfg.land.flatMap(x=>x.block.split(/;|,| and /).map(s=>s.replace(/\(.*\)/,'').trim().toLowerCase())).filter(Boolean);
+  const M=new Map(); documents.forEach(d=>{ if(/weak/i.test(d.link_strength||'')||d.type==='MIN') return; (d.names||[]).forEach(n=>{ const e=D.map.get(n.tupuna_id); if(!e||e.gen<1) return; const b=landKey(d.title); if(!b||covered.some(c=>b.toLowerCase().startsWith(c)||c.startsWith(b.toLowerCase()))) return; if(!M.has(b)) M.set(b,new Set()); M.get(b).add(tupunaById(n.tupuna_id).name); }); });
+  return [...M.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(([block,s])=>({block,names:[...s]})); }
+window.exportDirectLine=function(){ const D=directLine(); const rows=[...D.map.entries()].sort((a,b)=>a[1].gen-b[1].gen).map(([id,e])=>{ const t=D.G.byId.get(id); const pars=[...D.G.parents.get(id)].map(p=>D.G.byId.get(p).name).join('; ');
+    return [id,t.name,t.other_names,e.gen,e.gen===0?'subject':(GEN_NAME[e.gen]||''),[...e.lines].map(k=>lineOf(k).label).join('; '),t.born,t.died,pars,docsForTupuna(t).length,(t.research_notes||[]).map(r=>`${r.field}: ${r.proposed} [${r.status}]`).join(' | '),t.notes]; });
+  download('Hannah_direct_line_whakapapa.csv', csvRows(['tupuna_id','name','other_names','generation','relationship_to_subject','line','born','died','parents','court_records','research_notes','notes'],rows),'text/csv'); };
+window.exportDirectLand=function(){ const rows=directCfg.land.map(x=>[x.block,lineOf(x.line).label,directCfg.statuses[x.status],x.holder,x.path,x.docs]); const D=directLine(); unassessedLand(D).forEach(u=>rows.push([u.block,'',directCfg.statuses.unassessed,u.names.join('; '),'','']));
+  download('Hannah_direct_line_land.csv', csvRows(['block','line','status','current_holder','how_it_came_down','documents'],rows.concat([[directCfg.disclaimer,'','','','','']])),'text/csv'); };
+function researchNotesHtml(t){ const rn=t.research_notes||[]; if(!rn.length) return ''; return `<div class="rnbox"><h3>Research notes <span class="hint">(proposed corrections — not applied to the record)</span></h3>${rn.map(r=>`<div class="rn"><div><b>${esc(r.field)}</b>${r.current&&r.current!=='—'?` — now: ${esc(r.current)}`:''}</div><div>Proposed: ${esc(r.proposed)}</div><div class="meta">${esc(r.evidence)}${r.documents?` · ${r.documents.split(';').map(s=>s.trim()).map(n=>{ const d=documents.find(dd=>String(dd.doc_no)===n); return d?`<button class="lnk" onclick="showDocument('${esc(d.document_id)}')">${esc(n)}</button>`:esc(n); }).join(', ')}`:''} · ${esc(r.status)} · ${esc(r.date||'')}</div></div>`).join('')}</div>`; }
+
 // ---- list / detail ----
 const openGroups=new Set();
 function kinGraph(){ const byId=new Map(tupuna.map(t=>[t.tupuna_id,t])); const mk=()=>new Map(tupuna.map(t=>[t.tupuna_id,new Set()])); const parents=mk(), children=mk(), spouses=mk(), grand=mk();
@@ -1193,7 +1269,7 @@ function treeNode(G,t,depth,seen,viaGrand,allSeen){
   const hasKids=kids.length+gk.length>0; const open=openGroups.has(id); const nDesc=descendants(G,id).size-1;
   const row=`<div class="trow" style="padding-left:${14+depth*16}px">
     ${hasKids?`<button class="chev ${open?'open':''}" title="${open?'Collapse':'Expand'} descendants" onclick="toggleGroup('${esc(id)}')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg></button>`:'<span class="chev none"></span>'}
-    <div class="tbody"><button class="tname ${tupColl.has(id)?'active':''}" onclick="selectTupuna('${esc(id)}')">${depth>0?`<span class="gen">gen ${depth}${viaGrand?' (via grandparent link)':''}</span>`:''}${esc(t.name)}</button>${spouses.map(sp=>`<span class="sp">+ <button class="tname ${tupColl.has(sp.tupuna_id)?'active':''}" onclick="selectTupuna('${esc(sp.tupuna_id)}')">${esc(sp.name)}</button></span>`).join('')}
+    <div class="tbody">${dlBadge(id)}<button class="tname ${tupColl.has(id)?'active':''}" onclick="selectTupuna('${esc(id)}')">${depth>0?`<span class="gen">gen ${depth}${viaGrand?' (via grandparent link)':''}</span>`:''}${esc(t.name)}</button>${spouses.map(sp=>`<span class="sp">+ <button class="tname ${tupColl.has(sp.tupuna_id)?'active':''}" onclick="selectTupuna('${esc(sp.tupuna_id)}')">${esc(sp.name)}</button></span>`).join('')}
       <div class="sub">${esc([[t.born,t.died].filter(Boolean).join(' – '), t.birthplace, `${t.links.filter(l=>l.location_type!=='Tupuna').length} locations`, `${(t.identities||[]).length} names`, `${(t.events||[]).length} events`, hasKids?`${nDesc} descendant${nDesc===1?'':'s'}`:''].filter(Boolean).join(' · '))}</div></div>
     <div class="tacts"><button class="pinbtn ${tupColl.has(id)?'on':''}" onclick="toggleTupColl('${esc(id)}')">${tupColl.has(id)?'Collected':'Collect'}</button>${hasKids?`<button class="pinbtn" title="Collect this person and all descendants" onclick="collectBranch('${esc(id)}')">+ line</button>`:''}</div></div>`;
   const kidsHtml=open?[...kids.sort((a,b)=>yr(a)-yr(b)||a.name.localeCompare(b.name)).map(k=>treeNode(G,k,depth+1,seen,false,allSeen)), ...gk.sort((a,b)=>yr(a)-yr(b)).map(k=>treeNode(G,k,depth+2,seen,true,allSeen))].join(''):'';
@@ -1204,13 +1280,14 @@ window.expandAll=function(on){ if(on){ tupuna.forEach(t=>openGroups.add(t.tupuna
 function renderTupuna(){
   const body=document.getElementById('tupunaBody');
   if(selectedTupuna){ renderTupunaDetail(body); return; }
+  if(tupView==='lines'&&directCfg){ renderLines(body); return; }
   if(!tupuna.length){ body.innerHTML='<div class="empty"><strong>No tupuna yet.</strong>Add your first ancestor, then link them to marae, hapū, iwi or places on the map.</div>'; return; }
   const G=kinGraph(); const roots=treeRoots(G); const allSeen=new Set();
   const trees=roots.map(r=>treeNode(G,r,0,new Set(),false,allSeen)).join('');
   // anyone not reachable when lines are fully expanded is listed on their own
   const reach=new Set(); roots.forEach(r=>{ descendants(G,r.tupuna_id).forEach(x=>{ reach.add(x); G.spouses.get(x).forEach(sp=>reach.add(sp)); }); });
   const orphans=tupuna.filter(t=>!reach.has(t.tupuna_id)).sort((a,b)=>a.name.localeCompare(b.name)).map(t=>treeNode(G,t,0,new Set(),false,allSeen)).join('');
-  body.innerHTML = tupCollBar() + `<div class="treebar"><span>${roots.length} line${roots.length===1?'':'s'} · ${tupuna.length} tupuna</span><span><button onclick="expandAll(true)">expand all</button> · <button onclick="expandAll(false)">collapse all</button></span></div>` + trees + orphans;
+  body.innerHTML = (directCfg?viewSwitch():'') + tupCollBar() + `<div class="treebar"><span>${roots.length} line${roots.length===1?'':'s'} · ${tupuna.length} tupuna</span><span><button onclick="expandAll(true)">expand all</button> · <button onclick="expandAll(false)">collapse all</button></span></div>` + trees + orphans;
 }
 function tupCollBar(){ if(!tupColl.size) return ''; const names=[...tupColl].map(id=>tupunaById(id)).filter(Boolean); return `<div class="chipbar" style="margin:0 22px 10px;display:flex"><span style="color:var(--mist);font-size:12px">Whakapapa collection</span>${names.map(t=>`<span class="fchip" style="border-left-color:var(--kowhai)">${esc(shortName(t))}<button title="Remove" onclick="toggleTupColl('${esc(t.tupuna_id)}')">×</button></span>`).join('')}<button class="clearall" onclick="tupColl.clear();refreshTupuna()">Clear</button></div>`; }
 function refreshTupuna(){ renderTupuna(); drawTupuna(); }
@@ -1234,8 +1311,8 @@ function renderTupunaDetail(body){
   }).join('') || '<div class="hint">No locations linked yet.</div>';
   const tdocs=docsForTupuna(t);
   body.innerHTML=tupCollBar()+`<div class="tdetail" data-tid="${esc(t.tupuna_id)}">
-    <button class="back" onclick="backToTupuna()"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>All tupuna</button>
-    <h2>${esc(t.name)}</h2>
+    <button class="back" onclick="backToTupuna()"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>${tupView==='lines'&&directCfg?'Hannah’s direct lines':'All tupuna'}</button>
+    <div>${dlBadge(t.tupuna_id)}</div><h2>${esc(t.name)}</h2>
     ${t.other_names?`<p class="alt">also ${esc(t.other_names)}</p>`:'<p class="alt"></p>'}
     <div style="display:flex;gap:8px;margin-bottom:12px"><button class="pinbtn ${tupColl.has(t.tupuna_id)?'on':''}" style="margin:0" onclick="toggleTupColl('${esc(t.tupuna_id)}')">${tupColl.has(t.tupuna_id)?'Collected':'Collect'}</button><button class="pinbtn" style="margin:0" title="Add this tupuna and everyone linked to them (press again to go a generation further)" onclick="collectConnected('${esc(t.tupuna_id)}')">Collect connected</button></div>
     <dl class="kv">
@@ -1246,6 +1323,7 @@ function renderTupunaDetail(body){
       ${t.source?`<dt>Source</dt><dd>${esc(t.source)}</dd>`:''}
     </dl>
     ${t.notes?`<p style="margin:0 0 14px">${esc(t.notes)}</p>`:''}
+    ${researchNotesHtml(t)}
     <div style="display:flex;gap:8px;align-items:center"><button class="btn quiet small" onclick="editTupuna('${esc(t.tupuna_id)}')">Edit</button><button class="btn quiet small" onclick="deleteTupuna('${esc(t.tupuna_id)}')">Delete</button><label style="font-size:12px;color:var(--mist);display:inline-flex;gap:5px;align-items:center;margin-left:auto"><input type="checkbox" ${hideOthers?'':'checked'} onchange="hideOthers=!this.checked;render()" style="accent-color:var(--pounamu)">show other marae faded</label></div>
     <div class="section"><h3>Names as recorded <span class="hint">(identities)</span></h3>
       ${(t.identities||[]).length?t.identities.map((x,i)=>`<div class="ident"><span class="nm">${esc(x.name)}</span><span class="meta">${esc([x.date, srcOf(x.source_id||'').name!==(x.source_id||'')?srcOf(x.source_id).name:x.source_id, x.note].filter(Boolean).join(' · '))}${x.document_url?` · <a href="${esc(x.document_url)}" target="_blank" rel="noopener">document</a>`:''}${docLink(x.document_id)}</span><button class="x" title="Edit" onclick="identityForm(${i})">✎</button><button class="x" title="Remove" onclick="removeIdentity(${i})">×</button></div>`).join(''):'<div class="hint">No recorded name variants yet. Add each spelling exactly as a source writes it, with the source.</div>'}
@@ -1457,7 +1535,8 @@ function csvRows(header, rows){ const q=v=>`"${String(v??'').replace(/"/g,'""')}
 window.exportCsv=function(){
   const tcols=['tupuna_id','name','other_names','born','died','birthplace','mother','father','notes','source'];
   const lcols=['link_id','tupuna_id','location_type','location_ref','location_detail','latitude','longitude','relationship','notes','source','as_recorded','linz_title','shares','source_id'];
-  download('Tupuna.csv', csvRows(tcols, tupuna.map(t=>tcols.map(c=>t[c]))), 'text/csv');
+  download('Tupuna.csv', csvRows([...tcols,'research_notes'], tupuna.map(t=>[...tcols.map(c=>t[c]),(t.research_notes||[]).map(r=>`${r.field}: ${r.proposed} (${r.evidence}; docs ${r.documents}) [${r.status}]`).join(' | ')])), 'text/csv');
+  setTimeout(()=>{ const rc=['note_id','tupuna_id','name','kind','field','current','proposed','evidence','documents','status','date']; download('Tupuna_Research_Note.csv', csvRows(rc, tupuna.flatMap(t=>(t.research_notes||[]).map(r=>rc.map(c=>c==='tupuna_id'?t.tupuna_id:c==='name'?t.name:r[c])))), 'text/csv'); }, 1200);
   setTimeout(()=>download('Tupuna_Location.csv', csvRows(lcols, allLinks().map(l=>lcols.map(c=>l[c]))), 'text/csv'), 300);
   const icols=['identity_id','tupuna_id','name','source_id','date','document_url','note']; const ecols=['event_id','tupuna_id','type','date','place_type','place_ref','place_detail','latitude','longitude','description','source_id','confidence','document_url','note'];
   setTimeout(()=>download('Tupuna_Identity.csv', csvRows(icols, tupuna.flatMap(t=>(t.identities||[]).map(x=>icols.map(c=>c==='tupuna_id'?t.tupuna_id:x[c])))), 'text/csv'), 600);
