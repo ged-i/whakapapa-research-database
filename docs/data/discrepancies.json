@@ -354,5 +354,15 @@
   "hypothesis": "One date is a misreading or clerical error; a death in 1898 shortly before the November grant is possible, but the 1895 date is specific. If both men are one person, only one date can be right.",
   "status": "open",
   "note": "Test: the probate/administration file of 10 Nov 1898 and the 1915 Otangaroa minute (Northern MB, Mar 1915)."
+ },
+ {
+  "disc_id": "D034",
+  "tupuna_id": "T151",
+  "title": "Horiana Motio: died 16 Sep 1898, not 1915",
+  "side_a": "Database: Horiana Motio died 1915.",
+  "side_b": "Otangaroa No 1C No 3 succession order (doc 1439397): her seven successors take “as from the sixteenth day of September 1898”; the 1915 date is the date of the Otangaroa schedule entry (doc 1439314).",
+  "hypothesis": "1915 is an order date mistaken for a death date; she died on or about 16 Sep 1898.",
+  "status": "open",
+  "note": "Proposed correction: T151 died 1898-09-16."
  }
 ]
