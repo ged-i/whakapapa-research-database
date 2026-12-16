@@ -109657,26 +109657,49 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 1 — court order (Pātaka Whenua doc 1374336)",
+  "title": "Kaingapokeno No 1 — succession order: Victoria Mangu to Te Rina (10) and Hapaira Mangu (8), Kāeo, 1 May 1912",
   "blocks_recorded": [
    "Kaingapokeno 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1912-05-01",
+  "effective_date": "1910-12",
+  "court": "Native Land Court, Kāeo",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_1_Order_Document-1374336.pdf",
   "drive_id": "1oM3fpvVm6U05P1bZ2Q8rNB_zhW7bTVEq",
   "file_size": 86831,
   "url": "https://drive.google.com/file/d/1oM3fpvVm6U05P1bZ2Q8rNB_zhW7bTVEq/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession to Victoria Mangu, deceased, in Kaingapokeno No 1: Te Rina Mangu (f, 10) and Hapaira Mangu (f, 8) equally, as from December 1910. (Two copies of this order exist: docs 1374342 and 1374336.)",
+  "names": [
+   {
+    "name": "Victoria Mangu",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Te Rina Mangu",
+    "role": "successor",
+    "sex": "f",
+    "age": "10",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hapaira Mangu",
+    "role": "successor",
+    "sex": "f",
+    "age": "8",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -109686,26 +109709,49 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 1 — court order (Pātaka Whenua doc 1374342)",
+  "title": "Kaingapokeno No 1 — succession order: Victoria Mangu to Te Rina (10) and Hapaira Mangu (8), Kāeo, 1 May 1912",
   "blocks_recorded": [
    "Kaingapokeno 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1912-05-01",
+  "effective_date": "1910-12",
+  "court": "Native Land Court, Kāeo",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_1_Order_Document-1374342.pdf",
   "drive_id": "1Hl4tUhpc192I6gKdOdLw2ZfvH3uKJPAl",
   "file_size": 86597,
   "url": "https://drive.google.com/file/d/1Hl4tUhpc192I6gKdOdLw2ZfvH3uKJPAl/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession to Victoria Mangu, deceased, in Kaingapokeno No 1: Te Rina Mangu (f, 10) and Hapaira Mangu (f, 8) equally, as from December 1910. (Two copies of this order exist: docs 1374342 and 1374336.)",
+  "names": [
+   {
+    "name": "Victoria Mangu",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Te Rina Mangu",
+    "role": "successor",
+    "sex": "f",
+    "age": "10",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hapaira Mangu",
+    "role": "successor",
+    "sex": "f",
+    "age": "8",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -109744,26 +109790,112 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 1 — court order (Pātaka Whenua doc 1374409)",
+  "title": "Kaingapokeno No 1 — succession to Taniora Arapata (d. 13 May 1906), Mangonui, 3 Nov 1909: 11 successors",
   "blocks_recorded": [
    "Kaingapokeno 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1909-11-03",
+  "effective_date": "1906-05-13",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_1_Order_Document-1374409.pdf",
   "drive_id": "1LPTL-RjU1anOnoMfFjGvaRAMw_u2vG6B",
   "file_size": 113391,
   "url": "https://drive.google.com/file/d/1LPTL-RjU1anOnoMfFjGvaRAMw_u2vG6B/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession to Taniora Arapata, deceased (sole owner of Kaingapokeno No 1 from 1899), as from 13 May 1906: Victoria Mangu (1/8), Heneri Taniora (m, 1/8), Te Hiana Taniora (m, 1/8), Tuuka(?) Taniora (m, 1/8), Hamihana Rapi (m, 1/8), Hariata Monemu (f, 1/8), Timi Hoera (m, 1/8), Ane Poni (f, 1/32), Peti Toru (f, 1/32), Te Tahua Himiona (m, 1/32) and Taitonga Himiona (m 15, 1/32). None of Taniora Rihari’s family is among his successors, which argues against a close kinship between Taniora Arapata and Taniora Rihari, though Rapi Taniora Arapata was on Taniora Rihari’s No 2 list. Some given names are hard to read.",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "deceased owner",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "not our Taniora Rihari; died c. 13 May 1906"
+   },
+   {
+    "name": "Victoria Mangu",
+    "role": "successor 1/8",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Heneri Taniora",
+    "role": "successor 1/8",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Te Hiana Taniora",
+    "role": "successor 1/8",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Tuuka Taniora",
+    "role": "successor 1/8",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "reading uncertain"
+   },
+   {
+    "name": "Hamihana Rapi",
+    "role": "successor 1/8",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hariata Monemu",
+    "role": "successor 1/8",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Timi Hoera",
+    "role": "successor 1/8",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Ane Poni",
+    "role": "successor 1/32",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Peti Toru",
+    "role": "successor 1/32",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Te Tahua Himiona",
+    "role": "successor 1/32",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Taitonga Himiona",
+    "role": "successor 1/32",
+    "sex": "m",
+    "age": "15",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -109773,26 +109905,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 1 — court order (Pātaka Whenua doc 1374411)",
+  "title": "Kaingapokeno No 1 — trustee order, Mangonui, 3 Nov 1909: Ane Poni trustee for Taitonga Himiona (15)",
   "blocks_recorded": [
    "Kaingapokeno 1"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1909-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Mangonui",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_1_Order_Document-1374411.pdf",
   "drive_id": "1yy2CGqfZ6GlO-XAUreqJFekxfyOAOWcx",
   "file_size": 95653,
   "url": "https://drive.google.com/file/d/1yy2CGqfZ6GlO-XAUreqJFekxfyOAOWcx/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order: the interest of Taitonga Himiona (m, 15), part successor to Taniora Arapata, vested in Ane Poni (f) as trustee.",
+  "names": [
+   {
+    "name": "Taitonga Himiona",
+    "role": "minor successor",
+    "sex": "m",
+    "age": "15",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Ane Poni",
+    "role": "trustee",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -109802,26 +109950,69 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 1 — court order (Pātaka Whenua doc 1374502)",
+  "title": "Kaingapokeno No 1 — succession order: Taitonga Himiona to his family, Kāeo, 7 Mar 1917",
   "blocks_recorded": [
    "Kaingapokeno 1"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1917-03-07",
+  "effective_date": "1910-07-11",
+  "court": "Native Land Court, Kāeo",
+  "judge": "T. H. Wilson J",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_1_Order_Document-1374502.pdf",
   "drive_id": "1xYiS3X8q6tdSYpZ-hfwp7Yk_-MKcNsEm",
   "file_size": 94042,
   "url": "https://drive.google.com/file/d/1xYiS3X8q6tdSYpZ-hfwp7Yk_-MKcNsEm/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession to Taitonga Himiona, deceased, in Kaingapokeno No 1: Ane Pouri(?) Pihema (f), Peti Toru (f), Tahu Himiona (m), Hoera Himiona (deceased, f) and Wini Himiona (deceased, f), equally from 11 July 1910. No names from our lines.",
+  "names": [
+   {
+    "name": "Taitonga Himiona",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Ane Pouri Pihema",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "first name unclear"
+   },
+   {
+    "name": "Peti Toru",
+    "role": "successor",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Tahu Himiona",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Hoera Himiona",
+    "role": "successor (deceased)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Wini Himiona",
+    "role": "successor (deceased)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111658,26 +111849,41 @@
   "type": "LHO",
   "type_label": "List of owners",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — list of owners (Pātaka Whenua doc 1374240)",
+  "title": "Kaingapokeno No 2 — succession schedule: Rapi Taniora Arapata to Hamihana Rapi, 30 Nov 1907",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1907-11-30",
   "effective_date": "",
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Historic_ownership_schedule_Document-1374240.pdf",
   "drive_id": "1s8PAbEZYgtkvfw1KPzTTcbSi7VDarBK5",
   "file_size": 114545,
   "url": "https://drive.google.com/file/d/1s8PAbEZYgtkvfw1KPzTTcbSi7VDarBK5/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "One-page succession schedule for Kaingapokeno No 2 (Taniora Rihari’s third). Single entry: Rapi Taniora Arapata (deceased) succeeded by Hamihana Rapi (m), order dated 30 Nov 1907. Rapi Taniora Arapata was in the 1899 Kaingapokeno No 2 owner list with Taniora Rihari’s family (doc 1374237).",
+  "names": [
+   {
+    "name": "Rapi Taniora Arapata",
+    "role": "deceased owner",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Taniora Arapata’s family; on Taniora Rihari’s 1899 list — kinship to our line is an open question"
+   },
+   {
+    "name": "Hamihana Rapi",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111687,26 +111893,41 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374383)",
+  "title": "Kaingapokeno No 2 — succession order: Rapi Taniora Arapata (d. 19 Jul 1901) to Hamihana Rapi, Mangonui, 30 Nov 1907",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
-  "effective_date": "",
-  "court": "",
-  "judge": "",
+  "record_date": "1907-11-30",
+  "effective_date": "1901-07-19",
+  "court": "Native Land Court, Mangonui (Auckland District)",
+  "judge": "M. Gilfedder J; Kanapu Haerehuka, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374383.pdf",
   "drive_id": "14lao9EiXFq7-uwlzIIZe-W9mNM6fsOp0",
   "file_size": 106155,
   "url": "https://drive.google.com/file/d/14lao9EiXFq7-uwlzIIZe-W9mNM6fsOp0/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Succession order determining that Hamihana Rapi (m) is entitled to the interest of Rapi Taniora Arapata, deceased, in Kaingapokeno No 2, as from 19 July 1901.",
+  "names": [
+   {
+    "name": "Rapi Taniora Arapata",
+    "role": "deceased",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "Taniora Arapata’s family"
+   },
+   {
+    "name": "Hamihana Rapi",
+    "role": "successor",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111716,26 +111937,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374419)",
+  "title": "Kaingapokeno No 2 — trustee order, Kāeo, 3 Nov 1899: Eruera Karena trustee for Whae Eruera Karena (7)",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1899-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo (Auckland District)",
+  "judge": "H. F. Edger J; Hemi Erueti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374419.pdf",
   "drive_id": "1ysv3kFGw78Q3Dq0vWDXhzXN1itul1YtW",
   "file_size": 99350,
   "url": "https://drive.google.com/file/d/1ysv3kFGw78Q3Dq0vWDXhzXN1itul1YtW/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order: interest of Whae Eruera Karena (f, 7) in Kaingapokeno No 2 vested in Eruera Karena (m).",
+  "names": [
+   {
+    "name": "Whae Eruera Karena",
+    "role": "minor owner",
+    "sex": "f",
+    "age": "7",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Eruera Karena",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111745,27 +111982,88 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374435)",
+  "title": "Kaingapokeno No 2 — title order, Kāeo, 3 Nov 1899 (Judge Edger): 33 owners, 87a 1r 10p, with plan",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1899-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo (Auckland District)",
+  "judge": "H. F. Edger J; Hemi Erueti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 3,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374435.pdf",
   "drive_id": "1pHgilwcDb8XXjZWvN0kzLxtNWMJlfqE4",
   "file_size": 216101,
   "url": "https://drive.google.com/file/d/1pHgilwcDb8XXjZWvN0kzLxtNWMJlfqE4/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
-  "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
+  "status": "partly transcribed",
+  "summary": "Investigation-of-title order for Kaingapokeno No 2 (87a 1r 10p, Blk VI Kaeo SD, plan by W. J. Wheeler) with schedule of 33 owners (no shares stated, i.e. equal). Our tupuna: 1 Taniora Rihari, 2 Hemi Rihari, 13 Himi Taniora, 14 Hoana Taniora, 15 Hetaraka Taniora (m 18), 16 Rihari Taniora (m 11), 17 Arama Taniora (m 14), 21 Matire Putete. Others include Hoera Hemi, Hone Hemi (m 17), Ari Wereta (f 19), Eruera Karena, Kainamu Pumipi, Haare and Whitinui Kainamu, Whae Eruera Karena (f 7), Rapi Taniora Arapata and Harata Rapi. Several names are hard to read in this copy; the same list is in doc 1374237.",
+  "names": [
+   {
+    "name": "Taniora Rihari",
+    "role": "owner (no. 1)",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Hemi Rihari",
+    "role": "owner (no. 2)",
+    "sex": "m",
+    "tupuna_id": "T152",
+    "confidence": "likely"
+   },
+   {
+    "name": "Himi Taniora",
+    "role": "owner (no. 13)",
+    "sex": "m",
+    "tupuna_id": "T155",
+    "confidence": "likely"
+   },
+   {
+    "name": "Hoana Taniora",
+    "role": "owner (no. 14)",
+    "sex": "f",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "possibly Hoana Pereme (T154), named among Raiha Taniora’s children"
+   },
+   {
+    "name": "Hetaraka Taniora",
+    "role": "owner (no. 15)",
+    "sex": "m",
+    "age": "18",
+    "tupuna_id": "T094",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "owner (no. 16)",
+    "sex": "m",
+    "age": "11",
+    "tupuna_id": "T092",
+    "confidence": "likely"
+   },
+   {
+    "name": "Arama Taniora",
+    "role": "owner (no. 17)",
+    "sex": "m",
+    "age": "14",
+    "tupuna_id": "T002",
+    "confidence": "confirmed"
+   },
+   {
+    "name": "Matire Putete",
+    "role": "owner (no. 21)",
+    "sex": "f",
+    "tupuna_id": "T153",
+    "confidence": "likely"
+   }
+  ],
+  "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna. 33 owners; only names matching our tupuna are itemised.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
  {
@@ -111774,26 +112072,43 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374438)",
+  "title": "Kaingapokeno No 2 — trustee order, Kāeo, 3 Nov 1899: Hemi Rihari trustee for Hone Hemi (17)",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1899-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo (Auckland District)",
+  "judge": "H. F. Edger J; Hemi Erueti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374438.pdf",
   "drive_id": "1NTC-7SruDQ69xEhAygxgK-OVoHM7brHY",
   "file_size": 75460,
   "url": "https://drive.google.com/file/d/1NTC-7SruDQ69xEhAygxgK-OVoHM7brHY/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order: interest of Hone Hemi (m, 17) in Kaingapokeno No 2 vested in Hemi Rihari (m) as trustee. Hone Hemi is probably Hemi Rihari’s son (not stated).",
+  "names": [
+   {
+    "name": "Hone Hemi",
+    "role": "minor owner",
+    "sex": "m",
+    "age": "17",
+    "tupuna_id": "",
+    "confidence": "",
+    "note": "probably a son of Hemi Rihari (T152) — not stated"
+   },
+   {
+    "name": "Hemi Rihari",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "T152",
+    "confidence": "likely"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111803,26 +112118,42 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374440)",
+  "title": "Kaingapokeno No 2 — trustee order, Kāeo, 3 Nov 1899: Wereta Hori trustee for Ari Wereta (19)",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1899-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo (Auckland District)",
+  "judge": "H. F. Edger J; Hemi Erueti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374440.pdf",
   "drive_id": "1xoHpMYswgD6xWBVEqOzt4dLf8BYOlhp6",
   "file_size": 72970,
   "url": "https://drive.google.com/file/d/1xoHpMYswgD6xWBVEqOzt4dLf8BYOlhp6/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Trustee order (Maori Real Estate Management Act 1888): interest of Ari Wereta (f, 19) in Kaingapokeno No 2 vested in Wereta Hori (m) as trustee.",
+  "names": [
+   {
+    "name": "Ari Wereta",
+    "role": "minor owner",
+    "sex": "f",
+    "age": "19",
+    "tupuna_id": "",
+    "confidence": ""
+   },
+   {
+    "name": "Wereta Hori",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "",
+    "confidence": ""
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -111832,26 +112163,61 @@
   "type": "ORD",
   "type_label": "Court order",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno 2 — court order (Pātaka Whenua doc 1374441)",
+  "title": "Kaingapokeno No 2 — trustee order, Kāeo, 3 Nov 1899: Taniora Rihari trustee for Hetaraka (18), Rihari (11) and Arama Taniora (14)",
   "blocks_recorded": [
    "Kaingapokeno 2"
   ],
   "block_ids": [],
-  "record_date": "",
+  "record_date": "1899-11-03",
   "effective_date": "",
-  "court": "",
-  "judge": "",
+  "court": "Native Land Court, Kāeo (Auckland District)",
+  "judge": "H. F. Edger J; Hemi Erueti, assessor",
   "minute_book": "",
-  "pages": null,
+  "pages": 1,
   "page_range": "",
   "file_name": "Kaingapokeno_2_Order_Document-1374441.pdf",
   "drive_id": "1L3U3HF3trUKq_syr5IHyErKxwlg47zlZ",
   "file_size": 70845,
   "url": "https://drive.google.com/file/d/1L3U3HF3trUKq_syr5IHyErKxwlg47zlZ/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
-  "names": [],
+  "status": "transcribed",
+  "summary": "Order under the Maori Real Estate Management Act 1888 for Kaingapokeno No 2 (Whangaroa): the interests of the minors Hetaraka Taniora (m, 18), Rihari Taniora (m, 11) and Arama Taniora (m, 14) are vested in Taniora Rihari (m) as trustee. Confirms Arama Taniora’s age as 14 in Nov 1899 (born c. 1885), which conflicts with the c. 1880 birth implied by his 1915 death certificate.",
+  "names": [
+   {
+    "name": "Hetaraka Taniora",
+    "role": "minor owner (trustee order)",
+    "sex": "m",
+    "age": "18",
+    "tupuna_id": "T094",
+    "confidence": "confirmed",
+    "note": "son of Taniora Rihari"
+   },
+   {
+    "name": "Rihari Taniora",
+    "role": "minor owner (trustee order)",
+    "sex": "m",
+    "age": "11",
+    "tupuna_id": "T092",
+    "confidence": "likely",
+    "note": "Rihari Taniora Rihari, 1/7 successor to Taniora Rihari 1932"
+   },
+   {
+    "name": "Arama Taniora",
+    "role": "minor owner (trustee order)",
+    "sex": "m",
+    "age": "14",
+    "tupuna_id": "T002",
+    "confidence": "confirmed",
+    "note": "age 14 in 1899"
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "trustee",
+    "sex": "m",
+    "tupuna_id": "T003",
+    "confidence": "confirmed"
+   }
+  ],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
  },
@@ -113766,7 +114132,7 @@
   "type": "REC",
   "type_label": "Record sheet",
   "folder": "Kaingapokeno",
-  "title": "Kaingapokeno — record sheet (Pātaka Whenua doc 1264761)",
+  "title": "Kaingapokeno — record sheet of subdivisions and alienations (as at 18 Jul 1997)",
   "blocks_recorded": [
    "Kaingapokeno"
   ],
@@ -113776,15 +114142,15 @@
   "court": "",
   "judge": "",
   "minute_book": "",
-  "pages": null,
+  "pages": 2,
   "page_range": "",
   "file_name": "Kaingapokeno_Historic_record_sheet_Document-1264761.pdf",
   "drive_id": "1C0AVTRdUSK7djq4_-SANr8HuDI9H-gdw",
   "file_size": 249214,
   "url": "https://drive.google.com/file/d/1C0AVTRdUSK7djq4_-SANr8HuDI9H-gdw/view",
   "source_id": "S07",
-  "status": "indexed",
-  "summary": "",
+  "status": "transcribed",
+  "summary": "Block record sheet listing every Kaingapokeno subdivision with date of order, area and how it left Māori freehold status. No 2 was partitioned 1910–1918 (2A 11 Nov 1910; 2B1, 2B3 11 Mar 1915; 2B2A, 2B2B 8 Mar 1918 — 2B1/2B2A/2B2B sold to P. S. Miller; 2C1A/2C1B 29 Jul 1952; 2C2 5 Mar 1917; 2D1/2D2 6 May 1912; 2E1/2E2 12 Mar 1914; 2F 11 Nov 1910). No 1A/1B 10 Feb 1953; 3A 11 Nov 1910; 3B1/3B2 3 Mar 1917; 4A–4C, 4E 23 Nov 1909; 4D1/4D2 28 Feb 1919. Most were declared European land under Part 1 of the Maori Affairs Amendment Act 1967; 2E2, 4A and 4D1 are ticked as still Māori land. No owner names.",
   "names": [],
   "notes": "Downloaded from Pātaka Whenua on 16 Dec 2026 in the tupuna name and block sweep. Found because our tupuna hold or held interests in this block family (Pātaka Whenua ownership search); contents not yet read, so it is not yet confirmed that this record names our tupuna.",
   "link_strength": "block family — tupuna interests in this block or a parent/child block; record not yet read"
