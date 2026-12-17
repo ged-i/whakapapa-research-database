@@ -2200,6 +2200,19 @@
         "document_id": "",
         "note": "Horsley, #A57 (2016), pp 122, 126, 191"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T004-RN1",
+        "kind": "alias — tested and rejected",
+        "field": "aliases",
+        "current": "—",
+        "proposed": "‘Raiha Ngawini Harriman or Raiha Anaru Ngawaka’ (Whakakoro F4, no. 73, 409.084) is NOT an alias of Peti (Erihapeti) Wiremu Tangata.",
+        "evidence": "Her own second name is Raiha Anaru Ngawaka, and her 409.084 is exactly Anaru Ngawaka’s share on the 1960 list (no. 6) — she is Anaru Ngawaka’s successor (Ngawaka family; Wiremu Ngawaka was rating agent in 1966). Peti’s recorded names are Erihapeti, Peti, Betty, Arama/Adams and Hori; none is Raiha. Peti’s daughter Raiha Arama Taniora (T106) is recorded only under the Arama Taniora names.",
+        "documents": "1279748; 1517616; 1517758; 1279749",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
@@ -12842,6 +12855,19 @@
         "shares": "1/3",
         "source_id": "S07",
         "document_id": "PW-1498426"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T085-RN1",
+        "kind": "alias — tested and rejected",
+        "field": "aliases",
+        "current": "—",
+        "proposed": "‘Ani Wiremu Tana’ (Whakakoro F4, no. 9, 18.198) is NOT an alias of Ani Wiremu Tangata.",
+        "evidence": "Her 18.198 is exactly the share of no. 41 ‘Meropaea Wiremu Hare Tana’ on the 1960 list, so she is Meropaea’s successor. Meropaea Wiremu Tana was a 1914 successor of Hone Tana Papahia (Whangape Tana Papahia family; Akinihi Wi Tana Papahia is no. 3 on the same list). Ani Wiremu Tangata died 15 Mar 1927, and her own interests (Te Pupuke J, Pokaka A) were never succeeded.",
+        "documents": "1279748; 1517616; 1517478; DS-29057",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
       }
     ]
   },
