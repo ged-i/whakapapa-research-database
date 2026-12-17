@@ -39,7 +39,18 @@
       ],
       "opportunity": "Hannah already holds 0.443 (with Christine Anne and Jason Arama). Nothing to succeed — she is a current owner.",
       "hannah_share": "0.443",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30723,
+          "area_ha": 7.958,
+          "total_shares": 216.666,
+          "shares": 0.443,
+          "m2": 162.7,
+          "basis": "Hannah’s current shares (Pātaka Whenua) ÷ total shares × block area"
+        }
+      ],
+      "area_m2_total": 162.7
     },
     {
       "block": "Te Pupuke J Residue",
@@ -53,7 +64,18 @@
       ],
       "opportunity": "Hannah already holds 0.028. Ani Wiremu Tangata's 3.333 is still unsucceeded on the same title — a further possible claim through Peti's line.",
       "hannah_share": "0.028",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30581,
+          "area_ha": 2.228,
+          "total_shares": 9.178,
+          "shares": 0.028,
+          "m2": 68.0,
+          "basis": "Hannah’s current shares (Pātaka Whenua) ÷ total shares × block area"
+        }
+      ],
+      "area_m2_total": 68.0
     },
     {
       "block": "Pokaka B, B2 and B2B; Te Pupuke Church Site & Tapu",
@@ -66,7 +88,26 @@
         30171,
         30658
       ],
-      "opportunity": "Before the court now (2026 succession to Wiremu Tangata, 1.000 in each). Peti's 1/3 would then pass to her successors — on the 1981 pattern through Makura to his children, including Hannah."
+      "opportunity": "Before the court now (2026 succession to Wiremu Tangata, 1.000 in each). Peti's 1/3 would then pass to her successors — on the 1981 pattern through Makura to his children, including Hannah.",
+      "area": [
+        {
+          "block_id": 30171,
+          "area_ha": 14.059,
+          "total_shares": 8.495,
+          "shares": 0.00278,
+          "m2": 46.0,
+          "basis": "Wiremu Tangata 1.000 × 1/3 (Peti) × 1/40 (Makura) × 1/3 (Hannah)"
+        },
+        {
+          "block_id": 30658,
+          "area_ha": 0.689,
+          "total_shares": 24.0,
+          "shares": 0.00278,
+          "m2": 0.8,
+          "basis": "same chain, Te Pupuke Church Site & Tapu"
+        }
+      ],
+      "area_m2_total": 46.8
     },
     {
       "block": "Rotokakahi A3B1B1B",
@@ -80,7 +121,18 @@
         30211
       ],
       "source": "Pātaka Whenua ownership search, 17 Dec 2026",
-      "opportunity": "Hannah is a current owner (1.948). Also on this title: Tame Rihari Matiu 9.091, Rirena’s brother, still in his name — see the remote entry."
+      "opportunity": "Hannah is a current owner (1.948). Also on this title: Tame Rihari Matiu 9.091, Rirena’s brother, still in his name — see the remote entry.",
+      "area": [
+        {
+          "block_id": 30211,
+          "area_ha": 22.59,
+          "total_shares": 63.636,
+          "shares": 1.948,
+          "m2": 6915.2,
+          "basis": "Hannah’s current shares (Pātaka Whenua) ÷ total shares × block area"
+        }
+      ],
+      "area_m2_total": 6915.2
     },
     {
       "block": "Whakakoro F4",
@@ -92,7 +144,18 @@
       "block_ids": [
         29100
       ],
-      "opportunity": "Rirena's 6.534 appears never to have been succeeded. Hannah could apply as one of Makura's children, under or alongside Rirena's 1981 will."
+      "opportunity": "Rirena's 6.534 appears never to have been succeeded. Hannah could apply as one of Makura's children, under or alongside Rirena's 1981 will.",
+      "area": [
+        {
+          "block_id": 29100,
+          "area_ha": 40.57,
+          "total_shares": 1286.666,
+          "shares": 0.27225,
+          "m2": 85.8,
+          "basis": "Rirena 6.534 × 1/8 (Makura) × 1/3 (Hannah)"
+        }
+      ],
+      "area_m2_total": 85.8
     },
     {
       "block": "Owhata C",
@@ -106,7 +169,18 @@
       ],
       "opportunity": "Hannah is a current owner (0.098). Makura’s .294 was succeeded in 1993 — nothing further to claim here.",
       "hannah_share": "0.098",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30779,
+          "area_ha": 12.17,
+          "total_shares": 37.5,
+          "shares": 0.098,
+          "m2": 318.0,
+          "basis": "Hannah’s current shares (Pātaka Whenua) ÷ total shares × block area"
+        }
+      ],
+      "area_m2_total": 318.0
     },
     {
       "block": "Te Puna Topu o Hokianga",
@@ -120,7 +194,18 @@
       ],
       "opportunity": "Hannah is a current owner (0.43). Peri Paraihe (14.42) and Rihari Matiu Wiripo (0.115) are also still on this title in their own names — see the separate entry.",
       "hannah_share": "0.43",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30124,
+          "area_ha": 1354.839,
+          "total_shares": 21242.138,
+          "shares": 0.43,
+          "m2": 274.3,
+          "basis": "Hannah’s current shares (Pātaka Whenua) ÷ total shares × block area"
+        }
+      ],
+      "area_m2_total": 274.3
     },
     {
       "block": "Owhata A (now A1–A3)",
@@ -144,7 +229,18 @@
       "block_ids": [
         30694
       ],
-      "opportunity": "Peti's .333 still in her name (no later order) — her successors, including Makura's line and so Hannah, could apply."
+      "opportunity": "Peti's .333 still in her name (no later order) — her successors, including Makura's line and so Hannah, could apply.",
+      "area": [
+        {
+          "block_id": 30694,
+          "area_ha": 20.222,
+          "total_shares": 19.0,
+          "shares": 0.00278,
+          "m2": 29.5,
+          "basis": "Peti .333 × 1/40 (Makura’s part of Peti’s estate, 1981) × 1/3 (Hannah)"
+        }
+      ],
+      "area_m2_total": 29.5
     },
     {
       "block": "Kaingapipiwai 1H",
@@ -487,7 +583,18 @@
       "path": "Peri Paraihe (Rirena’s maternal grandfather) → his 1936 succession (15 HK 261) gave Rirena 1/15 through her mother Maraea, but this block was not in it. Rihari Matiu Wiripo is Rirena’s father, Rihari Matiu. On the 1936 and 1981 patterns: Peri’s 14.42 × 1/15 (Rirena) × 1/8 (Makura) × 1/3 (Hannah) ≈ 0.040.",
       "opportunity": "Two unsucceeded direct-ancestor interests on a block Hannah already owns in. A succession application for Peri Paraihe and for Rihari Matiu (with the Rirena and Makura steps) could bring further shares to Hannah, Christine and Jason.",
       "docs": "",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30124,
+          "area_ha": 1354.839,
+          "total_shares": 21242.138,
+          "shares": 0.04085,
+          "m2": 26.1,
+          "basis": "Peri Paraihe 14.42 × 1/15 × 1/8 × 1/3, plus Rihari Matiu Wiripo 0.115 × 1/6 × 1/8 × 1/3"
+        }
+      ],
+      "area_m2_total": 26.1
     },
     {
       "block": "Parengarenga B3A",
@@ -501,7 +608,18 @@
       "path": "Rihari Matiu (Rirena’s father, d. 1949) and Peri Paraihe (her maternal grandfather) are both still on this title. Neither has been succeeded here. Rirena is a child of Rihari Matiu and took 1/15 of Peri’s estate in 1936; her 1981 successors include Makura, whose 1993 successors are Christine, Hannah and Jason.",
       "opportunity": "Strong lead: two direct ancestors unsucceeded on a current Māori freehold title (Te Kao). Succession to Rihari Matiu needs all his children identified (he married more than once).",
       "docs": "1282586",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 30072,
+          "area_ha": 8.5,
+          "total_shares": 17057.075,
+          "shares": 0.04002,
+          "m2": 0.2,
+          "basis": "Rihari Matiu 4.417 × 1/6 (Rirena, assuming six children) × 1/8 × 1/3, plus Peri Paraihe 3.363 × 1/15 (Rirena, 1936) × 1/8 × 1/3"
+        }
+      ],
+      "area_m2_total": 0.2
     },
     {
       "block": "Paihia No 1D No 13",
@@ -518,7 +636,18 @@
       "path": "Matiu Wiripo (Rirena’s grandfather, d. 1931) is still an owner. His other interests passed by SVO 3 Mar 1970 to 18 successors incl. Rirena (5.317/111.666 in 1D1E). The same pattern here would give Rirena about 4.8%, Makura 1/8 of that, Hannah 1/3.",
       "opportunity": "Unsucceeded great-great-grandparent interest. Block id 31086 (current, Māori freehold); no boundary in the 2017 map data, so pinned at the Paihia 1D area (approximate).",
       "docs": "",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "source": "Pātaka Whenua ownership search, 17 Dec 2026",
+      "area": [
+        {
+          "block_id": 31086,
+          "area_ha": null,
+          "total_shares": 212,
+          "shares": 0.00198,
+          "m2": null,
+          "basis": "Matiu Wiripo 1.000 × 5.317/111.666 (Rirena, 1970 pattern) × 1/8 × 1/3 — block area not in the map data"
+        }
+      ],
+      "area_m2_total": null
     },
     {
       "block": "Rawhiti 2C",
@@ -566,5 +695,6 @@
     }
   ],
   "opportunity_colour": "#7cc6f2",
-  "checked": "Current holdings confirmed by Pātaka Whenua ownership search, 17 Dec 2026 (owner searches for Hannah, her parents, grandparents and great-grandparents, with % wildcards)."
+  "checked": "Current holdings confirmed by Pātaka Whenua ownership search, 17 Dec 2026 (owner searches for Hannah, her parents, grandparents and great-grandparents, with % wildcards).",
+  "area_note": "Areas are Hannah’s proportional share of each block’s land (her shares ÷ total shares × block area, from the 2017 Māori Land Court block data). Māori land is held in undivided shares: no particular square metres belong to her. Figures for possible successions assume the court follows the earlier family succession patterns and are indicative only."
 }
