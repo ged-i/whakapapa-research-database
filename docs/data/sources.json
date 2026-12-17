@@ -1,136 +1,136 @@
 [
- {
-  "source_id": "S01",
-  "name": "Te Kāhui Māngai (TKM)",
-  "type": "Government register",
-  "url": "https://www.tkm.govt.nz/",
-  "licence": "Crown copyright; check site",
-  "colour": "#b4432b",
-  "retrieved": "2026-09-16",
-  "weight_note": "Crown-recognised representative organisations; hapū/marae lists supplied by those organisations. The baseline layer on the map."
- },
- {
-  "source_id": "S02",
-  "name": "Te Puni Kōkiri marae layer",
-  "type": "Government GIS",
-  "url": "https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about",
-  "licence": "CC BY 4.0",
-  "colour": "#b4432b",
-  "retrieved": "live",
-  "weight_note": "Coordinates, hapū and iwi per marae; refreshed from TKM (last data edit Nov 2025). Loaded live, shown in kōkōwai red."
- },
- {
-  "source_id": "S03",
-  "name": "Māori Maps",
-  "type": "Community-curated",
-  "url": "https://maorimaps.com/",
-  "licence": "All rights reserved — cite, do not copy wholesale",
-  "colour": "#2f6fbf",
-  "retrieved": "",
-  "weight_note": "Te Potiki National Trust; fieldwork and marae-submitted updates. Records waka per marae. Entered by hand as citations."
- },
- {
-  "source_id": "S04",
-  "name": "Te Ara",
-  "type": "Encyclopaedia",
-  "url": "https://teara.govt.nz/",
-  "licence": "CC BY-NC 3.0 NZ",
-  "colour": "#8a5bc4",
-  "retrieved": "",
-  "weight_note": "Iwi histories and waka traditions."
- },
- {
-  "source_id": "S05",
-  "name": "Whānau records",
-  "type": "Whānau / oral",
-  "url": "",
-  "licence": "private",
-  "colour": "#d9a21b",
-  "retrieved": "",
-  "weight_note": "Kōrero, whakapapa books, MLC minute books held by whānau. Highest weight for our own lines; not for publication."
- },
- {
-  "source_id": "S06",
-  "name": "Māori Land Court spatial dataset (May 2017)",
-  "type": "Government GIS",
-  "url": "https://catalogue.data.govt.nz/dataset/maori-land-spatial-dataset",
-  "licence": "CC BY 4.0",
-  "colour": "#8b5a2b",
-  "retrieved": "2026-09-17",
-  "weight_note": "27,212 Māori freehold and customary land blocks with boundaries, title order, area, owner count, shares and management structure. Static 2017 release; partitions since then are not reflected — check Pātaka Whenua. No owner names (privacy)."
- },
- {
-  "source_id": "S07",
-  "name": "Māori Land Court records (Pātaka Whenua)",
-  "type": "Court record",
-  "url": "https://www.xn--morilandcourt-wqb.govt.nz/en/patakawhenua",
-  "licence": "Court record; copies held in whānau Drive folder “Ownership Schedules” — cite by document number",
-  "colour": "#b8407a",
-  "retrieved": "2026-09-27",
-  "weight_note": "Orders, lists of owners and minute-book pages exported from Pātaka Whenua and filed by block. Primary evidence of names as recorded on title, shares and successions. Each document is indexed in documents.json and cited by its Pātaka Whenua document number."
- },
- {
-  "source_id": "S08",
-  "name": "Published histories and biographies",
-  "type": "Published",
-  "url": "",
-  "licence": "various (cited page by page)",
-  "colour": "#4b8a6e",
-  "retrieved": "2026-10-06",
-  "weight_note": "Tohu Whenua, NZHistory, DNZB/Te Ara biographies, WikiTree/Geni compilations — good for public figures and dates; cite the page."
- },
- {
-  "source_id": "S09",
-  "name": "NZHistory (Manatū Taonga — Ministry for Culture and Heritage)",
-  "type": "Government (Crown)",
-  "url": "https://nzhistory.govt.nz/",
-  "licence": "CC BY-NC 3.0 NZ",
-  "colour": "#1f5f8b",
-  "retrieved": "2026-11-02",
-  "weight_note": "Ministry for Culture and Heritage; includes the He Whakaputanga and Te Tiriti signatory database. High credibility for dated national events and signatories."
- },
- {
-  "source_id": "S10",
-  "name": "Heritage New Zealand Pouhere Taonga — the List",
-  "type": "Government (Crown entity)",
-  "url": "https://www.heritage.org.nz/the-list/",
-  "licence": "Crown copyright; cite",
-  "colour": "#7a4b1f",
-  "retrieved": "2026-11-02",
-  "weight_note": "Statutory register of historic places and wāhi tūpuna, researched with mana whenua; gives locations (NZTM) and summary histories."
- },
- {
-  "source_id": "S11",
-  "name": "Department of Conservation — historic heritage assessments",
-  "type": "Government (Crown)",
-  "url": "https://www.doc.govt.nz/",
-  "licence": "Crown copyright; cite",
-  "colour": "#2e6b4e",
-  "retrieved": "2026-11-02",
-  "weight_note": "DOC site assessments for reserves; local histories compiled from published and oral sources."
- },
- {
-  "source_id": "S12",
-  "name": "Waitangi Tribunal — Te Paparahi o Te Raki reports (Wai 1040)",
-  "type": "Waitangi Tribunal (official report)",
-  "url": "https://waitangitribunal.govt.nz/",
-  "licence": "Crown copyright; cite report, volume and page",
-  "colour": "#8a3b5c",
-  "retrieved": "2026-12-15",
-  "layer": "inquiry",
-  "default_off": true,
-  "weight_note": "Tribunal findings and narrative drawn from commissioned research and claimant evidence. Context for settlement, not succession evidence. Off by default on the map; always listed under 'Treaty context' on cards."
- },
- {
-  "source_id": "S13",
-  "name": "Wai 1040 inquiry evidence & hapū research (Whangaroa)",
-  "type": "Hapū research / Tribunal evidence",
-  "url": "",
-  "licence": "Published by the hapū / filed on the Record of Inquiry; cite author, document and page",
-  "colour": "#b5651d",
-  "retrieved": "2026-12-15",
-  "layer": "inquiry",
-  "default_off": true,
-  "weight_note": "Whangaroa Papa Hapū report (2006) and Te Uira Associates' oral and traditional history (#E32, #E32(a)). Paraphrases Native Land Court minutes and oral history; check against the minute books before relying on it for succession. Also Robinson's 1992 archaeological survey (#G32) and Walzl's Ngāti Rēhia Overview Report (#R2, filed with Kipa Munro's 2021 Environment Court evidence)."
- }
+  {
+    "source_id": "S01",
+    "name": "Te Kāhui Māngai (TKM)",
+    "type": "Government register",
+    "url": "https://www.tkm.govt.nz/",
+    "licence": "Crown copyright; check site",
+    "colour": "#b4432b",
+    "retrieved": "2026-09-16",
+    "weight_note": "Crown-recognised representative organisations; hapū/marae lists supplied by those organisations. The baseline layer on the map."
+  },
+  {
+    "source_id": "S02",
+    "name": "Te Puni Kōkiri marae layer",
+    "type": "Government GIS",
+    "url": "https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about",
+    "licence": "CC BY 4.0",
+    "colour": "#b4432b",
+    "retrieved": "live",
+    "weight_note": "Coordinates, hapū and iwi per marae; refreshed from TKM (last data edit Nov 2025). Loaded live, shown in kōkōwai red."
+  },
+  {
+    "source_id": "S03",
+    "name": "Māori Maps",
+    "type": "Community-curated",
+    "url": "https://maorimaps.com/",
+    "licence": "All rights reserved — cite, do not copy wholesale",
+    "colour": "#2f6fbf",
+    "retrieved": "",
+    "weight_note": "Te Potiki National Trust; fieldwork and marae-submitted updates. Records waka per marae. Entered by hand as citations."
+  },
+  {
+    "source_id": "S04",
+    "name": "Te Ara",
+    "type": "Encyclopaedia",
+    "url": "https://teara.govt.nz/",
+    "licence": "CC BY-NC 3.0 NZ",
+    "colour": "#8a5bc4",
+    "retrieved": "",
+    "weight_note": "Iwi histories and waka traditions."
+  },
+  {
+    "source_id": "S05",
+    "name": "Whānau records",
+    "type": "Whānau / oral",
+    "url": "",
+    "licence": "private",
+    "colour": "#d9a21b",
+    "retrieved": "",
+    "weight_note": "Kōrero, whakapapa books, MLC minute books held by whānau. Highest weight for our own lines; not for publication."
+  },
+  {
+    "source_id": "S06",
+    "name": "Māori Land Court spatial dataset (May 2017)",
+    "type": "Government GIS",
+    "url": "https://catalogue.data.govt.nz/dataset/maori-land-spatial-dataset",
+    "licence": "CC BY 4.0",
+    "colour": "#8b5a2b",
+    "retrieved": "2026-09-17",
+    "weight_note": "27,212 Māori freehold and customary land blocks with boundaries, title order, area, owner count, shares and management structure. Static 2017 release; partitions since then are not reflected — check Pātaka Whenua. No owner names (privacy)."
+  },
+  {
+    "source_id": "S07",
+    "name": "Māori Land Court records (Pātaka Whenua)",
+    "type": "Court record",
+    "url": "https://www.xn--morilandcourt-wqb.govt.nz/en/patakawhenua",
+    "licence": "Court record; copies held in whānau Drive folder “Ownership Schedules” — cite by document number",
+    "colour": "#b8407a",
+    "retrieved": "2026-09-27",
+    "weight_note": "Orders, lists of owners and minute-book pages exported from Pātaka Whenua and filed by block. Primary evidence of names as recorded on title, shares and successions. Each document is indexed in documents.json and cited by its Pātaka Whenua document number."
+  },
+  {
+    "source_id": "S08",
+    "name": "Published histories and biographies",
+    "type": "Published",
+    "url": "",
+    "licence": "various (cited page by page)",
+    "colour": "#4b8a6e",
+    "retrieved": "2026-10-06",
+    "weight_note": "Tohu Whenua, NZHistory, DNZB/Te Ara biographies, WikiTree/Geni compilations — good for public figures and dates; cite the page."
+  },
+  {
+    "source_id": "S09",
+    "name": "NZHistory (Manatū Taonga — Ministry for Culture and Heritage)",
+    "type": "Government (Crown)",
+    "url": "https://nzhistory.govt.nz/",
+    "licence": "CC BY-NC 3.0 NZ",
+    "colour": "#1f5f8b",
+    "retrieved": "2026-11-02",
+    "weight_note": "Ministry for Culture and Heritage; includes the He Whakaputanga and Te Tiriti signatory database. High credibility for dated national events and signatories."
+  },
+  {
+    "source_id": "S10",
+    "name": "Heritage New Zealand Pouhere Taonga — the List",
+    "type": "Government (Crown entity)",
+    "url": "https://www.heritage.org.nz/the-list/",
+    "licence": "Crown copyright; cite",
+    "colour": "#7a4b1f",
+    "retrieved": "2026-11-02",
+    "weight_note": "Statutory register of historic places and wāhi tūpuna, researched with mana whenua; gives locations (NZTM) and summary histories."
+  },
+  {
+    "source_id": "S11",
+    "name": "Department of Conservation — historic heritage assessments",
+    "type": "Government (Crown)",
+    "url": "https://www.doc.govt.nz/",
+    "licence": "Crown copyright; cite",
+    "colour": "#2e6b4e",
+    "retrieved": "2026-11-02",
+    "weight_note": "DOC site assessments for reserves; local histories compiled from published and oral sources."
+  },
+  {
+    "source_id": "S12",
+    "name": "Waitangi Tribunal — Te Paparahi o Te Raki reports (Wai 1040)",
+    "type": "Waitangi Tribunal (official report)",
+    "url": "https://waitangitribunal.govt.nz/",
+    "licence": "Crown copyright; cite report, volume and page",
+    "colour": "#8a3b5c",
+    "retrieved": "2026-12-15",
+    "layer": "inquiry",
+    "default_off": true,
+    "weight_note": "Tribunal findings and narrative drawn from commissioned research and claimant evidence. Context for settlement, not succession evidence. Off by default on the map; always listed under 'Treaty context' on cards."
+  },
+  {
+    "source_id": "S13",
+    "name": "Wai 1040 inquiry evidence & hapū research (Whangaroa)",
+    "type": "Hapū research / Tribunal evidence",
+    "url": "",
+    "licence": "Published by the hapū / filed on the Record of Inquiry; cite author, document and page",
+    "colour": "#b5651d",
+    "retrieved": "2026-12-15",
+    "layer": "inquiry",
+    "default_off": true,
+    "weight_note": "Whangaroa Papa Hapū report (2006) and Te Uira Associates' oral and traditional history (#E32, #E32(a)). Paraphrases Native Land Court minutes and oral history; check against the minute books before relying on it for succession. Also Robinson's 1992 archaeological survey (#G32) and Walzl's Ngāti Rēhia Overview Report (#R2, filed with Kipa Munro's 2021 Environment Court evidence). Added 17 Dec 2026: Rihari Takuira (Richard Dargaville), brief of evidence, Wai 2179, #G18 (https://whangaroapapahapu.org.nz/wp-content/uploads/2023/08/BoE-Rihari-Dargaville-G18.pdf) — Kaingapipiwai and Kaingapokeno partitions, areas and sales 1891–1965, pp 21–29."
+  }
 ]
