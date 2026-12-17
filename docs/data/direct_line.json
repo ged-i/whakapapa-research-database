@@ -286,7 +286,7 @@
       "status": "alienated",
       "holder": "Wiremu Arama 1/56 (1918)",
       "path": "Taniora Rihari → (8 Mar 1918) grandchildren incl. Wiremu 1/56 (Peti trustee). Not in Wiremu’s 1981 schedule — check whether it is still in his name (it would then go as his other lands did, to Betty Hori, unless the court orders otherwise).",
-      "docs": "1306329",
+      "docs": "1306329; Wai 1040 #G18",
       "block_ids": [],
       "opportunity": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found.",
       "point": [
@@ -294,23 +294,31 @@
         173.71
       ],
       "approx": true,
-      "event": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found.",
+      "event": "Kaingapipiwai 2 North A (400 ac) was alienated to Luther Hare for £820 on 18 Sep 1916; only the 2 North B partitions are Māori land today.",
       "facts": [
+        [
+          "Parent block",
+          "Kaingapipiwai No 2 (1,738 ac, 1891) → No 2 North (977 ac) and No 2 South (722 ac), 25 Oct 1894"
+        ],
+        [
+          "Partition",
+          "No 2 North → A (400 ac) and B (577 ac), 12 Apr 1915"
+        ],
         [
           "Whānau interest",
           "Taniora Rihari → (29 Feb 1932) 29 successors incl. Wiremu Arama Taniora 1/56"
         ],
         [
-          "Not in",
-          "the five interests vested in Betty Hori in 1981"
+          "Sold",
+          "400 ac to Luther Hare for £820, 18 Sep 1916 (Dargaville, Wai 1040 #G18, p 26)"
+        ],
+        [
+          "Open question",
+          "The 1932 succession was entered after the 1916 sale — whether it covered a residue or a paper interest is not yet clear"
         ],
         [
           "Status now",
-          "No Kaingapipiwai 2 North A title on Pātaka Whenua — only the 2 North B partitions are Māori land"
-        ],
-        [
-          "Not yet found",
-          "Date and manner of alienation (memorial schedule needed)"
+          "Not Māori land"
         ]
       ]
     },
