@@ -535,6 +535,25 @@ async function drawWhanau(){ whLayer.clearLayers(); if(!whCfg) whCfg=await fetch
 window.toggleWhanau=async function(on){ whOn=on; const cb=document.querySelector('#oppLegend input[type=checkbox]'); if(cb) cb.checked=on; if(on){ whLayer.addTo(map); await drawWhanau(); } else map.removeLayer(whLayer); };
 window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
 document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); map.removeLayer(whLayer); whOn=false; document.getElementById('oppLegend').hidden=true; } };
+// Live LINZ title search for a mapped polygon (public LINZ ArcGIS services; no owner names)
+const TS_PP='https://services.arcgis.com/xdsHIIxuCWByZiCB/ArcGIS/rest/services/LINZ_NZ_Primary_Parcels/FeatureServer/0/query';
+const TS_PT='https://services.arcgis.com/xdsHIIxuCWByZiCB/arcgis/rest/services/LINZ_NZ_Property_Titles/FeatureServer/0/query';
+const tsGeoms=[]; window.tsRegister=g=>{tsGeoms.push(g); return tsGeoms.length-1;};
+function tsRings(g){ const polys=g.type==='Polygon'?[g.coordinates]:g.type==='MultiPolygon'?g.coordinates:[]; return polys.flat(); }
+function tsInside(pt,rings){ let c=false; for(const r of rings){ for(let i=0,j=r.length-1;i<r.length;j=i++){ const [xi,yi]=r[i],[xj,yj]=r[j]; if(((yi>pt[1])!==(yj>pt[1]))&&(pt[0]<(xj-xi)*(pt[1]-yi)/(yj-yi)+xi)) c=!c; } } return c; }
+window.titleSearch=async function(i,btn){ const box=btn.nextElementSibling; box.innerHTML='Searching LINZ titles…'; btn.disabled=true;
+  try{ const g=tsGeoms[i]; const rings=tsRings(g);
+    const body=new URLSearchParams({geometry:JSON.stringify({rings,spatialReference:{wkid:4326}}),geometryType:'esriGeometryPolygon',inSR:'4326',spatialRel:'esriSpatialRelIntersects',outFields:'appellation,titles,statutory_actions,parcel_intent,calc_area',returnGeometry:'false',returnCentroid:'true',outSR:'4326',f:'json'});
+    const r=await fetch(TS_PP,{method:'POST',body}).then(r=>r.json()); if(r.error) throw new Error(r.error.message);
+    const inside=(r.features||[]).filter(f=>!f.centroid||tsInside([f.centroid.x,f.centroid.y],rings)).map(f=>f.attributes).sort((a,b)=>(b.calc_area||0)-(a.calc_area||0));
+    const tnos=[...new Set(inside.flatMap(a=>(a.titles||'').split(',').map(t=>t.trim()).filter(Boolean)))];
+    let T={}; if(tnos.length){ const q=new URLSearchParams({where:"title_no IN ('"+tnos.slice(0,100).join("','")+"')",outFields:'title_no,type,issue_date,estate_description,number_owners',returnGeometry:'false',f:'json'}); const t=await fetch(TS_PT+'?'+q).then(r=>r.json()); for(const f of t.features||[]) T[f.attributes.title_no]=f.attributes; }
+    if(!inside.length){ box.innerHTML='No current parcels found.'; return; }
+    const tCell=t=>{const x=T[t]; return `<b>${esc(t)}</b>`+(x?` · ${esc(x.type)}, issued ${new Date(x.issue_date).toISOString().slice(0,10)}<br><span style="color:#555">${esc((x.estate_description||'').slice(0,160))}</span>`:'');};
+    const row=a=>{const ts=(a.titles||'').split(',').map(t=>t.trim()).filter(Boolean).map(tCell).join('<br>')||'no title'; const sa=a.statutory_actions?`<br><span style="color:#7b1010">${esc(a.statutory_actions.slice(0,200))}</span>`:''; return `<tr><th>${esc(a.appellation||a.parcel_intent||'Parcel')}<br><span style="font-weight:400">${a.calc_area?(a.calc_area/1e4).toFixed(1)+' ha':''}</span></th><td>${ts}${sa}</td></tr>`;};
+    box.innerHTML=`<table class="oppfacts">${inside.slice(0,15).map(row).join('')}</table>`+(inside.length>15?`<div>…and ${inside.length-15} more parcels</div>`:'')+`<div style="color:#666;font-size:11px">Live from LINZ (layers 50772, 50804), CC BY 4.0. Owner names are not public in these layers; order a title from LINZ to see them.</div>`;
+  }catch(e){ box.innerHTML='Title search failed: '+esc(e.message); btn.disabled=false; } };
+const tsButton=f=>`<div style="margin-top:6px"><button onclick="titleSearch(${tsRegister(f.geometry)},this)" style="background:#0b3d2e;color:#fff;border:0;border-radius:4px;padding:3px 8px;cursor:pointer;font:inherit">Title search (LINZ)</button><div style="margin-top:4px"></div></div>`;
 // LINZ Managed Crown Property (LDS layer 53358), snapshot 17 Dec 2026
 const crownLayer=L.layerGroup(); let crownOn=false, crownData=null;
 const CROWN_COL={'Crown Forest Assets Act':'#7b1010','Landbank':'#e67e22'};
@@ -544,7 +563,7 @@ async function drawCrown(){ if(crownLayer.getLayers().length) return; crownData=
     let h=`<b>LINZ Managed Crown Property</b><table class="oppfacts">${rows.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(String(r[1]??'—'))}</td></tr>`).join('')}</table>`;
     if(p.near_whanau_blocks&&p.near_whanau_blocks.length) h+=`<div style="margin-top:4px">Within 500 m of remaining Māori land in: <b>${esc(p.near_whanau_blocks.join(', '))}</b> (proximity only, not proof of former title).</div>`;
     if(p.administered_under==='Crown Forest Assets Act') h+=`<div style="margin-top:4px">Crown forest land: licence rentals are held by the Crown Forestry Rental Trust until ownership is settled.</div>`;
-    h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries indicative. Source: Toitū Te Whenua LINZ, LDS layer 53358, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
+    h+=tsButton(f); h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries indicative. Source: Toitū Te Whenua LINZ, LDS layer 53358, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
     l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>LINZ Managed Crown Property</b><br>${esc(p.administered_under)} · ${esc(p.area_ha+' ha')}`,{className:'blabel',sticky:true});}}).addTo(crownLayer); }
 document.getElementById('bmCrown').onclick=async e=>{ crownOn=!crownOn; e.target.classList.toggle('on',crownOn); if(crownOn){ crownLayer.addTo(map); await drawCrown(); } else map.removeLayer(crownLayer); };
 window.crownLayer=crownLayer;
@@ -557,7 +576,7 @@ async function drawDoc(){ if(docLayer.getLayers().length) return; const d=await 
     const rows=[['Type',DOC_TYPE[p.Type]||tidy(p.Type)],['Legislation',tidy(p.Legislation)],['Section',tidy(p.Section)],['Purpose',p.Local_Purpose||p.Government_Purpose||'—'],['Recorded area',p.Recorded_Area!=null?p.Recorded_Area.toLocaleString('en-NZ')+' ha':'—'],['Since',p.Start_Date||'—'],['Vested',p.Vested||'—'],['Conservation unit',p.Conservation_Unit_Number||'—'],['NaPALIS id',p.NaPALIS_ID]];
     let h=`<b>${esc(p.Name||'Protected area')}</b><div style="color:#555">Protected Areas [DOC]</div><table class="oppfacts">${rows.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(String(r[1]))}</td></tr>`).join('')}</table>`;
     if(p.near_whanau_blocks&&p.near_whanau_blocks.length) h+=`<div style="margin-top:4px">Within 500 m of remaining Māori land in: <b>${esc(p.near_whanau_blocks.join(', '))}</b> (proximity only, not proof of former title).</div>`;
-    h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries simplified (about 30 m). Crown Copyright: Department of Conservation Te Papa Atawhai, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
+    h+=tsButton(f); h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries simplified (about 30 m). Crown Copyright: Department of Conservation Te Papa Atawhai, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
     l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>${esc(p.Name||'Protected area')}</b><br>${esc(DOC_TYPE[p.Type]||p.Type||'')}`,{className:'blabel',sticky:true});}}).addTo(docLayer); }
 document.getElementById('bmDoc').onclick=async e=>{ docOn=!docOn; e.target.classList.toggle('on',docOn); if(docOn){ docLayer.addTo(map); await drawDoc(); } else map.removeLayer(docLayer); };
 window.docLayer=docLayer;

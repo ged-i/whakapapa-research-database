@@ -1,0 +1,2100 @@
+{
+ "name": "Title searches — Crown land near whānau blocks",
+ "run": "2026-12-17",
+ "method": "LINZ NZ Primary Parcels and NZ Property Titles (public ArcGIS services of LINZ Data Service layers 50772 and 50804). Parcels counted where more than half the parcel lies inside the Crown property polygon. Owner names are not in these public layers.",
+ "licence": "Sourced from the LINZ Data Service, CC BY 4.0",
+ "crown_properties": [
+  {
+   "napalis_id": 2707076,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 8.4,
+   "parcels": [
+    {
+     "area_ha_inside": 6.2,
+     "appellation": "Section 2 SO 67296",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 1.8,
+     "appellation": "Section 1 SO 67296",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.2,
+     "appellation": "Part Wharemaru Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.1,
+     "appellation": "Part Wharemaru Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.0,
+     "appellation": "Part Wharemaru Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.0,
+     "appellation": "Part Wharemaru Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707084,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 175.3,
+   "parcels": [
+    {
+     "area_ha_inside": 175.3,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Hydro"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707106,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 223.8,
+   "parcels": [
+    {
+     "area_ha_inside": 196.5,
+     "appellation": "Part Otangaroa 2 Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 27.3,
+     "appellation": "Part Otangaroa 1B Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707141,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 2.8,
+   "parcels": [
+    {
+     "area_ha_inside": 1.3,
+     "appellation": "Crown Land",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.7,
+     "appellation": "Crown Land Survey Office Plan 18473",
+     "titles": null,
+     "statutory_actions": "[Create] Crown Land New Zealand Gazette 1915 p 3603",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.7,
+     "appellation": "Crown Land Survey Office Plan 17018",
+     "titles": null,
+     "statutory_actions": "[Create] Crown Land New Zealand Gazette 1916 p 2298",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707144,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 2.7,
+   "parcels": [
+    {
+     "area_ha_inside": 2.6,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Road"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707220,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 3.0,
+   "parcels": [
+    {
+     "area_ha_inside": 3.0,
+     "appellation": "Section 16 Block VIII Rangaunu SD",
+     "titles": null,
+     "statutory_actions": "[Referenced] Crown land New Zealand Gazette 1933 p 168 Set apart for disposal under Sec 161 Land Act 1924",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707320,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 3.2,
+   "parcels": [
+    {
+     "area_ha_inside": 3.2,
+     "appellation": "Allot WM53 PSH OF Kaeo",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707334,
+   "administered_under": "Land Act",
+   "purpose": "None",
+   "area_ha": 2.5,
+   "parcels": [
+    {
+     "area_ha_inside": 1.7,
+     "appellation": "Section 2 Block X Kaeo SD",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.8,
+     "appellation": "Section 1 Block IX Kaeo SD",
+     "titles": null,
+     "statutory_actions": "[Referenced] Open for selection on renewable lease. New Zealand Gazette 1931 p 476",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2707680,
+   "administered_under": "Crown Forest Assets Act",
+   "purpose": "None",
+   "area_ha": 1889.9,
+   "parcels": [
+    {
+     "area_ha_inside": 334.5,
+     "appellation": "Lot 1 DP 136873",
+     "titles": "NA100A/4, NA133C/902",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 285.5,
+     "appellation": "Lot 1 DP 137720",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 237.8,
+     "appellation": "Lot 1 DP 136788",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 196.9,
+     "appellation": "Lot 1 DP 136792",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 191.9,
+     "appellation": "Lot 1 DP 136874",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 191.8,
+     "appellation": "Lot 1 DP 95643",
+     "titles": "NA100A/4, NA51C/1005",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 181.3,
+     "appellation": "Lot 1 DP 50925",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24(1) Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 95.7,
+     "appellation": "Lot 1 DP 136804",
+     "titles": "NA100A/4, NA115D/88",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 80.4,
+     "appellation": "Lot 1 DP 137717",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 76.0,
+     "appellation": "Lot 1 DP 137716",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 13.5,
+     "appellation": "Lot 2 DP 136873",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 4.0,
+     "appellation": "Lot 3 DP 136873",
+     "titles": "NA100A/4",
+     "statutory_actions": "[Create] Crown Forest Land Sec 4 Crown Forest Assets Act 1989 / [Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 2714440,
+   "administered_under": "Land Act",
+   "purpose": "Lake",
+   "area_ha": 90.8,
+   "parcels": [
+    {
+     "area_ha_inside": 70.6,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Hydro"
+    },
+    {
+     "area_ha_inside": 20.0,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Hydro"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3141327,
+   "administered_under": "Land Act",
+   "purpose": "Riverbed",
+   "area_ha": 3.3,
+   "parcels": [
+    {
+     "area_ha_inside": 3.2,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Hydro"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3240778,
+   "administered_under": "Landbank",
+   "purpose": "Landbank",
+   "area_ha": 11.7,
+   "parcels": [
+    {
+     "area_ha_inside": 11.7,
+     "appellation": "Section 1 SO 67159",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3240779,
+   "administered_under": "Landbank",
+   "purpose": "Landbank",
+   "area_ha": 3.0,
+   "parcels": [
+    {
+     "area_ha_inside": 3.0,
+     "appellation": "Section 16 Block VIII Rangaunu SD",
+     "titles": null,
+     "statutory_actions": "[Referenced] Crown land New Zealand Gazette 1933 p 168 Set apart for disposal under Sec 161 Land Act 1924",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3240784,
+   "administered_under": "Landbank",
+   "purpose": "Landbank",
+   "area_ha": 947.6,
+   "parcels": [
+    {
+     "area_ha_inside": 290.1,
+     "appellation": "Section 6 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 163.7,
+     "appellation": "Section 5 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] State Forest New Zealand Gazette 1956 p 917 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 115.3,
+     "appellation": "Section 11 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 93.5,
+     "appellation": "Section 7 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 79.5,
+     "appellation": "Section 1 SO 65489",
+     "titles": null,
+     "statutory_actions": "[Referenced] Estate in Fee Simple New Zealand Gazette 1990 p 3935 Vested in Landcorp Farming Ltd subject to provision of Marginal Strips",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 53.2,
+     "appellation": "Section 1 SO 62833",
+     "titles": null,
+     "statutory_actions": "[Referenced] Estate in Fee Simple New Zealand Gazette 1990 p 3935 Vested in Landcorp Farming Ltd subject to provision of Marginal Strips",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 47.0,
+     "appellation": "Section 4 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] State Forest New Zealand Gazette 1956 p 917 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 32.8,
+     "appellation": "Section 3 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] State Forest New Zealand Gazette 1956 p 917 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 27.6,
+     "appellation": "Section 3 SO 62460",
+     "titles": null,
+     "statutory_actions": "[Create] Conservation Area Sec 62 Conservation Act 1987 / [Create] State Forest New Zealand Gazette 1978 p 10",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 24.3,
+     "appellation": "Allot 170 PSH OF Mangonui",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 23.8,
+     "appellation": "Section 12 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 7.5,
+     "appellation": "Section 10 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 6.5,
+     "appellation": "Section 2 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] State Forest New Zealand Gazette 1956 p 917 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 2.7,
+     "appellation": "Section 17 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 2.1,
+     "appellation": "Section 16 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 1.6,
+     "appellation": "Section 14 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 1.5,
+     "appellation": "Section 9 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.9,
+     "appellation": "Section 15 SO 64017",
+     "titles": "955448",
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.7,
+     "appellation": "Section 8 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.3,
+     "appellation": "Section 13 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 0.2,
+     "appellation": "Section 1 SO 64017",
+     "titles": null,
+     "statutory_actions": "[Create] Subject to the provision of Marginal Strips Sec 24 Conservation Act 1987 / [Referenced] Vested in Landcorp Farming Ltd - subject to provisions of marginal strips New Zealand Gazette 1990 p 3935",
+     "intent": "Fee Simple Title"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3241008,
+   "administered_under": "Landbank",
+   "purpose": "Landbank",
+   "area_ha": 10.0,
+   "parcels": [
+    {
+     "area_ha_inside": 10.0,
+     "appellation": "Part Opuhiiti 1 Block",
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 3241401,
+   "administered_under": "Landbank",
+   "purpose": "Landbank",
+   "area_ha": 453.1,
+   "parcels": [
+    {
+     "area_ha_inside": 312.2,
+     "appellation": "Section 1 SO 65745",
+     "titles": "NA93B/910",
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 137.0,
+     "appellation": "Section 2 SO 65745",
+     "titles": "NA93B/910",
+     "statutory_actions": null,
+     "intent": "DCDB"
+    },
+    {
+     "area_ha_inside": 3.7,
+     "appellation": "Lot 1 DP 156361",
+     "titles": "NA93B/910",
+     "statutory_actions": null,
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 4202895,
+   "administered_under": "Land Act",
+   "purpose": "Landbank",
+   "area_ha": 9.2,
+   "parcels": [
+    {
+     "area_ha_inside": 9.1,
+     "appellation": "Lot 2 DP 180230",
+     "titles": null,
+     "statutory_actions": "[Referenced] Crown Land the, Land Act 1948 Transfer 12579344.1 to HM the King (cancelled RT NA111A/796)",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 4402994,
+   "administered_under": "Land Act",
+   "purpose": "Landbank",
+   "area_ha": 3.3,
+   "parcels": [
+    {
+     "area_ha_inside": 3.3,
+     "appellation": "Part Mahinepua B2A Block",
+     "titles": null,
+     "statutory_actions": "[Referenced] For the purposes of Section 40. the, Land Act 1948 See Transfer to His Majesty the King 12874832.1",
+     "intent": "DCDB"
+    }
+   ]
+  },
+  {
+   "napalis_id": 4452014,
+   "administered_under": "Public Works Act",
+   "purpose": null,
+   "area_ha": 3.3,
+   "parcels": [
+    {
+     "area_ha_inside": 3.3,
+     "appellation": "Lot 304 DP 473949",
+     "titles": "689791",
+     "statutory_actions": null,
+     "intent": "Fee Simple Title"
+    }
+   ]
+  },
+  {
+   "napalis_id": 4619879,
+   "administered_under": "Land Act",
+   "purpose": "Riverbed",
+   "area_ha": 2.6,
+   "parcels": [
+    {
+     "area_ha_inside": 0.1,
+     "appellation": null,
+     "titles": null,
+     "statutory_actions": null,
+     "intent": "Erosion"
+    }
+   ]
+  }
+ ],
+ "titles": {
+  "NA100A/4": {
+   "type": "Records Embodied in the Register",
+   "issued": "1992-11-17",
+   "estate": "Crown Forestry licence under s30 Crown Forests Assets Act 1989, 1/1, Lot 1 DP 50925, Lot 1 DP 95643, Lot 1 DP 136787, Lot 1 DP 136788, Lot 1 DP 136792, Lot 1 DP 136793, Lot 1 DP 136804, Lots 1-3 DP 136873, Lot 1 DP 136874, Lot 1 DP 136875, Lot 1 DP 137716, Lot 1 DP 137717, Lots 1-5 DP 137718, Lot 1 DP 137719 and Lot 1 DP 137720, 38,213,556 m2"
+  },
+  "NA115D/88": {
+   "type": "Records Embodied in the Register",
+   "issued": "1997-08-25",
+   "estate": "Deed of Easement, Lot 1 DP 136804 and Lot 1 DP 137718, 5,427,000 m2"
+  },
+  "NA133C/902": {
+   "type": "Records Embodied in the Register",
+   "issued": "2000-12-11",
+   "estate": "Deed of easement under s8A Crown Forests Assets Act 1989, Lot 1 DP 136873"
+  },
+  "NA51C/1005": {
+   "type": "Freehold",
+   "issued": "1982-07-28",
+   "estate": "Fee Simple, Lot 1 DP 95643, 1,937,800 m2"
+  },
+  "NA93B/910": {
+   "type": "Freehold",
+   "issued": "1993-12-03",
+   "estate": "Fee Simple, Lot 1 DP 156361 and Sections 1-2 SO 65745, 4,523,870 m2"
+  },
+  "NA51A/611": {
+   "type": "Freehold",
+   "issued": "1982-04-29",
+   "estate": "Fee Simple, Part Omaunu 2A Block and Lot 1 DP 94972, 178,938 m2"
+  },
+  "1180281": {
+   "type": "Freehold",
+   "issued": "2025-11-06",
+   "estate": "Fee Simple, Lot 2 DP 592345 and Part Omaunu 1B4 Block, 364,568 m2"
+  },
+  "547938": {
+   "type": "Freehold",
+   "issued": "2011-05-27",
+   "estate": "Fee Simple, Lot 1 DP 440348 and Kaingapipiwai No 1B Block, 1,754,569 m2"
+  },
+  "NA255/105": {
+   "type": "Freehold",
+   "issued": "1916-05-05",
+   "estate": "Fee Simple, Kaingapipiwai No 1F Block, 746,645 m2"
+  },
+  "NA258/140": {
+   "type": "Freehold",
+   "issued": "1916-10-20",
+   "estate": "Fee Simple, Kaingapipiwai No 1C Block, 568,583 m2"
+  },
+  "NA280/146": {
+   "type": "Freehold",
+   "issued": "1918-05-21",
+   "estate": "Fee Simple, Kaingapipiwai No 1D Block, 1,140,202 m2"
+  }
+ },
+ "parcels_by_block_name": {
+  "Otangaroa": [
+   {
+    "appellation": "Part Otangaroa 3 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.85
+   },
+   {
+    "appellation": "Otangaroa 1C3B1 Block",
+    "titles": "490501",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 14.35
+   },
+   {
+    "appellation": "Part Otangaroa 1C4B Block",
+    "titles": "NA67C/162",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 159.16
+   },
+   {
+    "appellation": "Otangaroa 1 C1 D Block",
+    "titles": "510025",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 2.05
+   },
+   {
+    "appellation": "Part Otangaroa 1C1A BLK",
+    "titles": "1176451",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 34.68
+   },
+   {
+    "appellation": "Otangaroa 1C4A Block",
+    "titles": "NA18D/744",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 27.51
+   },
+   {
+    "appellation": "Otangaroa 1B1 Block",
+    "titles": "NA108D/427",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 26.86
+   },
+   {
+    "appellation": "Part Otangaroa 1C3B3 Block",
+    "titles": "NA52D/293",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 21.63
+   },
+   {
+    "appellation": "Part Otangaroa 1C4B Block",
+    "titles": "NA54D/50",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 3.53
+   },
+   {
+    "appellation": "Part Otangaroa 1 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.36
+   },
+   {
+    "appellation": "Part Otangaroa 1 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.49
+   },
+   {
+    "appellation": "Part Otangaroa 1 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] State Forest New Zealand Gazette 1939 p 350",
+    "area_ha": 316.83
+   },
+   {
+    "appellation": "Otangaroa 1A South B Block",
+    "titles": "508751",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.2
+   },
+   {
+    "appellation": "Otangaroa 1A South A Block",
+    "titles": "511834",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.2
+   },
+   {
+    "appellation": "Otangaroa 1ANorth1 Block",
+    "titles": "NA348/38",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.42
+   },
+   {
+    "appellation": "Otangaroa 1B4 Block",
+    "titles": "511863",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 29.53
+   },
+   {
+    "appellation": "Otangaroa 1ANorth1 Block",
+    "titles": "NA348/39",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.36
+   },
+   {
+    "appellation": "Otangaroa 1A North 2A Block",
+    "titles": "503638",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 1.08
+   },
+   {
+    "appellation": "Otangaroa 1A North 2C Block",
+    "titles": "504975",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 41.12
+   },
+   {
+    "appellation": "Otangaroa 3 Block",
+    "titles": "NA19A/1455",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 40.55
+   },
+   {
+    "appellation": "Otangaroa 1C3B2 Block",
+    "titles": "492672",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 19.76
+   },
+   {
+    "appellation": "Part Otangaroa 2 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 196.46
+   },
+   {
+    "appellation": "Otangaroa 1B3 Block",
+    "titles": "493207",
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Referenced] Setting Apart Maori Freehold Land as a Maori Reservation [Te Aroha O Te Roopu Rangatahi] New Zealand Gazette 2009 p 2429 Set Apart for Urupa",
+    "area_ha": 71.44
+   },
+   {
+    "appellation": "Part Otangaroa 1ASouthC Block",
+    "titles": "NA24C/1410",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.21
+   },
+   {
+    "appellation": "Otangaroa 1ANorth2B Block",
+    "titles": "491249",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.65
+   },
+   {
+    "appellation": "Otangaroa 1B5 Block",
+    "titles": "NA47C/1361",
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Referenced] Maori Freehold Land New Zealand Gazette 2003 p 2076 Released from the Provisions of Part II of the Maori Affairs Restructuring Act 1989",
+    "area_ha": 0.1
+   },
+   {
+    "appellation": "Otangaroa 1B2 Block",
+    "titles": "195619",
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Referenced] Notice of intention to take an Easement in Goss New Zealand Gazette 2016 ln 6116 Required for Wiroa - Kaitaia single circuit 110kV Transmission Line Project - Being Area A on SO 500210",
+    "area_ha": 130.31
+   },
+   {
+    "appellation": "Part Otangaroa 1C2 Block",
+    "titles": "NA78D/167",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 93.01
+   },
+   {
+    "appellation": "Otangaroa 1A South D Block",
+    "titles": "508757",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 59.12
+   },
+   {
+    "appellation": "Part Otangaroa 1B Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 27.34
+   },
+   {
+    "appellation": "Otangaroa 1C3A Block",
+    "titles": "NA22D/682",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.35
+   }
+  ],
+  "Omaunu": [
+   {
+    "appellation": "Part Omaunu 2A Block",
+    "titles": "NA51A/611",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 16.85
+   },
+   {
+    "appellation": "Part Omaunu 1B4 Block",
+    "titles": "1180281",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 13.96
+   }
+  ],
+  "Kaingapipiwai": [
+   {
+    "appellation": "Part Kaingapipiwai 1F Block",
+    "titles": "NA255/105",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 73.13
+   },
+   {
+    "appellation": "Kaingapipiwai 1G2 Block",
+    "titles": "NA280/56",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 114.35
+   },
+   {
+    "appellation": "Kaingapipiwai 1D Block",
+    "titles": "NA280/146",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 116.23
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": "514286",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.05
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB14C Block",
+    "titles": "NA691/50",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.24
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB15 Block",
+    "titles": "NA898/25",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 27.31
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2 North B 12 Block",
+    "titles": "NA56A/702",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 7.09
+   },
+   {
+    "appellation": "Kaingapipiwai No2 North B Sec 13A Block",
+    "titles": "503617",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 8.54
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB14B Block",
+    "titles": "485448",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 5.26
+   },
+   {
+    "appellation": "Kaingapipiwai No2 North B Sec 13B Block",
+    "titles": "503299",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 8.47
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthA Block",
+    "titles": "NA1151/71",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 136.92
+   },
+   {
+    "appellation": "Part Kaingapipiwai 1G1B Block",
+    "titles": "NA16B/1013",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 21.95
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.27
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.27
+   },
+   {
+    "appellation": "Part Kaingapipiwai 1G1 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.29
+   },
+   {
+    "appellation": "Part Kaingapipiwai 1G1 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.01
+   },
+   {
+    "appellation": "Kaingapipiwai 1G1C Block",
+    "titles": "NA19D/783",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.49
+   },
+   {
+    "appellation": "Kaingapipiwai 1A1A Block",
+    "titles": "NA372/162",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.06
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB10C Block",
+    "titles": "493757",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.55
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB10C Block",
+    "titles": "493757",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.08
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB10B Block",
+    "titles": "492664",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.65
+   },
+   {
+    "appellation": "Kaingapipiwai 1A1B Block",
+    "titles": "NA56A/700",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 24.08
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB7C Block",
+    "titles": "492335",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.05
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB1B Block",
+    "titles": "NA19C/330",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 18.02
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB2 Block",
+    "titles": "NA19C/330",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 9.94
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB14D Block",
+    "titles": "492417",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.08
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB9A Block",
+    "titles": "NA15D/540",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.7
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB7C Block",
+    "titles": "492334",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.87
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB7B Block",
+    "titles": "NA493/208",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.02
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB4 Block",
+    "titles": "NA3D/17",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 10.57
+   },
+   {
+    "appellation": "Kaingapipiwai 1A2 Block",
+    "titles": "NA282/222",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 24.74
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB1A Block",
+    "titles": "NA19D/1219",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 11.47
+   },
+   {
+    "appellation": "Part Kaingapipiwai 1G1A Block",
+    "titles": "NA19C/332",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.83
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB3 Block",
+    "titles": "NA19C/323",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 19.19
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB7A Block",
+    "titles": "NA628/90",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.89
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB7B2A Block",
+    "titles": "NA58C/550",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.17
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB14A Block",
+    "titles": "NA691/50",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.55
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB5 Block",
+    "titles": "NA15B/1446",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 10.19
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB16 Block",
+    "titles": "492513",
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Maori Reserve New Zealand Gazette 1971 p 111",
+    "area_ha": 1.26
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB6A Block",
+    "titles": "NA15D/610",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.28
+   },
+   {
+    "appellation": "Kaingapipiwai 1B Block",
+    "titles": "547938",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 172.03
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB7C Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Quarry New Zealand Gazette 1960 p 1813",
+    "area_ha": 0.09
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB7C Block",
+    "titles": "492334",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.06
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB6B Block",
+    "titles": "NA17A/821",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.49
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB10A Block",
+    "titles": "NAPR58D/208",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.97
+   },
+   {
+    "appellation": "Kaingapipiwai 1C Block",
+    "titles": "NA258/140",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 57.19
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB6C Block",
+    "titles": "493593",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 9.14
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB9B Block",
+    "titles": "485315",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.13
+   },
+   {
+    "appellation": "Kaingapipiwai 2NorthB7B2B Block",
+    "titles": "498695",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 6.46
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2A Block",
+    "titles": "NA115D/590",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 19.14
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB14C Block",
+    "titles": "NA115D/590",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.34
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB14A Block",
+    "titles": "NA115D/590",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 0.94
+   },
+   {
+    "appellation": "Part Kaingapipiwai 1G1D Block",
+    "titles": "NA40C/158",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 3.66
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2 North B 12 Block",
+    "titles": null,
+    "parcel_intent": "Road",
+    "statutory_actions": null,
+    "area_ha": 0.03
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Quarry New Zealand Gazette 1960 p 1813",
+    "area_ha": 0.02
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.0
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": "514284",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.05
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Quarry New Zealand Gazette 1960 p 1813",
+    "area_ha": 0.12
+   },
+   {
+    "appellation": "Kaingapipiwai 2BNorth8 Block",
+    "titles": "514285",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.21
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": "514286",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 18.49
+   },
+   {
+    "appellation": "Part Kaingapipiwai 2NorthB8 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Quarry New Zealand Gazette 1960 p 1813",
+    "area_ha": 0.28
+   }
+  ],
+  "Kaingapokeno": [
+   {
+    "appellation": "Kaingapokeno 2C1A Block",
+    "titles": "NA48C/1083",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.19
+   },
+   {
+    "appellation": "Kaingapokeno 2B1 Block",
+    "titles": "310777",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.13
+   },
+   {
+    "appellation": "Kaingapokeno 1A Block",
+    "titles": "NA16B/1011",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 13.68
+   },
+   {
+    "appellation": "Kaingapokeno 2C1B Block",
+    "titles": "47658",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 0.49
+   },
+   {
+    "appellation": "Kaingapokeno 2C1B Block",
+    "titles": "47658",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 0.32
+   },
+   {
+    "appellation": "Kaingapokeno 1B Block",
+    "titles": "47657",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 9.22
+   },
+   {
+    "appellation": "Part Kaingapokeno 3B1 Block",
+    "titles": "NA26C/1154",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 11.68
+   },
+   {
+    "appellation": "Kaingapokeno 2E2 Block",
+    "titles": "NA280/54",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.38
+   },
+   {
+    "appellation": "Kaingapokeno 4A Block",
+    "titles": "317814",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.63
+   },
+   {
+    "appellation": "Kaingapokeno 4D1 Block",
+    "titles": "317816",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.62
+   },
+   {
+    "appellation": "Kaingapokeno 2F Block",
+    "titles": "NA70A/806",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.08
+   },
+   {
+    "appellation": "Kaingapokeno 2B2B Block",
+    "titles": "NA932/200",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.65
+   },
+   {
+    "appellation": "Part Kaingapokeno 4C Block",
+    "titles": "NA11D/236",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.38
+   },
+   {
+    "appellation": "Kaingapokeno 4D2 Block",
+    "titles": "NA329/148",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.96
+   },
+   {
+    "appellation": "Part Kaingapokeno 4 Block",
+    "titles": null,
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.77
+   },
+   {
+    "appellation": "Kaingapokeno 2B2A Block",
+    "titles": "NA316/39",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 1.48
+   },
+   {
+    "appellation": "Kaingapokeno 2B3 Block",
+    "titles": "NA259/42",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 1.14
+   },
+   {
+    "appellation": "Kaingapokeno 2D1 Block",
+    "titles": "NA24B/1066",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.17
+   },
+   {
+    "appellation": "Kaingapokeno 2A Block",
+    "titles": "NA283/7",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.14
+   },
+   {
+    "appellation": "Kaingapokeno 2D2 Block",
+    "titles": "NA271/49",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.35
+   }
+  ],
+  "Waihapa": [
+   {
+    "appellation": "Part Waihapa 3B2A1B Block",
+    "titles": "NA705/90",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 81.69
+   },
+   {
+    "appellation": "Waihapa 1A1D1E Block",
+    "titles": "500766",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 14.87
+   },
+   {
+    "appellation": "Waihapa 2B5 Block",
+    "titles": "NA26C/1112",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 34.68
+   },
+   {
+    "appellation": "Part Waihapa 2B1 Block",
+    "titles": "NA52B/967",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 8.62
+   },
+   {
+    "appellation": "Part Waihapa 2B2B Block",
+    "titles": "582273",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 7.89
+   },
+   {
+    "appellation": "Part Waihapa 3B2E Block",
+    "titles": "NA292/292",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.12
+   },
+   {
+    "appellation": "Waihapa 1A1A2 Block",
+    "titles": "NA20C/983",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 42.66
+   },
+   {
+    "appellation": "Waihapa 3A2B Block",
+    "titles": "485519",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 15.14
+   },
+   {
+    "appellation": "Part Waihapa 2B2A Block",
+    "titles": "NA12B/1105",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.2
+   },
+   {
+    "appellation": "Waihapa 1A1D2A2 Block",
+    "titles": "496117",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.45
+   },
+   {
+    "appellation": "Waihapa 1A4B Block",
+    "titles": "461747",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 26.55
+   },
+   {
+    "appellation": "Waihapa 1A1D2B1 Block",
+    "titles": "473383",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.35
+   },
+   {
+    "appellation": "Waihapa 1A1D1B Block",
+    "titles": "NA58D/28",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 58.08
+   },
+   {
+    "appellation": "Waihapa 1A1D2A1 Block",
+    "titles": "490419",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.11
+   },
+   {
+    "appellation": "Waihapa 3A2A Block",
+    "titles": "NA55A/1180",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 16.44
+   },
+   {
+    "appellation": "Waihapa 2B4A Block",
+    "titles": "488655",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 9.68
+   },
+   {
+    "appellation": "Part Waihapa 3B2E Block",
+    "titles": "NA374/111",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 15.0
+   },
+   {
+    "appellation": "Waihapa 1A1D1C Block",
+    "titles": "492736",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 32.96
+   },
+   {
+    "appellation": "Waihapa 1A4A Block",
+    "titles": "495820",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.99
+   },
+   {
+    "appellation": "Part Waihapa 2B2A Block",
+    "titles": "NA13D/723",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.56
+   },
+   {
+    "appellation": "Waihapa 2A2 Block",
+    "titles": "485206",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 57.37
+   },
+   {
+    "appellation": "Waihapa 1A1C Block",
+    "titles": "490416",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.35
+   },
+   {
+    "appellation": "Waihapa 3B2C Block",
+    "titles": "NA1C/849",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 104.96
+   },
+   {
+    "appellation": "Waihapa 1A1D1A Block",
+    "titles": "493716",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 39.73
+   },
+   {
+    "appellation": "Part Waihapa 2B2B Block",
+    "titles": "NA717/159",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 9.66
+   },
+   {
+    "appellation": "Waihapa 3B2D Block",
+    "titles": "NA11A/907",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 72.31
+   },
+   {
+    "appellation": "Waihapa 2B4B Block",
+    "titles": "511022",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.67
+   },
+   {
+    "appellation": "Waihapa 1A1A1 Block",
+    "titles": "NA17D/992",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 43.87
+   },
+   {
+    "appellation": "Waihapa 1A1D3 Block",
+    "titles": "493844",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 26.4
+   },
+   {
+    "appellation": "Part Waihapa 1A2 Block",
+    "titles": "NA85A/412",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 73.04
+   },
+   {
+    "appellation": "Waihapa 2A1 Block",
+    "titles": "488600",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.21
+   },
+   {
+    "appellation": "Waihapa 2B4B Block",
+    "titles": "511022",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.02
+   },
+   {
+    "appellation": "Waihapa 2B3 Block",
+    "titles": "NA233/200",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 18.51
+   },
+   {
+    "appellation": "Waihapa 1A4A Block",
+    "titles": "495820",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 18.0
+   },
+   {
+    "appellation": "Part Waihapa 3B2E Block",
+    "titles": "NA408/31",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 33.97
+   },
+   {
+    "appellation": "Part Waihapa 2C Block",
+    "titles": "NA75B/348",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 69.44
+   },
+   {
+    "appellation": "Part Waihapa 3B2B Block",
+    "titles": "NA105B/318",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 139.34
+   },
+   {
+    "appellation": "Waihapa 3B2A3 Block",
+    "titles": "NA1072/195",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 36.14
+   },
+   {
+    "appellation": "Waihapa 3B2A1A Block",
+    "titles": "NA705/90",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 8.96
+   },
+   {
+    "appellation": "Waihapa 1A1B Block",
+    "titles": "NA58D/67",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.15
+   },
+   {
+    "appellation": "Waihapa 1A1D2C Block",
+    "titles": "496216",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 16.06
+   },
+   {
+    "appellation": "Waihapa 2D Block",
+    "titles": "NA14D/696",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 157.59
+   },
+   {
+    "appellation": "Part Waihapa 3B2A1B Block",
+    "titles": "NA705/89",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.18
+   },
+   {
+    "appellation": "Part Waihapa 3B2A2 Block",
+    "titles": "NA705/89",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 12.36
+   },
+   {
+    "appellation": "Part Waihapa 2B2B Block",
+    "titles": "NA717/158",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 0.52
+   },
+   {
+    "appellation": "Part Waihapa 2B1 Block",
+    "titles": "NA637/45",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.36
+   },
+   {
+    "appellation": "Waihapa 1A1D1D Block",
+    "titles": "NA58D/30",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 13.97
+   },
+   {
+    "appellation": "Waihapa 1A1D2B2 Block",
+    "titles": "493253",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.22
+   },
+   {
+    "appellation": "Part Waihapa 1A3B2 Block",
+    "titles": "493244",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 85.98
+   },
+   {
+    "appellation": "Part Waihapa 3B1 Block",
+    "titles": "373345",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 137.69
+   },
+   {
+    "appellation": "Part Waihapa 3B1 Block",
+    "titles": "NA454/88",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 0.6
+   },
+   {
+    "appellation": "Part Waihapa 3A1 Block",
+    "titles": "NA89C/601",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 36.72
+   }
+  ],
+  "Waikukupa": [
+   {
+    "appellation": "Waikukupa D2 Block",
+    "titles": "492670",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 11.14
+   },
+   {
+    "appellation": "Waikukupa F Block",
+    "titles": "NA1069/95",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 18.54
+   },
+   {
+    "appellation": "Waikukupa A Block",
+    "titles": "NA37A/143",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 32.01
+   },
+   {
+    "appellation": "Waikukupa D1 Block",
+    "titles": "NA35B/370",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 5.06
+   },
+   {
+    "appellation": "Waikukupa G Block",
+    "titles": "488700",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 11.92
+   },
+   {
+    "appellation": "Waikukupa B Block",
+    "titles": "NA1069/95",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 25.61
+   },
+   {
+    "appellation": "Waikukupa H2 Block",
+    "titles": "524872",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.73
+   },
+   {
+    "appellation": "Waikukupa E1 Block",
+    "titles": "NA1069/95",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 16.61
+   },
+   {
+    "appellation": "Waikukupa C2 Block",
+    "titles": "488923",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 14.5
+   },
+   {
+    "appellation": "Waikukupa NE Block",
+    "titles": "518961",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.77
+   },
+   {
+    "appellation": "Waikukupa C1 Block",
+    "titles": "NA376/26",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 16.51
+   },
+   {
+    "appellation": "Waikukupa H1 Block",
+    "titles": "NA1069/95",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 14.55
+   }
+  ],
+  "Pokaka": [
+   {
+    "appellation": "Pokaka A Block",
+    "titles": "490259",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 20.36
+   },
+   {
+    "appellation": "Pokaka B2A Block",
+    "titles": "NA88C/926",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 2.22
+   },
+   {
+    "appellation": "Pokaka B1 Block",
+    "titles": "NA60D/850",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.02
+   },
+   {
+    "appellation": "Pokaka B2B Block",
+    "titles": "504121",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 14.05
+   },
+   {
+    "appellation": "Part Pokaka C Block",
+    "titles": "NA399/209",
+    "parcel_intent": "Fee Simple Title",
+    "statutory_actions": null,
+    "area_ha": 17.45
+   }
+  ],
+  "Mangaiti": [
+   {
+    "appellation": "Mangaiti 5B Block",
+    "titles": "673155, 673156",
+    "parcel_intent": "Maori",
+    "statutory_actions": "[Referenced] Setting apart Maori Freehold land and including in an Existing Maori Reservation New Zealand Gazette 2014 p 3046 This is only part of Mangaiti 5B being 4996m² and subject to Survey and included in the existing Reservation over Mangaiti 5A",
+    "area_ha": 7.02
+   },
+   {
+    "appellation": "Mangaiti 2B Block",
+    "titles": "NA16B/1126",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.84
+   },
+   {
+    "appellation": "Mangaiti 1B2B Block",
+    "titles": "403081",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 3.7
+   },
+   {
+    "appellation": "Mangaiti 1B2A Block",
+    "titles": "NA78D/111",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.1
+   },
+   {
+    "appellation": "Mangaiti 5A Block",
+    "titles": "497426",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.29
+   },
+   {
+    "appellation": "Mangaiti 3A1 Block",
+    "titles": "NA366/36",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.21
+   },
+   {
+    "appellation": "Mangaiti 4D Block",
+    "titles": "NA55A/1197",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.22
+   },
+   {
+    "appellation": "Mangaiti 3A2 Block",
+    "titles": "NA295/77",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.28
+   },
+   {
+    "appellation": "Mangaiti 1B1 Block",
+    "titles": "393835",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 4.05
+   },
+   {
+    "appellation": "Part Mangaiti 4B Block",
+    "titles": "NA124/298",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.38
+   },
+   {
+    "appellation": "Mangaiti 3C Block",
+    "titles": "NA48C/119",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.38
+   },
+   {
+    "appellation": "Mangaiti 3B Block",
+    "titles": "393833",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.52
+   },
+   {
+    "appellation": "Mangaiti 4C Block",
+    "titles": "NA185/145",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 2.93
+   },
+   {
+    "appellation": "Mangaiti IAI Block",
+    "titles": "NA695/29",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 6.22
+   },
+   {
+    "appellation": "Mangaiti 5C Block",
+    "titles": "495708",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 0.69
+   },
+   {
+    "appellation": "Mangaiti A Block",
+    "titles": "495015",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 0.99
+   },
+   {
+    "appellation": "Part Mangaiti 4A Block",
+    "titles": "NA124/297",
+    "parcel_intent": "DCDB",
+    "statutory_actions": null,
+    "area_ha": 1.07
+   },
+   {
+    "appellation": "Mangaiti 2C Block",
+    "titles": "NA375/79",
+    "parcel_intent": "Maori",
+    "statutory_actions": null,
+    "area_ha": 4.81
+   }
+  ],
+  "Tauaki": [
+   {
+    "appellation": "Tauaki Block",
+    "titles": "497788",
+    "parcel_intent": "DCDB",
+    "statutory_actions": "[Create] Maori Reservation New Zealand Gazette 1974 p 1869",
+    "area_ha": 24.36
+   }
+  ]
+ }
+}
