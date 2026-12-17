@@ -23,7 +23,7 @@
     "left": "Left Hannah’s direct line",
     "unassessed": "Named in records — not yet assessed",
     "remote": "Remote — only if a sibling line died without issue",
-    "alienated": "Alienated — no longer Māori land (event)"
+    "alienated": "Alienated — sold out of the whānau or no longer Māori land (event)"
   },
   "disclaimer": "Indicative only, from the records read so far. Entitlement to succeed is decided by the Māori Land Court on the evidence before it; this is not legal advice.",
   "land": [
@@ -160,7 +160,29 @@
       "approx": true,
       "event": "Kaingapipiwai 1H: whole block sold to the Crown; no longer Māori land.",
       "block_ids": [],
-      "opportunity": "Kaingapipiwai 1H: whole block sold to the Crown; no longer Māori land."
+      "opportunity": "Kaingapipiwai 1H: whole block sold to the Crown; no longer Māori land.",
+      "facts": [
+        [
+          "Area",
+          "202a 3r 14p (about 82 ha); 35 shares; 159 owners in 1962"
+        ],
+        [
+          "Title",
+          "s 70 Maori Vested Lands Administration Act 1954, 18 Sep 1958"
+        ],
+        [
+          "Whānau interest",
+          "Peti Wiremu (Tangata) .142"
+        ],
+        [
+          "What happened",
+          "Whole block sold to the Crown after 1963 — every page of the 1962 owner list is marked ‘Sold to the Crown’"
+        ],
+        [
+          "Status now",
+          "Not Māori land; no Kaingapipiwai 1H title on Pātaka Whenua"
+        ]
+      ]
     },
     {
       "block": "Kaingapipiwai No 2 North A",
@@ -176,7 +198,25 @@
         173.71
       ],
       "approx": true,
-      "event": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found."
+      "event": "No part of Kaingapipiwai 2 North A is Māori land today (Pātaka Whenua lists only the 2 North B partitions). Wiremu Arama’s 1/56 (1918) went with it; date and manner of alienation not yet found.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Taniora Rihari → (29 Feb 1932) 29 successors incl. Wiremu Arama Taniora 1/56"
+        ],
+        [
+          "Not in",
+          "the five interests vested in Betty Hori in 1981"
+        ],
+        [
+          "Status now",
+          "No Kaingapipiwai 2 North A title on Pātaka Whenua — only the 2 North B partitions are Māori land"
+        ],
+        [
+          "Not yet found",
+          "Date and manner of alienation (memorial schedule needed)"
+        ]
+      ]
     },
     {
       "block": "Tauaki; Mangaiti 3B; Otangaroa 1C3B1; Taupo 23C; Waihapa 2B4B",
@@ -200,7 +240,7 @@
       "status": "alienated",
       "holder": "sold",
       "path": "Arama Taniora → (29 Feb 1932) eight children incl. Wiremu 1/8 → interest sold to Meretiana Roiho; now European land.",
-      "docs": "1374252; 1374582",
+      "docs": "1374252; 1374582; 1374273",
       "point": [
         -35.1172,
         173.7482
@@ -208,7 +248,29 @@
       "approx": true,
       "event": "Kaingapokeno 2E1: Wiremu’s 1/8 sold to Meretiana Roiho; now European land.",
       "block_ids": [],
-      "opportunity": "Kaingapokeno 2E1: Wiremu’s 1/8 sold to Meretiana Roiho; now European land."
+      "opportunity": "Kaingapokeno 2E1: Wiremu’s 1/8 sold to Meretiana Roiho; now European land.",
+      "facts": [
+        [
+          "Area",
+          "12a 2r 15p (about 5 ha); 4 shares; CT 259/41"
+        ],
+        [
+          "Whānau interest",
+          "Arama Taniora’s children incl. Wiremu, 1/8 each (29 Feb 1932, N 66A/100)"
+        ],
+        [
+          "What happened",
+          "Interests bought by Meretiana Roiho (Mrs Mary Jane Herbert); Joseph Henry Herbert sole owner by 31 Jul 1952"
+        ],
+        [
+          "Then",
+          "Declared European land under Part I of the Maori Affairs Amendment Act 1967 (c. 1970)"
+        ],
+        [
+          "Status now",
+          "General land — not Māori land"
+        ]
+      ]
     },
     {
       "block": "Whakakoro B2",
@@ -222,9 +284,31 @@
         173.2287
       ],
       "approx": true,
-      "event": "Whakakoro B2: declared European land 1971 (CT 21A/1169) — outside Māori Land Court succession.",
+      "event": "Declared European land in 1971 under the 1967 Act (CT 21A/1169) — converted, not sold.",
       "block_ids": [],
-      "opportunity": "Whakakoro B2: declared European land 1971 (CT 21A/1169) — outside Māori Land Court succession."
+      "opportunity": "Whakakoro B2: declared European land 1971 (CT 21A/1169) — outside Māori Land Court succession.",
+      "facts": [
+        [
+          "Area / shares",
+          "13.333 shares (1940 list)"
+        ],
+        [
+          "Whānau interest",
+          "Rirena 1.111 + Whina’s 1.111 (to Rirena 9 Nov 1970, KT 6/315) = 2.222"
+        ],
+        [
+          "What happened",
+          "Declared European land under Part I of the Maori Affairs Amendment Act 1967 — a compulsory conversion of small-ownership titles, not a sale"
+        ],
+        [
+          "Title",
+          "CT 21A/1169 (1971)"
+        ],
+        [
+          "Status now",
+          "General land. Rirena’s share may still stand in her name on the Land Transfer title; it would pass by her estate (High Court/LINZ), not through the Māori Land Court"
+        ]
+      ]
     },
     {
       "block": "Whirinaki 4A",
@@ -238,9 +322,31 @@
         173.462
       ],
       "approx": true,
-      "event": "Whirinaki 4A: whole block sold to Poi Karora, 1947.",
+      "event": "Sold out of the whānau: whole block sold to Poi Karora in 1947 (the title stayed Māori land).",
       "block_ids": [],
-      "opportunity": "Whirinaki 4A: whole block sold to Poi Karora, 1947."
+      "opportunity": "Whirinaki 4A: whole block sold to Poi Karora, 1947.",
+      "facts": [
+        [
+          "Area",
+          "23a 2r 05p (after the 1947 survey); 99 shares"
+        ],
+        [
+          "Whānau interest",
+          "Rirena 1/15 of Peri Paraihe’s interest (25 Sep 1936)"
+        ],
+        [
+          "What happened",
+          "Whole block sold to Poi Karora, 1947"
+        ],
+        [
+          "After",
+          "1958 owners: Ata Winiata 74.250 and four Karora children, subject to Poi Karora’s life interest; orders to 1995"
+        ],
+        [
+          "Status now",
+          "Out of the whānau by sale; the title itself remained Māori land"
+        ]
+      ]
     },
     {
       "block": "Pakinga B2A",
@@ -282,7 +388,7 @@
       "status": "alienated",
       "holder": "Peti Wiremu Tangata 1/4 of Tura's interest (1905)",
       "path": "Tura Wi Tangata (d. 14 May 1905) → (23 Nov 1905) Mata, Ani and Peti Wiremu Tangata and Wiremu Tangata equally; shares inalienable except by lease. Later succession to Peti (d. 1960) not yet traced.",
-      "docs": "1449053; 1449051; 1448916",
+      "docs": "1449053; 1449051; 1448916; 1448992",
       "block_ids": [],
       "opportunity": "No Omaunu block is Māori land today (Pātaka Whenua block search, 17 Dec 2026). Omaunu 1B was partitioned (1B1, 1B2A, 1B2B, 1B3B, 1B4); 1B3B was sold to the Crown (owners’ resolution confirmed; transfer 1964, doc 1448992). Peti’s 1/4 of Tura’s interest (1905) went with whichever partition held it.",
       "point": [
@@ -290,7 +396,29 @@
         173.76
       ],
       "approx": true,
-      "event": "No Omaunu block is Māori land today (Pātaka Whenua block search, 17 Dec 2026). Omaunu 1B was partitioned (1B1, 1B2A, 1B2B, 1B3B, 1B4); 1B3B was sold to the Crown (owners’ resolution confirmed; transfer 1964, doc 1448992). Peti’s 1/4 of Tura’s interest (1905) went with whichever partition held it."
+      "event": "No Omaunu block is Māori land today (Pātaka Whenua block search, 17 Dec 2026). Omaunu 1B was partitioned (1B1, 1B2A, 1B2B, 1B3B, 1B4); 1B3B was sold to the Crown (owners’ resolution confirmed; transfer 1964, doc 1448992). Peti’s 1/4 of Tura’s interest (1905) went with whichever partition held it.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Tura Wi Tangata (d. 14 May 1905) → Mate, Ani and Peti Wiremu Tangata and Wiremu Tangata equally (23 Nov 1905)"
+        ],
+        [
+          "Partitions",
+          "1B1, 1B2A, 1B2B, 1B3B, 1B4 (by 1915)"
+        ],
+        [
+          "1B3B",
+          "39a 0r 34p; 8a 0r 4p taken for public road (1921); owners’ resolution to sell to the Crown confirmed; transfer to the Crown 1964"
+        ],
+        [
+          "Status now",
+          "No Omaunu block is Māori land (Pātaka Whenua block search, 17 Dec 2026)"
+        ],
+        [
+          "Not yet found",
+          "Which partition held Tura’s interest, and how the others left Māori ownership"
+        ]
+      ]
     },
     {
       "block": "Waikukupa (C, D, G and other partitions)",
@@ -315,7 +443,7 @@
       "status": "alienated",
       "holder": "Wiremu Tangata 1/84 (1897; reading probable)",
       "path": "Wiremu Tangata, owner no. 84 on the 1897 title (equal shares, 84 owners). Not among the 4B or 4C partition owners (1909); his partition and later succession not yet traced. Most partitions were later sold to the Herbert family.",
-      "docs": "1374430",
+      "docs": "1374430; 1374391; 1374400; 1374510",
       "block_ids": [],
       "opportunity": "Kaingapokeno 4 was partitioned in 1909. Only 4A and 4D1 remain Māori land, and Wiremu Tangata’s line is not among their owners today. 4B, 4C and 4D2 were bought by the Herbert family and declared European land in 1970 (docs 1374391, 1374400, 1374510) — Wiremu Tangata’s 1/84 most likely went with one of them.",
       "point": [
@@ -323,7 +451,29 @@
         173.744
       ],
       "approx": true,
-      "event": "Kaingapokeno 4 was partitioned in 1909. Only 4A and 4D1 remain Māori land, and Wiremu Tangata’s line is not among their owners today. 4B, 4C and 4D2 were bought by the Herbert family and declared European land in 1970 (docs 1374391, 1374400, 1374510) — Wiremu Tangata’s 1/84 most likely went with one of them."
+      "event": "Kaingapokeno 4 was partitioned in 1909. Only 4A and 4D1 remain Māori land, and Wiremu Tangata’s line is not among their owners today. 4B, 4C and 4D2 were bought by the Herbert family and declared European land in 1970 (docs 1374391, 1374400, 1374510) — Wiremu Tangata’s 1/84 most likely went with one of them.",
+      "facts": [
+        [
+          "Original title",
+          "93a 3r 11p; 84 owners in equal shares; Kāeo, 3 Nov 1897 — Wiremu Tangata owner no. 84"
+        ],
+        [
+          "Partitions",
+          "4A–4E, 1909 (Mangonui, Judge Gilfedder)"
+        ],
+        [
+          "Sold",
+          "4B (17a 3r 33p, CT 113/130), 4C (14a 3r 34p, CT 110/231) and 4D2 (22a 1r 01p, CT 329/44) bought by the Herbert family; mortgaged to the Crown with 9 other blocks (1964)"
+        ],
+        [
+          "Converted",
+          "4B, 4C and 4D2 declared European land under the 1967 Act (1970)"
+        ],
+        [
+          "Still Māori land",
+          "4A (24 shares) and 4D1 (4 shares) — Wiremu Tangata’s line is not among their owners today"
+        ]
+      ]
     },
     {
       "block": "Te Puna Topu o Hokianga — Peri Paraihe and Rihari Matiu Wiripo interests",

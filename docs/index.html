@@ -294,7 +294,7 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 .opplegend ul{margin:4px 0 0;padding:0;list-style:none}.opplegend li{margin:2px 0}
 .opplegend .nomap{margin-top:6px;color:#555}.opplegend button{background:none;border:0;padding:0;color:#08548a;text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
 .opppop h4{margin:0 0 4px;font-size:14px}.opppop .st{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;background:#7cc6f2;color:#08324a;margin-bottom:4px}
-.opppop p{margin:4px 0;font-size:12.5px}.opppop .k{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:.03em;margin-top:6px}
+.opppop p{margin:4px 0;font-size:12.5px}.oppfacts{border-collapse:collapse;margin:4px 0;font-size:12px}.oppfacts th{text-align:left;vertical-align:top;color:#555;font-weight:600;padding:2px 8px 2px 0;white-space:nowrap}.oppfacts td{padding:2px 0}.opppop .k{color:#666;font-size:11px;text-transform:uppercase;letter-spacing:.03em;margin-top:6px}
 .whenua-find{margin:-4px 22px 10px}
 .whenua-find input{width:100%;padding:8px 10px;border-radius:8px;border:1px solid #8b5a2b;background:var(--ink-2);color:var(--bone)}
 .whenua-hint{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:800;background:rgba(245,244,240,.92);color:#4c5553;padding:5px 12px;border-radius:8px;font-size:12px}
@@ -487,14 +487,14 @@ document.getElementById('bmWhenua').onclick = e=>{ whenuaOn=!whenuaOn; e.target.
 
 // ---- Hannah's land: current holdings and succession opportunities (light blue) ----
 const oppLayer=L.layerGroup(); let oppOn=false;
-const OPP_ST={held:'Hannah holds a share now',court:'Before the court now',inline:'Possible succession — still in an ancestor’s name or untraced',remote:'Remote — only if a sibling line died without issue',alienated:'Alienated — no longer Māori land'};
+const OPP_ST={held:'Hannah holds a share now',court:'Before the court now',inline:'Possible succession — still in an ancestor’s name or untraced',remote:'Remote — only if a sibling line died without issue',alienated:'Alienated — sold out of the whānau or no longer Māori land'};
 const OPP_STYLE={held:{color:'#9fe0ff',weight:4,fillColor:'#5bc0f0',fillOpacity:.6},court:{color:'#9fe0ff',weight:3.5,dashArray:'8 5',fillColor:'#5bc0f0',fillOpacity:.5},inline:{color:'#c9ecff',weight:3,dashArray:'3 5',fillColor:'#8fd0f5',fillOpacity:.45},remote:{color:'#dff3ff',weight:2,dashArray:'1 6',fillColor:'#dff3ff',fillOpacity:.25}};
 const OPP_PIN={held:{r:10,f:'#2f9fe0'},court:{r:10,f:'#2f9fe0'},inline:{r:8,f:'#8fd0f5'},remote:{r:6,f:'#dff3ff'}};
 function oppEntries(){ return (directCfg&&directCfg.land||[]).filter(x=>OPP_ST[x.status]); }
 function oppPopup(x,name){ const L=lineOf(x.line); const al=x.status==='alienated';
   return `<div class="opppop"><h4>${esc(name||x.block)}</h4><span class="st"${al?' style="background:#46505a;color:#fff"':''}>${esc(OPP_ST[x.status])}</span>${x.approx?' <span style="font-size:11px;color:#777">(location approximate)</span>':''}
   <div class="k">Line</div><p>${esc(L.label||'')}</p>
-  ${al?`<div class="k">What happened</div><p>${esc(x.event||'')}</p>`:`<div class="k">Current holder</div><p>${esc(x.holder||'')}</p>
+  ${al?`<div class="k">What happened</div><p>${esc(x.event||'')}</p>${(x.facts||[]).length?`<table class="oppfacts">${x.facts.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</table>`:''}`:`<div class="k">Current holder</div><p>${esc(x.holder||'')}</p>
   ${x.hannah_share?`<div class="k">Hannah’s share</div><p>${esc(x.hannah_share)}</p>`:''}
   <div class="k">Hannah’s opportunity</div><p>${esc(x.opportunity||'')}</p>`}
   <div class="k">How it came down</div><p>${esc(x.path||'')}</p>
@@ -1273,7 +1273,7 @@ function renderLines(body){
     return `<section class="dlcol" style="--c:${L.colour}"><h3>${esc(L.label)}</h3>${gens.map(g=>`<div class="dlgen"><div class="gl">${esc(GEN_NAME[g]||`gen ${g}`)}s <span>(gen ${g})</span></div>${(ordered.get(g)||[]).map(({t,e})=>personRow(t,e,g>2?D.G.byId.get(e.childOf):null)).join('')}</div>`).join('')}</section>`; }).join('');
   const st=directCfg.statuses; const land=directCfg.land.filter(x=>landFilter==='all'||x.line===landFilter||x.status===landFilter);
   const order=['held','court','inline','remote','alienated','left'];
-  const landHtml=order.map(s=>{ const xs=land.filter(x=>x.status===s); if(!xs.length) return ''; return `<div class="lgrp"><div class="lst st-${s}">${esc(st[s])} <span>(${xs.length})</span></div>${xs.map(x=>`<details class="litem" style="--c:${lineOf(x.line).colour}"><summary><b>${esc(x.block)}</b><span>${esc(x.status==='alienated'?(x.event||x.holder):x.holder)}</span></summary>${x.hannah_share?`<p><b>Hannah’s share:</b> ${esc(x.hannah_share)}</p>`:''}${x.opportunity&&x.status!=='alienated'?`<p><b>Opportunity:</b> ${esc(x.opportunity)}</p>`:''}<p>${esc(x.path)}</p><p class="ld">${x.docs.split(';').map(s=>s.trim()).filter(Boolean).map(n=>{ const d=documents.find(dd=>String(dd.doc_no)===n||dd.document_id===n); return d?`<button onclick="showDocument('${esc(d.document_id)}')">${esc(n)}</button>`:esc(n); }).join(' · ')}</p></details>`).join('')}</div>`; }).join('');
+  const landHtml=order.map(s=>{ const xs=land.filter(x=>x.status===s); if(!xs.length) return ''; return `<div class="lgrp"><div class="lst st-${s}">${esc(st[s])} <span>(${xs.length})</span></div>${xs.map(x=>`<details class="litem" style="--c:${lineOf(x.line).colour}"><summary><b>${esc(x.block)}</b><span>${esc(x.status==='alienated'?(x.event||x.holder):x.holder)}</span></summary>${x.hannah_share?`<p><b>Hannah’s share:</b> ${esc(x.hannah_share)}</p>`:''}${x.opportunity&&x.status!=='alienated'?`<p><b>Opportunity:</b> ${esc(x.opportunity)}</p>`:''}<p>${esc(x.path)}</p>${(x.facts||[]).length?`<table class="oppfacts">${x.facts.map(([k,v])=>`<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</table>`:''}<p class="ld">${x.docs.split(';').map(s=>s.trim()).filter(Boolean).map(n=>{ const d=documents.find(dd=>String(dd.doc_no)===n||dd.document_id===n); return d?`<button onclick="showDocument('${esc(d.document_id)}')">${esc(n)}</button>`:esc(n); }).join(' · ')}</p></details>`).join('')}</div>`; }).join('');
   const una=unassessedLand(D);
   body.innerHTML=viewSwitch()+`<div class="dlhead"><div class="k">Subject</div><button class="dlsubj" onclick="selectTupuna('${esc(sub.tupuna_id)}')">${esc(directCfg.subject_label)}</button><div class="hint">${esc(directCfg.subject_note)} · parent: ${par.map(p=>`<button class="lnk" onclick="selectTupuna('${esc(p.tupuna_id)}')">${esc(p.name)}</button>`).join(', ')}</div>
     <div class="dlact"><button class="btn quiet small" onclick="exportDirectLine()">Export whakapapa CSV</button><button class="btn quiet small" onclick="exportDirectLand()">Export land CSV</button></div></div>
