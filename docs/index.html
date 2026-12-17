@@ -517,11 +517,18 @@ async function drawOpp(fit){ const lg0=document.getElementById('oppLegend'); lg0
    <li><span class="sw" style="background:#dff3ff;border:1px dotted #5aa9d6"></span>${esc(OPP_ST.remote)} (${n('remote')})</li>
    <li><span class="sw" style="background:#fff;border:2px solid #2f9fe0;border-radius:50%;text-align:center;font-size:9px;line-height:9px">✕</span>${esc(OPP_ST.alienated)} (${n('alienated')})</li></ul>
    ${nomap.length?`<div class="nomap">Not placed on the map: ${nomap.map(x=>`<button onclick="oppDetail(${JSON.stringify(x.block)})">${esc(x.block)}</button>`).join(', ')}</div>`:''}
-   <div class="nomap">Dashed pins are approximate locations. Holdings checked on Pātaka Whenua, 17 Dec 2026. <button onclick="setTab('tupuna');setTupView('lines')">Full list</button></div>`;
+   <label class="nomap" style="display:block"><input type="checkbox" ${whOn?'checked':''} onchange="toggleWhanau(this.checked)"> <span class="sw" style="background:#b9a3ff;border:2px dashed #9c7dff"></span>Show wider whānau on current titles (other branches)</label><div class="nomap">Dashed pins are approximate locations. Holdings checked on Pātaka Whenua, 17 Dec 2026. <button onclick="setTab('tupuna');setTupView('lines')">Full list</button></div>`;
   lg.hidden=false;
   if(fit&&bounds.length){ let b=bounds[0]; bounds.slice(1).forEach(x=>b.extend(x)); map.fitBounds(b.pad(.15),{maxZoom:14}); } }
+
+// ---- wider whānau on current titles (lilac), toggled from the Hannah legend ----
+const whLayer=L.layerGroup(); let whOn=false, whCfg=null;
+async function drawWhanau(){ whLayer.clearLayers(); if(!whCfg) whCfg=await fetch('data/whanau_titles.json').then(r=>r.json()).catch(()=>null); if(!whCfg) return; await loadBlockIndex();
+  for(const x of whCfg.blocks){ const fam=whCfg.families[x.family]||{}; const pop=`<div class="opppop"><h4>${esc(x.block)}</h4><span class="st" style="background:#c9b6ff;color:#2d1d5c">Wider whānau on title</span><div class="k">Family</div><p>${esc(fam.label||'')}</p><div class="k">Owners named (current)</div><p>${x.owners.map(esc).join('<br>')}</p><p style="color:#777;font-size:11px">${esc(whCfg.note)}</p></div>`;
+    for(const id of x.block_ids||[]){ const f=await findBlock(id); if(!f) continue; L.geoJSON(f,{style:{color:'#d9ccff',weight:2.5,dashArray:'4 4',fillColor:'#b9a3ff',fillOpacity:.35}}).bindPopup(pop,{maxWidth:340}).bindTooltip(`<b>${esc(x.block)}</b><br>Wider whānau on title`,{className:'blabel',sticky:true}).addTo(whLayer); const ix=blockById.get(String(id)); if(ix) L.circleMarker([ix.lat,ix.lng],{radius:6,color:'#fff',weight:2,fillColor:'#9c7dff',fillOpacity:1,pane:'markerPane'}).bindPopup(pop,{maxWidth:340}).bindTooltip(`<b>${esc(x.block)}</b><br>Wider whānau on title`,{className:'blabel'}).addTo(whLayer); } } }
+window.toggleWhanau=async function(on){ whOn=on; if(on){ whLayer.addTo(map); await drawWhanau(); } else map.removeLayer(whLayer); };
 window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
-document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); document.getElementById('oppLegend').hidden=true; } };
+document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); map.removeLayer(whLayer); whOn=false; document.getElementById('oppLegend').hidden=true; } };
 window.showOppOnMap=function(){ if(!oppOn) document.getElementById('bmOpp').click(); else drawOpp(true); };
 
 function toggleBm(b){['bmLight','bmSat'].forEach(id=>document.getElementById(id).classList.toggle('on',document.getElementById(id)===b))}

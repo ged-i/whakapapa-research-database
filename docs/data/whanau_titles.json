@@ -1,0 +1,340 @@
+{
+  "note": "Whānau (not Hannah’s direct line) still named as owners on current Māori land titles in Te Tai Tokerau — Pātaka Whenua ownership searches with % wildcards for 210 names and aliases, district Taitokerau, 17 Dec 2026. These are other branches; they matter to Hannah only if a line died without issue. Namesakes in other families have been left out.",
+  "families": {
+    "A": {
+      "label": "Arama Taniora and Peti Wiremu Tangata’s other children — Wiremu Arama’s brothers and sisters (Hannah’s great-uncles and aunts)",
+      "tupuna": "T002"
+    },
+    "B": {
+      "label": "Taniora Rihari’s other descendants (Hetaraka, Rihari, Matire lines and the Kini/Ngarangi/Kingi grandchildren)",
+      "tupuna": "T003"
+    },
+    "C": {
+      "label": "Matiu Wiripo’s other descendants (Atama/Okena Matiu line, Wiremu Matiu, Rirena’s half-brothers Hira and Hare)",
+      "tupuna": "T010"
+    },
+    "D": {
+      "label": "Peri Paraihe’s other descendants (Okena, Hone and Pirini Peri lines; Ria Hone Wharewaka’s children)",
+      "tupuna": "T021"
+    },
+    "E": {
+      "label": "Peri Paraihe’s brothers and sisters’ lines (Mereana Pirini, Hira Amuketi)",
+      "tupuna": "T021"
+    },
+    "F": {
+      "label": "Tura and Wiremu Tangata’s other descendants (Mate Whitinui line)",
+      "tupuna": "T004"
+    }
+  },
+  "blocks": [
+    {
+      "block": "Mangaiti No 3B",
+      "block_ids": [
+        32923
+      ],
+      "family": "A",
+      "owners": [
+        "Arama Taniora (II) 0.143",
+        "Mio 0.142",
+        "Peepi 0.143",
+        "Raiha 0.143",
+        "Rirena Arama Taniora 0.143",
+        "Betty Hori 0.143"
+      ]
+    },
+    {
+      "block": "Otangaroa 1C3B1",
+      "block_ids": [
+        31124
+      ],
+      "family": "A",
+      "owners": [
+        "Arama Taniora (II) 0.446",
+        "Mio 0.446",
+        "Peepi 0.447",
+        "Raiha 0.446",
+        "Rirena Arama Taniora 0.446",
+        "Betty Arama 0.447"
+      ]
+    },
+    {
+      "block": "Taupo 23C",
+      "block_ids": [
+        28869
+      ],
+      "family": "A",
+      "owners": [
+        "Arama Taniora II 0.696",
+        "Mio 0.696",
+        "Peepi 0.696",
+        "Raiha 0.696",
+        "Rirena Arama Taniora 0.696",
+        "Betty Arama 0.696"
+      ]
+    },
+    {
+      "block": "Waihapa 2B 4B",
+      "block_ids": [
+        29484
+      ],
+      "family": "A",
+      "owners": [
+        "Rirena Arama 0.208",
+        "Raiha Arama 0.208",
+        "Betty Arama 0.208"
+      ]
+    },
+    {
+      "block": "Te Touwai B2B1B",
+      "block_ids": [
+        28670
+      ],
+      "family": "A",
+      "owners": [
+        "Taitimu Arama 0.682 (76 WH 259)"
+      ]
+    },
+    {
+      "block": "Te Touwai B 2B 2B",
+      "block_ids": [
+        29705
+      ],
+      "family": "A",
+      "owners": [
+        "Taitimu Arama 0.9 (76 WH 259)"
+      ]
+    },
+    {
+      "block": "Te Touwai B35M2",
+      "block_ids": [
+        29586
+      ],
+      "family": "A",
+      "owners": [
+        "Taitimu Arama 0.018 (76 WH 259)"
+      ]
+    },
+    {
+      "block": "Taupo No 20A",
+      "block_ids": [
+        28888
+      ],
+      "family": "B",
+      "owners": [
+        "Te Uinga Pereeme Kini 1.25",
+        "Peka Toma Ngarangi 1.25"
+      ]
+    },
+    {
+      "block": "Waikukupa H No 2",
+      "block_ids": [
+        29670
+      ],
+      "family": "B",
+      "owners": [
+        "Te Uinga Pereeme Kini 0.25",
+        "Peka Toma Ngarangi 0.25"
+      ]
+    },
+    {
+      "block": "Paihia 1D1C2",
+      "block_ids": [
+        30803
+      ],
+      "family": "C",
+      "owners": [
+        "Manuera, Matiu, Mini, Pateriki, Takuira, Tuha and Wiremu Mane Atama 1.428–1.429 each"
+      ]
+    },
+    {
+      "block": "PAIHIA 1N5B",
+      "block_ids": [
+        30716
+      ],
+      "family": "C",
+      "owners": [
+        "Mane Atama 0.69",
+        "Takuira Atama 0.69",
+        "Manuera Atama 0.69",
+        "Mane Atama’s children 0.32–0.33 each",
+        "Topia & Raiha Atama Whānau Trust 0.69"
+      ]
+    },
+    {
+      "block": "Rotokakahi Y",
+      "block_ids": [
+        30229
+      ],
+      "family": "C",
+      "owners": [
+        "Mane Atama’s seven children 0.047–0.048 each"
+      ]
+    },
+    {
+      "block": "Paihia 1G1A",
+      "block_ids": [
+        31091
+      ],
+      "family": "C",
+      "owners": [
+        "Topia and Raiha Atama Whenua Whānau Trust 6"
+      ]
+    },
+    {
+      "block": "Paihia 1G1B",
+      "block_ids": [
+        31093
+      ],
+      "family": "C",
+      "owners": [
+        "Topia and Raiha Atama Whenua Whānau Trust 1"
+      ]
+    },
+    {
+      "block": "PAIHIA 1G 1C",
+      "block_ids": [
+        30709
+      ],
+      "family": "C",
+      "owners": [
+        "Topia and Raiha Atama Whenua Whānau Trust 36"
+      ]
+    },
+    {
+      "block": "Paihia No.1L No.1",
+      "block_ids": [
+        31103
+      ],
+      "family": "C",
+      "owners": [
+        "Topia and Raiha Atama Whenua Whānau Trust 7.2"
+      ]
+    },
+    {
+      "block": "Paihia No.1M No.5",
+      "block_ids": [
+        30794
+      ],
+      "family": "C",
+      "owners": [
+        "Topia and Raiha Atama Whenua Whānau Trust 5.211",
+        "Michael Arama 0.399"
+      ]
+    },
+    {
+      "block": "Panguru E 4",
+      "block_ids": [
+        29921
+      ],
+      "family": "C",
+      "owners": [
+        "Mane, Takuira, Topia, Pateriki and Manuera Atama 0.41 each",
+        "Puti Wharewaka 2",
+        "Hone Wharewaka Topia 0.92"
+      ]
+    },
+    {
+      "block": "Pakinga B2C",
+      "block_ids": [
+        31071
+      ],
+      "family": "D",
+      "owners": [
+        "Huria, Mataki and Rena Hone Wharewaka 3.333 each"
+      ]
+    },
+    {
+      "block": "Paihia No.1D No.12",
+      "block_ids": [
+        30702
+      ],
+      "family": "D",
+      "owners": [
+        "Hunia, Mataki, Merita, Perepeti and Rena Hone Wharewaka 1.957 each"
+      ]
+    },
+    {
+      "block": "Whanui No 8",
+      "block_ids": [
+        28970
+      ],
+      "family": "D",
+      "owners": [
+        "Hone Wharewaka Topia 0.2",
+        "Puti Wharewaka Topia 0.2"
+      ]
+    },
+    {
+      "block": "Pakinga B2A1",
+      "block_ids": [
+        31398
+      ],
+      "family": "D",
+      "owners": [
+        "Wiremu Peri 10 (3 RW 241)"
+      ]
+    },
+    {
+      "block": "Pakinga C1B",
+      "block_ids": [
+        31400
+      ],
+      "family": "D",
+      "owners": [
+        "Wiremu Peri 0.247"
+      ]
+    },
+    {
+      "block": "WAIMA D 51",
+      "block_ids": [
+        29315
+      ],
+      "family": "D",
+      "owners": [
+        "Wiremu Peri 0.494 (7 AT 285-286)"
+      ]
+    },
+    {
+      "block": "Waima North A22",
+      "block_ids": [
+        29194
+      ],
+      "family": "D",
+      "owners": [
+        "Wiremu Peri 2.881"
+      ]
+    },
+    {
+      "block": "Putoetoe 13",
+      "block_ids": [
+        30363
+      ],
+      "family": "D",
+      "owners": [
+        "Wiremu Peri 0.004 (7 AT 285-286)"
+      ]
+    },
+    {
+      "block": "Whakakoro B No 2 C Sec 1",
+      "block_ids": [
+        29549
+      ],
+      "family": "E",
+      "owners": [
+        "Rirena Amuketi 1",
+        "Pio Amuketi 1"
+      ]
+    },
+    {
+      "block": "Paihia No.1K No.2",
+      "block_ids": [
+        31097
+      ],
+      "family": "E",
+      "owners": [
+        "Amuketi Himiona 1 (1 HK 150)"
+      ]
+    }
+  ],
+  "excluded_namesakes": "Hongi Hika Nehua (Ngāti Hine); Peti Kingi / Peti Kake; Wiremu Matiu outside Paihia/Rotokakahi; Hemi/Himi Rihari (Ngāti Hine); Marama Adams; Jason Nigel Poharama; Rihipeti Arama (Ahipara); Maraea Matiu Ihaka/Taupaki/Matthews; Wiremu Te Aho Arama Karaka; Wiremu Arama Pi; Wiremu Wereta Arama; Reece Wiremu Arama; Haki & Hera Wihongi; Mereana Paora Heiwari/Kiwikiwi; Hohepa Riki; Rewi/Wikatariwi/Logan Paraihe; Te Onepu Hetaraka Taniora (Maungapohatu, Mimitu, Tawata, Kotuku A2B2B — not yet linked). Kotuku A2D is not plotted (wāhi tapu)."
+}
