@@ -2780,6 +2780,19 @@
         "document_id": "",
         "note": "Horsley, #A57 (2016), pp 122, 134"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T006-RN1",
+        "kind": "alias — evidence review",
+        "field": "aliases",
+        "current": "Wiremu Tangiwhare; Wiremu Tana (Court, 8 Oct 2026)",
+        "proposed": "Keep ‘Wiremu Tana’ as a court-recorded alias, but treat it as resting on the 2026 application evidence only — no land record or BDM entry found using it.",
+        "evidence": "(1) Māori Land Court minute of 8 Oct 2026 (Pānui 28, DS-29057) names him ‘Wiremu Tangata, also known as Wiremu Tangiwhare and Wiremu Tana’ — the only document found that uses Tana for him. (2) Both 1927 death registrations (1927012178, 1927012511) and every title, succession and list in the database (Omaunu 1B 1905, Kaingapokeno 4 1897, Te Pupuke J 1949, Pokaka A/B/B2/B2B) use Wiremu Tangata or Wiremu Tangiwhare. (3) Pātaka Whenua current-owner searches in Te Tai Tokerau (17 Dec 2026) for ‘%Wiremu%Tana’, ‘%Tana%Tangata%’ and ‘%Wi%Tana%Tangata%’ found no Wiremu Tana at Pupuke, Pokaka or Whangaroa — only other Wiremu Tana families (Matakohe lots, Pakanae 2X1, the Whangape Tana Papahia line). (4) The NZHistory Treaty signatory ‘Wiremu Tana Tangata Kotahi’ (1840) cannot be this man (b. c. 1861); at most a namesake or earlier relative. The card’s identity note that land records show a ‘Wiremu Tana’ beside Ani and Paora names on Pokaka was not confirmed — the Pokaka title has him as Wiremu Tangiwhare (no. 49).",
+        "documents": "DS-29057; 1475956; 1448916; 1374430; 1420552",
+        "status": "proposed — not applied",
+        "date": "2026-12-17"
+      }
     ]
   },
   {
