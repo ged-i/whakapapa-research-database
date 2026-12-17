@@ -132,5 +132,29 @@
     "layer": "inquiry",
     "default_off": true,
     "weight_note": "Whangaroa Papa Hapū report (2006) and Te Uira Associates' oral and traditional history (#E32, #E32(a)). Paraphrases Native Land Court minutes and oral history; check against the minute books before relying on it for succession. Also Robinson's 1992 archaeological survey (#G32) and Walzl's Ngāti Rēhia Overview Report (#R2, filed with Kipa Munro's 2021 Environment Court evidence). Added 17 Dec 2026: Rihari Takuira (Richard Dargaville), brief of evidence, Wai 2179, #G18 (https://whangaroapapahapu.org.nz/wp-content/uploads/2023/08/BoE-Rihari-Dargaville-G18.pdf) — Kaingapipiwai and Kaingapokeno partitions, areas and sales 1891–1965, pp 21–29."
+  },
+  {
+    "source_id": "S14",
+    "name": "LINZ Managed Crown Property",
+    "type": "Government spatial data (Crown land)",
+    "url": "https://data.linz.govt.nz/layer/53358-linz-managed-crown-property/",
+    "licence": "CC BY 4.0 — Sourced from the LINZ Data Service and licensed for reuse under CC BY 4.0",
+    "colour": "#c0392b",
+    "retrieved": "2026-12-17",
+    "layer": "crown",
+    "default_off": true,
+    "weight_note": "Toitū Te Whenua LINZ, layer 53358: Crown land and property managed by LINZ that has been identified spatially (384 parcels in Te Tai Tokerau). Boundaries are indicative only. Saved at data/crown_property/linz_managed_crown_property.geojson; geometry simplified to about 3 m. Includes Crown Forest Assets Act land (licensed Crown forest) and Landbank land held for Treaty settlements. Snapshot, not live — re-fetch to update."
+  },
+  {
+    "source_id": "S15",
+    "name": "Protected Areas [DOC]",
+    "type": "Government spatial data (conservation land)",
+    "url": "https://services1.arcgis.com/3JjYDyG3oajxU6HO/ArcGIS/rest/services/DOC_Public_Conservation_Land/FeatureServer/0",
+    "licence": "CC BY 4.0 — Crown Copyright: Department of Conservation Te Papa Atawhai",
+    "colour": "#1f5fa8",
+    "retrieved": "2026-12-17",
+    "layer": "doc",
+    "default_off": true,
+    "weight_note": "DOC Public Conservation Land with NaPALIS attributes: 978 conservation areas, reserves and marginal strips in Te Tai Tokerau. Saved at data/crown_property/doc_protected_areas.geojson; geometry simplified to about 30 m for web display. Snapshot, not live."
   }
 ]

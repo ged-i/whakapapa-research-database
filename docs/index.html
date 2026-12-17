@@ -289,6 +289,10 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 .basemap #bmWhenua.on{background:#8b5a2b;color:#fff}
 .basemap #bmOpp{border-left:1px solid #d9d5cb}
 .basemap #bmOpp.on{background:#7cc6f2;color:#08324a}
+.basemap #bmCrown{border-left:1px solid #d9d5cb}
+.basemap #bmCrown.on{background:#c0392b;color:#fff}
+.basemap #bmDoc{border-left:1px solid #d9d5cb}
+.basemap #bmDoc.on{background:#1f5fa8;color:#fff}
 .opplegend{position:absolute;z-index:500;right:12px;bottom:118px;background:#fff;border:1px solid #d9d5cb;border-radius:8px;padding:8px 10px;font:12px/1.35 system-ui,sans-serif;max-width:280px;color:#1d2b26;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .opplegend h4{margin:0 0 4px;font-size:12.5px}.opplegend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:5px}
 .opplegend ul{margin:4px 0 0;padding:0;list-style:none}.opplegend li{margin:2px 0}
@@ -428,7 +432,7 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 <main id="map" role="region" aria-label="Map of marae"></main>
 
 <div class="basemap" role="group" aria-label="Basemap">
-  <button id="bmLight">Map</button><button id="bmSat" class="on">Satellite</button><button id="bmWhenua" title="Māori land blocks (Māori Land Court, 2017)">Whenua</button><button id="bmOpp" title="Blocks where Hannah Margaret Arama holds a share or may be able to succeed">Hannah's land</button>
+  <button id="bmLight">Map</button><button id="bmSat" class="on">Satellite</button><button id="bmWhenua" title="Māori land blocks (Māori Land Court, 2017)">Whenua</button><button id="bmOpp" title="Blocks where Hannah Margaret Arama holds a share or may be able to succeed">Hannah's land</button><button id="bmCrown" title="LINZ Managed Crown Property in Te Tai Tokerau (LINZ Data Service layer 53358)">LINZ Managed Crown Property</button><button id="bmDoc" title="Public conservation land administered by the Department of Conservation in Te Tai Tokerau">Protected Areas [DOC]</button>
 </div>
 <div id="oppLegend" class="opplegend" hidden></div>
 <div class="credit">Marae points and iwi areas of interest from <a href="https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about" target="_blank" rel="noopener">Te Puni Kōkiri</a> (CC BY 4.0), loaded live. Iwi and organisation details from <a href="https://www.tkm.govt.nz/" target="_blank" rel="noopener">Te Kāhui Māngai</a>. Areas of interest are indicative only.</div>
@@ -531,6 +535,32 @@ async function drawWhanau(){ whLayer.clearLayers(); if(!whCfg) whCfg=await fetch
 window.toggleWhanau=async function(on){ whOn=on; const cb=document.querySelector('#oppLegend input[type=checkbox]'); if(cb) cb.checked=on; if(on){ whLayer.addTo(map); await drawWhanau(); } else map.removeLayer(whLayer); };
 window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
 document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); map.removeLayer(whLayer); whOn=false; document.getElementById('oppLegend').hidden=true; } };
+// LINZ Managed Crown Property (LDS layer 53358), snapshot 17 Dec 2026
+const crownLayer=L.layerGroup(); let crownOn=false, crownData=null;
+const CROWN_COL={'Crown Forest Assets Act':'#7b1010','Landbank':'#e67e22'};
+async function drawCrown(){ if(crownLayer.getLayers().length) return; crownData=crownData||await fetch('data/crown_property/linz_managed_crown_property.geojson').then(r=>r.json()).catch(()=>null); if(!crownData) return;
+  L.geoJSON(crownData,{style:f=>{const c=CROWN_COL[f.properties.administered_under]||(f.properties.purpose==='Landbank'?'#e67e22':'#ff0000'); return {color:c,weight:2,fillColor:c,fillOpacity:.25};},
+   onEachFeature:(f,l)=>{const p=f.properties; const rows=[['Administered under',p.administered_under],['Purpose',p.purpose],['Land use',p.land_use],['Disposal status',p.disposal_status||'—'],['Area',p.area_ha.toLocaleString('en-NZ')+' ha'],['NaPALIS id',p.napalis_id]];
+    let h=`<b>LINZ Managed Crown Property</b><table class="oppfacts">${rows.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(String(r[1]??'—'))}</td></tr>`).join('')}</table>`;
+    if(p.near_whanau_blocks&&p.near_whanau_blocks.length) h+=`<div style="margin-top:4px">Within 500 m of remaining Māori land in: <b>${esc(p.near_whanau_blocks.join(', '))}</b> (proximity only, not proof of former title).</div>`;
+    if(p.administered_under==='Crown Forest Assets Act') h+=`<div style="margin-top:4px">Crown forest land: licence rentals are held by the Crown Forestry Rental Trust until ownership is settled.</div>`;
+    h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries indicative. Source: Toitū Te Whenua LINZ, LDS layer 53358, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
+    l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>LINZ Managed Crown Property</b><br>${esc(p.administered_under)} · ${esc(p.area_ha+' ha')}`,{className:'blabel',sticky:true});}}).addTo(crownLayer); }
+document.getElementById('bmCrown').onclick=async e=>{ crownOn=!crownOn; e.target.classList.toggle('on',crownOn); if(crownOn){ crownLayer.addTo(map); await drawCrown(); } else map.removeLayer(crownLayer); };
+window.crownLayer=crownLayer;
+// Protected Areas [DOC] — DOC Public Conservation Land, snapshot 17 Dec 2026
+const docLayer=L.layerGroup(); let docOn=false;
+const DOC_TYPE={CONSERVATION_AREA:'Conservation area',RESERVE:'Reserve',MARGINAL_STRIP:'Marginal strip'};
+async function drawDoc(){ if(docLayer.getLayers().length) return; const d=await fetch('data/crown_property/doc_protected_areas.geojson').then(r=>r.json()).catch(()=>null); if(!d) return;
+  L.geoJSON(d,{style:f=>({color:'#003399',weight:1.5,fillColor:'#3b6fd1',fillOpacity:f.properties.Type==='MARGINAL_STRIP'?.15:.25}),
+   onEachFeature:(f,l)=>{const p=f.properties; const tidy=v=>String(v??'—').replace(/_/g,' ').toLowerCase().replace(/^./,c=>c.toUpperCase());
+    const rows=[['Type',DOC_TYPE[p.Type]||tidy(p.Type)],['Legislation',tidy(p.Legislation)],['Section',tidy(p.Section)],['Purpose',p.Local_Purpose||p.Government_Purpose||'—'],['Recorded area',p.Recorded_Area!=null?p.Recorded_Area.toLocaleString('en-NZ')+' ha':'—'],['Since',p.Start_Date||'—'],['Vested',p.Vested||'—'],['Conservation unit',p.Conservation_Unit_Number||'—'],['NaPALIS id',p.NaPALIS_ID]];
+    let h=`<b>${esc(p.Name||'Protected area')}</b><div style="color:#555">Protected Areas [DOC]</div><table class="oppfacts">${rows.map(r=>`<tr><th>${esc(r[0])}</th><td>${esc(String(r[1]))}</td></tr>`).join('')}</table>`;
+    if(p.near_whanau_blocks&&p.near_whanau_blocks.length) h+=`<div style="margin-top:4px">Within 500 m of remaining Māori land in: <b>${esc(p.near_whanau_blocks.join(', '))}</b> (proximity only, not proof of former title).</div>`;
+    h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries simplified (about 30 m). Crown Copyright: Department of Conservation Te Papa Atawhai, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
+    l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>${esc(p.Name||'Protected area')}</b><br>${esc(DOC_TYPE[p.Type]||p.Type||'')}`,{className:'blabel',sticky:true});}}).addTo(docLayer); }
+document.getElementById('bmDoc').onclick=async e=>{ docOn=!docOn; e.target.classList.toggle('on',docOn); if(docOn){ docLayer.addTo(map); await drawDoc(); } else map.removeLayer(docLayer); };
+window.docLayer=docLayer;
 window.showOppOnMap=function(){ if(!oppOn) document.getElementById('bmOpp').click(); else drawOpp(true); };
 
 function toggleBm(b){['bmLight','bmSat'].forEach(id=>document.getElementById(id).classList.toggle('on',document.getElementById(id)===b))}
