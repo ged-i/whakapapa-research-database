@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marae explorer — whakapapa research database</title>
+<title>Whakapapa research database: whenua, tupuna and court records</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -282,18 +282,54 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 .leaflet-popup-content .ppill.waka{background:#fff;border:2px solid;font-style:italic;font-family:var(--serif)}
 .marker-cluster{background:rgba(180,67,43,.35)!important;border-radius:20px}
 .marker-cluster div{background:var(--kokowai)!important;color:#fff;font-weight:600;font-family:var(--sans);border-radius:15px;width:30px;height:30px;margin:5px;text-align:center;line-height:30px}
-.basemap{position:absolute;right:12px;top:12px;z-index:800;display:flex;background:var(--bone);border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.2);overflow:hidden}
-.basemap button{border:0;background:none;padding:7px 12px;cursor:pointer;color:#4c5553}
-.basemap button.on{background:var(--ink);color:var(--bone)}
-.basemap #bmWhenua{border-left:1px solid #d9d5cb}
-.basemap #bmWhenua.on{background:#8b5a2b;color:#fff}
-.basemap #bmOpp{border-left:1px solid #d9d5cb}
-.basemap #bmOpp.on{background:#7cc6f2;color:#08324a}
-.basemap #bmCrown{border-left:1px solid #d9d5cb}
-.basemap #bmCrown.on{background:#c0392b;color:#fff}
-.basemap #bmDoc{border-left:1px solid #d9d5cb}
-.basemap #bmDoc.on{background:#1f5fa8;color:#fff}
-.opplegend{position:absolute;z-index:500;right:12px;bottom:118px;background:#fff;border:1px solid #d9d5cb;border-radius:8px;padding:8px 10px;font:12px/1.35 system-ui,sans-serif;max-width:280px;color:#1d2b26;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.layers{position:absolute;right:12px;top:12px;z-index:1100;width:296px;max-height:calc(100% - 120px);display:flex;flex-direction:column;background:var(--bone);color:var(--ink);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.2);overflow:hidden}
+.layers-head{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:0;background:none;padding:9px 12px;cursor:pointer;font-family:var(--serif);font-weight:600;font-size:15px;color:var(--ink);text-align:left}
+.layers-head svg{width:14px;height:14px;transition:transform .15s}
+.layers.closed{width:auto}.layers.closed .layers-head svg{transform:rotate(-90deg)}.layers.closed .layers-body{display:none}
+.layers-body{overflow-y:auto;padding:0 8px 8px;border-top:1px solid #d9d5cb}
+.seg{display:flex;margin:8px 4px 6px;border:1px solid #cfcabd;border-radius:7px;overflow:hidden}
+.seg button{flex:1;border:0;background:none;padding:5px 8px;cursor:pointer;color:#4c5553;font-size:13px}
+.seg button.on{background:var(--ink);color:var(--bone)}
+.lrow{display:grid;grid-template-columns:16px 14px 1fr;gap:8px;align-items:start;width:100%;border:0;background:none;padding:7px 4px;border-radius:7px;cursor:pointer;text-align:left;color:var(--ink)}
+.lrow:hover{background:#ebe8e0}.lrow>*{pointer-events:none}
+.lrow .chk{width:16px;height:16px;border:1.5px solid #7d8683;border-radius:4px;margin-top:1px;background:#fff}
+.lrow.on .chk{background:var(--pounamu);border-color:var(--pounamu)}
+.lrow.on .chk::after{content:'';display:block;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:translate(4.5px,1px) rotate(45deg)}
+.lrow .sw{width:14px;height:14px;border-radius:3px;margin-top:2px;border:2px solid}
+.lrow b{display:block;font-weight:600;font-size:13px;line-height:1.25}
+.lrow small{display:block;color:#5a6361;font-size:11.5px;line-height:1.3}
+.lrow.busy small::after{content:' Loading…';color:var(--kokowai);font-weight:600}
+.lsub{display:none;margin:0 4px 6px 42px;font-size:11.5px;color:#4c5553;line-height:1.55}
+.lrow.on+.lsub{display:block}
+.lsub .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.opplegend{margin:0 4px 8px 42px;font-size:11.5px;line-height:1.35;color:#1d2b26}
+.opplegend h4{display:none}
+.hlink{background:none;border:0;padding:0;color:var(--kowhai);cursor:pointer;text-decoration:underline;text-underline-offset:3px;font:inherit;margin-right:10px;white-space:nowrap}
+.hlink:hover{color:var(--bone)}
+.help{margin:10px 0 0;padding:10px 12px;background:var(--ink-2);border-radius:8px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:12.5px}
+.help[hidden]{display:none}.help dt{font-weight:600;color:var(--bone)}.help dd{margin:0;color:var(--mist)}
+details.tools{border-bottom:1px solid var(--ink-3);margin-bottom:8px}
+details.tools>summary{padding:6px 22px;color:var(--mist);font-size:12px;cursor:pointer}
+details.tools>summary:hover{color:var(--bone)}
+details.tools[open]>summary{margin-bottom:6px}
+.rsearch{position:relative;margin:0 22px 8px}
+.rsearch input{width:100%;padding:10px 12px 10px 36px;border-radius:8px;border:1px solid var(--ink-3);background:var(--ink-2);color:var(--bone)}
+.rsearch input::placeholder{color:var(--muted)}
+.rsearch svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--mist);stroke-width:2}
+#panel[data-tab="export"] .search,#panel[data-tab="export"] .filters,#panel[data-tab="export"] .status,#panel[data-tab="export"] #results,#panel[data-tab="export"] #summary,#panel[data-tab="export"] .chipbar,#panel[data-tab="export"] #tupunaView,#panel[data-tab="export"] #sourcesView,#panel[data-tab="export"] .whenua-find,#panel[data-tab="export"] #detail{display:none}
+#panel:not([data-tab="export"]) #exportView{display:none}
+#exportView{flex:1;overflow-y:auto;padding:0 22px 18px;scrollbar-color:var(--ink-3) transparent}
+#exportView h3{font-family:var(--serif);font-size:17px;font-weight:600;margin:20px 0 6px}
+.xintro{color:var(--mist);font-size:13px;margin:2px 0 0}
+.xmsg{min-height:0;color:var(--kowhai);font-size:12.5px}.xmsg:not(:empty){margin-top:8px}
+.xrow{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;padding:10px 0;border-top:1px solid var(--ink-3)}
+.xrow b{display:block;font-weight:600}.xrow .xd{display:block;color:var(--mist);font-size:12.5px}
+.xrow select{margin-top:6px;width:100%;padding:6px 8px;border-radius:6px;border:1px solid var(--ink-3);background:var(--ink-2);color:var(--bone)}
+.xact{display:flex;gap:6px;flex:0 0 auto;flex-wrap:wrap;justify-content:flex-end;max-width:120px}
+.xact button,.xact a{background:var(--ink-3);color:var(--bone);border:0;border-radius:6px;padding:5px 10px;font-size:12.5px;font-weight:500;cursor:pointer;text-decoration:none;white-space:nowrap}
+.xact button:hover,.xact a:hover{background:var(--pounamu);color:#fff}
+.xcite{margin-top:18px;padding:10px 12px;background:var(--ink-2);border-radius:8px;color:var(--mist);font-size:12.5px}
+.xcite b{color:var(--bone)}
 .opplegend h4{margin:0 0 4px;font-size:12.5px}.opplegend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-2px;margin-right:5px}
 .opplegend ul{margin:4px 0 0;padding:0;list-style:none}.opplegend li{margin:2px 0}
 .opplegend .nomap{margin-top:6px;color:#555}.opplegend button{background:none;border:0;padding:0;color:#08548a;text-decoration:underline;cursor:pointer;font:inherit;text-align:left}
@@ -320,7 +356,10 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
   #map{height:54vh;flex:none}
   #panel header{padding:12px 16px 8px}
   #panel h1{font-size:20px}
-  .credit{left:12px;bottom:calc(46vh + 12px);font-size:10px}
+  .credit{display:none}
+  .layers{top:8px;right:8px;width:min(296px,calc(100vw - 16px));max-height:calc(54vh - 16px)}
+  #exportView,.rsearch{margin-left:0;margin-right:0}
+  #exportView{padding-left:16px;padding-right:16px}.rsearch{margin:0 16px 8px}
   .search,.filters,.status,#detail{margin-left:16px;margin-right:16px;padding-left:0;padding-right:0}
   .status{padding-left:0}
   #results li button{padding-left:16px;padding-right:16px}
@@ -359,8 +398,16 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
 
 <aside id="panel" data-tab="marae">
   <header>
-    <h1>Marae explorer</h1>
-    <p>Marae, hapū, iwi, rohe and representative contacts across Aotearoa. <a href="reports/" style="color:var(--kowhai)">Treaty context: Wai 1040 reports &amp; claims →</a></p>
+    <h1>Whakapapa research database</h1>
+    <p>Whenua, tupuna and court records of the Hongi Hika, Tangata and Taniora whānau of Whangaroa, with marae and Treaty context. <button id="helpBtn" class="hlink" aria-expanded="false" aria-controls="help">How to use this</button> <a class="hlink" href="reports/">Wai 1040 reports and claims</a></p>
+    <dl id="help" class="help" hidden>
+      <dt>Marae</dt><dd>Find any marae in Aotearoa, with its hapū and iwi.</dd>
+      <dt>Tupuna</dt><dd>Hannah’s direct lines. Open a tupuna to see their land and the records that prove it.</dd>
+      <dt>Records</dt><dd>Māori Land Court records. Search by block, name or document number.</dd>
+      <dt>Sources</dt><dd>Where each fact comes from, and how much weight it carries.</dd>
+      <dt>Export</dt><dd>Download lists for a succession, a claim or a settlement.</dd>
+      <dt>Map layers</dt><dd>Top right of the map. Turn on Hannah’s land, Māori land blocks, Crown land or conservation land, then click any shape for its details.</dd>
+    </dl>
   </header>
 
   <div class="tabs" role="tablist">
@@ -368,6 +415,7 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
     <button id="tabTupuna" role="tab" onclick="setTab('tupuna')">Tupuna</button>
     <button id="tabRecords" role="tab" onclick="setTab('records')">Records</button>
     <button id="tabSources" role="tab" onclick="setTab('sources')">Sources</button>
+    <button id="tabExport" role="tab" onclick="setTab('export')">Export</button>
   </div>
 
   <div class="search">
@@ -394,48 +442,70 @@ form.f .actions{display:flex;gap:8px;margin-top:4px}
   <div id="detail"></div>
 
   <div id="tupunaView">
+    <details class="tools" id="tupTools"><summary>Edit and back up</summary>
     <div class="sync"><span id="syncSt" class="st">Not connected to repo</span><button id="syncSave" onclick="commitAll('manual save')">Save now</button><button class="gear" onclick="toggleSettings()">Repo settings</button></div>
     <div id="settings" class="settings" hidden></div>
-    <div id="recoverBar" hidden></div>
     <div class="tbar">
       <button class="btn" onclick="editTupuna(null)">Add tupuna</button>
       <button class="btn quiet" onclick="exportJson()">Export JSON</button>
       <label class="btn quiet" style="cursor:pointer">Import JSON<input type="file" accept="application/json" style="display:none" onchange="importJson(this)"></label>
       <button class="btn quiet" onclick="exportCsv()">Export CSV</button>
     </div>
+    </details>
+    <div id="recoverBar" hidden></div>
     <div id="tupunaBody"></div>
     <div class="storenote">With repo settings connected, every change is committed to GitHub automatically. Without them, changes stay in this browser only — export JSON to keep them. <button onclick="resetStore()">Reload from repo</button></div>
   </div>
   <div id="recordsView">
+    <div class="rsearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="recQ" type="search" placeholder="Search records: block, name, document number" autocomplete="off" aria-label="Search court records"></div>
+    <details class="tools"><summary>Edit and back up</summary>
     <div class="tbar">
       <button class="btn" onclick="newDocForm(null)">Add a record</button>
       <button class="btn quiet" onclick="download('documents.json', JSON.stringify(documents,null,1), 'application/json')">Export JSON</button>
       <button class="btn quiet" onclick="exportDocsCsv()">Export CSV</button>
     </div>
+    </details>
     <div id="newDocHost"></div>
     <div id="recordsBody"></div>
     <div class="storenote">Court records are indexed in <code>docs/data/documents.json</code>; the PDFs stay in the whānau Drive folder “Ownership Schedules”. Attach a record to a block and attribute the names on it to tupuna — every attribution is a citation a case manager can open.</div>
   </div>
   <div id="sourcesView">
+    <details class="tools"><summary>Edit and back up</summary>
     <div class="tbar">
       <button class="btn quiet" onclick="exportClaims()">Export claims JSON</button>
       <label class="btn quiet" style="cursor:pointer">Import<input type="file" accept="application/json" style="display:none" onchange="importClaims(this)"></label>
       <button class="btn quiet" onclick="exportClaimsCsv()">Export CSV</button>
     </div>
+    </details>
     <div id="sourcesBody"></div>
     <div class="storenote">Claims you add are saved in this browser. Export JSON and commit it as docs/data/claims.json to keep them in the repo. <button onclick="resetClaims()">Reload from repo</button></div>
+  </div>
+  <div id="exportView">
+    <p class="xintro">Download what you need as a spreadsheet (CSV), a print-ready page or map data. Each file names its sources.</p>
+    <div id="xmsg" class="xmsg" role="status" aria-live="polite"></div>
+    <div id="exportBody"></div>
   </div>
 </aside>
 <div id="whenuaHint" class="whenua-hint" hidden>Zoom in to see Māori land blocks</div>
 <div id="pickmode" class="pickmode">Click the map to set this place — press Esc to cancel</div>
 
-<main id="map" role="region" aria-label="Map of marae"></main>
+<main id="map" role="region" aria-label="Map"></main>
 
-<div class="basemap" role="group" aria-label="Basemap">
-  <button id="bmLight">Map</button><button id="bmSat" class="on">Satellite</button><button id="bmWhenua" title="Māori land blocks (Māori Land Court, 2017)">Whenua</button><button id="bmOpp" title="Blocks where Hannah Margaret Arama holds a share or may be able to succeed">Hannah's land</button><button id="bmCrown" title="LINZ Managed Crown Property in Te Tai Tokerau (LINZ Data Service layer 53358)">LINZ Managed Crown Property</button><button id="bmDoc" title="Public conservation land administered by the Department of Conservation in Te Tai Tokerau">Protected Areas [DOC]</button>
+<div class="layers" id="layers" role="group" aria-label="Map layers">
+  <button class="layers-head" id="layersHead" aria-expanded="true" aria-controls="layersBody"><span>Map layers</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+  <div class="layers-body" id="layersBody">
+    <div class="seg" role="group" aria-label="Base map"><button id="bmSat" class="on">Satellite</button><button id="bmLight">Street map</button></div>
+    <button id="bmOpp" class="lrow" aria-pressed="false"><span class="chk"></span><span class="sw" style="background:#7cc6f2;border-color:#1f8fd6"></span><span><b>Hannah’s land</b><small>Blocks she holds a share in, or could succeed to</small></span></button>
+    <div id="oppLegend" class="opplegend" hidden></div>
+    <button id="bmWhenua" class="lrow" aria-pressed="false"><span class="chk"></span><span class="sw" style="background:#c9a27a;border-color:#8b5a2b"></span><span><b>Māori land blocks</b><small>Every Māori freehold block (Māori Land Court, 2017). Zoom in to see them.</small></span></button>
+    <button id="bmCrown" class="lrow" aria-pressed="false"><span class="chk"></span><span class="sw" style="background:#f1b3ac;border-color:#c0392b"></span><span><b>LINZ Managed Crown Property</b><small>Crown land in Te Tai Tokerau, as at 17 Dec 2026</small></span></button>
+    <div class="lsub"><div><span class="sw" style="background:#7b1010"></span>Licensed Crown forest</div><div><span class="sw" style="background:#e67e22"></span>Held for Treaty settlements (landbank)</div><div><span class="sw" style="background:#ff0000"></span>Other Crown land</div></div>
+    <button id="bmDoc" class="lrow" aria-pressed="false"><span class="chk"></span><span class="sw" style="background:#a9bfe8;border-color:#003399"></span><span><b>Protected Areas [DOC]</b><small>Conservation land, reserves and marginal strips</small></span></button>
+    <button id="bmInterest" class="lrow on" aria-pressed="true"><span class="chk"></span><span class="sw" style="background:#ecd48f;border-color:#d9a21b;border-style:dashed"></span><span><b>Blocks in the records</b><small>Land named in the court records or linked to a tupuna</small></span></button>
+    <button id="bmMarae" class="lrow on" aria-pressed="true"><span class="chk"></span><span class="sw" style="background:#b4432b;border-color:#fff;border-radius:50%"></span><span><b>Marae</b><small>Marae across Aotearoa (Te Puni Kōkiri)</small></span></button>
+  </div>
 </div>
-<div id="oppLegend" class="opplegend" hidden></div>
-<div class="credit">Marae points and iwi areas of interest from <a href="https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about" target="_blank" rel="noopener">Te Puni Kōkiri</a> (CC BY 4.0), loaded live. Iwi and organisation details from <a href="https://www.tkm.govt.nz/" target="_blank" rel="noopener">Te Kāhui Māngai</a>. Areas of interest are indicative only.</div>
+<div class="credit">Marae and iwi areas: <a href="https://hub.arcgis.com/datasets/TPK::marae-of-aotearoa/about" target="_blank" rel="noopener">Te Puni Kōkiri</a> and <a href="https://www.tkm.govt.nz/" target="_blank" rel="noopener">Te Kāhui Māngai</a>. Land blocks: Māori Land Court. Crown land: Toitū Te Whenua LINZ. Conservation land: Department of Conservation. All CC BY 4.0. Boundaries are indicative.</div>
 <div id="loading" class="loading">Loading marae…</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -485,9 +555,9 @@ const light = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager
 const labels = L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_only_labels/{z}/{x}/{y}{r}.png',{maxZoom:19,pane:'shadowPane'});
 const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Imagery &copy; Esri'});
 sat.addTo(map); labels.addTo(map); roheLayer.addTo(map); blockLayer.addTo(map); interestLayer.addTo(map); tupunaLayer.addTo(map); tupunaMaraeLayer.addTo(map); claimLayer.addTo(map); blockHiLayer.addTo(map);
-document.getElementById('bmLight').onclick = e=>{map.removeLayer(sat);light.addTo(map);labels.addTo(map);toggleBm(e.target)};
-document.getElementById('bmSat').onclick   = e=>{map.removeLayer(light);sat.addTo(map);labels.addTo(map);toggleBm(e.target)};
-document.getElementById('bmWhenua').onclick = e=>{ whenuaOn=!whenuaOn; e.target.classList.toggle('on',whenuaOn); document.getElementById('whenuaFind').hidden=!whenuaOn; if(whenuaOn&&!blockIndex) loadBlockIndex(); updateWhenua(); };
+document.getElementById('bmLight').onclick = e=>{map.removeLayer(sat);light.addTo(map);labels.addTo(map);toggleBm(e.currentTarget)};
+document.getElementById('bmSat').onclick   = e=>{map.removeLayer(light);sat.addTo(map);labels.addTo(map);toggleBm(e.currentTarget)};
+document.getElementById('bmWhenua').onclick = e=>{ whenuaOn=!whenuaOn; e.currentTarget.classList.toggle('on',whenuaOn); document.getElementById('whenuaFind').hidden=!whenuaOn; if(whenuaOn&&!blockIndex) loadBlockIndex(); updateWhenua(); };
 
 // ---- Hannah's land: current holdings and succession opportunities (light blue) ----
 const oppLayer=L.layerGroup(); let oppOn=false;
@@ -517,13 +587,13 @@ async function drawOpp(fit){ const lg0=document.getElementById('oppLegend'); lg0
     if(!drawn) nomap.push(x); }
   const lg=document.getElementById('oppLegend'); const n=s=>xs.filter(x=>x.status===s).length;
   lg.innerHTML=`<h4>Hannah Margaret Arama — land</h4><ul>
-   <li><span class="sw" style="background:#5bc0f0;border:2px solid #1f7fbf"></span>${esc(OPP_ST.held)} (${n('held')}) — <b>${fmtM2(xs.filter(x=>x.status==='held').reduce((a,x)=>a+(x.area_m2_total||0),0))}</b></li>
-   <li><span class="sw" style="background:#5bc0f0;border:2px dashed #1f7fbf"></span>${esc(OPP_ST.court)} (${n('court')})</li>
-   <li><span class="sw" style="background:#8fd0f5;border:2px dotted #5aa9d6"></span>${esc(OPP_ST.inline)} (${n('inline')}) — about <b>${fmtM2(xs.filter(x=>x.status==='inline'||x.status==='court').reduce((a,x)=>a+(x.area_m2_total||0),0))}</b> incl. court</li>
-   <li><span class="sw" style="background:#dff3ff;border:1px dotted #5aa9d6"></span>${esc(OPP_ST.remote)} (${n('remote')})</li>
-   <li><span class="sw" style="background:#fff;border:2px solid #2f9fe0;border-radius:50%;text-align:center;font-size:9px;line-height:9px">✕</span>${esc(OPP_ST.alienated)} (${n('alienated')})</li></ul>
+   <li><span class="sw" style="background:#5bc0f0;border:2px solid #1f7fbf"></span>Holds a share now (${n('held')}): <b>${fmtM2(xs.filter(x=>x.status==='held').reduce((a,x)=>a+(x.area_m2_total||0),0))}</b></li>
+   <li><span class="sw" style="background:#5bc0f0;border:2px dashed #1f7fbf"></span>Before the court now (${n('court')})</li>
+   <li><span class="sw" style="background:#8fd0f5;border:2px dotted #5aa9d6"></span><span title="Still in a direct ancestor’s name, or not yet traced. The area includes the land before the court.">Possible succession (${n('inline')}): about <b>${fmtM2(xs.filter(x=>x.status==='inline'||x.status==='court').reduce((a,x)=>a+(x.area_m2_total||0),0))}</b></span></li>
+   <li><span class="sw" style="background:#dff3ff;border:1px dotted #5aa9d6"></span><span title="Only if a brother’s or sister’s line died without children">Remote possibility (${n('remote')})</span></li>
+   <li><span class="sw" style="background:#fff;border:2px solid #2f9fe0;border-radius:50%;text-align:center;font-size:9px;line-height:9px">✕</span>Sold or no longer Māori land (${n('alienated')})</li></ul>
    ${nomap.length?`<div class="nomap">Not placed on the map: ${nomap.map(x=>`<button onclick="oppDetail(${JSON.stringify(x.block)})">${esc(x.block)}</button>`).join(', ')}</div>`:''}
-   <label class="nomap" style="display:block"><input type="checkbox" ${whOn?'checked':''} onchange="toggleWhanau(this.checked)"> <span class="sw" style="background:#b9a3ff;border:2px dashed #9c7dff"></span>Show wider whānau on current titles (other branches)</label><div class="nomap">Areas are Hannah’s proportional share (shares ÷ total × block area); possible figures are indicative. Dashed pins are approximate locations. Holdings checked on Pātaka Whenua, 17 Dec 2026. <button onclick="setTab('tupuna');setTupView('lines')">Full list</button></div>`;
+   <label class="nomap" style="display:block"><input type="checkbox" ${whOn?'checked':''} onchange="toggleWhanau(this.checked)"> <span class="sw" style="background:#b9a3ff;border:2px dashed #9c7dff"></span>Also show wider whānau on current titles</label><div class="nomap">Areas are her share of each block (shares ÷ total shares × block area). Possible figures are indicative. Dashed pins are approximate. Checked on Pātaka Whenua, 17 Dec 2026. <button onclick="setTab('tupuna');setTupView('lines')">See the full list</button></div>`;
   lg.hidden=false;
   if(fit&&bounds.length){ let b=bounds[0]; bounds.slice(1).forEach(x=>b.extend(x)); map.fitBounds(b.pad(.15),{maxZoom:14}); } }
 
@@ -534,7 +604,7 @@ async function drawWhanau(){ whLayer.clearLayers(); if(!whCfg) whCfg=await fetch
     for(const id of x.block_ids||[]){ const f=await findBlock(id); if(!f) continue; L.geoJSON(f,{style:{color:'#d9ccff',weight:2.5,dashArray:'4 4',fillColor:'#b9a3ff',fillOpacity:.35}}).bindPopup(pop,{maxWidth:340}).bindTooltip(`<b>${esc(x.block)}</b><br>Wider whānau on title`,{className:'blabel',sticky:true}).addTo(whLayer); const ix=blockById.get(String(id)); if(ix) L.circleMarker([ix.lat,ix.lng],{radius:6,color:'#fff',weight:2,fillColor:'#9c7dff',fillOpacity:1,pane:'markerPane'}).bindPopup(pop,{maxWidth:340}).bindTooltip(`<b>${esc(x.block)}</b><br>Wider whānau on title`,{className:'blabel'}).addTo(whLayer); } } }
 window.toggleWhanau=async function(on){ whOn=on; const cb=document.querySelector('#oppLegend input[type=checkbox]'); if(cb) cb.checked=on; if(on){ whLayer.addTo(map); await drawWhanau(); } else map.removeLayer(whLayer); };
 window.oppDetail=function(block){ const x=oppEntries().find(e=>e.block===block); if(x) L.popup({maxWidth:340}).setLatLng(map.getCenter()).setContent(oppPopup(x)).openOn(map); };
-document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.target.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); map.removeLayer(whLayer); whOn=false; document.getElementById('oppLegend').hidden=true; } };
+document.getElementById('bmOpp').onclick=e=>{ oppOn=!oppOn; e.currentTarget.classList.toggle('on',oppOn); if(oppOn){ oppLayer.addTo(map); drawOpp(true); } else { map.removeLayer(oppLayer); map.removeLayer(whLayer); whOn=false; document.getElementById('oppLegend').hidden=true; } };
 // Live LINZ title search for a mapped polygon (public LINZ ArcGIS services; no owner names)
 const TS_PP='https://services.arcgis.com/xdsHIIxuCWByZiCB/ArcGIS/rest/services/LINZ_NZ_Primary_Parcels/FeatureServer/0/query';
 const TS_PT='https://services.arcgis.com/xdsHIIxuCWByZiCB/arcgis/rest/services/LINZ_NZ_Property_Titles/FeatureServer/0/query';
@@ -565,7 +635,7 @@ async function drawCrown(){ if(crownLayer.getLayers().length) return; crownData=
     if(p.administered_under==='Crown Forest Assets Act') h+=`<div style="margin-top:4px">Crown forest land: licence rentals are held by the Crown Forestry Rental Trust until ownership is settled.</div>`;
     h+=tsButton(f); h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries indicative. Source: Toitū Te Whenua LINZ, LDS layer 53358, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
     l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>LINZ Managed Crown Property</b><br>${esc(p.administered_under)} · ${esc(p.area_ha+' ha')}`,{className:'blabel',sticky:true});}}).addTo(crownLayer); }
-document.getElementById('bmCrown').onclick=async e=>{ crownOn=!crownOn; e.target.classList.toggle('on',crownOn); if(crownOn){ crownLayer.addTo(map); await drawCrown(); } else map.removeLayer(crownLayer); };
+document.getElementById('bmCrown').onclick=async e=>{ const b=e.currentTarget; crownOn=!crownOn; b.classList.toggle('on',crownOn); if(crownOn){ crownLayer.addTo(map); b.classList.add('busy'); await drawCrown(); b.classList.remove('busy'); } else map.removeLayer(crownLayer); };
 window.crownLayer=crownLayer;
 // Protected Areas [DOC] — DOC Public Conservation Land, snapshot 17 Dec 2026
 const docLayer=L.layerGroup(); let docOn=false;
@@ -578,14 +648,28 @@ async function drawDoc(){ if(docLayer.getLayers().length) return; const d=await 
     if(p.near_whanau_blocks&&p.near_whanau_blocks.length) h+=`<div style="margin-top:4px">Within 500 m of remaining Māori land in: <b>${esc(p.near_whanau_blocks.join(', '))}</b> (proximity only, not proof of former title).</div>`;
     h+=tsButton(f); h+=`<div style="margin-top:4px;color:#666;font-size:11px">Boundaries simplified (about 30 m). Crown Copyright: Department of Conservation Te Papa Atawhai, CC BY 4.0. Retrieved 17 Dec 2026.</div>`;
     l.bindPopup(h,{maxWidth:340}).bindTooltip(`<b>${esc(p.Name||'Protected area')}</b><br>${esc(DOC_TYPE[p.Type]||p.Type||'')}`,{className:'blabel',sticky:true});}}).addTo(docLayer); }
-document.getElementById('bmDoc').onclick=async e=>{ docOn=!docOn; e.target.classList.toggle('on',docOn); if(docOn){ docLayer.addTo(map); await drawDoc(); } else map.removeLayer(docLayer); };
+document.getElementById('bmDoc').onclick=async e=>{ const b=e.currentTarget; docOn=!docOn; b.classList.toggle('on',docOn); if(docOn){ docLayer.addTo(map); b.classList.add('busy'); await drawDoc(); b.classList.remove('busy'); } else map.removeLayer(docLayer); };
 window.docLayer=docLayer;
 window.showOppOnMap=function(){ if(!oppOn) document.getElementById('bmOpp').click(); else drawOpp(true); };
 
 function toggleBm(b){['bmLight','bmSat'].forEach(id=>document.getElementById(id).classList.toggle('on',document.getElementById(id)===b))}
 
 const cluster = L.markerClusterGroup({maxClusterRadius:38, disableClusteringAtZoom:11, showCoverageOnHover:false, spiderfyOnMaxZoom:true});
-map.addLayer(cluster);
+map.addLayer(cluster); window._interestOn=true;
+// ---- map layers card ----
+(function(){ const card=document.getElementById('layers'), head=document.getElementById('layersHead');
+  const setOpen=o=>{ card.classList.toggle('closed',!o); head.setAttribute('aria-expanded',o); };
+  if(window.matchMedia('(max-width:760px)').matches) setOpen(false);
+  head.onclick=()=>setOpen(card.classList.contains('closed'));
+  document.getElementById('bmInterest').onclick=e=>{ window._interestOn=!window._interestOn; e.currentTarget.classList.toggle('on',window._interestOn); drawInterestBlocks(); };
+  let maraeOn=true; document.getElementById('bmMarae').onclick=e=>{ maraeOn=!maraeOn; e.currentTarget.classList.toggle('on',maraeOn); if(maraeOn) map.addLayer(cluster); else map.removeLayer(cluster); };
+  new MutationObserver(()=>card.querySelectorAll('.lrow').forEach(b=>{ const v=String(b.classList.contains('on')); if(b.getAttribute('aria-pressed')!==v) b.setAttribute('aria-pressed',v); })).observe(card,{subtree:true,attributes:true,attributeFilter:['class']});
+  const hb=document.getElementById('helpBtn'), help=document.getElementById('help');
+  const setHelp=o=>{ help.hidden=!o; hb.setAttribute('aria-expanded',o); };
+  let seen=false; try{ seen=localStorage.getItem('wrd.help.seen')==='1'; }catch{}
+  if(!seen && !window.matchMedia('(max-width:760px)').matches) setHelp(true);
+  hb.onclick=()=>{ setHelp(help.hidden); try{ localStorage.setItem('wrd.help.seen','1'); }catch{} };
+})();
 const dotStyle  = {radius:6, color:'#fff', weight:1.5, fillColor:'#b4432b', fillOpacity:.95};
 const dotActive = {radius:9, color:'#d9a21b', weight:3, fillColor:'#b4432b', fillOpacity:1};
 const dotTupuna = {radius:8, color:'#d9a21b', weight:3, fillColor:'#d9a21b', fillOpacity:.9};
@@ -611,7 +695,7 @@ async function init(){
     const [iwiJ, regJ, marae, tupJ, srcJ, clmJ, aliJ, docJ] = await Promise.all([
       fetch('data/iwi.json').then(r=>r.json()).catch(()=>[]),
       fetch('data/regions.json').then(r=>r.json()).catch(()=>({})),
-      fetchAll(MARAE_URL,{where:'1=1', outFields:'*', outSR:4326}),
+      fetchAll(MARAE_URL,{where:'1=1', outFields:'*', outSR:4326}).catch(e=>{ window._maraeErr=e.message; return []; }),
       fetch('data/tupuna.json').then(r=>r.json()).catch(()=>[]),
       fetch('data/sources.json').then(r=>r.json()).catch(()=>[]),
       fetch('data/claims.json').then(r=>r.json()).catch(()=>[]),
@@ -640,9 +724,11 @@ async function init(){
     });
     buildNameIndex(); indexClaims(); buildFilters(); render(); renderTupuna(); renderSources();
     document.getElementById('loading').classList.add('hide');
+    if(window._maraeErr){ const c=document.getElementById('count'); if(c) c.textContent='Marae did not load from Te Puni Kōkiri ('+window._maraeErr+'). Everything else works. Reload to try again.'; }
+    applyHash();
     loadBlockIndex().then(()=>drawInterestBlocks());
   }catch(err){
-    document.getElementById('loading').innerHTML = `<div class="errbox"><strong>The marae layer didn't load.</strong><br>${esc(err.message)}. Te Puni Kōkiri's ArcGIS service may be briefly unavailable.<br><button onclick="location.reload()">Try again</button></div>`;
+    document.getElementById('loading').innerHTML = `<div class="errbox"><strong>The database didn't load.</strong><br>${esc(err.message)}. Check your connection.<br><button onclick="location.reload()">Try again</button></div>`;
   }
 }
 function matchIwi(name){
@@ -994,7 +1080,7 @@ const GH_KEY='wrd.gh.v1'; let gh=null; const shas={}; let dirty=new Set(); let s
 function ghDefaults(){ const h=location.hostname, seg=location.pathname.split('/').filter(Boolean)[0]||''; const owner=h.endsWith('.github.io')?h.split('.')[0]:''; return {owner,repo:seg,branch:'main',token:'',autosave:true}; }
 function loadGh(){ try{ gh=JSON.parse(localStorage.getItem(GH_KEY)||'null'); }catch{ gh=null; } if(!gh) gh=ghDefaults(); }
 function ghOk(){ return gh&&gh.owner&&gh.repo&&gh.token; }
-function setSync(cls,text){ const el=document.getElementById('syncSt'); if(el){ el.className='st '+cls; el.textContent=text; } document.getElementById('syncSave').style.display = ghOk()?'':'none'; }
+function setSync(cls,text){ const el=document.getElementById('syncSt'); if(el){ el.className='st '+cls; el.textContent=text; } document.getElementById('syncSave').style.display = ghOk()?'':'none'; if(ghOk()&&!window._toolsOpened){ window._toolsOpened=true; document.querySelectorAll('details.tools').forEach(d=>d.open=true); } }
 async function ghApi(path, opts={}){ const r=await fetch(`https://api.github.com/repos/${gh.owner}/${gh.repo}/${path}`,{...opts,headers:{'Authorization':`Bearer ${gh.token}`,'Accept':'application/vnd.github+json','Content-Type':'application/json',...(opts.headers||{})}}); if(!r.ok){ const t=await r.text(); throw new Error(`${r.status} ${t.slice(0,140)}`); } return r.json(); }
 const b64e=str=>btoa(unescape(encodeURIComponent(str))), b64d=str=>decodeURIComponent(escape(atob(str.replace(/\n/g,''))));
 async function ghRead(file){ const j=await ghApi(`contents/docs/data/${file}?ref=${encodeURIComponent(gh.branch)}&t=${Date.now()}`); shas[file]=j.sha; if(j.content){ return JSON.parse(b64d(j.content)); } const blob=await ghApi(`git/blobs/${j.sha}`); return JSON.parse(b64d(blob.content)); }
@@ -1158,7 +1244,7 @@ function interestBlocks(){ const M=new Map(); const get=id=>{ id=String(id); if(
   documents.forEach(d=>(d.block_ids||[]).forEach(id=>{ const e=get(id); e.docs.push(d); (d.names||[]).forEach(n=>{ if(n.tupuna_id) e.tupuna.add(n.tupuna_id); }); }));
   return M; }
 let intGen=0, intTimer=null;
-async function drawInterestBlocks(){ const gen=++intGen; interestLayer.clearLayers(); if(tab==='tupuna'&&activeTupuna().length) return; const M=interestBlocks(); if(!M.size) return; await loadBlockIndex(); if(gen!==intGen) return; const z=map.getZoom(); const vb=map.getBounds().pad(.3);
+async function drawInterestBlocks(){ const gen=++intGen; interestLayer.clearLayers(); if(!window._interestOn) return; if(tab==='tupuna'&&activeTupuna().length) return; const M=interestBlocks(); if(!M.size) return; await loadBlockIndex(); if(gen!==intGen) return; const z=map.getZoom(); const vb=map.getBounds().pad(.3);
   for(const [id,info] of M){ const ix=blockById.get(id); if(!ix) continue; const hasT=info.tupuna.size>0;
     const names=[...info.tupuna].map(x=>tupunaById(x)).filter(Boolean).map(shortName); const tip=`<b>${esc(ix.name)}</b>${names.length?'<span class="tnames">'+esc(names.join(', '))+'</span>':''}<span style="color:var(--mist);display:block">${info.docs.length} court record${info.docs.length===1?'':'s'}${hasT?'':' — no tupuna attributed yet'}</span>`;
     const m=L.circleMarker([ix.lat,ix.lng],{radius:6,color:'#1b2426',weight:1.5,fillColor:'#d9a21b',fillOpacity:hasT?1:.55,className:'intdot'}); m._intDot=true; m._fo=hasT?1:.55; m.bindTooltip(tip,{className:'tlabel twrap',direction:'auto',offset:[0,-6]}); m.on('click',()=>selectBlock({id})); m.addTo(interestLayer);
@@ -1262,13 +1348,19 @@ window.saveNewDoc=function(e,blockId){ e.preventDefault(); const fd=new FormData
   documents.push(d); saveDocs(`added record ${id}: ${title}`); e.target.parentNode.innerHTML=''; if(blockId) selectBlock({id:blockId}); else renderRecords(); drawInterestBlocks(); toast('Record added'); return false; };
 // ---- Records tab ----
 const openFolders=new Set();
+const recNorm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(); const recHay=new WeakMap();
+function recMatch(d,words){ let h=recHay.get(d); if(h===undefined){ h=recNorm([d.doc_no,d.title,d.folder,(d.blocks_recorded||[]).join(' '),d.type_label,d.minute_book,d.judge,d.record_date,d.summary,(d.names||[]).map(n=>n.name).join(' ')].join(' ')); recHay.set(d,h); } return words.every(w=>h.includes(w)); }
+(function(){ const q=document.getElementById('recQ'); let tm; q.addEventListener('input',()=>{ clearTimeout(tm); tm=setTimeout(renderRecords,220); }); })();
 function renderRecords(){ const body=document.getElementById('recordsBody'); if(!body) return; if(!documents.length){ body.innerHTML='<div class="empty"><strong>No court records indexed.</strong>Add one with the button above, or run build_documents.py against the Drive manifest.</div>'; return; }
-  const groups=new Map(); [...documents].sort(docSort).forEach(d=>{ const k=d.folder||'Unfiled'; (groups.get(k)||groups.set(k,[]).get(k)).push(d); });
+  const qEl=document.getElementById('recQ'); const words=recNorm(qEl?qEl.value:'').split(/\s+/).filter(w=>w.length>1); const searching=words.length>0;
+  const found=searching?documents.filter(d=>recMatch(d,words)):documents; window._recList=searching?found:null; const sorted=[...found].sort(docSort); const shown=searching?sorted.slice(0,250):sorted;
+  if(searching&&!found.length){ body.innerHTML=`<div class="empty"><strong>No records match “${esc(qEl.value)}”.</strong>Try a block name such as Omaunu, a surname, or a document number.</div>`; return; }
+  const groups=new Map(); shown.forEach(d=>{ const k=d.folder||'Unfiled'; (groups.get(k)||groups.set(k,[]).get(k)).push(d); });
   const st=s=>documents.filter(d=>(d.status||'indexed')===s).length; const attributed=documents.reduce((a,d)=>a+(d.names||[]).filter(n=>n.tupuna_id).length,0);
-  body.innerHTML=`<div class="treebar"><span>${documents.length} records · ${st('transcribed')} transcribed, ${st('partly transcribed')} partly, ${st('indexed')} indexed only · ${attributed} names attributed</span><span><button onclick="documents.forEach(d=>openFolders.add(d.folder||'Unfiled'));renderRecords()">expand all</button> · <button onclick="openFolders.clear();renderRecords()">collapse all</button></span></div>`
-    +[...groups].map(([k,ds])=>{ const open=openFolders.has(k); const bset=new Set(ds.flatMap(d=>(d.block_ids||[]).map(String))); const tset=new Set(ds.flatMap(d=>(d.names||[]).filter(n=>n.tupuna_id).map(n=>n.tupuna_id)));
+  body.innerHTML=`<div class="treebar"><span>${searching?`${found.length.toLocaleString('en-NZ')} of ${documents.length.toLocaleString('en-NZ')} records match${found.length>250?'. Showing the first 250':''}. <button onclick="exportDocsCsv(window._recList)">Download these as CSV</button>`:`${documents.length.toLocaleString('en-NZ')} records: ${st('transcribed')} transcribed in full, ${st('indexed')+st('partly transcribed')} indexed only. ${attributed.toLocaleString('en-NZ')} names matched to tupuna.`}</span><span><button onclick="documents.forEach(d=>openFolders.add(d.folder||'Unfiled'));renderRecords()">expand all</button> · <button onclick="openFolders.clear();renderRecords()">collapse all</button></span></div>`
+    +[...groups].map(([k,ds])=>{ const open=searching||openFolders.has(k); const bset=new Set(ds.flatMap(d=>(d.block_ids||[]).map(String))); const tset=new Set(ds.flatMap(d=>(d.names||[]).filter(n=>n.tupuna_id).map(n=>n.tupuna_id)));
       return `<div class="wgroup rgroup ${open?'open':''}"><div class="ghead" onclick="openFolders.${open?'delete':'add'}('${esc(k)}');renderRecords()"><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 6l6 6-6 6"/></svg><span class="gname">${esc(k)}</span><span class="gmeta">${ds.length} record${ds.length===1?'':'s'} · ${bset.size} block${bset.size===1?'':'s'} · ${tset.size} tupuna</span></div><div class="gbody">${ds.map(d=>docRow(d)).join('')}</div></div>`; }).join(''); }
-window.exportDocsCsv=function(){ const cols=['document_id','doc_no','type','type_label','folder','title','blocks_recorded','block_ids','record_date','effective_date','court','judge','minute_book','pages','url','source_id','status','summary','notes']; download('Document.csv', csvRows(cols, documents.map(d=>cols.map(k=>Array.isArray(d[k])?d[k].join('; '):d[k]))), 'text/csv');
+window.exportDocsCsv=function(list){ const cols=['document_id','doc_no','type','type_label','folder','title','blocks_recorded','block_ids','record_date','effective_date','court','judge','minute_book','pages','url','source_id','status','summary','notes']; download('court-records.csv', csvRows(cols, (Array.isArray(list)&&list.length?list:documents).map(d=>cols.map(k=>Array.isArray(d[k])?d[k].join('; '):d[k]))), 'text/csv');
   const ncols=['document_id','name','role','sex','age','shares','tupuna_id','confidence','note']; setTimeout(()=>download('Document_Name.csv', csvRows(ncols, documents.flatMap(d=>(d.names||[]).map(n=>ncols.map(k=>k==='document_id'?d.document_id:n[k])))), 'text/csv'),300); };
 
 // ================= whakapapa layer =================
@@ -1284,7 +1376,7 @@ function saveStore(msg){ try{ const prev=localStorage.getItem(STORE); if(prev) l
 function nextId(prefix, arr, key){ const w=prefix==='C'?4:3; let n=1; const has=new Set(arr.map(x=>x[key])); while(has.has(prefix+String(n).padStart(w,'0'))) n++; return prefix+String(n).padStart(w,'0'); }
 function allLinks(){ return tupuna.flatMap(t=>t.links.map(l=>({...l,_t:t}))); }
 
-window.setTab=function(t){ tab=t; document.getElementById('panel').dataset.tab=t; ['marae','tupuna','records','sources'].forEach(k=>document.getElementById('tab'+k[0].toUpperCase()+k.slice(1)).classList.toggle('on',t===k)); if(t==='sources') renderSources(); if(t==='records') renderRecords();
+window.setTab=function(t){ const hp=document.getElementById('help'); if(hp&&!hp.hidden){ hp.hidden=true; document.getElementById('helpBtn').setAttribute('aria-expanded','false'); try{ localStorage.setItem('wrd.help.seen','1'); }catch{} } tab=t; document.getElementById('panel').dataset.tab=t; ['marae','tupuna','records','sources','export'].forEach(k=>document.getElementById('tab'+k[0].toUpperCase()+k.slice(1)).classList.toggle('on',t===k)); if(t==='sources') renderSources(); if(t==='records') renderRecords(); if(t==='export') renderExport(); try{ history.replaceState(null,'','#'+t); }catch{}
   if(t==='tupuna'){ closeDetail(); if(selectedTupuna&&!document.querySelector('#tupunaBody .tdetail')) renderTupuna(); drawTupuna(); } else { tupunaLayer.clearLayers(); tupunaMaraeLayer.clearLayers(); roheLayer.clearLayers(); render(); drawCollectedBlocks(); drawInterestBlocks(); } };
 
 // ---- matching links to map features ----
@@ -1635,7 +1727,87 @@ window.quickLink=function(e,fid){ e.preventDefault(); const fd=new FormData(e.ta
   saveStore(`linked ${shortName(t)} → ${f.p.Name}`); renderTupunaHere(f); return false; };
 
 // ---- import / export ----
-function download(name, text, type){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click(); URL.revokeObjectURL(a.href); }
+// ---------- export tab ----------
+function xDone(name){ const m=document.getElementById('xmsg'); if(m) m.textContent='Saved '+name+' to your downloads.'; }
+function xFail(what){ const m=document.getElementById('xmsg'); if(m) m.textContent=what+' could not be loaded. Check your connection and try again.'; }
+const xSlug=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const xToday=()=>new Date().toLocaleDateString('en-NZ',{day:'numeric',month:'short',year:'numeric'});
+const xSrc=id=>{ const x=sources.find(s=>s.source_id===id); return x?x.name:(id||''); };
+function renderExport(){ const body=document.getElementById('exportBody'); if(!body) return;
+  const row=(t,d,acts)=>`<div class="xrow"><div><b>${t}</b><span class="xd">${d}</span></div><div class="xact">${acts}</div></div>`;
+  const B=(fn,label)=>`<button onclick="${fn}">${label}</button>`;
+  const A=(href,name,label)=>`<a href="${href}" download="${name}" onclick="xDone('${name}')">${label}</a>`;
+  const opts=[...tupuna].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${esc(t.tupuna_id)}"${directCfg&&t.tupuna_id===directCfg.subject?' selected':''}>${esc(t.name)}${t.died?` (d. ${esc(String(t.died).slice(0,4))})`:''}</option>`).join('');
+  const who=directCfg?esc(directCfg.subject_label.split(' ')[0]):'Subject';
+  body.innerHTML=`<h3>For a succession</h3>`
+   + row(`${who}’s land and possible successions`,'Every block: who is on the title, her share in m², how it came down, what to do next and the court documents.', B('exportSuccession()','CSV')+B('printSuccession()','Print'))
+   + row('Evidence for one tupuna',`Every court record that names them, every dated event and every name they were recorded under.<select id="exTup" aria-label="Choose a tupuna">${opts}</select>`, B('exportEvidence()','CSV'))
+   + row(`${who}’s whakapapa`,'Her direct line, generation by generation.', B('exportDirectLine()','CSV'))
+   + `<h3>For a claim or settlement</h3>`
+   + row('Land at title and land left','Twelve Whangaroa blocks: acres at title, hectares still Māori land, and how each was lost.', A('data/land_loss/whangaroa_blocks.csv','land-at-title-and-today.csv','CSV'))
+   + row('How the land was lost','Each purchase, sale, taking and conversion from the 1830s to 1993, with its source.', A('data/land_loss/loss_events.csv','land-loss-events.csv','CSV'))
+   + row('How one share shrank','Te Pupuke J and Paihia 1D1E, succession by succession, down to today.', A('data/land_loss/fractionation.csv','share-fractionation.csv','CSV'))
+   + row('Crown land near whānau blocks','LINZ parcels and titles inside each Crown property, including the Crown forest licence.', B('exportCrownTitles()','CSV'))
+   + row('Wai 1040 claims that touch the whānau','Claim number, claimant, who it represents and why it matters here.', B('exportWaiClaims()','CSV'))
+   + `<h3>For research</h3>`
+   + row('All tupuna',`${tupuna.length} people. Five files: people, places, names, events and research notes.`, B('exportCsv()','CSV'))
+   + row('All court records',`${documents.length.toLocaleString('en-NZ')} Māori Land Court records: document number, date, block, minute book and summary. To export a search, use the Records tab.`, B('exportDocsCsv()','CSV'))
+   + row('Open questions',`${discrepancies.length} places where the records disagree, with the working answer for each.`, B('exportQuestions()','CSV'))
+   + row('Sources and licences','Every source, its licence and the date it was retrieved.', B('exportSources()','CSV'))
+   + `<h3>Map data</h3>`
+   + row(`${who}’s land`,'Block boundaries with status, holder and share. Opens in QGIS, ArcGIS or Google Earth.', B('exportLandGeojson()','GeoJSON'))
+   + row('LINZ Managed Crown Property','384 Crown properties in Te Tai Tokerau, as at 17 Dec 2026.', A('data/crown_property/linz_managed_crown_property.geojson','linz-managed-crown-property-taitokerau.geojson','GeoJSON'))
+   + row('Protected Areas [DOC]','978 conservation areas, reserves and marginal strips in Te Tai Tokerau, as at 17 Dec 2026.', A('data/crown_property/doc_protected_areas.geojson','doc-protected-areas-taitokerau.geojson','GeoJSON'))
+   + `<div class="xcite"><b>How to cite.</b> Whakapapa research database, Hongi Hika, Tangata and Taniora whānau of Whangaroa, ged-i.github.io/whakapapa-research-database, as at ${xToday()}. Cite court records by their Māori Land Court document number. This is a research record, not legal advice: the Māori Land Court decides who succeeds. <a href="https://github.com/ged-i/whakapapa-research-database/tree/main/docs/data#readme" target="_blank" rel="noopener">What each data file holds, and what is still missing</a></div>`;
+}
+function xLandRows(){ const rows=directCfg.land.map(x=>{ const a=x.area||[]; return [x.block, directCfg.statuses[x.status]||x.status, lineOf(x.line).label, x.holder||'', x.hannah_share||'', x.area_m2_total??'', a.map(r=>r.area_ha).filter(v=>v!=null).join('; '), a.map(r=>r.total_shares).filter(v=>v!=null).join('; '), x.path||'', x.status==='alienated'?'':(x.opportunity||''), x.event||'', x.docs||'', x.source||'']; });
+  try{ unassessedLand(directLine()).forEach(u=>rows.push([u.block,directCfg.statuses.unassessed,'',u.names.join('; '),'','','','','','Not yet assessed: check the records that name these tupuna.','','',''])); }catch{}
+  return rows; }
+window.exportSuccession=function(){ if(!directCfg) return xFail('The land list');
+  const cols=['block','status','line','on_the_title','hannah_shares','hannah_area_m2','block_area_ha','total_shares','how_it_came_down','next_step','what_happened','mlc_documents','source'];
+  download(xSlug(directCfg.subject_label)+'-land-and-successions.csv', csvRows(cols,xLandRows()),'text/csv'); };
+window.printSuccession=function(){ if(!directCfg) return xFail('The land list');
+  const H={held:'Land held now',court:'Before the Māori Land Court now',inline:'Possible successions',remote:'Remote possibilities',left:'Land that went to another branch of the whānau',alienated:'Land sold or no longer Māori land'};
+  const m2=v=>v!=null?Math.round(v).toLocaleString('en-NZ')+' m²':'';
+  const sec=k=>{ const xs=directCfg.land.filter(x=>x.status===k); if(!xs.length) return ''; const gone=k==='alienated';
+    return `<h2>${H[k]} (${xs.length})</h2><table><thead><tr><th style="width:15%">Block</th><th style="width:17%">On the title</th><th style="width:9%">Share</th><th style="width:27%">How it came down</th><th style="width:22%">${gone?'What happened':'Next step'}</th><th style="width:10%">MLC documents</th></tr></thead><tbody>${xs.map(x=>`<tr><td><b>${esc(x.block)}</b><br><span>${esc(lineOf(x.line).label)}</span></td><td>${esc(x.holder||'')}</td><td>${esc(x.hannah_share||'')}${x.area_m2_total!=null?'<br>'+m2(x.area_m2_total):''}</td><td>${esc(x.path||'')}</td><td>${esc(gone?(x.event||''):(x.opportunity||''))}</td><td>${esc(x.docs||'')}</td></tr>`).join('')}</tbody></table>`; };
+  const heldM2=directCfg.land.filter(x=>x.status==='held').reduce((a,x)=>a+(x.area_m2_total||0),0);
+  const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Land of ${esc(directCfg.subject_label)}: holdings and possible successions</title><style>
+body{font:13px/1.45 Georgia,serif;color:#111;margin:24px auto;max-width:1120px;padding:0 16px}h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:22px 0 6px;break-after:avoid}p{margin:4px 0}.meta{color:#444;font-family:system-ui,sans-serif;font-size:12px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-family:system-ui,sans-serif;font-size:11.5px}th,td{border:1px solid #bbb;padding:5px 6px;vertical-align:top;text-align:left;overflow-wrap:anywhere}th{background:#eee}td span{color:#555}tr{break-inside:avoid}
+.bar{margin:0 0 14px}.bar button{font:14px system-ui,sans-serif;padding:7px 14px;cursor:pointer}@media print{.bar{display:none}body{margin:0;padding:0;max-width:none}}@page{size:A4 landscape;margin:12mm}
+</style></head><body><div class="bar"><button onclick="window.print()">Print or save as PDF</button></div>
+<h1>Land of ${esc(directCfg.subject_label)}</h1><p class="meta">${esc((directCfg.subject_note||'').replace(/^./,c=>c.toUpperCase()))}. Printed ${xToday()}.</p><p class="meta">${esc(directCfg.checked||'')}</p><p class="meta">Her share of the land held now is about ${m2(heldM2)}. ${esc(directCfg.area_note||'')}</p>
+${['held','court','inline','remote','left','alienated'].map(sec).join('')}
+<p class="meta" style="margin-top:18px">${esc(directCfg.disclaimer||'')} Document numbers are Māori Land Court (Pātaka Whenua) document numbers. Source: Whakapapa research database, ged-i.github.io/whakapapa-research-database.</p></body></html>`;
+  const w=window.open(URL.createObjectURL(new Blob([html],{type:'text/html'})),'_blank');
+  if(w){ const m=document.getElementById('xmsg'); if(m) m.textContent='Opened the summary in a new tab. Use its Print button to print or save as PDF.'; } else download(xSlug(directCfg.subject_label)+'-land-summary.html',html,'text/html'); };
+window.exportEvidence=function(){ const t=tupunaById((document.getElementById('exTup')||{}).value); if(!t) return;
+  const cols=['tupuna','kind','date','what','detail','block_or_place','name_as_recorded','role','shares','reference','confidence','source']; const rows=[];
+  documents.forEach(d=>(d.names||[]).forEach(n=>{ if(n.tupuna_id===t.tupuna_id) rows.push([t.name,'Court record',d.record_date||d.effective_date||'',d.type_label||d.type||'',d.title||'',(d.blocks_recorded||[]).join('; '),n.name||'',n.role||'',n.shares||'',['MLC document '+(d.doc_no||d.document_id),d.minute_book].filter(Boolean).join('; '),n.confidence||'',xSrc(d.source_id)]); }));
+  (t.events||[]).forEach(e=>rows.push([t.name,'Event',e.date||'',e.type||'',e.description||'',[e.place_ref,e.place_detail].filter(Boolean).join(', '),'','','',e.note||'',e.confidence||'',xSrc(e.source_id)]));
+  (t.identities||[]).forEach(n=>rows.push([t.name,'Name used',n.date||'','Also recorded as',n.name||'','','','','',n.note||'','',xSrc(n.source_id)]));
+  rows.sort((a,b)=>String(a[2]||'9999').localeCompare(String(b[2]||'9999')));
+  download('evidence-'+xSlug(t.name)+'.csv', csvRows(cols,rows),'text/csv'); };
+window.exportCrownTitles=async function(){ const j=await fetch('data/crown_property/title_searches.json').then(r=>r.json()).catch(()=>null); if(!j) return xFail('The title searches');
+  const cols=['crown_property_id','administered_under','purpose','crown_property_ha','parcel','parcel_ha_inside','titles','title_details','gazette_and_statutory_notes','searched','source']; const rows=[];
+  const td=ts=>String(ts||'').split(',').map(t=>t.trim()).filter(Boolean).map(t=>j.titles[t]?`${t}: ${j.titles[t].type}, issued ${j.titles[t].issued}. ${j.titles[t].estate}`:'').filter(Boolean).join(' | ');
+  j.crown_properties.forEach(c=>(c.parcels.length?c.parcels:[{}]).forEach(p=>rows.push([c.napalis_id,c.administered_under,c.purpose,c.area_ha,p.appellation||p.intent||'',p.area_ha_inside??'',p.titles||'',td(p.titles),p.statutory_actions||'',j.run,'LINZ Data Service: NZ Primary Parcels and NZ Property Titles, CC BY 4.0'])));
+  download('crown-land-titles.csv', csvRows(cols,rows),'text/csv'); };
+window.exportWaiClaims=async function(){ const j=await fetch('data/wai1040_claims.json').then(r=>r.json()).catch(()=>null); if(!j) return xFail('The claims list');
+  const cols=['wai','roi','date','claimant','representing','concerning','status','tier','why']; download('wai-1040-claims.csv', csvRows(['wai_number','record_of_inquiry','date','claimant','representing','concerning','status','closeness','why_it_matters'], j.map(c=>cols.map(k=>c[k]))),'text/csv'); };
+window.exportQuestions=function(){ const cols=['disc_id','tupuna_id','title','side_a','side_b','hypothesis','status','note','opened'];
+  download('open-questions.csv', csvRows(['id','tupuna','question','record_a','record_b','working_answer','status','note','opened'], discrepancies.map(x=>cols.map(k=>k==='tupuna_id'?((tupunaById(x.tupuna_id)||{}).name||x.tupuna_id||''):x[k]))),'text/csv'); };
+window.exportSources=function(){ const cols=['source_id','name','type','url','licence','retrieved','weight_note']; download('sources-and-licences.csv', csvRows(['id','name','type','url','licence','retrieved','how_to_weigh_it'], sources.map(x=>cols.map(k=>x[k]))),'text/csv'); };
+window.exportLandGeojson=async function(){ if(!directCfg) return xFail('The land list'); const m=document.getElementById('xmsg'); if(m) m.textContent='Building the map file…'; const feats=[];
+  for(const x of directCfg.land){ const props={block:x.block,status:directCfg.statuses[x.status]||x.status,line:lineOf(x.line).label,on_the_title:x.holder||'',hannah_shares:x.hannah_share||'',hannah_area_m2:x.area_m2_total??null,mlc_documents:x.docs||'',source:x.source||''};
+    for(const id of x.block_ids||[]){ const f=await findBlock(id).catch(()=>null); if(f) feats.push({type:'Feature',geometry:f.geometry,properties:{...props,mlc_block_id:id,mlc_block_name:f.properties.name||''}}); }
+    if(!(x.block_ids||[]).length&&x.point) feats.push({type:'Feature',geometry:{type:'Point',coordinates:[x.point[1],x.point[0]]},properties:{...props,approximate_location:true}}); }
+  download(xSlug(directCfg.subject_label)+'-land.geojson', JSON.stringify({type:'FeatureCollection',name:directCfg.subject_label+' land',source:'Whakapapa research database; block boundaries from the Māori Land Court spatial dataset (May 2017), CC BY 4.0',as_at:xToday(),features:feats}),'application/geo+json'); };
+function applyHash(){ const h=(location.hash||'').slice(1).toLowerCase(); if(!h||h==='marae') return;
+  if(['tupuna','records','sources','export'].includes(h)) setTab(h);
+  else if(h==='land'){ setTab('tupuna'); if(window.setTupView) setTupView('lines'); if(window.showOppOnMap) showOppOnMap(); try{ history.replaceState(null,'','#land'); }catch{} } }
+function download(name, text, type){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([text],{type})); a.download=name; a.click(); URL.revokeObjectURL(a.href); if(tab==='export') xDone(name); }
 window.exportJson=function(){ download('tupuna.json', JSON.stringify(tupuna,null,1), 'application/json'); };
 window.importJson=function(inp){ const file=inp.files[0]; if(!file) return; file.text().then(txt=>{ try{ const j=JSON.parse(txt); if(!Array.isArray(j)) throw 0; if(tupuna.length && !confirm('Replace the tupuna currently in this browser with the imported file?')) return; tupuna=normalizeTupuna(j); saveStore(); backToTupuna(); }catch{ alert('That file isn\'t a tupuna JSON export.'); } }); inp.value=''; };
 function csvRows(header, rows){ const q=v=>`"${String(v??'').replace(/"/g,'""')}"`; return '\ufeff'+[header.join(','),...rows.map(r=>r.map(q).join(','))].join('\n'); }
