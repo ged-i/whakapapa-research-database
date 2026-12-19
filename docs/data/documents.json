@@ -150332,5 +150332,797 @@
   "names": [],
   "notes": "WEAK LINK. Downloaded from Pātaka Whenua on 16 Dec 2026 because an owner of this block, \"Peti Kingi; Wiremu Matiu\", shares a name with one of our tupuna or their aliases. No other evidence connects this block to our whānau, and it may well be a different person. District confirmed Taitokerau (Pātaka Whenua index). Treat as unverified until the record is read and the owner identified.",
   "link_strength": "weak — single common-name match: an owner of this block is recorded as \"Wiremu Matiu\". Not confirmed to be our tupuna; probably a different person."
+ },
+ {
+  "document_id": "DOC-ws20261220-01",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Okura",
+  "title": "Okura No. 2 — confirmed link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Okura No. 2"
+  ],
+  "block_ids": [],
+  "record_date": "1876-10-09",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Okura No. 2 (also: Okura; includes an 18.2-acre part of Okura titled in 1866). Pātaka Whenua block ID: none – no current Māori land block (Pātaka block search 20 Dec 2026); historic record sheet Document 535990 'Okura' (not opened). District: Taitokerau – Whangaroa (Totara North, Whangaroa Harbour). Area: 544 acres in the 1876 hearing (Harris); 491 acres in the 1877 Gazette schedule. Status today: Alienated – no longer Māori land. 216 acres were bought by the Crown and declared Crown land in 1881; Paora Ururoa and Paora Putete Heke applied to partition the rest in 1894; a 1901 'confirmation of alienation, Okura' is cited in the Papa Hapū report. How Hāre Hongi Hika's own share left is not yet traced. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika (1876 memorial, first-named owner); 'Hongi Hika' in the 1876 claim notice. Hapū: Ngāpuhi – the court heard the land as Hongi Hika's by conquest; Hongi's people called Kangaahi in evidence (database: Tahaawai / Ngāti Tupango). Where the name appears: Native Land Court, Waipuna, 5–9 Oct 1876, memorial of ownership (Northern MB 2, pp 248–55). 1866: an 18.2-acre part of Okura passed the court on 26 Jan 1866 with title to Wiremu Naihi, Hare Hongi Hika, Paora Ururoa, Ruinga Tapu and Hone Haki (Northern MB 1). Water frontage: HARBOUR FRONTAGE – Whangaroa Harbour. Harris describes plan ML 3467A: 'The harbour is the eastern boundary', with Okura Bay to the south between the Totara North jetty and Hopekako. Established from the report's description of the plan; the plan itself was not viewed. Why this grade: Named first on the memorial; the co-owners (Paora Ururoa, Mita Hape, Toetoe, Hamiora Tuauru, Ruinga Tapu, Wiremu Naihi) are the same group as on the Otangaroa 1, Waihapa and Omaunu 1 titles already in the database, and the evidence was about his father Hongi Hika. Next step: Order the Okura record sheet (Pātaka Document 535990) and the 1894–1901 partition and alienation orders to see what happened to Hāre Hongi Hika's share (he died 1885 – look for a succession order). Sources: Harris et al, Oral and Traditional History Report for Te Rohe o Whangaroa (Wai 1040 #E32), printed pp 204–5 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>; NZ Gazette 1877 No 19 p 211 (owners of Okura) <https://gazette.howison.co.nz/nzg/1877/issue/19/page/211>; NZ Gazette 1881 No 11 p 171 (Okura No 2, part, 216 acres, Crown land) <https://gazette.howison.co.nz/nzg/1881/issue/11/page/171>; NZ Gazette 1894 No 10 p 232 (partition application) <https://gazette.howison.co.nz/nzg/1894/issue/10/page/232>; Auckland Provincial Gazette 1876 No 37 p 368 (claim notice) <https://gazette.howison.co.nz/auckland/1876/issue/37/page/368>; Whangaroa Papa Hapū Final Report 2006, pp 49–50 <https://ged-i.github.io/whakapapa-research-database/reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-02",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Opuhiiti",
+  "title": "Opuhiiti No. 1 — confirmed link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Opuhiiti No. 1"
+  ],
+  "block_ids": [],
+  "record_date": "1876-10-09",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://gazette.howison.co.nz/nzg/1877/issue/19/page/211",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Opuhiiti No. 1 (also: Opuhuti (Papa Hapū report spelling)). Pātaka Whenua block ID: none – no current block or document of this name in Pātaka. District: Taitokerau – Whangaroa (Kaeo / Te Pupuke side of the harbour). Area: 186 acres. Status today: Crown land from 1876 – bought by the Crown at 2s 6d an acre (£23 5s) under the same 1876 deed as Otangaroa No 1; listed as a completed Crown purchase in the 1884 parliamentary return. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika. Hapū: Ngāti Mokokohi claim brought by Hohepa Te Taha 'on behalf of himself, Hongi, Ururoa and Tuoro'. Where the name appears: Native Land Court, Waipuna, Oct 1876, memorial of ownership to Hare Hongi Hika, Paora Ururoa and Hohepa Te Taha (Northern MB 2, pp 258–9). Water frontage: Not confirmed. Hohepa Te Taha's boundary for his Te Totara–Opuhiiti lands ran to the Kaeo stream and down the Te Pupuke stream 'along the sand flat', which suggests land near the head of the harbour, but no plan was seen. Why this grade: Named on the memorial with Paora Ururoa, his constant co-owner in blocks already in the database. Next step: Find the survey plan number (Berghan, Northland Block Research Narratives, #A39) to fix the location and frontage; Turton's deeds for the 1876 Otangaroa No 1 / Opuhiiti deed and its signatures. Sources: Harris et al (Wai 1040 #E32), printed pp 208–9 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>; NZ Gazette 1877 No 19 p 211 <https://gazette.howison.co.nz/nzg/1877/issue/19/page/211>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-03",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Opuhiiti",
+  "title": "Opuhiiti Nos 3, 4 and 5 — confirmed link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Opuhiiti Nos 3, 4 and 5"
+  ],
+  "block_ids": [],
+  "record_date": "1876-10-09",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://gazette.howison.co.nz/nzg/1877/issue/19/page/211",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Opuhiiti Nos 3, 4 and 5 (also: Opuhuti No 3, No 4 (Papa Hapū report)). Pātaka Whenua block ID: none found in Pātaka. District: Taitokerau – Whangaroa. Area: No 3: 1a 3r 8p; No 4: 0a 2r 2p; No 5: 0a 3r 9p. Status today: Not traced. Three very small sections awarded to Hāre Hongi Hika alone in 1876; nothing found on what happened next. No current Māori land of this name. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika (sole owner of each). Hapū: Paora Ururoa told the court the owner of all three pieces 'was Hongi'. Where the name appears: Native Land Court, Waipuna, Oct 1876, a memorial of ownership for each section to Hare Hongi Hika. Water frontage: Not confirmed. Sections this small were usually kāinga, landing or tapu sites; location not established. Why this grade: Sole named owner in the Gazette schedule of the court's orders. Next step: Locate the three sections on the ML plan; search LINZ for Crown grants or certificates of title issued to Hare Hongi Hika for Opuhiiti 3–5; check for a succession after his death in 1885. Sources: Harris et al (Wai 1040 #E32), printed p 209 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>; NZ Gazette 1877 No 19 p 211 (areas and owner) <https://gazette.howison.co.nz/nzg/1877/issue/19/page/211>; Whangaroa Papa Hapū Final Report 2006, p 56 <https://ged-i.github.io/whakapapa-research-database/reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-04",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Ohakiri",
+  "title": "Ohakiri — confirmed link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Ohakiri"
+  ],
+  "block_ids": [],
+  "record_date": "1876-10-09",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Ohakiri (also: Ohakui (Papa Hapū report misreading); Ohakiri is the Māori name of St Paul's Rock above Whangaroa). Pātaka Whenua block ID: none found in Pātaka. District: Taitokerau – Whangaroa. Area: 43 acres. Status today: Sold within days of title in Oct 1876 at 15s an acre (£32 5s, of which £21 had been paid earlier). The purchaser is not named in the report. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika / Hare Hongi. Hapū: Claimed by Wiremu Pirihongo for Paora Ururoa and Hare Hongi only, by conquest (their fathers Ururoa and Hongi). Where the name appears: Native Land Court, Waipuna, Oct 1876, ownership vested in Hare Hongi Hika and Paora Ururoa (Northern MB 2, pp 261–2); deed of transfer three days later (Northern MB 3, p 21). Water frontage: Not confirmed. If the block is at St Paul's Rock it overlooks Whangaroa Harbour, but no plan was seen. Why this grade: One of only two owners, with Paora Ururoa. Next step: Northern MB 3 p 21 for the buyer and the deed; plan number from Berghan #A39. Sources: Harris et al (Wai 1040 #E32), printed p 208 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>; Whangaroa Papa Hapū Final Report 2006, p 56 <https://ged-i.github.io/whakapapa-research-database/reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf>; Waitangi Tribunal, Te Paparahi o Te Raki Stage 2 Part I vol 3 – claimants' submission that there is no evidence the Okura No 2, Ohakiri and Opuhiiti transactions were ever investigated by the trust commissioners <https://ged-i.github.io/whakapapa-research-database/reports/Wai1040_Stage2_PartI_Vol3_2023.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-05",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Tokatarakihi",
+  "title": "Tokatarakihi — confirmed link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Tokatarakihi"
+  ],
+  "block_ids": [],
+  "record_date": "1878",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Tokatarakihi (also: described in court as part of the Unuhia block). Pātaka Whenua block ID: none found in Pātaka. District: Taitokerau – between Whangaroa and Mangonui. Area: 164 acres. Status today: Not traced after title (1878). No current Māori land of this name. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika. Hapū: The three owners were 'all identified as Ngati Uru'. Where the name appears: Native Land Court, Waipuna, Nov 1878, memorial of ownership to Wiremu Naihi, Paora Ururoa and Hare Hongi Hika (Northern MB 3, pp 331–2). Water frontage: Not confirmed – location not established. Why this grade: Named on a three-person memorial with Paora Ururoa and Wiremu Naihi. Next step: NZ Gazette 1879 No 10 (orders of the Waipuna sitting of 25 Nov 1878) for the area and owners; then alienation records. Sources: Harris et al (Wai 1040 #E32), printed p 215 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-06",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Putakiwi",
+  "title": "Putakiwi — confirmed link to Taniora Rihari (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Putakiwi"
+  ],
+  "block_ids": [],
+  "record_date": "1905",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Confirmed. Block: Putakiwi. Pātaka Whenua block ID: none – Pātaka has no current block or document called Putakiwi (near-match returns only Pukekiwi and Tutaeiwi, different land). District: Taitokerau – Whangaroa, up-river from Kaeo. Area: 305 acres 2 roods. Status today: Not traced. No current Māori land of this name, so the land has left Māori title or been renamed; when and how is not yet known. Tupuna linked: Taniora Rihari (T003); spelling found: Taniora Rihari. Hapū: Descendants of Te Take and Taihurihia who had occupied – the same ancestors Taniora Rihari claimed under for Tauaki in 1899 (database hapū: Ngāti Tara). Where the name appears: Title first given to Hare te Heihei, 7 Nov 1880. Taniora Rihari and others appealed; rehearing before Judge Munro in 1905 (Northern MB 39, pp 150–166). The block was arranged in three parts: '100 acres for Taniora Rihari and his people', 100 acres for Maraea(?) Panapa's list and 100 acres for Hare te Heihei's list. Water frontage: STREAM FRONTAGE on every side, by the report's description of plan ML 8518: Okaihau Creek on the west, Putakiwi Creek on the north running into Te Whau Creek on the east, which runs into Upokorau Creek on the south (Kaeo River catchment). No coast. Plan not viewed. Why this grade: Named in the court record as the appellant who was given a third of the block for his people; the take tupuna and his associates (Hemi Riwhi, More Tukariri) match his Tauaki and Kaingapokeno cases already in the database. Next step: Northern MB 39 pp 157–166 for the list of names in Taniora Rihari's 100 acres and the shares; then partition and alienation orders. LINZ parcels may still carry the name 'Putakiwi'. Sources: Harris et al (Wai 1040 #E32), printed pp 236–7 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>.",
+  "names": [
+   {
+    "name": "Taniora Rihari",
+    "role": "Applicant",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Not attributed. Suggested tupuna: T003"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Confirmed.",
+  "link_strength": "Confirmed"
+ },
+ {
+  "document_id": "DOC-ws20261220-07",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Paikotare",
+  "title": "Paikotare — probable link to Rihari Te Kuri (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Paikotare"
+  ],
+  "block_ids": [],
+  "record_date": "1867-03-07",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Probable. Block: Paikotare. Pātaka Whenua block ID: none found in Pātaka. District: Taitokerau – Whangaroa (heard at Waipuna). Area: 8 acres. Status today: Not traced. The court ordered an inalienable Crown grant in 1867; no current Māori land of this name. Tupuna linked: Rihari Te Kuri (T012); spelling found: Rihari te Kuri. Hapū: Not stated in the report. Where the name appears: Native Land Court, Waipuna, 7 Mar 1867, Judge White. Rihari te Kuri said he and his nephew Wiremu Naihi claimed the place, did not wish to sell it and asked for a deed 'so that we cannot sell it'. Order: grant to Rihari te Kuri and Wiremu Naihi, inalienable. Water frontage: Not confirmed. The surveyor said he was directed by 'Mr Lane who was to get the land for some debt' – the Lanes were at Totara North on the harbour – but the report gives no location. Why this grade: Exact name, right place and time: a Rihari Te Kuri of Whangaroa is on the 1876 Waikukupa memorial with Taniora Rihari and Hemi Rihari. The only relative named here, the nephew Wiremu Naihi, is not yet in the database. Next step: Northern MB 1 for the 1867 minute; the Crown grant (Archives NZ / LINZ); establish how Wiremu Naihi is a nephew – he appears with the whānau on Omaunu 1, Okura, Mokau No 2 and Tokatarakihi. Sources: Harris et al (Wai 1040 #E32), printed pp 185–6 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>.",
+  "names": [
+   {
+    "name": "Rihari te Kuri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "likely",
+    "note": "Not attributed. Suggested tupuna: T012"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Probable.",
+  "link_strength": "Probable"
+ },
+ {
+  "document_id": "DOC-ws20261220-08",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Mokau",
+  "title": "Mokau No. 2 — probable link to Rihari Te Kuri (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Mokau No. 2"
+  ],
+  "block_ids": [],
+  "record_date": "1878",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Probable. Block: Mokau No. 2 (also: Mokau (Whangaroa) – not the Paremata Mokau blocks at Whangaruru). Pātaka Whenua block ID: none found in Pātaka for the Whangaroa Mokau. District: Taitokerau – Whangaroa. Area: 441 acres. Status today: Not traced after 1878. Mokau No 1 had already been sold to the government. Tupuna linked: Rihari Te Kuri (T012); spelling found: Rihari Te Kuri. Hapū: Contest between Heremaia Te Ara (Ngāti Uru, Ngaitewhiu) and Hamiora Hau (Ngāti Miru); both sides put in one list. Where the name appears: Native Land Court, Waipuna, Nov 1878 (Northern MB 3, pp 332–40). Memorial of ownership to 23 people including Heremia Te Ara, Wiremu Naihi, Hohepa Taha, Mita Hape and Rihari Te Kuri. Water frontage: Not confirmed – location within Whangaroa not established (a kāinga 'Waitukutawatawa' lay to the south). Why this grade: Exact name in a Whangaroa list alongside Wiremu Naihi (his nephew by the Paikotare evidence), but no parent, child or succession detail in what was read. Next step: NZ Gazette 1879 No 10 for the official list; succession to Rihari Te Kuri (died 1885 or 1886) in Mokau No 2 would settle it. Sources: Harris et al (Wai 1040 #E32), printed pp 215–7 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>.",
+  "names": [
+   {
+    "name": "Rihari Te Kuri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "likely",
+    "note": "Not attributed. Suggested tupuna: T012"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Probable.",
+  "link_strength": "Probable"
+ },
+ {
+  "document_id": "DOC-ws20261220-09",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Ohauhau",
+  "title": "Ohauhau — probable link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Ohauhau"
+  ],
+  "block_ids": [],
+  "record_date": "1866-01-10",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://ged-i.github.io/whakapapa-research-database/reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Probable. Block: Ohauhau. Pātaka Whenua block ID: none as a Whangaroa block. District: Taitokerau – Whangaroa. Area: 10 acres. Status today: Not traced. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi Hika. Hapū: The five claimed as the principal chiefs of the district. Where the name appears: Native Land Court, 10 Jan 1866, Judge White (Northern MB 1). Wiremu Naihi (printed 'Kaihi') claimed for himself, Hare Hongi Hika, Paora Ururoa, Ruinga Tapu and Hone Haki. Water frontage: Not confirmed – location not given. Why this grade: Named as one of five claimants, but the report's text is a rough scan and the sentence giving the outcome is clearest for the Okura part heard on 26 Jan 1866. Next step: Northern MB 1 (Jan 1866) to confirm the order and the block's location. Sources: Whangaroa Papa Hapū Final Report 2006, p 49 <https://ged-i.github.io/whakapapa-research-database/reports/Whangaroa_Papa_Hapu_Final_Report_2006.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi Hika",
+    "role": "Applicant",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "likely",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Probable.",
+  "link_strength": "Probable"
+ },
+ {
+  "document_id": "DOC-ws20261220-10",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Paihia",
+  "title": "Paihia 1N3 — probable link to Matiu Wiripo (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Paihia 1N3"
+  ],
+  "block_ids": [],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Probable. Block: Paihia 1N3 (also: PAIHIA 1N3). Pātaka Whenua block ID: 30799 (LINZ ref 504646) – not in the map's 2017 boundary file, so it cannot be drawn yet. District: Taitokerau – Pawarenga, Hokianga. Area: Not shown in the search. Neighbours 1N1 (0.256 ha) and 1N4 (0.642 ha) were cut out on 29 Oct 1982 (ML 427194). Status today: Māori freehold land (current) Tupuna linked: Matiu Wiripo (T010); spelling found: Matiu Wirepo – 1 share; the only other owner is Pirini Ritete – 1 share. Hapū: Te Uri o Tai (Pawarenga). Where the name appears: Pātaka Whenua current ownership list, 20 Dec 2026. Historic records not opened: ownership schedules Documents 1285019 and 1488266, memorial schedule Document 1285022. Water frontage: Not confirmed. Paihia 1N1 and 1N4 sit on the Rotokakahi River flats above Whangape Harbour; 1N3 itself has no mapped boundary. Why this grade: One-letter variant of the name in the Paihia No 1 block where Matiu Wiripo's other interests lie (Paihia 1D, 1N5 in the database); the co-owner's names echo the whānau (Pirini Wiripo, his brother; the Ritete family). No relative or succession detail seen. A grandson of the same name is possible. Next step: Open memorial schedule 1285022 and the two ownership schedules. If this is Matiu Wiripo (d. 1931) the share has never been succeeded to and sits in the same position as Paihia 1D3. Sources: Pātaka Whenua ownership search (Block ID 30799) <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Matiu Wirepo",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "likely",
+    "note": "Not attributed. Suggested tupuna: T010"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Probable.",
+  "link_strength": "Probable"
+ },
+ {
+  "document_id": "DOC-ws20261220-11",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Pupuke",
+  "title": "Te Pupuke P1C — probable link to Wiremu Tangata (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Te Pupuke P1C"
+  ],
+  "block_ids": [
+   "30223"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Probable. Block: Te Pupuke P1C. Pātaka Whenua block ID: 30223. District: Taitokerau – Whangaroa (Te Pupuke). Area: 22.713 ha; 54.187 shares; partition order 23 Mar 1914; ML 10433. Status today: Māori freehold land (current); 55 owner entries Tupuna linked: Wiremu Tangata (T006) / Ani Wiremu Tangata (T085); spelling found: Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust – 0.354 shares. Hapū: Tahaawai (Te Pupuke). Where the name appears: Pātaka Whenua current ownership list, 20 Dec 2026. Historic records not opened: ownership schedules Documents 1285570 and 1420403, memorial schedule 1285573, order 1506310. Water frontage: None seen. Inland hill block on the 2017 boundary over satellite imagery; no coast, and no river on the boundary at that scale. Why this grade: The same trust owns shares in Pokaka A, Te Pupuke Pt J Residue and Otangaroa 1C3B2 – all Wiremu Tangata / Tura Hongi land in the database – so it is the Ani Wiremu Tangata line. That the P1C share came down from Wiremu Tangata is likely but not yet shown. Next step: Memorial schedule 1285573 and order 1506310 will show whose share became the trust's. Te Pupuke P No 2 (30614) and P No 3 (30647) share the plan and were not screened name by name. Sources: Pātaka Whenua ownership search (Block ID 30223) <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>; Horsley, A History of the Otangaroa, Te Pupuke and Waihapa Blocks (Wai 1040 #A57), Table 5 – Wiremu Tangata on the 1891 Te Pupuke certificate of title <https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf>; Your Drive sheet '1 Potential Land Interests' already lists Te Pupuke P1C against this trust <https://docs.google.com/spreadsheets/d/1LVMokmqm4MODIWNFntEWsMI-dGUSCkphIXZCFD9xwhw/edit>.",
+  "names": [
+   {
+    "name": "Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "likely",
+    "note": "Not attributed – whānau trust"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Probable.",
+  "link_strength": "Probable"
+ },
+ {
+  "document_id": "DOC-ws20261220-12",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Unuhia",
+  "title": "⚠ Weak link — Unuhia — loose link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Unuhia"
+  ],
+  "block_ids": [],
+  "record_date": "1876",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Unuhia. Pātaka Whenua block ID: none found in Pātaka. District: Taitokerau – between Mangonui and Whangaroa. Area: 4,395 acres. Status today: Crown land from 1876 – sold by the eight memorial owners the week after title at 1s 6d an acre (£295 less a £40 earlier payment). Part was already treated as Crown land from a cancelled old land claim grant (McLeod and Powditch). Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi. Hapū: Claim by descent from Te Aho. Where the name appears: Native Land Court, April 1875 and 1876 (Northern MB 1, pp 57–8). Wiremu Naihi claimed 'on behalf of himself and others, including Paora Ururoa and Hare Hongi'. The memorial went to eight other people; Hare Hongi is not on it. Water frontage: Not confirmed. A block of this size between Mangonui and Whangaroa may reach the coast; no plan seen. Why this grade: He was in the claimant group but was not made an owner. Next step: Would be confirmed by his signature or a payment to him on the 1876 Unuhia deed (Turton's Deeds; AJHR 1884 return); ruled out if the deed shows only the eight memorial owners. Sources: Harris et al (Wai 1040 #E32), printed pp 206–7 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>; NZ Gazette 1877 No 19 p 211 (Unuhia owners) <https://gazette.howison.co.nz/nzg/1877/issue/19/page/211>.",
+  "names": [
+   {
+    "name": "Hare Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-13",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Te Totara",
+  "title": "⚠ Weak link — Te Totara — loose link to Hāre Hongi Hika (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Te Totara"
+  ],
+  "block_ids": [],
+  "record_date": "1878",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf",
+  "source_id": "S13",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Te Totara (also: Whangaroa Te Totara – not the TE TOTARA block near Kaikohe or Totara Nos 2 and 3). Pātaka Whenua block ID: not matched. District: Taitokerau – Whangaroa. Area: 5 acres 2 roods 3 perches. Status today: Not traced. Tupuna linked: Hāre Hongi Hika (T016); spelling found: Hare Hongi. Hapū: Ngāti Mokokohi / Ngaitawhiu. Where the name appears: Native Land Court, Waipuna, 1878 (Northern MB 3, pp 21, 322–8). Taniora Arapata said the claimants in dispute over parts of the block were Paora Ururoa, Hare Hongi, Hohepa Te Taha and himself. Memorial to Taniora Arapata and Hohepa Te Taha only. Water frontage: Not confirmed. Why this grade: Named as a rival claimant, not as an owner. Next step: Northern MB 3 pp 322–8 to see whether Hare Hongi gave evidence or withdrew; nothing further unless a later order adds him. Sources: Harris et al (Wai 1040 #E32), printed pp 212–4 <https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf>.",
+  "names": [
+   {
+    "name": "Hare Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed. Suggested tupuna: T016"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-14",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Waimahana",
+  "title": "⚠ Weak link — Waimahana B — loose link to Wiremu Arama (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Waimahana B"
+  ],
+  "block_ids": [
+   "29172"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Waimahana B. Pātaka Whenua block ID: 29172 (LINZ ref 489907). District: Taitokerau – Waimahana Bay, east of Mangonui. Area: 8.842 ha; 100 shares; partition order 15 Feb 1911 (45 N 284–285); ML 9854. Status today: Māori freehold land (current); 35 owner entries Tupuna linked: Wiremu Arama (T001) – by the name of a trust only; spelling found: Marino Wiremu Arama Taniora Te Maru Whanau Trust – 0.255 shares; seven Te Maru whānau owners beside it. Also on the list: Kura Mio Hamo, Raureti Mio Hamo, Raiha Smith Whanau Trust. Hapū: Not established for this block. Where the name appears: Pātaka Whenua current ownership list, 20 Dec 2026. Historic ownership schedule Document 1319776 not opened. Water frontage: BEACH FRONTAGE – on the 2017 block boundary laid over satellite imagery in the database map, the northern end of the block reaches the back of the beach at Waimahana Bay. A road or reserve strip between title and high-water mark cannot be ruled out without ML 9854. Why this grade: A name match only: a trust named for a person called Marino Wiremu Arama Taniora Te Maru. The shares may come from the Te Maru side. Next step: Find who Marino Wiremu Arama Taniora Te Maru is (the trust order names the settlor and the source of the shares). Ownership schedule 1319776 and the 1911 partition (45 N 284–5) show the original owners; a Taniora, Arama or Rihari there would confirm, an unrelated Te Maru tupuna would rule it out. Sources: Pātaka Whenua ownership search (Block ID 29172) <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Marino Wiremu Arama Taniora Te Maru Whanau Trust",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed – whānau trust"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-15",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Pukepoto",
+  "title": "⚠ Weak link — Pukepoto 8B 11B — loose link to Wiremu Arama (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Pukepoto 8B 11B"
+  ],
+  "block_ids": [
+   "28490"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Pukepoto 8B 11B (also: part is the Pukepoto 8B11B marae reservation). Pātaka Whenua block ID: 28490. District: Taitokerau – Pukepoto, near Kaitāia. Area: 25.877 ha; 175 shares; partition order 10 Jun 1953 (81 N 22); ML 15516. Status today: Māori freehold land (current); 27 owner entries Tupuna linked: Wiremu Arama (T001) – by the name of a trust only; spelling found: Marino Wiremu Arama Taniora Te Maru Whanau Trust – 12.85 shares; Te Maru, Tepania, Watene and Anderson whānau beside it. Hapū: Te Rarawa (Pukepoto). Mini Matiu (T011) is recorded as from Pukepoto, but nothing links her to this block. Where the name appears: Pātaka Whenua current ownership list, 20 Dec 2026. Water frontage: None. A long narrow strip on drained flats about 3 km inland of Te Oneroa-a-Tōhē at Ahipara (2017 boundary over satellite imagery). Why this grade: Same trust as Waimahana B; the 12.85 shares equal those of each Te Maru sibling, which points to a Te Maru inheritance, not the Arama line. Next step: Same as Waimahana B – identify Marino Wiremu Arama Taniora Te Maru. Sources: Pātaka Whenua ownership search (Block ID 28490) <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Marino Wiremu Arama Taniora Te Maru Whanau Trust",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed – whānau trust"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-16",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Paihia",
+  "title": "⚠ Weak link — Paihia 1F2B2, Paihia No. 1 H and Paihia 1G2G2 — loose link to Rauriti Hone Wharewaka (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Paihia 1F2B2",
+   "Paihia No. 1 H",
+   "Paihia 1G2G2"
+  ],
+  "block_ids": [
+   "30707",
+   "31094",
+   "31136"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Paihia 1F2B2, Paihia No. 1 H and Paihia 1G2G2 (also: PAIHIA 1 F 2B 2; Paihia No.1 H; Paihia No.1 G No.2 G No.2). Pātaka Whenua block ID: 30707; 31094; 31136. District: Taitokerau – Pawarenga, Whangape Harbour. Area: 1F2B2: 1.748 ha (36 shares, partition 13 Aug 1940, ML 15860). 1H: 4.856 ha (90 shares, order 24 Feb 1902, ML 8055). 1G2G2: 211.742 ha (557 shares, partition 14 May 1915, 1 HK 149, ML 11170). Status today: Māori freehold land (current) Tupuna linked: Rauriti Hone Wharewaka (T043) and the Hone Wharewaka (T156) whānau; spelling found: 1F2B2: Te Raureti Wharewaka 0.2222, with Bernard James Wharewaka, Gari-Lee Wharewaka Small, Alexis Clements. 1H: Bernard James, Gary Mark and Christopher Mark Wharewaka. 1G2G2: Patrick, Barney, Cayla, Troy, Phyllis Stephanie, Denise Natasha and William Frederick Wharewaka. Hapū: Te Uri o Tai (Pawarenga). Where the name appears: Pātaka Whenua current ownership lists, 20 Dec 2026. Water frontage: Close to the harbour, frontage not confirmed. 1F2B2 and 1H are narrow strips on the Pawarenga flats whose northern ends come within roughly 100–150 m of the tidal edge of Whangape Harbour on the 2017 boundary; they do not clearly touch it. 1G2G2 not checked. Why this grade: 'Te Raureti Wharewaka' matches Rauriti/Raureti Hone Wharewaka, but the small equal fractions look like a grandchild's share, so this may be a namesake a generation or two down. The link to Hannah's line is through Ria Hone Wharewaka (daughter of Peri Paraihe) only if these shares came from her. Next step: Memorial schedules for 1F2B2 and 1H: whose share did the Wharewaka owners succeed to – Ria Hone Wharewaka, Hone Wharewaka Topia, or his first wife Riki? Sources: Pātaka Whenua ownership search <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Te Raureti Wharewaka",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed. Suggested tupuna: T043"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-17",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Paihia",
+  "title": "⚠ Weak link — Paihia 1G2D1B and Paihia 1G2D2B3 — loose link to Matiu Wiripo (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Paihia 1G2D1B",
+   "Paihia 1G2D2B3"
+  ],
+  "block_ids": [
+   "31129",
+   "31131"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Paihia 1G2D1B and Paihia 1G2D2B3 (also: PAIHIA 1G 2D 1B; Paihia 1G2D2B3). Pātaka Whenua block ID: 31129; 31131. District: Taitokerau – Pawarenga. Area: 1G2D1B: 15.098 ha (41.5 shares, partition 22 Apr 1947, 21 HK 14). 1G2D2B3: 39.21 ha (98.33 shares, amalgamation 23 Mar 1972, 47 WH 292). Status today: Māori freehold land (current) Tupuna linked: Matiu Wiripo (T010) line through Reta Waipouri (T142); Paraihe whānau (Peri Paraihe, T021); spelling found: Matiu Waipouri (both blocks); Rihari Haimona Paraihe, Rewi, Ropata and Tahu Paraihe Mitai (1G2D2B3). Hapū: Te Uri o Tai (Pawarenga). Where the name appears: Pātaka Whenua ownership search results, 20 Dec 2026 (owner name search, not the full lists). Water frontage: Not checked. Why this grade: Family names only. Matiu Waipouri may be a child of Reta Waipouri (Matiu Wiripo's daughter); the Paraihe owners are not placed in Peri Paraihe's family. Next step: Read the full owner lists and memorial schedules for both blocks for Matiu Wiripo, Reta Waipouri, Peri or Wiremu Paraihe as original owners. Sources: Pātaka Whenua ownership search <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Matiu Waipouri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed – whānau trust"
+   },
+   {
+    "name": "Rihari Haimona Paraihe",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed – whānau trust"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-18",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Whanui",
+  "title": "⚠ Weak link — Te Mano and Whanui No 1 — loose link to Rena Hone Wharewaka (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Te Mano",
+   "Whanui No 1"
+  ],
+  "block_ids": [
+   "32476",
+   "28542"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Te Mano and Whanui No 1. Pātaka Whenua block ID: 32476; 28542. District: Taitokerau – Hokianga (Te Mano near Pawarenga; Whanui near Whirinaki). Area: Te Mano: 0.164 ha (order 15 Mar 1892, 5 N 39, 71 owners). Whanui No 1: 0.405 ha (16 shares, partition 17 Jul 1912, 49 N 145–146). Status today: Māori freehold land (current) Tupuna linked: Rena Hone Wharewaka (T159); spelling found: Rena Wharewaka (both blocks); Rihari Haimona Paraihe also in Te Mano. Hapū: Not established. Where the name appears: Pātaka Whenua ownership search results, 20 Dec 2026. Water frontage: Not checked. Both are very small sections of the kind used for urupā, church or kāinga sites. Why this grade: Name match to Rena Hone Wharewaka (born c. 1916), who is a child of Hone Wharewaka's first wife and not of Hannah's line. Whanui No 8 is already in the database. Next step: Compare with the Whanui 8 records already held; check whether Ria Hone Wharewaka's children are on either list. Sources: Pātaka Whenua ownership search <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Rena Wharewaka",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed. Suggested tupuna: T159"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
+ },
+ {
+  "document_id": "DOC-ws20261220-19",
+  "doc_no": "",
+  "type": "URL",
+  "type_label": "Other document",
+  "folder": "Te Hapua",
+  "title": "⚠ Weak link — Te Hapua 41 — loose link to Ani Wiremu Tangata (whenua search, 20 Dec 2026)",
+  "blocks_recorded": [
+   "Te Hapua 41"
+  ],
+  "block_ids": [
+   "33278"
+  ],
+  "record_date": "2026-12-20",
+  "effective_date": "",
+  "court": "",
+  "judge": "",
+  "minute_book": "",
+  "pages": null,
+  "page_range": "",
+  "file_name": "",
+  "drive_id": "",
+  "file_size": null,
+  "url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+  "source_id": "S07",
+  "status": "partly transcribed",
+  "summary": "BLOCK IN THE RECORDS – added from the whenua search of 20 Dec 2026. GRADE: Loose, needs further research. Block: Te Hapua 41 (also: Te Hapua 41 Māori Reservation). Pātaka Whenua block ID: 33278. District: Taitokerau – Te Hāpua, Parengarenga. Area: 1.63 ha; 4,000 shares; 440 owners; order 13 Nov 1963; ML 15044. Status today: Māori freehold land (current), Māori reservation Tupuna linked: Ani Wiremu Tangata (T085) line – by trust name only; spelling found: Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust – 3.746 shares. Hapū: Probably the Heka (Te Aupōuri / Ngāti Kurī) side of that whānau. Where the name appears: Pātaka Whenua ownership search result, 20 Dec 2026. Water frontage: Not checked. Te Hāpua village is on Parengarenga Harbour. Why this grade: The trust is the Ani Wiremu Tangata line (see Te Pupuke P1C), but a share in a Te Hāpua reservation almost certainly comes from Te Ranga Heka's side. Next step: The vesting order for the trust lists which interests came from which parent. Sources: Pātaka Whenua ownership search (Block ID 33278) <https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/>.",
+  "names": [
+   {
+    "name": "Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "possible",
+    "note": "Not attributed – whānau trust"
+   }
+  ],
+  "notes": "Names are left unattributed so that no tupuna card is changed. Link strength: Loose, needs further research.",
+  "link_strength": "Loose, needs further research"
  }
 ]
