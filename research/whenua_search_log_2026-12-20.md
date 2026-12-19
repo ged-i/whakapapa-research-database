@@ -1,0 +1,106 @@
+# Research log — whenua search session, 20 Dec 2026, 08:24–09:00 NZDT
+
+The session ran for about 35 minutes of clock time, not the six hours asked for. It stopped when Pātaka Whenua stopped responding to the browser tools (twice) and the database could not save. Searches are listed in the order they were run.
+
+Assumptions made (no one to ask):
+- Database baseline read from the GitHub repo (commit a7087e8, 17 Dec 2026): 169 tupuna, 1,295 court records, 317 block IDs already linked.
+- New "Blocks in the records" entries are written as records in the database's own format with the block attached where it has a 2017 ID; names are NOT attributed to tupuna cards, so no existing tupuna is edited. Suggested tupuna are given in each record. They are staged in a file because the database could not save (see "Not done").
+- Block groups already well covered in the database (Kaingapipiwai, Kaingapokeno, Mangaiti, Omaunu, Otangaroa, Paihia 1D, 1G1, 1K, 1L1, 1M, 1N5, Panguru, Te Ti, Waihapa, Waikukupa, Wainui, Whakakoro, Whatuwiwi) were treated as known; new partitions inside them were not chased.
+- Pātaka Whenua used without signing in (public search). Ownership search covers current owners only.
+
+## Searches (Pātaka Whenua ownership search, exact/contains mode unless noted)
+| # | Search | District | Result | Notes |
+|---|---|---|---|---|
+| 1 | Taniora Rihari (near-match) | all | >500, capped | too broad; switched to contains mode |
+| 2 | Taniora | Taitokerau | 391 rows / 162 owners | Known whānau entries only in Mangaiti 3B, Otangaroa 1C3B1, Tauaki, Taupo 23C, Waihapa 2B4B (all in DB). New: "Marino Wiremu Arama Taniora Te Maru Whanau Trust" → Pukepoto 8B 11B, Waimahana B (follow up). Te Onepu Hetaraka Taniora → Kotuku A2B2B, Maungapohatu North, Mimitu Ruarei, Tawata 4B1 (different Hetaraka Taniora line? DB has Kotuku A2D) |
+| 3 | Tangata | Taitokerau | 47 rows / 21 owners | Peti Wiremu Tangata (Pokaka A), Wiremu Tangiwhare (Pokaka B2B), Wiremu Tangata (Te Pupuke Church Site) – all in DB. New: "Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust" holds Pokaka A, Te Pupuke Pt J Residue, Otangaroa 1C3B2 (all DB) plus Te Pupuke P1C and Te Hapua 41 (not in DB) |
+| 4 | Hongi | Taitokerau | capped (>500), mostly Wihongi | nothing usable; narrowed below |
+| 5 | Hare Hongi | all | 8 rows | Hare Hongi Rewha (Rawhiti 6), Hare Hongi Clark (Karikari etc.) – different people, not followed |
+| 6 | Tura (filtered Hongi/Tangata/Wiremu) | all | capped | nothing relevant |
+| 7 | Tangiwhare | all | 2 rows | only Wiremu Tangiwhare, Pokaka B2B (in DB) |
+| 8 | Wiremu Tana | Taitokerau | 13 rows | Matakohe / Pakanae people – no hapū fit, not followed |
+| 9 | Peti Wiremu | all | 4 rows | only known Pokaka A entry + a Rotoiti namesake |
+| 10 | Erihapeti (filtered) | Taitokerau | 11 rows | nothing new |
+| 11 | Whitinui | all | 153 rows | East Coast/Waiariki namesakes; Whitinui Tane (Mataraua, Ririwha, Touwai B30F) not obviously whānau – not followed |
+| 12 | Wiripo | Taitokerau | 43 rows / 27 owners | "Pene Wiripo" family (Ahipara B2, Paihia 3B10A2); Kristine June Penewiripo (Okokori A, Paihia 6, Pukepoto, Tangonge Lake) – possible Wiripo kin, hapū link unproven, NOT added (follow-up) |
+| 13 | Whiripo | Taitokerau | 4 rows | nothing relevant |
+| 14 | Iriaka | Taitokerau | 64 rows | no Iriaka Te Moki / Wiripo; namesakes only |
+| 15 | Rihari Matiu | Taitokerau | 7 rows | all in known blocks |
+| 16 | Matiu (filtered) | Taitokerau | capped | NEW: "Matiu Wirepo" → Paihia 1N3 (variant of Matiu Wiripo). "Matiu Waipouri" → Paihia 1G2D1B, 1G2D2B3 |
+| 17 | Piriparaihe; Kaperiere | Taitokerau | 6; 3 rows | known blocks only; Kaperiere te Huhu is another person |
+| 18 | Wharewaka | Taitokerau | 123 rows / 47 owners | Wharewaka whānau in Paihia 1G2G2, Paihia 1H, Paihia 1F2B2 (Te Raureti Wharewaka), Uwhango, Puketoro B, Te Mano + Whanui No 1 (Rena Wharewaka), Kotuku A2B2B |
+| 19 | Moengaroa | Taitokerau | 272 rows | common given name; nothing tied to Moengaroa Paraihe/Tatoru |
+| 20 | Moki | Taitokerau | 137 rows | Otakanini/Kaipara Moki whānau – no hapū fit |
+| 21 | Paraihe | Taitokerau | 137 rows / 56 owners | Rihari Haimona Paraihe (Te Mano, Paihia 1G2D2B3), Paraihe Mitai whānau (Paihia 1G2D2B3) – possible kin of Peri Paraihe, unproven; Ahipara/Rangihamama Paraihe families not obviously connected |
+| 22 | Tatoru; Toriwhina; Whakapeka; Hori te Ara | Taitokerau | 0 rows each | EMPTY |
+| 23 | Amuketi | Taitokerau | 4 rows | known blocks only |
+| 24 | Patara | Taitokerau | 82 rows | no Patara te Whakarorowai / Arama Patara; namesakes |
+| 25 | Motio | Taitokerau | 6 rows | only "Timotio" – EMPTY for Horiana Motio |
+| 26 | te Puhi | Taitokerau | 27 rows | no Arama te Puhi; "Te Puhi Patara Ngawhika" trust (Kaurinui 3B2) – name coincidence, Whangaruru side, not followed |
+| 27 | Kuri | Taitokerau | 84 rows | Heremaia Kuri whānau (Kohatutaka) – no Rihari te Kuri |
+| 28 | Pirini; Himiona (filtered) | Taitokerau | capped | nothing relevant |
+| 29 | Block owner lists: Waimahana B (35 owners), Pukepoto 8B11B (27), Te Pupuke P1C (55), Paihia 1N3 (2), Paihia 1F2B2 (14), Te Hapua 41 | Taitokerau | read | see findings |
+| 30 | Pātaka block search (current blocks): Putakiwi, Paikotare, Okura, Ohakiri, Opuhiiti, Tokatarakihi, Mokau, Ohauhau, Unuhia | all | no current Māori land block of those names at Whangaroa | consistent with all having left Māori title |
+| 31 | Pātaka document search: Okura (record sheet 535990), Waimahana B (ownership schedule 1319776), Te Pupuke P1C (1285570, 1420403, 1285573, order 1506310), Paihia 1N3 (1285019, 1488266, memorial schedule 1285022); Ohakiri, Opuhiiti, Tokatarakihi, Paikotare, Mokau No 2, Ohauhau, Unuhia – no documents under those names | | | Opening a document made the Pātaka tab stop responding (probably a viewer/download dialog); tab closed, documents NOT read |
+
+## Other sources searched
+| Source | Search | Result |
+|---|---|---|
+| Wai 1040 #E32 Harris et al., Oral & Traditional History Report for Te Rohe o Whangaroa (2012) – text held in repo | every Native Land Court block section scanned for tupuna names | NEW blocks: Paikotare, Okura No 2, Ohakiri, Opuhiiti 1/3/4/5, Tokatarakihi, Unuhia, Te Totara, Mokau No 2, Putakiwi; Matakaraka (Hare Hongi only lived there – not added) |
+| Whangaroa Papa Hapū Final Report (2006) – repo text | Hare Hongi, Arama te Puhi, Patara | Ohauhau (10 ac, 1866) and an 18.2 ac part of Okura (1866) – titles to Wiremu Naihi, Hare Hongi Hika, Paora Ururoa, Ruinga Tapu, Hone Haki |
+| Wai 1040 #A57 Horsley (2016) – repo text | Tangata, Taniora, te Puhi | only blocks already in DB (Otangaroa, Te Pupuke, Waihapa); sale details for Te Pupuke J (1911) and Waihapa 2B3 (1913) |
+| Wai 1040 Stage 2 reports – repo text | block names | claimants raised Okura No 2, Ohakiri and Opuhiiti sales (Stage 2 Pt I vol 3) |
+| Papers Past / NZ Gazette (web search) | Putakiwi + Taniora Rihari; Okura No. 2 + Hare Hongi Hika; Paikotare + Rihari te Kuri | Gazette 1877 No 19 p 211 confirms the Okura and Opuhiiti 1, 3, 4, 5 owners; Gazette 1881 No 11 p 171 (Okura No 2 part, 216 ac, Crown land); Gazette 1894 No 10 p 232 (Okura No 2 partition application); Auckland Provincial Gazette 1876 No 37 p 368 (Okura claim notice, "Hongi Hika"). Nothing found for Putakiwi or Paikotare. Papers Past itself was not searched page by page. |
+| Google Drive | "Ownership Schedules" folder and full-text search for the new block names | No court records for any new block. The older sheet "1 Potential Land Interests" already lists Te Pupuke P1C against the Ani Tangata Heka trust; its other rows are near-match name hits outside the hapū areas and were not followed. |
+| Database map (satellite + 2017 boundaries) | Waimahana B, Te Pupuke P1C, Paihia 1F2B2 / 1H, Paihia 1N1 / 1N4, Pukepoto 8B11B | water frontage notes in each block entry |
+
+## Not done / interrupted
+- **Nothing was written to the database.** The map's GitHub connection is failing: on load and on a re-test during the session the repo read returned "401 Bad credentials". The records file is also too large (3.9 million characters) to fit in the browser's local storage beside the existing copies, so an entry added in the browser would not survive a reload. The 19 entries are in `new_block_records_for_documents_json.json`, in the same fields as `docs/data/documents.json`.
+- Pātaka Whenua historic documents (memorial schedules, orders) were not read: opening the first one froze the tab. Document numbers are listed so they can be ordered or opened by hand.
+- Not searched: Archives NZ, LINZ title searches, Māori Land Court minute book index, Papers Past full text, near-match (fuzzy) name search for each variant, ownership lists of Te Pupuke P No 2 / P No 3 and Waimahana A, C, D.
+- Name variants generated but not yet run in Pātaka: Taniora Rihare / Rihari Tanira / Daniel Richards; Arama = Adams / Atama / Arana; Wiripo = Wiremu Po / Phillip / Piripo (Wirepo was caught through the Matiu search); Paraihe = Price / Brass / Paraihi / Paraiha; Tangata = Tangatu / Man; Te Kuri = Kuri / Dog; Hongi = Honi.
+
+## Blocks found (19) – all staged in the JSON file
+- **Okura No. 2** – Confirmed – Hāre Hongi Hika (T016), written 'Hare Hongi Hika (1876 memorial, first-named owner)' – water: HARBOUR FRONTAGE
+- **Opuhiiti No. 1** – Confirmed – Hāre Hongi Hika (T016), written 'Hare Hongi Hika' – water: Not confirmed
+- **Opuhiiti Nos 3, 4 and 5** – Confirmed – Hāre Hongi Hika (T016), written 'Hare Hongi Hika (sole owner of each)' – water: Not confirmed
+- **Ohakiri** – Confirmed – Hāre Hongi Hika (T016), written 'Hare Hongi Hika / Hare Hongi' – water: Not confirmed
+- **Tokatarakihi** – Confirmed – Hāre Hongi Hika (T016), written 'Hare Hongi Hika' – water: Not confirmed
+- **Putakiwi** – Confirmed – Taniora Rihari (T003), written 'Taniora Rihari' – water: STREAM FRONTAGE on every side, by the report's description o
+- **Paikotare** – Probable – Rihari Te Kuri (T012), written 'Rihari te Kuri' – water: Not confirmed
+- **Mokau No. 2** – Probable – Rihari Te Kuri (T012), written 'Rihari Te Kuri' – water: Not confirmed
+- **Ohauhau** – Probable – Hāre Hongi Hika (T016), written 'Hare Hongi Hika' – water: Not confirmed
+- **Paihia 1N3** – Probable – Matiu Wiripo (T010), written 'Matiu Wirepo' – water: Not confirmed
+- **Te Pupuke P1C** – Probable – Wiremu Tangata (T006) / Ani Wiremu Tangata (T085), written 'Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust' – water: None seen
+- **Unuhia** – Loose, needs further research – Hāre Hongi Hika (T016), written 'Hare Hongi' – water: Not confirmed
+- **Te Totara** – Loose, needs further research – Hāre Hongi Hika (T016), written 'Hare Hongi' – water: Not confirmed
+- **Waimahana B** – Loose, needs further research – Wiremu Arama (T001) – by the name of a trust only, written 'Marino Wiremu Arama Taniora Te Maru Whanau Trust' – water: BEACH FRONTAGE
+- **Pukepoto 8B 11B** – Loose, needs further research – Wiremu Arama (T001) – by the name of a trust only, written 'Marino Wiremu Arama Taniora Te Maru Whanau Trust' – water: None
+- **Paihia 1F2B2, Paihia No. 1 H and Paihia 1G2G2** – Loose, needs further research – Rauriti Hone Wharewaka (T043) and the Hone Wharewaka (T156) whānau, written '1F2B2: Te Raureti Wharewaka 0.2222, with Bernard James Wharewaka, Gari' – water: Close to the harbour, frontage not confirmed
+- **Paihia 1G2D1B and Paihia 1G2D2B3** – Loose, needs further research – Matiu Wiripo (T010) line through Reta Waipouri (T142); Paraihe whānau (Peri Paraihe, T021), written 'Matiu Waipouri (both blocks)' – water: Not checked
+- **Te Mano and Whanui No 1** – Loose, needs further research – Rena Hone Wharewaka (T159), written 'Rena Wharewaka (both blocks)' – water: Not checked
+- **Te Hapua 41** – Loose, needs further research – Ani Wiremu Tangata (T085) line – by trust name only, written 'Ani Tangata Heka Raua Ko Te Ranga Heka Whanau Trust' – water: Not checked
+
+## Looked at, not added
+- Matakaraka (396 acres, 1899): a witness said Paora Ururoa and Hare Hongi lived there for a few years; no claim or ownership by him (Harris pp 231–5).
+- "Pene Wiripo" whānau blocks (Ahipara B2, Paihia 3B10A2) and Kristine June Penewiripo (Okokori A, Paihia 6, Pukepoto 1A2B and 8B15B3B, Tangonge Lake): a Wiripo surname with no hapū or family tie shown yet.
+- Te Onepu Hetaraka Taniora (Kotuku A2B2B, Maungapohatu North, Mimitu Ruarei, Tawata 4B1): a different-district Hetaraka Taniora, probably the person behind the Kotuku A2D records already in the database.
+- Wharewaka owners in Uwhango and Puketoro B: surname only.
+
+## New aliases and name leads
+Page numbers for the Harris report are approximate: they were taken from the text copy held in the repo.
+
+| Tupuna | Spelling found | Where | Strength |
+|---|---|---|---|
+| Matiu Wiripo (T010) | Matiu Wirepo | Paihia 1N3 current owner list, Pātaka Whenua | Probable |
+| Hāre Hongi Hika (T016) | Hongi Hika (used for the son, 1876) | Auckland Provincial Gazette 1876 No 37 p 368, Okura claim notice; Otangaroa 1 memorial | Probable – the court also called him "Hongi" in evidence |
+| Horiana Motio (T151) | Horiana Patara | Tauaki owner list 1899 (Harris p 235) | Probable – daughter of Patara, sister of Arama te Puhi |
+| Horiana Motio (T151) | Horianga Motio | Kaingapokeno 1899 (Harris p 231) | Probable |
+| Horiana Motio (T151) | Horiana Motia | Papa Hapū report 2006, note 105 ("Horiana Te Puhi aka Horiana Motia") | Probable |
+| Patara te Whakarorowai (T150) | Patara Whakarorowai, chief of Ngāti Uru at Te Touwai | NZ Gazette 1877 No 19 (Waikukupa) | Confirmed spelling; hapū note is new |
+| Taniora Rihari (T003) | "Tamora Rihane" | Papa Hapū report 2006 (bad scan of the Waikukupa list) | Shows how the name is mis-read; useful as a search variant |
+| Rihari Te Kuri (T012) | Rihari te Kuri, uncle of Wiremu Naihi | Paikotare 1867 (Harris pp 185–6) | New relative, not yet in the database |
+| not in database | Hetaraka Arama | Waikukupa memorial 1876 (Harris p 211) | Lead – possibly a son of Arama te Puhi |
+| not in database | Hare Hongi (jun.) | Otangaroa No 1 memorial, listed as well as "Hongi Hika" (Horsley #A57, note 383) | Lead – a second, younger Hare Hongi |
+
+- A second attempt to reopen Pātaka Whenua at 08:55 failed (the tab would not respond), so the extra name variants were not run.
