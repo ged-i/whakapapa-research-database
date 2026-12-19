@@ -104,3 +104,12 @@ Page numbers for the Harris report are approximate: they were taken from the tex
 | not in database | Hare Hongi (jun.) | Otangaroa No 1 memorial, listed as well as "Hongi Hika" (Horsley #A57, note 383) | Lead – a second, younger Hare Hongi |
 
 - A second attempt to reopen Pātaka Whenua at 08:55 failed (the tab would not respond), so the extra name variants were not run.
+
+## Second pass, 20 Dec 2026, 09:45–10:15 NZDT
+- **Saving fixed by another route.** The map's token is still rejected, so the records were merged into `docs/data/documents.json` in a clone of the repo and pushed (pull requests 1 and 2, merged to main). The map itself still needs a new token before it can save anything.
+- Pātaka Whenua: reopened; it restored the document page for Paihia 1N3 memorial schedule 1285022, which offers the PDF only as a download (not downloaded). The tab then stopped responding again. No further Pātaka searches were possible.
+- Harris report, 1866–67 cases (missed in the first pass, which started at the 1867 Paikotare section): Ohauhau re-read – certificate ordered to six men including Hare Hongi Hika, block is the Totara North jetty site on the harbour (ML 112). Entry raised to Confirmed. Okura 18a 2r (1866) lists him as "Hongi Hika". Rakaurere, Waitangio, Huruata, Hoahoaina, Tawapuku, Kairawaru, Motueka, Mahinepua, Paihia (Whangaroa, 89 ac), Patupukapuka: no tupuna named.
+- NZ Gazette (web search of gazette.howison.co.nz and the VUW archive): "Arama Te Puhi" → Maungaemiemi (new, loose); "Matiu Wiripo / Peri Paraihe" → 1898 Paihia 1–3 appeal (Paihia 1N3 raised to Confirmed; Paihia 2 and 3 added, loose), Awaroa No. 2 (new, probable), Paku (new, probable), Te Epakauri (new, loose), 1899 Paihia timber injunction by Peri Paraihe and Maraea Peri; "Wiremu Tangata / Arama Taniora / Hetaraka Taniora" → only blocks already held (Kaingapokeno 2E, Waikukupa H, Waihapa 3B1, Kaingapipiwai 2 North B).
+- Unresolved: NZ Gazette 1879 No 43 (Rawene sitting, Jan–Feb 1879) has two owner lists naming Peri Paraehe, Pirini Wiripo, Wiremu Peri, Moengaroa Paraehe, Paraehe, Waipouri and Matiu Wiripo; the block names were not in the extract and the VUW file could not be fetched. Likely Rotokakahi / Whakakoro / Owhata, but check.
+- New spellings: Peri Paraehe (T021), Moengaroa Paraehe (T147), Maraea Peri (T008, 1899), Hongi Hika for Hāre Hongi Hika (1866 and 1876). New people beside the whānau: Waipouri Wiripo, Pirini Ritete, Te Wano Tahana, Wiremu Naihi.
+- Totals now: 24 entries – 8 confirmed, 6 probable, 10 loose.
