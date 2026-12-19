@@ -3104,6 +3104,15 @@
         "document_url": "https://drive.google.com/file/d/1T0GulrJ4mBmSxgyA2inrpR3lETi1I3TJ/view",
         "document_id": "PW-1650181",
         "note": "Mentioned on Minute book doc 1650181 — Manukau A, Oturu A, Owhata B, Pakinga B2A, Pakinga B2B, Pakinga C1, Pakohu 1, Pakohu 2B2A, Rotokakahi A3B1B1B, Wairoa C1, Whakakoro B2A, Whakakoro F4, Whirinaki 4A, Paihia 1M3A, Wairoa A"
+      },
+      {
+        "identity_id": "N004",
+        "name": "Maraea Peri",
+        "source_id": "S13",
+        "date": "1899",
+        "document_url": "https://gazette.howison.co.nz/nzg/1899/issue/91/page/2066",
+        "document_id": "",
+        "note": "Applicant with Peri Paraihe for an injunction against timber removal on Paihia (NZ Gazette 1899 No 91 p 2066; printed \"Marea Peri\" in one place). Likely Maraea Piri Paraiho; not proven."
       }
     ],
     "events": []
@@ -3546,6 +3555,15 @@
         "date": "1925",
         "document_url": "https://drive.google.com/file/d/1cEIV-WeY9DfG4KOBOtTvcQ3_lEJDPmUM/view?usp=sharing",
         "note": ""
+      },
+      {
+        "identity_id": "N002",
+        "name": "Matiu Wirepo",
+        "source_id": "S07",
+        "date": "2026-12-20",
+        "document_url": "https://customer.service.maorilandcourt.govt.nz/prweb/PRAuth/app/MLCPM/",
+        "document_id": "DOC-ws20261220-10",
+        "note": "Current owner entry in Paihia 1N3 (Pātaka Whenua block 30799), 1 share, beside Pirini Ritete."
       }
     ],
     "events": [
@@ -4469,6 +4487,15 @@
         "document_url": "https://drive.google.com/file/d/1H5ZIyRqbb6MuOh42Ief-vi4WCRZZqROa/view",
         "document_id": "PW-1439447",
         "note": "Owner on Court order doc 1439447 — Otangaroa, Otangaroa No 1"
+      },
+      {
+        "identity_id": "N006",
+        "name": "Hongi Hika",
+        "source_id": "S13",
+        "date": "1866–1876",
+        "document_url": "https://gazette.howison.co.nz/auckland/1876/issue/37/page/368",
+        "document_id": "DOC-ws20261220-01",
+        "note": "The son recorded under his father's name: owner \"Hongi Hika\" on the 1866 Okura title (Northern MB 1 pp 9–10, per Harris #E32) and claimant \"Hongi Hika\" in the 1876 Okura claim notice. Hongi Hika himself died in 1828."
       }
     ],
     "events": [
@@ -5726,6 +5753,15 @@
         "document_url": "https://drive.google.com/file/d/10plaP_ZEF5YnDf9sDy1FXTunO8he1xV4/view",
         "document_id": "PW-1491679",
         "note": "Deceased on List of owners doc 1491679 — Rotokakahi A3B1B1B"
+      },
+      {
+        "identity_id": "N004",
+        "name": "Peri Paraehe",
+        "source_id": "S13",
+        "date": "1879",
+        "document_url": "https://gazette.howison.co.nz/nzg/1879/issue/43/page/514",
+        "document_id": "DOC-ws20261220-25",
+        "note": "Spelling in the search extract of NZ Gazette 1879 No 43 (Warawara owner list); the page transcription reads \"Peri Paraihe\". Added from the whenua search, 20 Dec 2026."
       }
     ],
     "events": [
@@ -6176,6 +6212,17 @@
         "documents": "",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T021-RN3",
+        "kind": "relationship check",
+        "field": "father",
+        "current": "Paraihe Tatoru",
+        "proposed": "te Huhu (whānau view – likely father)",
+        "evidence": "Te Huhu and Peri Paraihe (added 20 Dec 2026). Whānau view recorded by the researcher: te Huhu is likely the father of Peri Paraihe. What the records searched so far show: \"Peri Te Huhu\" / \"Kaperiere te Huhu\" appears as a separate person in the same lists as Peri Paraihe (Rarotonga 1879, where \"Paraehe\" and \"Moengaroa Paraehe\" are also listed; Paku 1879; the 1898 Paihia appeal; the 1899 Paihia injunction), and both men carry the name Kaperiere. The 1929 death registration gives Peri Paraihe's father as Paraihe Tatoru. So either te Huhu is an older kinsman after whom Peri was named, or \"Paraihe\" and \"te Huhu\" are names within one family. Not resolved – no record yet states the relationship. Do not merge the two men's land interests.",
+        "documents": "",
+        "status": "open",
+        "date": "2026-12-20"
       }
     ]
   },
@@ -16733,7 +16780,17 @@
     "father": "",
     "notes": "Owner (list no. 11, 9.090 shares) in Owhata; succession vesting order 13 Nov 1889 (N 10/4?) to Peri Paraihe, Wi Paraihe, Hira Amuketi and Te Hemowai Pirini, 2.273/2.272 each — the four Paraihe siblings. Written \"Moengaroa (Paraihe)\": either the mother of Hone Paraihe's children or a sibling who died young; relationship not stated. The earliest Paraihe succession in the collection (1889). Mother of Peri Paraihe (named 'Moengaroa Tatoru' on his 1929 death certificate, of Pakinga, Pawarenga, Te Uriotai).",
     "source": "Māori Land Court records (Pātaka Whenua) — Owhata A schedule of ownership orders 1889–1962 (doc 1487280)",
-    "identities": [],
+    "identities": [
+      {
+        "identity_id": "N001",
+        "name": "Moengaroa Paraehe",
+        "source_id": "S13",
+        "date": "1879",
+        "document_url": "https://gazette.howison.co.nz/nzg/1879/issue/43/page/514",
+        "document_id": "DOC-ws20261220-26",
+        "note": "Owner in Rarotonga, NZ Gazette 1879 No 43 p 514. Added from the whenua search, 20 Dec 2026."
+      }
+    ],
     "events": [
       {
         "event_id": "E001",
@@ -18893,7 +18950,17 @@
     "father": "",
     "notes": "Father of Peri Paraihe, named on Peri's 1929 death certificate (reg. 1929012251): of Pakinga, Pawarenga, Te Uriotai. See D027 — the map had given Peri's father as Hone Paraihe (T034).",
     "source": "NZ Births, Deaths and Marriages — certificate held by the whānau (copy not published)",
-    "identities": [],
+    "identities": [
+      {
+        "identity_id": "N001",
+        "name": "Paraehe",
+        "source_id": "S13",
+        "date": "1879",
+        "document_url": "https://gazette.howison.co.nz/nzg/1879/issue/43/page/514",
+        "document_id": "DOC-ws20261220-26",
+        "note": "Single-name owner \"Paraehe\" in Rarotonga, listed a few names after Moengaroa Paraehe (NZ Gazette 1879 No 43 p 514). Likely Paraihe Tatoru; not proven."
+      }
+    ],
     "events": [],
     "links": [
       {
@@ -18981,6 +19048,66 @@
     "father": "",
     "notes": "Wife of Rihari te Kuri (T012) and mother of Hemi Rihari (T152) and Taniora Rihari (T003); the 1894 Waikukupa succession also names a daughter, Matire Ritete. 'Ko Hori Te Ara te tupuna. Ko ia tetahi o nga rangatira e toru o Ngati Uru, o Whangaroa. Ka moe a Hori Te Ara ki a Kaimoe. Ka puta ki waho a Rihari te Kuri, ka moe a Rihari te Kuri ki a Harata, ka puta ki waho a Hemi Rihari [rāua] ko Taniora Rihari.' Single claimant source; not yet confirmed by a Court record.",
     "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2",
+    "identities": [],
+    "events": [],
+    "links": []
+  },
+  {
+    "tupuna_id": "T170",
+    "name": "Waipouri Wiripo",
+    "other_names": "Waipouri",
+    "born": "",
+    "died": "",
+    "birthplace": "",
+    "mother": "",
+    "father": "",
+    "notes": "Appellant with Matiu Wiripo, Pirini Wiripo and Hohepa Riki in the 1898 Paihia Nos 1–3 appeal; \"Waipouri\" and \"Hera Waipouri\" are owners in Rarotonga (1879). Probably of the Wiripo family (compare Reta Waipouri, T142); relationship not established. Added from the whenua search of 20 Dec 2026 as a person found beside the whānau – not a confirmed tupuna.",
+    "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
+    "identities": [],
+    "events": [],
+    "links": []
+  },
+  {
+    "tupuna_id": "T171",
+    "name": "Pirini Ritete",
+    "other_names": "",
+    "born": "",
+    "died": "",
+    "birthplace": "",
+    "mother": "",
+    "father": "",
+    "notes": "Appellant in the 1898 Paihia Nos 1–3 appeal beside Matiu Wiripo; co-owner (1 share) with \"Matiu Wirepo\" of Paihia 1N3 today. \"Ritete Tuiti\" is an owner in Rarotonga (1879). Relationship to the Wiripo whānau not established. Not the same person as Pirini Wiripo (T046). Added from the whenua search of 20 Dec 2026 as a person found beside the whānau – not a confirmed tupuna.",
+    "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
+    "identities": [],
+    "events": [],
+    "links": []
+  },
+  {
+    "tupuna_id": "T172",
+    "name": "Te Wano Tahana",
+    "other_names": "",
+    "born": "",
+    "died": "",
+    "birthplace": "",
+    "mother": "",
+    "father": "",
+    "notes": "Owner beside Peri Paraihe in Warawara (1879); in Rarotonga (1879); appellant in the 1898 Paihia appeal; applied with Peri Paraihe to partition Awaroa No. 2 (1914). An associate, relationship not established. Added from the whenua search of 20 Dec 2026 as a person found beside the whānau – not a confirmed tupuna.",
+    "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
+    "identities": [],
+    "events": [],
+    "links": []
+  },
+  {
+    "tupuna_id": "T173",
+    "name": "Wiremu Naihi",
+    "other_names": "Wiremu Maihi (misprint); Wiremu Kaihi (misprint)",
+    "born": "",
+    "died": "",
+    "birthplace": "",
+    "mother": "",
+    "father": "",
+    "notes": "Described as the nephew of Rihari te Kuri in the 1867 Paikotare hearing (Harris #E32). Co-owner with Hāre Hongi Hika in Ohauhau and Okura (1866), Tokatarakihi (1878); with Rihari Te Kuri in Paikotare and Mokau No. 2; claimant with Arama Te Puhi for Maungaemiemi (1880). Added from the whenua search of 20 Dec 2026 as a person found beside the whānau – not a confirmed tupuna.",
+    "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
     "identities": [],
     "events": [],
     "links": []
