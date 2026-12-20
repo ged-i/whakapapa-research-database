@@ -1135,6 +1135,23 @@
       "opportunity": "Low — first resolve D024. A reservation, so not placed on the map.",
       "docs": "1320890",
       "source": "Court order, doc 1320890"
+    },
+    {
+      "block": "Maungaemiemi",
+      "line": "wiremu",
+      "status": "inline",
+      "block_ids": [],
+      "point": [
+        -35.109,
+        173.731
+      ],
+      "approx": true,
+      "holder": "Arama te Puhi (Arama Te Patara) – claimant with Heremaia Te Ara and Wiremu Naihi, 1880 and 1882 (probable link). No title was issued under this name.",
+      "hannah_share": "none under this name",
+      "path": "The maunga of Tahaawai (whānau kōrero; Māori Maps). Arama Te Patara → Raiha Taniora → Arama Taniora → Wiremu Arama → Makura → Hannah; Tahaawai is also the hapū of Hāre Hongi Hika and Wiremu Tangata on the same line. Arama te Puhi claimed the land around the maunga in 1880 and 1882; that land was later titled as Kaingapokeno and Mangaiti, where his and Taniora Rihari's interests are recorded.",
+      "opportunity": "Not a title in itself. Shown because it is the hapū's maunga and the 1880 claim names a direct ancestor. Any interest would lie in the Kaingapokeno and Mangaiti titles (see those entries) or in Te Pupuke, on whose southern end the maunga stands. Next step: the Northern minute books for the Whangaroa sittings of 31 Mar 1880 and 1882. Pin approximate – the summit is not in the map data.",
+      "docs": "DOC-ws20261220-23",
+      "source": "Whānau kōrero, 20 Dec 2026; NZ Gazette 1880 No 19 p 247 and 1882 No 32 p 538; Wai 1040 #A57 and #E32"
     }
   ],
   "opportunity_colour": "#7cc6f2",
