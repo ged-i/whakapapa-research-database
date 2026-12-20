@@ -678,7 +678,8 @@
       "block_ids": [
         32923,
         31124,
-        28869
+        28869,
+        30487
       ],
       "holder": "Arama Taniora (II), Mio, Peepi, Raiha and Rirena Arama Taniora (and Mane in Tauaki) — still in their names (0.143 / 0.446 / 0.009 / 0.696 each)",
       "hannah_share": "only if a sibling died without issue",
@@ -700,9 +701,443 @@
       "opportunity": "Remote — establish whether Tame had children.",
       "docs": "",
       "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+    },
+    {
+      "block": "Okura No. 2",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika – first-named owner on the 1876 memorial of ownership",
+      "path": "Hāre Hongi Hika (father of Tura Wiremu Tangata) → Tura → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. How Hāre Hongi Hika's own share left the title is not yet traced.",
+      "docs": "DOC-ws20261220-01",
+      "block_ids": [],
+      "opportunity": "No longer Māori land. Title 1876 (544 acres at the hearing; 491 acres in the 1877 Gazette). 216 acres were bought by the Crown and declared Crown land in 1881; a partition of the rest was applied for in 1894 and a confirmation of alienation is cited for 1901. No Okura block is Māori land today (Pātaka Whenua block search, 20 Dec 2026).",
+      "point": [
+        -35.031,
+        173.7395
+      ],
+      "approx": true,
+      "event": "No longer Māori land. Title 1876 (544 acres at the hearing; 491 acres in the 1877 Gazette). 216 acres were bought by the Crown and declared Crown land in 1881; a partition of the rest was applied for in 1894 and a confirmation of alienation is cited for 1901. No Okura block is Māori land today (Pātaka Whenua block search, 20 Dec 2026).",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, owner (Native Land Court, Waipuna, 5–9 Oct 1876, Northern MB 2 pp 248–55); also one of five owners of an 18.2-acre part titled 26 Jan 1866"
+        ],
+        [
+          "Where",
+          "Totara North, Whangaroa Harbour – harbour frontage"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Status now",
+          "No current Māori land block of this name"
+        ],
+        [
+          "Not yet found",
+          "How and when Hāre Hongi Hika's share was sold"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Opuhiiti No. 1",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika, with Paora Ururoa and Hohepa Te Taha (memorial of ownership, 1876)",
+      "path": "Hāre Hongi Hika → Tura Wiremu Tangata → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. Sold before any succession.",
+      "docs": "DOC-ws20261220-02",
+      "block_ids": [],
+      "opportunity": "Crown land from 1876. The 186 acres were bought by the Crown at 2s 6d an acre (£23 5s) under the same 1876 deed as Otangaroa No 1, and are listed as a completed Crown purchase in the 1884 parliamentary return.",
+      "point": [
+        -35.0595,
+        173.7475
+      ],
+      "approx": true,
+      "event": "Crown land from 1876. The 186 acres were bought by the Crown at 2s 6d an acre (£23 5s) under the same 1876 deed as Otangaroa No 1, and are listed as a completed Crown purchase in the 1884 parliamentary return.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, one of three owners (Waipuna, Oct 1876, Northern MB 2 pp 258–9)"
+        ],
+        [
+          "Area",
+          "186 acres"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Status now",
+          "No current Māori land block of this name"
+        ],
+        [
+          "Not yet found",
+          "The deed and its signatures (Turton's deeds); the survey plan"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Opuhiiti Nos 3, 4 and 5",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika – sole owner of each section (1876)",
+      "path": "Hāre Hongi Hika → Tura Wiremu Tangata → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. Nothing has been found after the 1876 title – no sale and no succession.",
+      "docs": "DOC-ws20261220-03",
+      "block_ids": [],
+      "opportunity": "Not traced. Three very small sections (1a 3r 8p, 0a 2r 2p and 0a 3r 9p) were awarded to Hāre Hongi Hika alone in 1876. No Māori land of this name exists today, so the land has left Māori title or been renamed; how is not known. Not placed on the map – the sections have not been located.",
+      "event": "Not traced. Three very small sections (1a 3r 8p, 0a 2r 2p and 0a 3r 9p) were awarded to Hāre Hongi Hika alone in 1876. No Māori land of this name exists today, so the land has left Māori title or been renamed; how is not known. Not placed on the map – the sections have not been located.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, sole owner of each (Waipuna, Oct 1876; NZ Gazette 1877 No 19 p 211)"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Status now",
+          "No current Māori land block of this name"
+        ],
+        [
+          "Not yet found",
+          "Any Crown grant or title issued to him, and any succession after his death in 1885"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Ohakiri",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika and Paora Ururoa – the only two owners (1876)",
+      "path": "Hāre Hongi Hika → Tura Wiremu Tangata → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. Sold by the two owners themselves.",
+      "docs": "DOC-ws20261220-04",
+      "block_ids": [],
+      "opportunity": "Sold within days of title in Oct 1876 at 15s an acre (£32 5s, £21 of it paid earlier). The buyer is not named in the report read. Not placed on the map – no plan seen (Ohakiri is the name of St Paul's Rock above Whangaroa).",
+      "event": "Sold within days of title in Oct 1876 at 15s an acre (£32 5s, £21 of it paid earlier). The buyer is not named in the report read. Not placed on the map – no plan seen (Ohakiri is the name of St Paul's Rock above Whangaroa).",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, one of two owners (Waipuna, Oct 1876, Northern MB 2 pp 261–2; deed, Northern MB 3 p 21)"
+        ],
+        [
+          "Area",
+          "43 acres"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Not yet found",
+          "The buyer and the deed"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Tokatarakihi",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika, with Wiremu Naihi and Paora Ururoa (memorial of ownership, 1878)",
+      "path": "Hāre Hongi Hika → Tura Wiremu Tangata → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. Not traced after title.",
+      "docs": "DOC-ws20261220-05",
+      "block_ids": [],
+      "opportunity": "Not traced after title in 1878. No Māori land of this name exists today, so the 164 acres have left Māori title or been renamed. Not placed on the map – location not established (described in court as part of Unuhia, between Whangaroa and Mangonui).",
+      "event": "Not traced after title in 1878. No Māori land of this name exists today, so the 164 acres have left Māori title or been renamed. Not placed on the map – location not established (described in court as part of Unuhia, between Whangaroa and Mangonui).",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, one of three owners (Waipuna, Nov 1878, Northern MB 3 pp 331–2)"
+        ],
+        [
+          "Area",
+          "164 acres"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Not yet found",
+          "How the block left Māori title"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Ohauhau",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Hāre Hongi Hika – one of six owners on the 1866 certificate of title",
+      "path": "Hāre Hongi Hika → Tura Wiremu Tangata → Erihapeti (Peti) → Wiremu Arama → Makura → Hannah. Sale not traced.",
+      "docs": "DOC-ws20261220-09",
+      "block_ids": [],
+      "opportunity": "No longer Māori land. The block (10a 3r 30p, plan ML 112) is the site of the Totara North jetty and buildings on Whangaroa Harbour; how and when it was sold is not traced. Not placed on the map – no boundary found.",
+      "event": "No longer Māori land. The block (10a 3r 30p, plan ML 112) is the site of the Totara North jetty and buildings on Whangaroa Harbour; how and when it was sold is not traced. Not placed on the map – no boundary found.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Hāre Hongi Hika, one of six owners (Native Land Court, Whangaroa, 10 Jan 1866, Northern MB 1 p 9)"
+        ],
+        [
+          "Where",
+          "Totara North – harbour frontage"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Not yet found",
+          "The Crown grant and later transfers"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Putakiwi",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Taniora Rihari – '100 acres for Taniora Rihari and his people' (rehearing, 1905)",
+      "path": "Taniora Rihari → Arama Taniora → Wiremu Arama → Makura → Hannah. What became of his hundred acres is not traced.",
+      "docs": "DOC-ws20261220-06",
+      "block_ids": [],
+      "opportunity": "Not traced. Title went first to Hare te Heihei (7 Nov 1880); on Taniora Rihari's appeal the 305-acre block was arranged in three parts in 1905, one of them 100 acres for Taniora Rihari and his people. No Māori land of this name exists today, so the land has left Māori title or been renamed.",
+      "point": [
+        -35.1335,
+        173.836
+      ],
+      "approx": true,
+      "event": "Not traced. Title went first to Hare te Heihei (7 Nov 1880); on Taniora Rihari's appeal the 305-acre block was arranged in three parts in 1905, one of them 100 acres for Taniora Rihari and his people. No Māori land of this name exists today, so the land has left Māori title or been renamed.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Taniora Rihari, appellant, awarded a third for his people (Northern MB 39 pp 150–166, 1905)"
+        ],
+        [
+          "Where",
+          "Up-river from Kāeo – stream frontage on every side (plan ML 8518, not viewed)"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Status now",
+          "No current Māori land block of this name"
+        ],
+        [
+          "Not yet found",
+          "The owner list for his hundred acres, and how it was lost"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Warawara",
+      "line": "rirena",
+      "status": "alienated",
+      "holder": "Peri Paraihe – one of sixteen owners on the 1879 title",
+      "path": "Peri Paraihe → Maraea Piri Paraiho → Rirena Rihari Matiu → Makura → Hannah. No succession to Peri Paraihe appears on the Warawara succession sheet (Pātaka Whenua doc 1516350).",
+      "docs": "DOC-ws20261220-25; 1516350; 1279686",
+      "block_ids": [],
+      "opportunity": "No longer Māori land, except Warawara 2. Warawara 1A (16a 3r 4p) was bought by the Crown in 1908; the 1B partitions (1B1A to 1B2D, about 390 acres) became European land in 1914–15. Only Warawara 2 (1.2342 ha) is still Māori land, and no whānau name is on it. Whatever Peri Paraihe held was in the 1B partitions.",
+      "point": [
+        -35.391,
+        173.26
+      ],
+      "approx": true,
+      "event": "No longer Māori land, except Warawara 2. Warawara 1A (16a 3r 4p) was bought by the Crown in 1908; the 1B partitions (1B1A to 1B2D, about 390 acres) became European land in 1914–15. Only Warawara 2 (1.2342 ha) is still Māori land, and no whānau name is on it. Whatever Peri Paraihe held was in the 1B partitions.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Peri Paraihe, owner (Native Land Court, Rawene, Jan–Feb 1879; NZ Gazette 1879 No 43 p 514)"
+        ],
+        [
+          "Area",
+          "404 acres"
+        ],
+        [
+          "Where",
+          "South of Pawarenga, between Whangape and Pawarenga"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Not yet found",
+          "Which 1B partition held his interest (partition orders 1516656–1516710) and who sold it"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Rarotonga",
+      "line": "rirena",
+      "status": "alienated",
+      "holder": "Matiu Wiripo, Moengaroa Paraihe and (as 'Paraehe') probably Paraihe Tatoru – among about 80 owners in 1879",
+      "path": "Two lines meet here. Matiu Wiripo → Rihari Matiu → Rirena → Makura → Hannah; and Paraihe Tatoru and Moengaroa Paraihe → Peri Paraihe → Maraea Piri Paraiho → Rirena. Moengaroa Paraihe's interest in Rarotonga A went to Kaperiere (Peri) Paraihe and his brothers and sisters in 1889.",
+      "docs": "DOC-ws20261220-26; 1507436",
+      "block_ids": [],
+      "opportunity": "Almost all gone. Rarotonga is listed among completed Crown purchases in the 1884 return; Rarotonga A went to the Crown (1897) and to W Vickers (1897–1912). A 1.6 ha remnant survives as a land parcel; the only Māori land left is Rarotonga B, with no whānau name on it (Pātaka Whenua, 20 Dec 2026).",
+      "point": [
+        -35.307,
+        173.181
+      ],
+      "approx": true,
+      "event": "Almost all gone. Rarotonga is listed among completed Crown purchases in the 1884 return; Rarotonga A went to the Crown (1897) and to W Vickers (1897–1912). A 1.6 ha remnant survives as a land parcel; the only Māori land left is Rarotonga B, with no whānau name on it (Pātaka Whenua, 20 Dec 2026).",
+      "facts": [
+        [
+          "Whānau interest",
+          "Matiu Wiripo; Moengaroa Paraehe; Paraehe (NZ Gazette 1879 No 43 p 514)"
+        ],
+        [
+          "Area",
+          "1,680 acres"
+        ],
+        [
+          "Where",
+          "Inland of Herekino Harbour"
+        ],
+        [
+          "Link",
+          "Confirmed"
+        ],
+        [
+          "Succession",
+          "Moengaroa Paraihe → Kaperiere Paraihe and siblings, Rarotonga A, 3 Aug 1889 (doc 1507436)"
+        ],
+        [
+          "Not yet found",
+          "The Crown purchase deed and payments; any reserve kept for the owners"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Paikotare",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Rihari te Kuri and his nephew Wiremu Naihi – inalienable grant ordered 1867 (probable link)",
+      "path": "If this is Rihari Te Kuri, father of Taniora Rihari: Rihari Te Kuri → Taniora Rihari → Arama Taniora → Wiremu Arama → Makura → Hannah. The link is graded Probable, not Confirmed.",
+      "docs": "DOC-ws20261220-07",
+      "block_ids": [],
+      "opportunity": "Not traced. The court ordered an inalienable Crown grant of the 8 acres to the two men on 7 Mar 1867, at Rihari te Kuri's own request 'so that we cannot sell it'. No Māori land of this name exists today. Not placed on the map – location not established.",
+      "event": "Not traced. The court ordered an inalienable Crown grant of the 8 acres to the two men on 7 Mar 1867, at Rihari te Kuri's own request 'so that we cannot sell it'. No Māori land of this name exists today. Not placed on the map – location not established.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Rihari te Kuri, one of two grantees (Native Land Court, Waipuna, 7 Mar 1867)"
+        ],
+        [
+          "Area",
+          "8 acres"
+        ],
+        [
+          "Link",
+          "Probable"
+        ],
+        [
+          "Not yet found",
+          "The Crown grant; how land granted as inalienable left the whānau"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Mokau No. 2",
+      "line": "wiremu",
+      "status": "alienated",
+      "holder": "Rihari Te Kuri – one of 23 owners on the 1878 memorial of ownership (probable link)",
+      "path": "If this is Rihari Te Kuri, father of Taniora Rihari: Rihari Te Kuri → Taniora Rihari → Arama Taniora → Wiremu Arama → Makura → Hannah. The link is graded Probable, not Confirmed.",
+      "docs": "DOC-ws20261220-08",
+      "block_ids": [],
+      "opportunity": "Not traced after 1878. Mokau No 1 had already been sold to the government; no Whangaroa Mokau block is Māori land today. Not placed on the map – Mokau No. 2 could not be told apart from the other Mokau parcels south-east of Kāeo.",
+      "event": "Not traced after 1878. Mokau No 1 had already been sold to the government; no Whangaroa Mokau block is Māori land today. Not placed on the map – Mokau No. 2 could not be told apart from the other Mokau parcels south-east of Kāeo.",
+      "facts": [
+        [
+          "Whānau interest",
+          "Rihari Te Kuri, owner (Waipuna, Nov 1878, Northern MB 3 pp 332–40)"
+        ],
+        [
+          "Area",
+          "441 acres"
+        ],
+        [
+          "Link",
+          "Probable"
+        ],
+        [
+          "Not yet found",
+          "A succession to Rihari Te Kuri (d. 1885 or 1886) in Mokau No. 2, which would settle the link"
+        ]
+      ],
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Awaroa No. 2",
+      "line": "rirena",
+      "status": "inline",
+      "block_ids": [],
+      "point": [
+        -35.308,
+        173.249
+      ],
+      "approx": true,
+      "holder": "Peri Paraihe – applicant to partition, 1912 and 1914 (probable link; current owners not yet searched)",
+      "hannah_share": "unknown",
+      "path": "Peri Paraihe (d. 1929) → Maraea Piri Paraiho → Rirena Rihari Matiu → Makura → Hannah. Peri Paraihe applied to partition Awaroa No. 2 in 1912 and, with Te Wano Tahana, in 1914, so he was an owner. No succession to him in Awaroa has been seen.",
+      "opportunity": "Untraced. The partitions Awaroa 2A2A2, 2A2A3A, 2A2A3B and 2B still exist as land parcels on the Awaroa River flats near Whangape. Search each in Pātaka Whenua for Peri Paraihe or his successors before treating this as a possible succession. Pinned at the parcels (approximate).",
+      "docs": "DOC-ws20261220-20",
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Paihia 1N3",
+      "line": "rirena",
+      "status": "inline",
+      "block_ids": [],
+      "holder": "Matiu Wiripo, written 'Matiu Wirepo' – owner of record, equally with Pirini Ritete (partition order 29 Oct 1982)",
+      "hannah_share": "none expected – reservation",
+      "path": "Matiu Wiripo (Rirena's grandfather, d. 1931) is still an owner of record; nothing has been entered on the ownership schedule since 1982. The same position as Paihia No 1D No 13.",
+      "opportunity": "Low. Paihia 1N3 (2350 m²) is the Pawarenga church and cemetery site – a Māori reservation gazetted 29 Mar 1984 for the common use and benefit of the Māori people of Pawarenga, vested in trustees. A succession would put a name on the record, not give land. Deliberately not placed on Hannah's map layer because it is an urupā.",
+      "docs": "DOC-ws20261220-10; Pātaka Whenua documents 1285019, 1285022 and 1488266",
+      "source": "Whenua search, 20 Dec 2026 (see the block's entry under Records)"
+    },
+    {
+      "block": "Te Ti (Waitangi) B3",
+      "line": "wiremu",
+      "status": "inline",
+      "block_ids": [
+        29517
+      ],
+      "holder": "‘Wiremu Arama (Adams)’ 1/15 of one third of Tawaka Nehua's interest (order of 3 Jun 1994, 3 WH(S) 8–19) – identity not confirmed (D024)",
+      "hannah_share": "unknown",
+      "path": "The 1994 succession to Tawaka Nehua gave a ‘Wiremu Arama (Adams)’, deceased, 1/15 of one third (list nos 2093–2099 on the ownership schedule, doc 1278948 p 68). Pātaka Whenua still indexes ‘Wiremu Arama (Adams)’ as a current owner of Te Tii B3 (Waitangi) Part (ownership search, 20 Dec 2026), so the interest is unsucceeded. If he is Hannah's grandfather Wiremu Arama Taniora, his interests went to Betty Hori under the 1980–81 arrangement, so Hannah would take only if the court treated this interest differently.",
+      "opportunity": "Low — first resolve D024 (minute 3 WH(S) 8–19 should name his parent). Same order and same question as Rawhiti 2C.",
+      "docs": "1320890; 1278948",
+      "source": "Pātaka Whenua ownership search, 20 Dec 2026"
+    },
+    {
+      "block": "Papakauri A Māori Reservation",
+      "line": "wiremu",
+      "status": "inline",
+      "block_ids": [],
+      "holder": "‘Wiremu Arama (Adams)’ – named in the order of 3 Jun 1994 (3 WH(S) 8–19); identity not confirmed (D024); current ownership not checked",
+      "hannah_share": "unknown",
+      "path": "The third block in the 1994 succession to Tawaka Nehua, with Te Ti (Waitangi) B3 and Rawhiti 2C. The same ‘Wiremu Arama (Adams)’ question applies.",
+      "opportunity": "Low — first resolve D024. A reservation, so not placed on the map.",
+      "docs": "1320890",
+      "source": "Court order, doc 1320890"
     }
   ],
   "opportunity_colour": "#7cc6f2",
-  "checked": "Current holdings confirmed by Pātaka Whenua ownership search, 17 Dec 2026 (owner searches for Hannah, her parents, grandparents and great-grandparents, with % wildcards).",
+  "checked": "Current holdings confirmed by Pātaka Whenua ownership search, 17 Dec 2026 (owner searches for Hannah, her parents, grandparents and great-grandparents, with % wildcards). Blocks from the whenua search of 20 Dec 2026 were added the same day: these rest on title histories (Harris report, NZ Gazette, Pātaka Whenua historic records), not on ownership searches, unless the entry says otherwise.",
   "area_note": "Areas are Hannah’s proportional share of each block’s land (her shares ÷ total shares × block area, from the 2017 Māori Land Court block data). Māori land is held in undivided shares: no particular square metres belong to her. Figures for possible successions assume the court follows the earlier family succession patterns and are indicative only."
 }
