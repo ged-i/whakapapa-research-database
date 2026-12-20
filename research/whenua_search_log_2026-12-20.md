@@ -192,3 +192,11 @@ Page numbers for the Harris report are approximate: they were taken from the tex
 - **Entry re-assessed:** Maungaemiemi raised from Loose to **Probable**. It is a real, named place; the 1880 and 1882 claims by Arama te Puhi, Heremaia Te Ara and Wiremu Naihi were for the land around the maunga, later titled as Kaingapokeno and Mangaiti, where Arama Te Patara (T148, also recorded as Arama te Puhi) is an owner. The name stays unattributed. Outcome of the two claims still not found.
 - **Layers:** added to Hannah's land as an untraced interest with an approximate pin (the summit is not in the map data; placed south of Tahaawai marae from the reports' description); a note "Maunga: Maungaemiemi" added to the Tahaawai hapū links of Hāre Hongi Hika (T016) and Wiremu Tangata (T006).
 - Totals now: 28 entries – 11 confirmed, 4 probable, 13 loose. Hannah's land: 44 entries.
+
+## Ninth pass, 20 Dec 2026, 16:50–17:10 NZDT – final check that every block found is in the database
+- Every block named in the day's searches was checked against `documents.json`.
+- Added to existing entries: 21 further Adams / Atama holdings in the whānau's block groups (Adams, Atama, Arana and Riki entry – now 45 blocks, 41 attached to a boundary); Warawara 2; Rarotonga B; Paihia 2A2B and Paihia 3B10A2; Kohatu-o-te-Haua No. 5 and 13.
+- New entry *Leads looked at and not linked* (weak): 27 blocks that came up under a whānau name or spelling with nothing to connect the owner – Matakaraka, the Pene Wiripo, Te Onepu Hetaraka Taniora, Wharewaka, Whitinui Tane, Tipa Riki, Kakarana and Brass namesakes. 20 are attached to a boundary; the rest are listed by name.
+- Not in the map at all: the Whangaroa Mokau parcels and the LINZ parcel Paku 11B (not located).
+- Final totals: 29 whenua-search entries – 11 confirmed, 4 probable, 13 loose, 1 weak (leads). Hannah's land: 44 entries.
+- Session ended here. Still to do another day: Te Pupuke P1C pages 1285573, 1285570 pp 2–4 and 6, 1420403 pp 2–3; Waimahana B 1319776 p 2; minutes 6 KT 127–131, 222 TTK 161–164, 1 KH(S) 275 and 3 WH(S) 8–19; the Northern minute books for the 1880 and 1882 Maungaemiemi claims; ownership schedules of the new partitions; a new GitHub token for the map so it can save.
