@@ -137,3 +137,38 @@ Page numbers for the Harris report are approximate: they were taken from the tex
 - Still unread: 1285573 (3 pp), 1285570 pp 2–4 and 6, 1420403 pp 2–3 (all Te Pupuke P1C, where no whānau name has appeared), 1285022 pp 2–3, 1279690 p2, 1319776 p2.
 - Results: Paihia 1N3 is the Pawarenga church and cemetery reservation (gazetted 1984); Paku was on the Herekino River and became Crown land, Paku 3 is on Herekino Harbour; Rarotonga A went to the Crown (1897) and to W Vickers (1897–1912); the Warawara 1B partitions became European land in 1914–15; the Paku 3 "Paraihe" may be a Paraihe Tipa.
 - Totals now: 27 entries – 11 confirmed, 3 probable, 13 loose.
+
+## Sixth pass, 20 Dec 2026, 14:15–14:30 NZDT – re-read of the attached PDFs, name variants
+- **PDFs re-read** (14 attached, 17 pages, all as images): 1279686, 1279690 pp 1–2, 1282162, 1282163, 1282164, 1285019, 1285022 pp 1–3, 1443819, 1443823, 1443829, 1443830, 1488266, 1516350, 1579270. The pages listed as unread in the fifth pass that were among them (1285022 pp 2–3, 1279690 p 2) hold valuation entries only – no owner or whānau names.
+- **Corrections to earlier readings:**
+  - Warawara 1516350: the deceased is **Reihana** Paraone (d. 1 Dec 1885), not "Rakana"; Wikitaha Poari's order is 27 Sep 1897.
+  - Warawara 1279686: the Warawara 2 order is 27/9/97 (27 Sep 1897), not 27 Mar.
+  - Paku 3 1282163: "78A/67" is the section the order was made under, not an order number. The minute book reference for the 2 Nov 1989 succession is **1 KH(S) 275** (bracket may be "(5)").
+  - Paihia 1N3 1285022 p 1: the struck-through line reads "Formerly Paihia 1D14", not "1D1A" – check against the 1982 partition order.
+  - Paku 3 consolidation sheet 1579270: heading "Hokianga" struck out, "Mangonui" written above; area typed 1a 2r; pencilled words after Aperahama ("Puh…/Puk…"), Karena ("Merahi"/"Marahi") and Paraihe (may be "Tipa") remain uncertain at 500 dpi.
+- **Still unread** (not among the attachments): 1285573 (3 pp), 1285570 pp 2–4 and 6, 1420403 pp 2–3 (Te Pupuke P1C), 1319776 p 2 (Waimahana B).
+- **Pātaka Whenua** – the exact-match switch works with a real click (it would not answer a scripted one). Searches then run by script in exact/contains mode. Open tab left on the search page, no document opened.
+
+| # | Search | District | Result | Notes |
+|---|---|---|---|---|
+| 32 | Brass | Taitokerau | 40 rows | Replaces near-match pages 2–11. Ahipara A14, A17, A27, B2 as before. NEW: Ripeka Brass in Rotokakahi A3B1B1B (6 KT 127–131) – already in the DB as successor no. 29 to Matiu Wiripo; Logan Matthew Brass in Whakakoro E2B and Whakarawerua B (222 TTK 161–164); James Brass in Te Ti 3 (276 TTK 112–114); Mereana Paraihe in Kohatu-o-te-Haua 5 and 13 (53 WH 47–48). "Brass" also returns Andrew Paraihe and Mereana Paraihe – Brass is indexed as their other name |
+| 33 | Brass | all | 203 rows / 43 owners | the other 163 rows are unrelated Brass / Brassey / Brassell owners elsewhere |
+| 34 | Paraihi | Taitokerau; all | 0; 11 rows | other districts only, unrelated |
+| 35 | Paraiha | Taitokerau | 0 | EMPTY |
+| 36 | Tipa | Taitokerau | 174 rows (72 whole-word) | no Tipa in Paku, Herekino or Ahipara. Tipa Riki whānau in Paihia 1M3B, Pakanae 2X2C2 / 2AC, Whakarawerua B, Whakatere-Manawakaiaia B75; Hohepa / Hone / Pene Tipa at Omapere 1C + 1B and elsewhere |
+| 37 | Price | Taitokerau | 58 rows / 19 owners | only Rangihamama X3A (Hemi Price beside Hori and Rewiri Paraihe); nothing in a whānau block |
+| 38 | Taniora Rihare; Rihari Tanira; Daniel Richards | Taitokerau | 0 each | EMPTY |
+| 39 | Richards | Taitokerau | 147 rows / 57 owners | Richards / Richardson families in Te Ti B3, Otangaroa 1A South, Whakarawerua B – no Taniora or Daniel; not followed |
+| 40 | Atama | Taitokerau | 191 rows / 57 owners | whānau spelling in known Paihia, Rotokakahi, Panguru blocks; new partitions listed in the new entry |
+| 41 | Arana | Taitokerau | 455 rows / 164 owners (44 whole-word) | Charlie Arana in Paihia 1D1E2 (known); otherwise Patarana, Kakarana, Arana Talbot etc. |
+| 42 | Adams | Taitokerau | 442 rows / 100 owners | "Wiremu Arama (Adams)" in Te Ti B3 (Waitangi) Part; the eight Adams owners of Mangaiti 3B, Otangaroa 1C3B1, Taupo 23C, Waihapa 2B4B; the same and other Adams names in 24 partitions not in the DB – see the new entry |
+| 43 | Wiremu Po; Piripo; Phillip | Taitokerau | 73; 49; 19 rows | namesakes only (Piripo Toi, Piripo Kemp) |
+| 44 | Tangatu; Dog | Taitokerau | 0 each | EMPTY |
+| 45 | Man | Taitokerau | capped (>500) | not usable |
+| 46 | Honi | Taitokerau | 62 rows / 28 owners | Honihana, Honiana, Honi Ripia – no Hongi |
+| 47 | Hohepa Riki | Taitokerau | 12 rows / 8 owners | known Paihia 1D blocks plus Paihia 1D13 and Maungapohatu North (new) |
+| 48 | Kakarana | Taitokerau | 8 rows / 3 owners | Moengaroa Kakarana (Maungakawakawa 8A, Rangihamama X3A, Whirinaki 5E) – lead only; Rapata Kakarana is on the 1879 Paku title |
+
+- **Database:** summaries of the Paihia 1N3, Warawara, Paku and Ahipara (Brass) entries extended; one entry added – *Adams, Atama, Arana and Riki names in partitions not yet in the database* (loose). No grades changed, no tupuna card edited.
+- Not done: Kuri was run in the first pass (search 27) and not repeated; near-match (fuzzy) search for each variant; ownership schedules of the 24 new partitions; minutes 6 KT 127–131, 222 TTK 161–164 and 1 KH(S) 275.
+- Totals now: 28 entries – 11 confirmed, 3 probable, 14 loose.
