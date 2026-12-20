@@ -130,3 +130,10 @@ Page numbers for the Harris report are approximate: they were taken from the tex
 - Results: Rarotonga A succession 1889 (Moengaroa Paraihe → Kaperiere Paraihe and siblings); Warawara – Wiremu Peri succeeded by Peri te Huhu 1882; Paku memorial and Paku 3 owner list of 1874 (Mereana Paraihi, Paraihe) – Paku raised to Confirmed; Paihia 1N3 owner list confirmed; Te Pupuke P1C lowered to Loose (no Tangata on the title); Waimahana B – the Mio Hamo owners are not Mio Arama Taniora.
 - New spelling: Paraihe written in English as **Brass** ("Mereana Brass or Mary Brass", Paku 3, 1989). Search "Brass" as well as "Price".
 - Totals now: 26 entries – 11 confirmed, 3 probable, 12 loose.
+
+## Fifth pass, 20 Dec 2026, 13:45–14:40 NZDT
+- Pātaka Whenua ownership search for **Brass** (near-match mode; the exact-match switch would not respond to the script this time): over 500 results in 11 pages, first page read. Brass family at Ahipara A27, A17, B2 – the same blocks as the Paraihe owners found earlier. Added as one loose entry. Pages 2–11, and searches for "Paraihi" and "Tipa", were not run.
+- More PDF pages read: 1285022 p1, 1488266, 1579270, 1282164, 1282162, 1443829, 1443830, 1279686, 1279688, 1279690 p1, 1444680, 1507434, 1506310.
+- Still unread: 1285573 (3 pp), 1285570 pp 2–4 and 6, 1420403 pp 2–3 (all Te Pupuke P1C, where no whānau name has appeared), 1285022 pp 2–3, 1279690 p2, 1319776 p2.
+- Results: Paihia 1N3 is the Pawarenga church and cemetery reservation (gazetted 1984); Paku was on the Herekino River and became Crown land, Paku 3 is on Herekino Harbour; Rarotonga A went to the Crown (1897) and to W Vickers (1897–1912); the Warawara 1B partitions became European land in 1914–15; the Paku 3 "Paraihe" may be a Paraihe Tipa.
+- Totals now: 27 entries – 11 confirmed, 3 probable, 13 loose.
