@@ -4188,6 +4188,17 @@
         "documents": "1447010",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T013-RN2",
+        "kind": "whānau kōrero",
+        "field": "Whakapapa / hapū",
+        "current": "father Arama Te Patara (T148); grandfather Patara te Whakarorowai (T150)",
+        "proposed": "great-granddaughter of Te Puhi, of Ngāti Pākahi, who moved to Hokianga when Hongi Hika invaded Whangaroa (Te Puhi → Patara te Whakarorowai → Arama te Puhi → Raiha)",
+        "evidence": "Ged, 26 Dec 2026 (whānau knowledge). Consistent with: her father's Court name 'Arama te Puhi' (Waikukupa, doc 1428316); the Tauaki reservation of 1974 for the descendants of Te Puhi, Ngahuruhuru and Te Ara (doc 1282700); and the published record — DNZB, 'Patuone, Eruera Maihi' (A. Ballara): Ngāti Uru at Whangaroa were led by the brothers Te Puhi and Ngāhuruhuru, and in the fighting of 1827 Te Puhi and some of his people fled to Patuone (Hokianga) for protection; the Wesleyan mission moved from Kāeo to Mangungu. Published sources give Te Puhi's hapū as Ngāti Uru, not Ngāti Pākahi; the two share Mangaiti. The generation between Te Puhi and Patara is not yet shown by any record held. Ged also asked whether Raiha Arama could be the Rihipeti Arama of Te Kohanga: still excluded (D015) — minute N 17/54 has Arama Hohepa as Rihipeti's husband, and Raiha died 24 Mar 1897. The Te Ahu Museum letter (draft, not sent) asks for a thorough search for Raiha under all forms of her name, including Methodist registers for Kāeo, Mangungu and Hokianga.",
+        "documents": "1428316; 1282700; 1391476",
+        "status": "proposed — not applied",
+        "date": "2026-12-26"
       }
     ]
   },
