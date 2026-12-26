@@ -3672,6 +3672,17 @@
         "documents": "",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T010-RN2",
+        "kind": "whānau kōrero",
+        "field": "Places / links to explore",
+        "current": "Rotokakahi, Pawarenga (Te Uri o Tai)",
+        "proposed": "closely associated with Pawarenga, south of Ahipara; links between Maraea Peri Paraihe, Mini Matiu and Ahipara to be explored alongside the Te Puhi, Hāre Hongi Hika, Wiremu Tangata and Taniora Rihari lines",
+        "evidence": "Ged, 26 Dec 2026. Threads on record: Mini Matiu (T011) is Ngāti Pākahi with a father of Pukepoto (1927 death registration), and Ngāti Pākahi is a hapū of Roma Marae, Ahipara; Rihipeti Arama of Ahipara held Parengarenga 5B2 (N 59/4, 1925) while Peri Paraihe (T021) and Rihari Matiu (T009) are owners in Parengarenga B3A — the same very large block family, so a weak thread on its own. No record held joins this line to Rihipeti Arama. The draft museum letter (not sent) now asks first for name aliases across Hannah's whakapapa and for any connection to Rihipeti Arama.",
+        "documents": "1391476",
+        "status": "proposed — not applied",
+        "date": "2026-12-26"
       }
     ]
   },
@@ -16848,7 +16859,20 @@
         "note": ""
       }
     ],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T147-RN1",
+        "kind": "whānau kōrero",
+        "field": "Other names / kin",
+        "current": "Moengaroa Tatoru; Moengaroa Paraihe; Moengaroa Paraehe",
+        "proposed": "whānau form Morengaroa; the name Morenga is associated with the whānau — a possible link to the Te Morenga whānau of Ahipara, to explore",
+        "evidence": "Ged, 26 Dec 2026 (whānau knowledge). Every record held spells her Moengaroa (Peri Paraihe's 1929 death registration; Owhata 1889; NZ Gazette 1879). Nepia Te Morenga was one of the ten grantees of Te Kohanga No. 1 and No. 2 at Ahipara (doc 1391476; Kahiti, 12 Sep 1901). Moengaroa and Morenga are different words, so this is a question, not a finding. Put to Te Ahu Museum in the draft letter (not sent).",
+        "documents": "1391476; 1487280",
+        "status": "proposed — not applied",
+        "date": "2026-12-26"
+      }
+    ]
   },
   {
     "tupuna_id": "T148",
