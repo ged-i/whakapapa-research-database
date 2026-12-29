@@ -2234,6 +2234,17 @@
         "documents": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
         "status": "proposed — not applied",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T004-RN3",
+        "kind": "whānau kōrero / alias",
+        "field": "aliases",
+        "current": "Peti Wiremu Tangata; Betty Arama; Adams",
+        "proposed": "Peti Whara (whānau: a known alias)",
+        "evidence": "Ged, 29 Dec 2026. No record under this name is in the database yet; the block and date of the record that carries it are needed. Checked against Heremaia Te Wharawhara (Tahawai, Okakewai 1875): no link shown; 'Whara' may equally be a clipped Tangiwhare. See D038, update of 29 Dec (6).",
+        "documents": "",
+        "status": "proposed — not applied; source needed",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -6329,9 +6340,9 @@
         "field": "land",
         "current": "'Weak link — Te Epakauri' record of 20 Dec 2026",
         "proposed": "One of four named owners of Epakauri at Ahipara (1,600 acres), 6 March 1877, as 'Peri Paraihe (Ngāti Kuri, Rarawa)'; the Crown bought the block in 1877. Also 'Piri Paraihe' on the s 17 list for Te Uhiroa (7,219 acres, Crown purchase 1875) and on Oturu 1 (1882).",
-        "evidence": "Woodley, Wai 45 #T23, rows for Epakauri, Te Uhiroa and Oturu 1 (machine reading). To confirm it is this Peri and not Peri Te Huhu: Northern MB 1 pp 142–144. See D041.",
+        "evidence": "Woodley, Wai 45 #T23, rows for Epakauri, Te Uhiroa and Oturu 1 (machine reading). To confirm it is this Peri and not Peri Te Huhu: Northern MB 1 pp 142–144. See D041. CAUTION (added same day): Woodley's block narrative (#T24, ch. 7) reads the name on the memorial as 'Peri Paraiki' and heads the block 'at Herekino'; the Crown paid £27 by deed of 8 March 1877. Read the minute before relying on this.",
         "documents": "https://irp.cdn-website.com/27c9ee14/files/uploaded/1._Investigation_of_Title_Wai_45-_T023.pdf",
-        "status": "proposed — not applied",
+        "status": "lead — name to verify on the minute",
         "date": "2026-12-29"
       }
     ]
