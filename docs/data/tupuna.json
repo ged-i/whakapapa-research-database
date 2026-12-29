@@ -2223,6 +2223,17 @@
         "documents": "1279748; 1517616; 1517758; 1279749",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T004-RN2",
+        "kind": "date",
+        "field": "born",
+        "current": "1880",
+        "proposed": "c. 1883–84",
+        "evidence": "'Peti Wiremu, 7' is on the list of minors for Te Pupuke dated 30 June 1891, with Mita Hape as trustee; her sisters are 'Ani Wiremu, 8' and 'Mate Wiremu, 7' (Horsley, Wai 1040 #A57, Table 6; read through a machine copy). Check against the minute, Northern MB 10 pp 344–348, and her death registration before changing the year.",
+        "documents": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
+        "status": "proposed — not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2813,6 +2824,17 @@
         "evidence": "Ged, 29 Dec 2026. Ged's belief, with no direct evidence yet beyond Wiremu Tangata's death certificate (father Tangiwhare or Tangawhare) and the closeness of the two whānau across the same blocks. A wānanga is being organised to connect these lines. Published context: NZHistory's biography of Ururoa of Te Tahawai says Hongi Hika married two of Ururoa's sisters, Turikatuku and Tangiwhare. To test: the Te Pupuke title investigation (1880–91) and other Whangaroa minutes for the parentage of Tangiwhare the father of Wiremu.",
         "documents": "",
         "status": "hypothesis — to test at wānanga",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T006-RN3",
+        "kind": "land / court record",
+        "field": "Te Pupuke 1891",
+        "current": "Event T006-A57tp cites Northern MB 10 pp 340–342 for the list of 41 owners",
+        "proposed": "On the Te Pupuke list of 30 June 1891 in his own name, with three children as minors under Mita Hape's trusteeship: Ani (8), Mate (7), Peti (7). The list itself is probably at Northern MB 10 pp 344–348; pp 340–342 are part of the judgment of 29 June.",
+        "evidence": "Horsley, Wai 1040 #A57, pp 71–88 and Tables 5–6. The Court let Mita Hape's and Paora Ururoa's party choose the names. Pages are in Pātaka Whenua as '10 N 293' to '10 N 349' (see D042). Not yet read on the original.",
+        "documents": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
+        "status": "lead — to verify on the minute",
         "date": "2026-12-29"
       }
     ]
@@ -6300,6 +6322,17 @@
         "documents": "",
         "status": "open — not applied",
         "date": "2026-12-20"
+      },
+      {
+        "note_id": "T021-RN4",
+        "kind": "land",
+        "field": "land",
+        "current": "'Weak link — Te Epakauri' record of 20 Dec 2026",
+        "proposed": "One of four named owners of Epakauri at Ahipara (1,600 acres), 6 March 1877, as 'Peri Paraihe (Ngāti Kuri, Rarawa)'; the Crown bought the block in 1877. Also 'Piri Paraihe' on the s 17 list for Te Uhiroa (7,219 acres, Crown purchase 1875) and on Oturu 1 (1882).",
+        "evidence": "Woodley, Wai 45 #T23, rows for Epakauri, Te Uhiroa and Oturu 1 (machine reading). To confirm it is this Peri and not Peri Te Huhu: Northern MB 1 pp 142–144. See D041.",
+        "documents": "https://irp.cdn-website.com/27c9ee14/files/uploaded/1._Investigation_of_Title_Wai_45-_T023.pdf",
+        "status": "proposed — not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19052,6 +19085,17 @@
         "proposed": "Tangiwhare, father of Wiremu Tangata, may be the eldest son of Hongi Hika and his wife Tangiwhare. See the research note on Wiremu Tangata (T006).",
         "evidence": "Ged, 29 Dec 2026; no document yet.",
         "documents": "",
+        "status": "hypothesis — to test at wānanga",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T163-RN2",
+        "kind": "whānau kōrero / relationship",
+        "field": "identity",
+        "current": "Tangiwhare of Pupuke (Tahaawai, Ngāpuhi); parents not recorded",
+        "proposed": "Candidate to test: Riparo, son of Hongi Hika and his wife Tangiwhare, born about 1804, who went with Hongi to Sydney in 1814.",
+        "evidence": "1966 Encyclopaedia of New Zealand, 'Hongi Hika' (Tangiwhare 'the mother of Riparo (born c. 1804) and a daughter'); nothing found on Riparo's later life or on his being called Tangiwhare. See D042.",
+        "documents": "https://teara.govt.nz/en/1966/hongi-hika",
         "status": "hypothesis — to test at wānanga",
         "date": "2026-12-29"
       }
