@@ -151874,5 +151874,2584 @@
   "names": [],
   "notes": "WEAK LINK. Names only; no tupuna attributed. Recorded 20 Dec 2026 so that every block found in the whenua search is in the database.",
   "link_strength": "weak — found only through a shared name or spelling in the whenua search of 20 Dec 2026; no evidence connects these blocks to the whānau"
+ },
+ {
+  "document_id": "PW-1622538",
+  "doc_no": "1622538",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 337 — Kaingapipiwai No 2: 50 acres (Mahangatoa) cut out for Rapi Taniora Rapata, 27 Jun 1891; Te Pupuke rehearing, judgment begins, 29 Jun 1891",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai No 2",
+   "Kaingapipiwai No 2A",
+   "Otetao"
+  ],
+  "block_ids": [
+   "32687",
+   "32688",
+   "32691",
+   "32694",
+   "32696",
+   "33256",
+   "33258",
+   "33261",
+   "33263",
+   "33267",
+   "33269",
+   "33272",
+   "43648"
+  ],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 337",
+  "pages": 1,
+  "page_range": "337–337",
+  "file_name": "01074197_01622538_0337_0337_MIN_Document-1622538.pdf",
+  "drive_id": "",
+  "file_size": 138732,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Margin 27/6/91 — end of the Kaingapipiwai No 2 subdivision case] 'There are cultivations on this 50 acres section – it is called Mahangatoa and is situated on the side of Pupuke Block. My parents cultivated there with me for a long time, our houses are still standing there. Nobody can object to my cultivating there. I wish this piece cut out for me as my share in the Block.' Objectors challenged: None. Order (20/- pd) made in favor of Rapi Taniora Rapata for 50 acres, Block to be called 'Kaingapipiwai No 2A'. Order made in favor of rest of owners (34) for 1738 acres. No. 6 Otetao: No appearance. ['Dismissed' struck out] adjourned to Kawakawa. Court adjourned until 10 am Monday 29 June. MONDAY 29 JUNE 1891. Present the same. Court opened at 10 am. re: Te Pupuke Block, continued from folio 332. JUDGMENT ON REHEARING. 'The Court has in this case not only considered the evidence at this hearing but also the evidence given before Judge Puckey at the first hearing by Taniora Arapata, and the evidence given by him and by his uncle Heremaia Te Ara at the hearing of the Kaingapipiwai and Mahanga-toa Okoutai(?) Block on 6 October 1876 before Judge Munro and Wi Mita Hikairo at a Court held at Waipuna, Whangaroa. When we compared all this evidence, we came to the conclusion that the evidence given before us by Taniora Arapata is untrue and that the evidence given by Mita Hape respecting Hongi's conquest of Pupuke from the Ngatipo tribe is true. When this case came before' [continues p 338].",
+  "names": [
+   {
+    "name": "Rapi Taniora Rapata",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "50 acres at Mahangatoa cut out as Kaingapipiwai No 2A, 27 Jun 1891; written Rapi Taniora Arapata on the schedule (p 348) and Rape Arapata / Rape Taniora on p 342"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "his evidence at the rehearing found untrue"
+   },
+   {
+    "name": "Heremaia Te Ara",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'his uncle' — uncle of Taniora Arapata; gave evidence on 6 Oct 1876"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "his evidence on Hongi's conquest of Pupuke found true"
+   },
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'Hongi's conquest of Pupuke from the Ngatipo tribe' (Ngāti Pou)"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 337\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622539",
+  "doc_no": "1622539",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 338 — Te Pupuke rehearing, judgment (2): the 1885 walk-out; Taniora Arapata claimed first from Te Pikinga, then from Te Puta",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 338",
+  "pages": 1,
+  "page_range": "338–338",
+  "file_name": "01074197_01622539_0338_0338_MIN_Document-1622539.pdf",
+  "drive_id": "",
+  "file_size": 160848,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: Judgment in Te Pupuke rehearing. Margin 29/6/91] 'Judge Puckey and his assessor in 1885, Mita Hape and the hapus insisted that it should not be heard and they walked out of the Court leaving Taniora to make what claim he pleased. We cannot help thinking that if the then Chief Judge had refused to order a rehearing of the case, his refusal could not have been considered improper or unjustifiable. This Court has been created to settle peaceably and upon argument and evidence the disputed rights to land formerly settled only by War. Mita Hape & his advisers preferred War, but sensible people, whether they be Maories or Europeans, will agree that settlement by a Court and not by War is the proper mode of settlement, and that any person who refuses to shew his side of the case to a Court ought to suffer for his misconduct. If any person attempts settlement by War, he ought to be punished by the Govt of the country and if during his war he takes other peoples lives he ought to be found guilty of murder ['and hung' struck out]. All Maories & Europeans must understand that War in this country between those who have disputes as to their rights is at an end and that those who refuse settlement by a Court of Justice shall lose their rights if they have any. The late Chief Judge although Mita Hape was guilty of such great misconduct has thought proper to grant a rehearing in this case, and it has therefore become our duty to decide this case according to its merits and to give the land to the persons whoever they may be who have been shown before us to be its owners. When Taniora made his claim before Judge Puckey in 1885 he based his right to the land upon his descent from Te Pikinga & constant occupation by his ancestors down to his own time & occupation by himself all his life. When Taniora appeared & made his claim before this present Court he claimed through Te Puta as his ancestor and acknowledged to us that Pikinga had no right to this Block. He denied that(?) Hongi conquered all the owners of this Block' [foot of page damaged; continues p 339].",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "claimed from Te Pikinga in 1885 and from Te Puta in 1891"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "walked out of the 1885 hearing with the hapū"
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor named by Taniora Arapata in 1885"
+   },
+   {
+    "name": "Te Puta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor named by Taniora Arapata in 1891; written Te Putahi on pp 342–343"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 338\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622540",
+  "doc_no": "1622540",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 339 — Te Pupuke rehearing, judgment (3): Hongi drove Ngāti Pou from Pupuke to Mangamuka, built a pā and lived on Pupuke till his death",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 339",
+  "pages": 1,
+  "page_range": "339–339",
+  "file_name": "01074197_01622540_0339_0339_MIN_Document-1622540.pdf",
+  "drive_id": "",
+  "file_size": 130954,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: Judgment in Te (Pupuke). Margin 29/6/91] 'even if Hongi conquered the Ngatipo tribe neither he nor the Ngatipo had driven out his, Taniora's, ancestors Te Horu, Te Pekatahi and Kauohata who he alledged were all along during the whole contest Chiefs of Whangaroa independant of everybody and relatives of Hongi himself. He alledged that they never deserted the block or let their fires grow cold, and that he, Taniora, & his parents had always occupied just as Horu, Pekatahi & Kauohata had done. This evidence unfortunately for Taniora is contradicted by the statements made by himself and by his uncle Heremaia Te Ara before Judge Munro in 1876. The history then given by Heremaia and Taniora corroborates the case now made before us by Mita Hape. Mita Hape told us that the Ngatipo were in possession of Pupuke up to the conquest by Hongi. He further told us that Hongi drove them away from Pupuke & other Blocks & followed them to Mangamuka in Hokianga where he utterly defeated them, and that on his return he built a pa on Pupuke & resided on Pupuke till his death. He told us that Whiro & Horu, Pekatahi & Kauohata took no part in conquering Ngatipo, & that that conquest was made entirely by Hongi, Ururoa and Te Hau without the assistance of any of their relatives, Chiefs of Whangaroa. If these statements be true then Hongi, Ururoa & Te Hau owned that land, and they and their followers were alone entitled to its possession. The evidence given on oath before Judge Munro in 1876 by Heremaia te Ara and Taniora shews that these statements of Mita Hape are true. Heremaia swore as follows. \"The land given to the Ngatipo by the Whangaroa people was all Pupuke\". This shews that the Ngatipo's occupied all Pupuke as owners & that the 'mana' of that block was theirs with the consent of the surrounding tribes & hapus. Consequently no Whangaroa Chiefs had then any right to Pupuke except' [continues p 340]. The third ancestor's name is written Kauwhata, Kamohata or Kauohata in different lines; Horsley reads Kauohata.",
+  "names": [
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "conquered Ngāti Pou at Pupuke with Ururoa and Te Hau; built a pā on Pupuke and lived there till his death (Mita Hape, accepted by the Court)"
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "conqueror of Pupuke with Hongi and Te Hau"
+   },
+   {
+    "name": "Te Hau",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "conqueror of Pupuke with Hongi and Ururoa"
+   },
+   {
+    "name": "Te Horu",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor of Taniora Arapata; said by him to be a chief of Whangaroa and a relative of Hongi"
+   },
+   {
+    "name": "Te Pekatahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor of Taniora Arapata"
+   },
+   {
+    "name": "Kauohata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor of Taniora Arapata; reading of the name varies"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Whangaroa chief; took no part in the conquest"
+   },
+   {
+    "name": "Heremaia Te Ara",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "uncle of Taniora Arapata; 1876 evidence: 'The land given to the Ngatipo by the Whangaroa people was all Pupuke'"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 339\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622541",
+  "doc_no": "1622541",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 340 — Te Pupuke rehearing, judgment (4): the Whangaroa chiefs took no part; Te Horu, Te Pekatahi and Kauohata fled to Hokianga and returned under Whiro",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 340",
+  "pages": 1,
+  "page_range": "340–340",
+  "file_name": "01074197_01622541_0340_0340_MIN_Document-1622541.pdf",
+  "drive_id": "",
+  "file_size": 142017,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: Pupuke rehearing continued. Margin 29/6/91] 'the Ngatipo people to whom it had been given. Again when Taniora swore before this Court that Whiro took part in Hongi's conquest and that Horu, Pekatahi & Kauohata also assisted his statement is in direct opposition to the statement made by Heremaia on the same subject. Heremaia swore before Judge Munro as follows: \"None of the Whangaroa people assisted Hongi to fight the Ngatipo\". Again when Taniora swore before this Court that his elders Te Horu, Te Pekatahi & Kauohata were independent Chiefs of Whangaroa he swore the contrary of what he himself said in Judge Munro's Court in 1876 as set out in Court Book No. 3 page 4. At that page a question put to him by Wi Pirihongo and his answer to that question are written as follows: Question – \"Were not Te Pekatahi and others of your relatives under the 'mana' of Ururoa?\" Answer – \"Yes, I have heard so.\" All this shews us that what Taniora has sworn before us as the ground of his rights to this land is contradicted by what he himself and his uncle Heremaia Te Ara swore in 1876 and we prefer to believe the statements made in 1876 to those made now by Taniora. We have no doubt that Pupuke Block belonged to the Ngatipo. We have no doubt that Hongi, Ururoa & Te Hau came here & conquered & drove away the Ngatipo. We have no doubt that the Chiefs of Whangaroa took no part in that conquest & we believe that Te Horu, Te Pekatahi & Kauohata fled to Hokianga & lived there under the protection of Tamati Waka until long after the death of Hongi when Taniora & his elders came back to Whangaroa. On their return to Whangaroa they lived under the protection of Whiro and if they have any rights in any part of the land now before this Court, it is through Whiro – whose present representative is Ngawhare. Mita Hape admits that Whiro & his descendants have [rights] in this land. Hare Hongi the son of Hongi Hika also admitted before the Native Committee that' [right edge and foot of page damaged; continues p 341].",
+  "names": [
+   {
+    "name": "Hare Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "stated",
+    "note": "'Hare Hongi the son of Hongi Hika' — admitted before the Native Committee that Whiro and his descendants have rights"
+   },
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Hau",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Tamati Waka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "protector at Hokianga of Te Horu, Te Pekatahi and Kauohata"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "protector of Taniora's elders on their return; 'whose present representative is Ngawhare'"
+   },
+   {
+    "name": "Ngawhare",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Wi Pirihongo",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "questioned Taniora in 1876 (Court Book No. 3 p 4)"
+   },
+   {
+    "name": "Heremaia Te Ara",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "1876: 'None of the Whangaroa people assisted Hongi to fight the Ngatipo'"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 340\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622542",
+  "doc_no": "1622542",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 341 — Te Pupuke rehearing, judgment (5): land east of the Tikikiore–Whakapiki line to Mita Hape, Paora Ururoa and Rongokahira; west to Ngawhare; deposit forfeited",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Te Pupuke No 1",
+   "Waihapa",
+   "Waikukupa"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 341",
+  "pages": 1,
+  "page_range": "341–341",
+  "file_name": "01074197_01622542_0341_0341_MIN_Document-1622542.pdf",
+  "drive_id": "",
+  "file_size": 112264,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: Judgment in Te Pupuke rehearing. Margin 29/6/91; margin note: '2 Orders £2 pd — \"Pupuke\" and \"Pupuke No 1\"'] '& his descendants have rights; and Hare Hongi likewise admitted that Taniora may have some claim under Whiro. Hare Hongi has placed Whiro's land in Pupuke to the West of a line drawn from Tikikiore to the mouth of the Whakapiki stream and Mita Hape admits that to be a correct boundary. This Court will therefore adopt that boundary and will adjudge the land to the East of it to Mita Hape and Paora Ururoa and Rongokahira and the persons they represent, and will adjudge the land to the West of it to Ngawhare and the persons who she represents. Therefore Mita Hape and Ngawhare will put in the lists of names and any person wrongfully omitted from those lists can set up a case for admission. Mita Hape has informed us that a sum of money has been lodged by him with the Registrar of the Nat. Land Court as security in this case. If this be the fact, we shall not recommend the return of that money to Mita Hape, but shall recommend that it be placed to the credit of the Public account towards defraying the expenses of this rehearing. We do this to mark our disapproval of the conduct of Mita Hape in refusing to appear before Judge Puckey and make his claim in that Court. This whole trouble has been caused by the misconduct of Mita Hape & his advisers and we regret that we are unable to punish him still more severely.' Sub division Cases. No. 3 Waihapa, continued from folio 335: Adjourned until tomorrow. No. 5 Waikukupa: No appearance of Applicant. Dismissed.",
+  "names": [
+   {
+    "name": "Mita Hape",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "land east of the Tikikiore–Whakapiki line adjudged to him, Paora Ururoa and Rongokahira and the persons they represent"
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Rongokahira",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Rongokahira Hape on the schedule (p 347), wife of Mita Hape; a daughter of Hāre Hongi Hika per Wai 1040 #N10"
+   },
+   {
+    "name": "Ngawhare",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "land west of the line (Pupuke No 1) adjudged to her and the persons she represents"
+   },
+   {
+    "name": "Hare Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "stated",
+    "note": "placed Whiro's land west of a line from Tikikiore to the mouth of the Whakapiki stream; admitted Taniora may have some claim under Whiro"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 341\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622543",
+  "doc_no": "1622543",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 342 — Pupuke No 1: Ngawhare's list; she will admit no one in her lifetime; the descendants of Te Putahi leave it to her",
+  "blocks_recorded": [
+   "Te Pupuke No 1"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 342",
+  "pages": 1,
+  "page_range": "342–342",
+  "file_name": "01074197_01622543_0342_0342_MIN_Document-1622543.pdf",
+  "drive_id": "",
+  "file_size": 115894,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re – Pupuke No 1. Margin 29/6/91] Ngawhare handed in list of names. List read and Objectors challenged. Himiona Maka says that he claims admittance for himself and his sister Hana. Paora Hori asks to be admitted in Ngawhare's list as he is a descendant of Whiro; she says that she will not admit any one but they may have the land after her death. Mere Hape also asks to be admitted as she is a descendant from Whiro. Ngawhare in reply said that she will not admit anyone not even her children or grand children during her life time. Mere Hape says 'I will not set up a case as Ngawhare persists I will not set up a case.' Eruera Maka says – 'no one here objects, we are all Ngawhare's children. I don't like this arrangement of hers, but she refuses to admit me & we submit.' Rape Arapata says Taniora considers he has suffered & he will apply to the Supreme Court for another hearing. Court said he ought never to get it. If he has a good claim he kept it back and did not show it, he deserves to lose it. Rape Taniora: 'Taniora stated his case fully before the Committee but not before Judge Puckey. He did state this before this Court & he intends to appeal. This Court cannot go against the decision of the Chief Judge. All the descendants of Te Putahi wish to be inserted in this block with Ngawhare.' Court: then state your case & the Court will hear it. Rape: The descendants of Te Putahi leave it to Ngawhare. Ngawhare: I have already told the Court I will not admit any. Court: the descendants of Te Putahi refusing to set up a case for admission we will decide against them. Paora Hori: 'The descendants of Te Putahi wish to say that they do not set up a case & are all agreeable to leave it to Ngawhare & we leave it to her to appoint any or all of us to succeed to her interest.'",
+  "names": [
+   {
+    "name": "Ngawhare",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "handed in her list for Pupuke No 1 and refused to admit anyone in her lifetime"
+   },
+   {
+    "name": "Himiona Maka",
+    "role": "Applicant",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "claimed admittance for himself and his sister Hana"
+   },
+   {
+    "name": "Hana",
+    "role": "Mentioned",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "sister of Himiona Maka"
+   },
+   {
+    "name": "Paora Hori",
+    "role": "Applicant",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "a descendant of Whiro; spoke for the descendants of Te Putahi"
+   },
+   {
+    "name": "Mere Hape",
+    "role": "Applicant",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "a descendant of Whiro"
+   },
+   {
+    "name": "Eruera Maka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'we are all Ngawhare's children'"
+   },
+   {
+    "name": "Rape Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "also written Rape Taniora; spoke for Taniora Arapata"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "intends to go to the Supreme Court"
+   },
+   {
+    "name": "Te Putahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor; written Te Puta on p 338"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 342\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622544",
+  "doc_no": "1622544",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 343 — Pupuke No 1: Taniora declines to claim under Whiro; the Assessor on Hongi; list closed, owner Ngawhare Whiro",
+  "blocks_recorded": [
+   "Te Pupuke No 1"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-29",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 343",
+  "pages": 1,
+  "page_range": "343–343",
+  "file_name": "01074197_01622544_0343_0343_MIN_Document-1622544.pdf",
+  "drive_id": "",
+  "file_size": 114776,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re Te Pupuke] Court to Taniora: 'If you desire to set up a case under Whiro we will hear it, but it must be a claim under Whiro not a claim against our Judgment.' Taniora in reply said 'I will not claim except under the title I made & that the Court has refused to allow. I will only claim now in the Supreme Court or before the Parliament. Also in this case the Assessor is related to a party & I will never again permit an Assessor to sit when he is so related. I admit the right of the descendants of Te Putahi to leave themselves in the hands of Ngawhare.' Assessor in reply said 'you have no right to say this. Hongi – Mita's ancestor came down to my tribe & took some of them prisoners. He eat some & he saved one alive & took him away as a slave. I should if anything go against Mita Hape for that. Hongi was my enemy, not my friend.' Court said, 'We have given everyone now a full opportunity to apply to get in on the list of Ngawhare. The descendants of Te Putahi have left themselves voluntarily in the hands of Ngawhare, & Taniora does not object to that. He admits their right to do so. As to his own claim he says he will not go on her list now nor in any other right in the land in which the Court has given Judgment & he will seek to upset the judgment elsewhere. We have no objection to that at all. We gave him the opportunity to set up a case under our Judgment but he declines it. Therefore we decide that Ngawhare Whiro's list must be passed as she has put it in.' List finally closed. PUPUKE No 1. Owner – Ngawhare Whiro. Bounds: It lies West of a line drawn from Tikikiore (marked on plan) to the mouth of the Whakapiki stream [on the Whangaroa Harbour — p 344].",
+  "names": [
+   {
+    "name": "Ngawhare Whiro",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "sole owner of Pupuke No 1"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "declined to claim under Whiro; objected that the Assessor was related to a party"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "the Assessor calls Hongi 'Mita's ancestor'"
+   },
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'Hongi was my enemy, not my friend' (the Assessor)"
+   },
+   {
+    "name": "Te Putahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 343\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622545",
+  "doc_no": "1622545",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 344 — Te Pupuke: Mita Hape hands in his list (73 names), 30 Jun 1891; Henry Flavell claims admission; Paora Ururoa's evidence begins",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-30",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 344",
+  "pages": 1,
+  "page_range": "344–344",
+  "file_name": "01074197_01622545_0344_0344_MIN_Document-1622545.pdf",
+  "drive_id": "",
+  "file_size": 100007,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re Te Pupuke. Margin 30/6/91] [end of the Pupuke No 1 boundary:] 'on the Whangaroa Harbour.' Court adjourned until 10 am tomorrow Tuesday 30 June. TUESDAY 30 JUNE 1891. Present the same. Court opened at 10 am. re – Pupuke. Mita Hape handed in list of names for this block (73 names). List read and Objectors challenged. No objectors. Henry Flavell claims to be admitted, his mother was a sister of Ururoa and half sister of Paora. Mita Hape in reply to Court objects to him being admitted. Henry Flavell [fee £1/2] Sworn. 'I live at Kaeo. My mother lives at Mangonui. She was a sister of Ururoa.' By Mita: 'My parents did not live on Pupuke because on the unfriendly actions you have always maintained towards them. She is not now living on this block but at Kaeo. My mother was born at [blank]. I have heard that land was giving formerly to my mother when she married a European. I was not born when it was given – the land I heard was at Totara – I know no particulars about it.' By Court: 'I have no other witnesses, I set this case up on account of the Judgment given by this Court.' Paora Ururoa [fee £1/2/- pd] in reply to Court said he could give evidence. Sworn. 'She lived at Te Karaka when she married her European husband. She also lived at Piria(?). She was born on Pupuke. Her children were born at Mangonui. She never returned to Pupuke after her marriage. Her children never lived there. The land given to her was at' [continues p 345]. The list Mita Hape handed in is not copied here; the schedule as passed is on pp 347–348.",
+  "names": [
+   {
+    "name": "Mita Hape",
+    "role": "Applicant",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "handed in the list of 73 names for Te Pupuke"
+   },
+   {
+    "name": "Henry Flavell",
+    "role": "Applicant",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "claimed admission through his mother (Kino Ururoa); lived at Kaeo"
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "gave evidence on the land given to Kino and her husband"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 344\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622546",
+  "doc_no": "1622546",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 345 — Te Pupuke: Paora Ururoa on the land he gave his sister's husband at Opungarehu, later sold to Captain Butler",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-30",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 345",
+  "pages": 1,
+  "page_range": "345–345",
+  "file_name": "01074197_01622546_0345_0345_MIN_Document-1622546.pdf",
+  "drive_id": "",
+  "file_size": 119056,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re – Te Pupuke. Margin 30/6/91. Paora Ururoa continues:] 'It was given by me after she had four children & my father asked me whether I had no consideration for her – I replied \"Yes\", and gave her a piece of land commencing at Opungarehu then to a stone called Tokakarahiki(?) thence East and joined at Opungarehu the starting point, I cannot say how many acres. After being surveyed I told Hone(?) Mate, his father & he said \"very good\" the land shall be for his children. He then asked me for another piece of land (Kauri bush). I pointed out the piece I intended to give, he agreed & said that it also should be for the children. After that he sold the first piece of land to Capt. Butler. I did not hear of it until a long time after it from Capt Butler who told me that he had bought it; after that the children sold the piece of Kauri Bush I had given to their father – it was after the father's death. After his death the children were living with their mother at Mangonui; another sister of mine took pity on her & children & brought them all away to Kaeo.' Cross-examined by H. Flavell: 'The bush land was sold by you, I mean your brothers sisters and yourself. I did ask the man who bought it why he did not give me a share of the money. I think you were all here. You were quite grown up when the transaction took place. Don't think you did know much about selling land at that period. After the land was sold it was surveyed by William Nye and sold to the Govt. The Flavells came to me for a share of the purchase money and I gave them some. I never received any money for the bush land. The piece of land I gave to your mother belonged to me when I gave it.' By Court ['Mita Hape' struck out in the margin]: 'I gave the land at Pungarehu to Tame Maate the European. My father's instructions were to be kind to my sister's children & that was why I sent the Surveyor. I gave it to her husband because he & my sister were together.' Tame Maate (Tame Mate) is Thomas Flavell: the schedule on p 347 writes his wife as 'Kino Ururoa Tamemate'.",
+  "names": [
+   {
+    "name": "Paora Ururoa",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'my father asked me whether I had no consideration for her' — he gave land at Opungarehu (Pungarehu) to his sister's European husband"
+   },
+   {
+    "name": "Tame Maate",
+    "role": "Mentioned",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "the European husband of Kino Ururoa; Thomas Flavell (p 346)"
+   },
+   {
+    "name": "Henry Flavell",
+    "role": "Applicant",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Captain Butler",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "bought the first piece of land"
+   },
+   {
+    "name": "William Nye",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "surveyor"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 345\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622547",
+  "doc_no": "1622547",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 346 — Te Pupuke: Mita Hape objects to Henry Flavell; Waihapa partition (Himiona Maka) dismissed; decision admitting Flavell begins",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Waihapa"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-30",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 346",
+  "pages": 1,
+  "page_range": "346–346",
+  "file_name": "01074197_01622547_0346_0346_MIN_Document-1622547.pdf",
+  "drive_id": "",
+  "file_size": 109778,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re Te Pupuke] Mita Hape [2/- pd] Sworn. 'When I was living at Pupuke I never saw Kino or her children living there. I know the piece of land spoken about by Paora and which was surveyed. The gift of it was to Kino, her husband & her children. I do not know the conditions of sale when sold to Capt. Butler. We object to Henry Flavell as we have put in his mother and her children can succeed to her interest afterwards.' Decision to be held over until 2 pm. re – Waihapa partition, continued from folio 341. Hupirio(?) handed in a letter in which eleven owners state that they will give Himiona Maka one acre at Tariapoa(?) in the Iwitaua(?) District, on the side of the Govt line & there is no reason why Himi should be put into this block. Henare Hemi not being present the Court has no right to accept this one acre for him & have no power to give him more without evidence. Dismissed. re – Te Pupuke continued. Court gave the following decision on the application of Henry Flavell to be admitted as an owner in this Block. 'The Court has looked over the list put in by Mita Hape and also considered the evidence in this claim and it thinks Henry Flavell is entitled to be admitted into this Block. He is a grandson of Ururoa. His mother Kino Ururoa was a rangatira of high rank and it is not too much for her to ask that one of her children should be admitted with her. As to the lands given to Thomas Flavell by Paora Ururoa, we cannot see that this should interfere with the rights of Kino or her children. If Paora Ururoa intended that land for Kino & her child why didn't he give it to Kino & her children instead of giving it to the European and so allowing him to sell it away for Kino? Then again Kino may have rights in that Totara District of which we know' [continues p 347].",
+  "names": [
+   {
+    "name": "Mita Hape",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Kino Ururoa",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'a rangatira of high rank'; mother of Henry Flavell; put in the list by Mita Hape"
+   },
+   {
+    "name": "Henry Flavell",
+    "role": "Applicant",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "a grandson of Ururoa; admitted"
+   },
+   {
+    "name": "Thomas Flavell",
+    "role": "Mentioned",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "husband of Kino Ururoa"
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Himiona Maka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Waihapa: eleven owners offered him one acre; application dismissed"
+   },
+   {
+    "name": "Henare Hemi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Waihapa; not present"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 346\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622548",
+  "doc_no": "1622548",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 347 — Te Pupuke: Henare Flavell admitted; SCHEDULE OF OWNERS, 30 Jun 1891 — adults 1–41 (Wiremu Tangata no. 13, Tura Wiremu no. 35) and minors 42–61 (Ani, Mate and Peti Wiremu)",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-30",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 347",
+  "pages": 1,
+  "page_range": "347–347",
+  "file_name": "01074197_01622548_0347_0347_MIN_Document-1622548.pdf",
+  "drive_id": "",
+  "file_size": 118914,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re – Te Pupuke. Margin 30/6/91. End of the decision:] 'nothing. At any rate it is reasonable to ask the Court to admit one of the grandchildren of the great Ururoa and nephew of Paora Ururoa into this block conquered by Ururoa himself and for these reasons we think we ought to admit Henare Flavell.' SCHEDULE OF OWNERS (To be Inalienable). Three columns, each entry with sex (m / f); the small pencil figure after each name is an alphabetical index number, not an age. ADULTS: 1 Paoro Ururoa m; 2 Mita Hape m; 3 Rongokahira Hape f; 4 Putete Heke m; 5 Rika Heke m; 6 Keri Heke m; 7 Hera Mio f; 8 Mio Tuauru m; 9 Mereana Paoro f; 10 Kati Poni f; 11 Wini Tuta f; 12 Mate Ngahuru m; 13 Wiremu Tangata m; 14 Poni Rewharewha m; 15 Puru Rewharewha m; 16 Arihia Hemi f; 17 Meti Toetoe m; 18 Moki Toetoe f; 19 Ngaro Mio m; 20 Mita Mio m; 21 Anaru Putete m; 22 Putete Hape m; 23 Wiremu Kowhai m; 24 Mita Kowhai m; 25 Mereana Hami f; 26 Erana Kaupane f; 27 Kino Ururoa Tamemate f; 28 Hareata Tarahau f; 29 Pera Hewa f; 30 Noki Te Tuauru m; 30a Matire Putete f; 31 Iri Rika f; 33 Haereata Paora f; 34 Wiremu Paora m; 35 Tura Wiremu f; 36 Henare Kiingi m; 37 Huia Tame f; 38 Moki Henare f; 39 Maki Putete f; 40 Erana Kuku f; 41 Henare Flavell m. Between nos 30 and 33 the clerk first wrote '31 Kepa Pepe' and '32 Waka Toetoe', struck both out (they are minors 47 and 48) and wrote 'Matire Putete f' and 'Iri Rika f' above them; with those changes the adults number 41. No. 41 Henare Flavell is marked '(h.c.)'. MINORS (columns: name, sex, age, trustee): 42 Kaiuru Hape f 16; 43 Wi Parata Hape m 15; 44 Pera Paora f 14; 45 Hare Paora m 8; 46 Te Tuauru Paora m 7; 47 Kepa Pepe m 16; 48 Waka Toetoe f 14; 49 Mio Rotiki m 8; 50 Henare Rewha m 12; 51 Ani Wiremu f 8; 52 Mate Wiremu f 7; 53 Peti Wiremu f 7; 54 Keeti Poni f 6; 55 Pepi Poni f 4; 56 Kooti Poni m 14; 57 Hoera Tame m 5; 58 Hemoata Hoera f 14; 59 Hira Hoera f 14; 60 Wairua Toetoe m 18; 61 Ritete Toetoe m 16. Trustees: Mita Hape for nos 42–53; Poni Rewharewha for nos 54–61. [Continues p 348.] Wiremu Tangata's household on this schedule: himself (13), his wife Tura Wiremu (35), and their daughters Ani Wiremu (51, aged 8), Mate Wiremu (52, aged 7) and Peti Wiremu (53, aged 7), the three girls under Mita Hape as trustee. No parentage or ground of inclusion is stated for any owner.",
+  "names": [
+   {
+    "name": "Paoro Ururoa",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 1"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 2"
+   },
+   {
+    "name": "Rongokahira Hape",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 3; wife of Mita Hape; a daughter of Hāre Hongi Hika per Wai 1040 #N10"
+   },
+   {
+    "name": "Putete Heke",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 4"
+   },
+   {
+    "name": "Rika Heke",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 5"
+   },
+   {
+    "name": "Keri Heke",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 6"
+   },
+   {
+    "name": "Hera Mio",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 7"
+   },
+   {
+    "name": "Mio Tuauru",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 8"
+   },
+   {
+    "name": "Mereana Paoro",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T090",
+    "confidence": "inferred",
+    "note": "Te Pupuke schedule, adult no. 9; probably Mereana Paora (Mereana Hongi), sister of Tura"
+   },
+   {
+    "name": "Kati Poni",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 10"
+   },
+   {
+    "name": "Wini Tuta",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 11"
+   },
+   {
+    "name": "Mate Ngahuru",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 12"
+   },
+   {
+    "name": "Wiremu Tangata",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T006",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 13; adult owner no. 13, listed among the first group, apart from his wife Tura (no. 35)"
+   },
+   {
+    "name": "Poni Rewharewha",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 14"
+   },
+   {
+    "name": "Puru Rewharewha",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 15"
+   },
+   {
+    "name": "Arihia Hemi",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 16"
+   },
+   {
+    "name": "Meti Toetoe",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 17"
+   },
+   {
+    "name": "Moki Toetoe",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 18"
+   },
+   {
+    "name": "Ngaro Mio",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 19"
+   },
+   {
+    "name": "Mita Mio",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 20"
+   },
+   {
+    "name": "Anaru Putete",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 21"
+   },
+   {
+    "name": "Putete Hape",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 22"
+   },
+   {
+    "name": "Wiremu Kowhai",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 23"
+   },
+   {
+    "name": "Mita Kowhai",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 24"
+   },
+   {
+    "name": "Mereana Hami",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 25"
+   },
+   {
+    "name": "Erana Kaupane",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 26"
+   },
+   {
+    "name": "Kino Ururoa Tamemate",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 27; Kino Ururoa, wife of Tame Mate (Thomas Flavell)"
+   },
+   {
+    "name": "Hareata Tarahau",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 28"
+   },
+   {
+    "name": "Pera Hewa",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 29"
+   },
+   {
+    "name": "Noki Te Tuauru",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 30"
+   },
+   {
+    "name": "Matire Putete",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "inferred",
+    "note": "Te Pupuke schedule, adult no. 30a; inserted above no. 31; probably Matire Ritete (Putete), sister of Taniora Rihari (T003) — to check"
+   },
+   {
+    "name": "Iri Rika",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 31; written above no. 31 'Kepa Pepe', which is struck out (Kepa Pepe is minor no. 47)"
+   },
+   {
+    "name": "Haereata Paora",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 33"
+   },
+   {
+    "name": "Wiremu Paora",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 34"
+   },
+   {
+    "name": "Tura Wiremu",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T007",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 35; adult owner no. 35, listed with the Paora family (nos 33–34) — Tura, wife of Wiremu Tangata and daughter of Hāre Hongi Hika"
+   },
+   {
+    "name": "Henare Kiingi",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 36"
+   },
+   {
+    "name": "Huia Tame",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 37"
+   },
+   {
+    "name": "Moki Henare",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 38"
+   },
+   {
+    "name": "Maki Putete",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 39"
+   },
+   {
+    "name": "Erana Kuku",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 40"
+   },
+   {
+    "name": "Henare Flavell",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, adult no. 41; marked '(h.c.)'; admitted by the Court's decision of 30 June 1891"
+   },
+   {
+    "name": "Kaiuru Hape",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "16",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 42; trustee Mita Hape"
+   },
+   {
+    "name": "Wi Parata Hape",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "15",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 43; trustee Mita Hape"
+   },
+   {
+    "name": "Pera Paora",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "14",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 44; trustee Mita Hape"
+   },
+   {
+    "name": "Hare Paora",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "8",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 45; trustee Mita Hape"
+   },
+   {
+    "name": "Te Tuauru Paora",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "7",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 46; trustee Mita Hape"
+   },
+   {
+    "name": "Kepa Pepe",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "16",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 47; trustee Mita Hape"
+   },
+   {
+    "name": "Waka Toetoe",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "14",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 48; trustee Mita Hape"
+   },
+   {
+    "name": "Mio Rotiki",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "8",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 49; trustee Mita Hape"
+   },
+   {
+    "name": "Henare Rewha",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "12",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 50; trustee Mita Hape"
+   },
+   {
+    "name": "Ani Wiremu",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "8",
+    "shares": "",
+    "tupuna_id": "T085",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 51; trustee Mita Hape; daughter of Wiremu Tangata and Tura"
+   },
+   {
+    "name": "Mate Wiremu",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "7",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 52; trustee Mita Hape; Mate Wiremu Tangata, daughter of Wiremu Tangata and Tura; later mother of Toetoe and Mereana Whitinui"
+   },
+   {
+    "name": "Peti Wiremu",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "7",
+    "shares": "",
+    "tupuna_id": "T004",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 53; trustee Mita Hape; Erihapeti (Peti), daughter of Wiremu Tangata and Tura; aged 7 on 30 June 1891"
+   },
+   {
+    "name": "Keeti Poni",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "6",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 54; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Pepi Poni",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "4",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 55; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Kooti Poni",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "14",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 56; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Hoera Tame",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "5",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 57; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Hemoata Hoera",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "14",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 58; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Hira Hoera",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "14",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 59; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Wairua Toetoe",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "18",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 60; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Ritete Toetoe",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "16",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 61; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Kepa Pepe",
+    "role": "Mentioned",
+    "sex": "m.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "entered as adult no. 31 and struck out; he is minor no. 47"
+   },
+   {
+    "name": "Waka Toetoe",
+    "role": "Mentioned",
+    "sex": "f.",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "entered as adult no. 32 and struck out; she is minor no. 48"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 347\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1622549",
+  "doc_no": "1622549",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 348 — Te Pupuke schedule of minors 62–74; Kaingapipiwai No 2 SCHEDULE OF OWNERS (34), incl. Taniora Rihari (33) and Hemi Rihari (34)",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai No 2"
+  ],
+  "block_ids": [
+   "32687",
+   "32688",
+   "32691",
+   "32694",
+   "32696",
+   "33256",
+   "33258",
+   "33261",
+   "33263",
+   "33267",
+   "33269",
+   "33272",
+   "43648"
+  ],
+  "record_date": "1891-06-30",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 348",
+  "pages": 1,
+  "page_range": "348–348",
+  "file_name": "01074197_01622549_0348_0348_MIN_Document-1622549.pdf",
+  "drive_id": "",
+  "file_size": 92609,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Header: re Te Pupuke] SCHEDULE OF MINORS continued (name, sex, age, trustee): 62 Hau Toetoe m 17; 63 Herino(?) Kata f 18; 64 Hete Kiurika m 10; 65 Hoone Hohia Riko m 9; 66 Repoama Keri m 8; 67 Maru Keri m 5; 68 Herepete Putete m 12; 69 Whare Putete m 11; 70 Maata Putete f 10; 71 Pine Putete m 9; 72 Hirini Putete m 8; 73 Terina Putete f 7; 74 Pera Putete (Paora) f 18. Trustees: Poni Rewharewha for nos 62–63; Putete Heke for nos 64–74. The Te Pupuke schedule therefore has 74 names: 41 adults and 33 minors (Mita Hape's 73 and Henare Flavell). KAINGAPIPIWAI No 2 (continued from folio 337). SCHEDULE OF OWNERS (no sex or age given): 1 Taniora Arapata; 2 Heremaia te Ara; 3 Eru Patuone; 4 Hau Eru; 5 Heta Eru; 6 Hohepu Rakena; 7 Henare Hemi; 8 Hone Pihema; 9 Hemaima Pihema; 10 Marara More; 11 Henare Hohepa; 12 Moha Rakena; 13 Paapu Panui; 14 Rewi Paapu; 15 Raiha Rakena; 16 Hera Himiona; 17 Reina Taniora; 18 Horomona Tukariri; 19 Mereana Panui; 20 Maata Tomo; 21 Meri Tukariri; 22 More Tukariri; 23 Rahera Eru; 24 Rangi Tukariri; 25 Unaiki Wiremu; 26 Marara Wire; 27 Paapu Wiremu; 28 Tauke Tame; 29 Tauroa Maaka; 30 Hoera Hemi; 31 Maata Harete; 32 Mere Hepehi(?); 33 Taniora Rihari; 34 Hemi Rihari. No. 30 was first written 'Rapi Taniora Arapata', struck out, with 'Hoera Hemi' written above. These are the 34 owners of the 1,738 acres left after Kaingapipiwai No 2A (50 acres) was cut out for Rapi Taniora Rapata on 27 June 1891 (p 337).",
+  "names": [
+   {
+    "name": "Hau Toetoe",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "17",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 62; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Herino(?) Kata",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "18",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 63; trustee Poni Rewharewha"
+   },
+   {
+    "name": "Hete Kiurika",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "10",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 64; trustee Putete Heke"
+   },
+   {
+    "name": "Hoone Hohia Riko",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "9",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 65; trustee Putete Heke"
+   },
+   {
+    "name": "Repoama Keri",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "8",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 66; trustee Putete Heke"
+   },
+   {
+    "name": "Maru Keri",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "5",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 67; trustee Putete Heke"
+   },
+   {
+    "name": "Herepete Putete",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "12",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 68; trustee Putete Heke"
+   },
+   {
+    "name": "Whare Putete",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "11",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 69; trustee Putete Heke"
+   },
+   {
+    "name": "Maata Putete",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "10",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 70; trustee Putete Heke"
+   },
+   {
+    "name": "Pine Putete",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "9",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 71; trustee Putete Heke"
+   },
+   {
+    "name": "Hirini Putete",
+    "role": "Owner",
+    "sex": "m.",
+    "age": "8",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 72; trustee Putete Heke"
+   },
+   {
+    "name": "Terina Putete",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "7",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 73; trustee Putete Heke"
+   },
+   {
+    "name": "Pera Putete (Paora)",
+    "role": "Owner",
+    "sex": "f.",
+    "age": "18",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Pupuke schedule, minor no. 74; trustee Putete Heke"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 1"
+   },
+   {
+    "name": "Heremaia te Ara",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 2"
+   },
+   {
+    "name": "Eru Patuone",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 3"
+   },
+   {
+    "name": "Hau Eru",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 4"
+   },
+   {
+    "name": "Heta Eru",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 5"
+   },
+   {
+    "name": "Hohepu Rakena",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 6"
+   },
+   {
+    "name": "Henare Hemi",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 7"
+   },
+   {
+    "name": "Hone Pihema",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 8"
+   },
+   {
+    "name": "Hemaima Pihema",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 9"
+   },
+   {
+    "name": "Marara More",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 10"
+   },
+   {
+    "name": "Henare Hohepa",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 11"
+   },
+   {
+    "name": "Moha Rakena",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 12"
+   },
+   {
+    "name": "Paapu Panui",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 13"
+   },
+   {
+    "name": "Rewi Paapu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 14"
+   },
+   {
+    "name": "Raiha Rakena",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 15"
+   },
+   {
+    "name": "Hera Himiona",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 16"
+   },
+   {
+    "name": "Reina Taniora",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 17"
+   },
+   {
+    "name": "Horomona Tukariri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 18"
+   },
+   {
+    "name": "Mereana Panui",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 19"
+   },
+   {
+    "name": "Maata Tomo",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 20"
+   },
+   {
+    "name": "Meri Tukariri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 21"
+   },
+   {
+    "name": "More Tukariri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 22"
+   },
+   {
+    "name": "Rahera Eru",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 23"
+   },
+   {
+    "name": "Rangi Tukariri",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 24"
+   },
+   {
+    "name": "Unaiki Wiremu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 25"
+   },
+   {
+    "name": "Marara Wire",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 26"
+   },
+   {
+    "name": "Paapu Wiremu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 27"
+   },
+   {
+    "name": "Tauke Tame",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 28"
+   },
+   {
+    "name": "Tauroa Maaka",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 29"
+   },
+   {
+    "name": "Hoera Hemi",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 30; written above no. 30 'Rapi Taniora Arapata', which is struck out (he took Kaingapipiwai No 2A)"
+   },
+   {
+    "name": "Maata Harete",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 31"
+   },
+   {
+    "name": "Mere Hepehi(?)",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 32"
+   },
+   {
+    "name": "Taniora Rihari",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T003",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 33; owner no. 33 of Kaingapipiwai No 2"
+   },
+   {
+    "name": "Hemi Rihari",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T152",
+    "confidence": "stated",
+    "note": "Kaingapipiwai No 2 schedule, no. 34; owner no. 34 of Kaingapipiwai No 2; brother of Taniora Rihari"
+   },
+   {
+    "name": "Rapi Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "entered as no. 30 of Kaingapipiwai No 2 and struck out; he took the 50 acres of Kaingapipiwai No 2A (p 337)"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"10 N 348\"); the PDF is not in Drive and is kept out of the public repo. Read page by page from the scan; (?) marks an uncertain reading. Part of the run Northern MB 10 pp 337–348 (docs 1622538–1622549)."
+ },
+ {
+  "document_id": "PW-1631350",
+  "doc_no": "1631350",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Epakauri",
+  "title": "Northern MB 1 p 142 — Otoataia transfer, 5 Mar 1877; 6 Mar 1877: Epakauri (1,600 a), Tauroa and Orowhana called — a tribal dispute between Te Rarawa and Ngāti Kuri",
+  "blocks_recorded": [
+   "Epakauri",
+   "Te Tauroa",
+   "Orowhana",
+   "Otoataia",
+   "Manawatāwhi (Three Kings Islands)"
+  ],
+  "block_ids": [],
+  "record_date": "1877-03-06",
+  "effective_date": "",
+  "court": "Native Land Court (the minute says only 'Place the same'; Woodley gives Mangōnui for Epakauri and Ahipara for Orowhana)",
+  "judge": "Monro (per Woodley, Wai 45 #T24)",
+  "minute_book": "1 N 142",
+  "pages": 1,
+  "page_range": "142–142",
+  "file_name": "01074309_01631350_0144_0144_MIN_Document-1631350.pdf",
+  "drive_id": "",
+  "file_size": 88292,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 142. Margin 5/3/77] Otoataia, 57 acres. Block of Land at Puhata at Herekino – Consideration money £10.0.0. Deed of Transfer – Hapakuku Ruia to Robert Cochrane produced and translated by Mr J. Kelly, Licensed Interpreter – Nature and effect of instrument explained by Court – Receipt of consideration money acknowledged by Hapakuku Ruia and the instrument signed by him. Court adjourned until 10 A.M. tomorrow. TUESDAY 6th MARCH 1877. Place The Same. Present The Same. Teri Kingi — Manawatahi or Teri Kingi, Three Kings Islands: adjourned on application of District Officer. Epakauri 1600 acres [a faint marginal note follows]; Tauroa 10510 acres; Orowhana 6562 acres. 'Tribal dispute between Rarawa and the Ngatikuri decided by the Court at Hokianga' [a pencilled note in brackets beneath, largely illegible, appears to refer to a decision at Herd's Point in 11/76]. 'Hare Reweti said that the disputants had come to an arrangement amongst themselves as to the' [continues p 143].",
+  "names": [
+   {
+    "name": "Hapakuku Ruia",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Otoataia (57 acres, at Puhata, Herekino): transferred to Robert Cochrane for £10"
+   },
+   {
+    "name": "Hare Reweti",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "reported the arrangement between Te Rarawa and Ngāti Kuri"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"1 N 142\"; the file name carries image number 144, two more than the folio written on the page). The PDF is not in Drive and is kept out of the public repo. Read from the scan; (?) marks an uncertain reading. Part of the run Northern MB 1 pp 142–144 (docs 1631350–1631352)."
+ },
+ {
+  "document_id": "PW-1631351",
+  "doc_no": "1631351",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Epakauri",
+  "title": "Northern MB 1 p 143 — Epakauri, Orowhana and Te Tauroa, 6 Mar 1877: the names agreed for each memorial — for Ngāti Kuri in Epakauri, Peri Paraihe and Herepeti Kingi",
+  "blocks_recorded": [
+   "Epakauri",
+   "Te Tauroa",
+   "Orowhana"
+  ],
+  "block_ids": [],
+  "record_date": "1877-03-06",
+  "effective_date": "",
+  "court": "Native Land Court (the minute says only 'Place the same'; Woodley gives Mangōnui for Epakauri and Ahipara for Orowhana)",
+  "judge": "Monro (per Woodley, Wai 45 #T24)",
+  "minute_book": "1 N 143",
+  "pages": 1,
+  "page_range": "143–143",
+  "file_name": "01074309_01631351_0145_0145_MIN_Document-1631351.pdf",
+  "drive_id": "",
+  "file_size": 81106,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 143] [Hare Reweti, continued:] 'names which were to be in the Memorials of Ownership. They were as follows. (Ngatikuri) In that for Epakauri: Peri Paraihe and Herepeti Kingi. In that for Orowhana: Peri Te Huhu. In that for Te Tauroa: Hapakuku Ruia.' Re Te Tai said: 'Those who were to be in the Memorial of Ownership on the side of Te Rarawa were — In that for Epakauri: Aperahama Pukeroa and Rutene Tinirau [written above three names struck out: Herewini Te Toko, Pene Korako and Patana Te Maru]. In that for Orowhana: Herewini Te Toko, Pene Korako and Patana Te Maru. In that for Te Tauroa: Maihi Te Huhu, Nopera Mumu and Wiremu Te Tai.' Arrangement assented to by Te Rikihana, Maihi Te Huhu, Pene Te Kaitoa, Nopata(?) Kakarana, Hetaraka Komene, Hori Harimana and by all the Ngatikuri and Rarawa present. Ordered [continues p 144]. The name is written 'Peri Paraihe' here and again on p 144; Peri Te Huhu is named separately in the same arrangement, so they are two men.",
+  "names": [
+   {
+    "name": "Peri Paraihe",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T021",
+    "confidence": "inferred",
+    "note": "named for Ngāti Kuri in the Epakauri memorial; taken to be Peri (Kaperiere) Paraihe — the minute gives no parentage or residence"
+   },
+   {
+    "name": "Herepeti Kingi",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "named for Ngāti Kuri in the Epakauri memorial"
+   },
+   {
+    "name": "Peri Te Huhu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "named for Ngāti Kuri in the Orowhana memorial — a different man from Peri Paraihe"
+   },
+   {
+    "name": "Hapakuku Ruia",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "named for Ngāti Kuri in the Te Tauroa memorial"
+   },
+   {
+    "name": "Aperahama Pukeroa",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "named for Te Rarawa in the Epakauri memorial"
+   },
+   {
+    "name": "Rutene Tinirau",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "named for Te Rarawa in the Epakauri memorial"
+   },
+   {
+    "name": "Herewini Te Toko",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Orowhana"
+   },
+   {
+    "name": "Pene Korako",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Orowhana"
+   },
+   {
+    "name": "Patana Te Maru",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Orowhana"
+   },
+   {
+    "name": "Maihi Te Huhu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Te Tauroa; assented"
+   },
+   {
+    "name": "Nopera Mumu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Te Tauroa"
+   },
+   {
+    "name": "Wiremu Te Tai",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Rarawa side, Te Tauroa"
+   },
+   {
+    "name": "Re Te Tai",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "gave the Te Rarawa names"
+   },
+   {
+    "name": "Hare Reweti",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "gave the Ngāti Kuri names"
+   },
+   {
+    "name": "Te Rikihana",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "assented"
+   },
+   {
+    "name": "Pene Te Kaitoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "assented"
+   },
+   {
+    "name": "Nopata(?) Kakarana",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "assented"
+   },
+   {
+    "name": "Hetaraka Komene",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "assented"
+   },
+   {
+    "name": "Hori Harimana",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "assented"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"1 N 143\"; the file name carries image number 145, two more than the folio written on the page). The PDF is not in Drive and is kept out of the public repo. Read from the scan; (?) marks an uncertain reading. Part of the run Northern MB 1 pp 142–144 (docs 1631350–1631352)."
+ },
+ {
+  "document_id": "PW-1631352",
+  "doc_no": "1631352",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Epakauri",
+  "title": "Northern MB 1 p 144 — memorials of ownership ordered, 6 Mar 1877: Epakauri (1,600 a) to Peri Paraihe, Herepeti Kingi, Aperahama Pukeroa and Rutene Tinirau; Te Tauroa; Orowhana",
+  "blocks_recorded": [
+   "Epakauri",
+   "Te Tauroa",
+   "Orowhana"
+  ],
+  "block_ids": [],
+  "record_date": "1877-03-06",
+  "effective_date": "",
+  "court": "Native Land Court (the minute says only 'Place the same'; Woodley gives Mangōnui for Epakauri and Ahipara for Orowhana)",
+  "judge": "Monro (per Woodley, Wai 45 #T24)",
+  "minute_book": "1 N 144",
+  "pages": 1,
+  "page_range": "144–144",
+  "file_name": "01074309_01631352_0146_0146_MIN_Document-1631352.pdf",
+  "drive_id": "",
+  "file_size": 84983,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 144. Margin 6/3/77] 'Ordered that a Memorial of the Ownership of Peri Paraihe, Herepeti Kingi, Aperahama Pukeroa and Rutene Tinirau of a piece of land called Epakauri containing 1600 acres be inscribed on a separate folium of the Court Rolls.' Fees charged: Hearing £4.0.0; Memorial £1.0.0; £5.0.0. 'Ordered that a Memorial of the Ownership of Maihi Te Huhu, Nopera Mumu, Wiremu Te Tai and Hapakuku Ruia of a piece of land called Te Tauroa containing 10570 acres be inscribed on a separate folium of the Court Rolls.' Fees charged: Hearing £3.0.0; Memorial £1.0.0; £4.0.0. 'Ordered that a Memorial of the Ownership of Herewini Te Toko, Pene Korako, Patana Te Maru and Peri Te Huhu of a piece of land called Orowhana containing 6562 acres be inscribed on a separate folium of the Court Rolls.' Fees charged: Hearing £3.0.0; Memorial £1.0.0; £4.0.0. The Tauroa acreage reads 10510 on p 142 and 10570 here. Woodley (Wai 45 #T24) records that the Crown took Epakauri by deed of 8 March 1877 for £27, with no reserves.",
+  "names": [
+   {
+    "name": "Peri Paraihe",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T021",
+    "confidence": "inferred",
+    "note": "Epakauri memorial of ownership, 6 Mar 1877, first of four names"
+   },
+   {
+    "name": "Herepeti Kingi",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Epakauri"
+   },
+   {
+    "name": "Aperahama Pukeroa",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Epakauri"
+   },
+   {
+    "name": "Rutene Tinirau",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Epakauri"
+   },
+   {
+    "name": "Maihi Te Huhu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Tauroa"
+   },
+   {
+    "name": "Nopera Mumu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Tauroa"
+   },
+   {
+    "name": "Wiremu Te Tai",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Tauroa"
+   },
+   {
+    "name": "Hapakuku Ruia",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Te Tauroa"
+   },
+   {
+    "name": "Herewini Te Toko",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Orowhana"
+   },
+   {
+    "name": "Pene Korako",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Orowhana"
+   },
+   {
+    "name": "Patana Te Maru",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Orowhana"
+   },
+   {
+    "name": "Peri Te Huhu",
+    "role": "Owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Orowhana"
+   }
+  ],
+  "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"1 N 144\"; the file name carries image number 146, two more than the folio written on the page). The PDF is not in Drive and is kept out of the public repo. Read from the scan; (?) marks an uncertain reading. Part of the run Northern MB 1 pp 142–144 (docs 1631350–1631352)."
  }
 ]

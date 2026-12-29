@@ -1821,6 +1821,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=110",
         "document_id": "",
         "note": "Horsley, #A57 (2016), p 110"
+      },
+      {
+        "event_id": "T003-10N348",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Kaingapipiwai No 2",
+        "place_detail": "Kaingapipiwai No 2",
+        "latitude": null,
+        "longitude": null,
+        "description": "Kaingapipiwai No 2 schedule of owners, 30 June 1891: owner no. 33 of 34, next to his brother Hemi Rihari (34); Taniora Arapata is no. 1 and Heremaia te Ara no. 2. The 34 took 1,738 acres after 50 acres (Kaingapipiwai No 2A, at Mahangatoa) were cut out for Rapi Taniora Rapata on 27 June.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622549",
+        "note": "Northern MB 10 pp 337 and 348"
       }
     ],
     "research_notes": [
@@ -2210,6 +2226,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=126",
         "document_id": "",
         "note": "Horsley, #A57 (2016), pp 122, 126, 191"
+      },
+      {
+        "event_id": "T004-10N347",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Te Pupuke schedule of minors, 30 June 1891: no. 53, 'Peti Wiremu', female, aged 7; trustee Mita Hape.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622548",
+        "note": "Northern MB 10 p 347. An age of 7 in June 1891 puts her birth about 1883–84."
       }
     ],
     "research_notes": [
@@ -2230,8 +2262,8 @@
         "field": "born",
         "current": "1880",
         "proposed": "c. 1883–84",
-        "evidence": "'Peti Wiremu, 7' is on the list of minors for Te Pupuke dated 30 June 1891, with Mita Hape as trustee; her sisters are 'Ani Wiremu, 8' and 'Mate Wiremu, 7' (Horsley, Wai 1040 #A57, Table 6; read through a machine copy). Check against the minute, Northern MB 10 pp 344–348, and her death registration before changing the year.",
-        "documents": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
+        "evidence": "Confirmed on the minute: 'Peti Wiremu', f, 7, minor no. 53 on the Te Pupuke schedule of 30 June 1891 (Northern MB 10 p 347, doc 1622548); 'Ani Wiremu' is 8 and 'Mate Wiremu' 7. Ages on such schedules are approximate; check her death registration before changing the year.",
+        "documents": "PW-1622548",
         "status": "proposed — not applied",
         "date": "2026-12-29"
       },
@@ -2812,6 +2844,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=134",
         "document_id": "",
         "note": "Horsley, #A57 (2016), pp 122, 134"
+      },
+      {
+        "event_id": "T006-10N347",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Te Pupuke schedule of owners, 30 June 1891: adult owner no. 13 ('Wiremu Tangata', m), in the first group of names and apart from his wife Tura (no. 35). Their daughters Ani (8), Mate (7) and Peti (7) are minors nos 51–53 with Mita Hape as trustee. The schedule has 74 names (41 adults, 33 minors) and was put in by Mita Hape; the land east of the Tikikiore–Whakapiki line had been adjudged on 29 June to Mita Hape, Paora Ururoa and Rongokahira 'and the persons they represent'.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622548",
+        "note": "Northern MB 10 p 347 (schedule), pp 337–343 (judgment). No parentage or ground of inclusion is stated for him."
       }
     ],
     "research_notes": [
@@ -2842,10 +2890,10 @@
         "kind": "land / court record",
         "field": "Te Pupuke 1891",
         "current": "Event T006-A57tp cites Northern MB 10 pp 340–342 for the list of 41 owners",
-        "proposed": "On the Te Pupuke list of 30 June 1891 in his own name, with three children as minors under Mita Hape's trusteeship: Ani (8), Mate (7), Peti (7). The list itself is probably at Northern MB 10 pp 344–348; pp 340–342 are part of the judgment of 29 June.",
-        "evidence": "Horsley, Wai 1040 #A57, pp 71–88 and Tables 5–6. The Court let Mita Hape's and Paora Ururoa's party choose the names. Pages are in Pātaka Whenua as '10 N 293' to '10 N 349' (see D042). Not yet read on the original.",
-        "documents": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf",
-        "status": "lead — to verify on the minute",
+        "proposed": "CONFIRMED ON THE MINUTE (29 Dec 2026): adult owner no. 13 on the Te Pupuke schedule of 30 June 1891 (Northern MB 10 p 347); Tura Wiremu is no. 35; Ani (8), Mate (7) and Peti (7) are minors 51–53 under Mita Hape. The schedule is on pp 347–348 and has 74 names; pp 337–343 are the judgment. Event T006-A57tp cites pp 340–342, which are judgment pages.",
+        "evidence": "Northern MB 10 pp 337–348, read from the scans supplied by Ged (docs 1622538–1622549). The pages give no parentage for Wiremu Tangata and no reason for his inclusion; the evidence pages (10 N 293–336) have not been read.",
+        "documents": "PW-1622548",
+        "status": "verified on the minute",
         "date": "2026-12-29"
       }
     ]
@@ -3057,6 +3105,22 @@
         "document_url": "https://drive.google.com/file/d/1mx-U0c95auuH15CYoRGdhxJFQW_Vu1UU/view",
         "document_id": "PW-1306302",
         "note": ""
+      },
+      {
+        "event_id": "T007-10N347",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Te Pupuke schedule of owners, 30 June 1891: adult owner no. 35, 'Tura Wiremu' (f), listed next to Haereata Paora and Wiremu Paora.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622548",
+        "note": "Northern MB 10 p 347"
       }
     ],
     "research_notes": [
@@ -5063,6 +5127,22 @@
         "document_url": "https://cdn.auckland.ac.nz/assets/arts/schools/anthropology/rale_08_d_WEB01.pdf#page=24",
         "document_id": "",
         "note": "Henare, He Whenua Rangatira (2021), p 23"
+      },
+      {
+        "event_id": "T016-10N340",
+        "type": "Land Court",
+        "date": "1891-06-29",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Named in the Te Pupuke rehearing judgment, six years after his death, as 'Hare Hongi the son of Hongi Hika': before the Native Committee he had admitted that Whiro and his descendants have rights in Pupuke and that Taniora may have some claim under Whiro, and had placed Whiro's land west of a line from Tikikiore to the mouth of the Whakapiki stream. The Court adopted that line.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622541",
+        "note": "Northern MB 10 pp 340–341"
       }
     ]
   },
@@ -5568,6 +5648,22 @@
         "document_url": "https://cdn.auckland.ac.nz/assets/arts/schools/anthropology/rale_08_d_WEB01.pdf#page=34",
         "document_id": "",
         "note": "Henare, He Whenua Rangatira (2021), p 33"
+      },
+      {
+        "event_id": "T017-10N339",
+        "type": "Land Court",
+        "date": "1891-06-29",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Te Pupuke rehearing judgment: the Court accepted Mita Hape's account that Hongi, with Ururoa and Te Hau, conquered Ngāti Pou ('Ngatipo') at Pupuke, followed them to Mangamuka in Hokianga and defeated them, then built a pā on Pupuke and lived there till his death; the Whangaroa chiefs took no part. 'Hongi, Ururoa & Te Hau owned that land, and they and their followers were alone entitled to its possession.'",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622540",
+        "note": "Northern MB 10 pp 339–340"
       }
     ]
   },
@@ -5970,6 +6066,22 @@
         "document_url": "https://drive.google.com/file/d/1buvblrnlqjAZcmkqSEt0DdirWn9weQpX/view",
         "document_id": "PW-1493066",
         "note": ""
+      },
+      {
+        "event_id": "T021-1N144",
+        "type": "Land Court",
+        "date": "1877-03-06",
+        "place_type": "Place",
+        "place_ref": "Epakauri",
+        "place_detail": "Epakauri",
+        "latitude": null,
+        "longitude": null,
+        "description": "Epakauri (1,600 acres, on the coast between Ahipara and Herekino): memorial of ownership ordered in the names of Peri Paraihe, Herepeti Kingi, Aperahama Pukeroa and Rutene Tinirau. Peri Paraihe and Herepeti Kingi were the two names agreed for Ngāti Kuri in a settlement of a dispute with Te Rarawa; the other two stood for Te Rarawa. The Crown took the block by deed two days later for £27 (Woodley, Wai 45 #T24).",
+        "source_id": "S07",
+        "confidence": "inferred",
+        "document_url": "",
+        "document_id": "PW-1631352",
+        "note": "Northern MB 1 pp 142–144. The minute writes 'Peri Paraihe' twice and names Peri Te Huhu separately (Orowhana); it gives no parentage, so that this is Peri (Kaperiere) Paraihe (d. 1929) is an inference from the name and the district."
       }
     ],
     "links": [
@@ -6339,10 +6451,10 @@
         "kind": "land",
         "field": "land",
         "current": "'Weak link — Te Epakauri' record of 20 Dec 2026",
-        "proposed": "One of four named owners of Epakauri at Ahipara (1,600 acres), 6 March 1877, as 'Peri Paraihe (Ngāti Kuri, Rarawa)'; the Crown bought the block in 1877. Also 'Piri Paraihe' on the s 17 list for Te Uhiroa (7,219 acres, Crown purchase 1875) and on Oturu 1 (1882).",
-        "evidence": "Woodley, Wai 45 #T23, rows for Epakauri, Te Uhiroa and Oturu 1 (machine reading). To confirm it is this Peri and not Peri Te Huhu: Northern MB 1 pp 142–144. See D041. CAUTION (added same day): Woodley's block narrative (#T24, ch. 7) reads the name on the memorial as 'Peri Paraiki' and heads the block 'at Herekino'; the Crown paid £27 by deed of 8 March 1877. Read the minute before relying on this.",
-        "documents": "https://irp.cdn-website.com/27c9ee14/files/uploaded/1._Investigation_of_Title_Wai_45-_T023.pdf",
-        "status": "lead — name to verify on the minute",
+        "proposed": "One of four names on the memorial of ownership for Epakauri (1,600 acres), 6 March 1877, as 'Peri Paraihe', put forward for Ngāti Kuri with Herepeti Kingi; the Crown took the block by deed of 8 March 1877 for £27. Also 'Piri Paraihe' on the s 17 list for Te Uhiroa (Crown purchase 1875) and on Oturu 1 (1882).",
+        "evidence": "NAME CONFIRMED ON THE MINUTE (Northern MB 1 pp 143–144, docs 1631351–1631352, supplied by Ged 29 Dec 2026): written 'Peri Paraihe' twice; Woodley's 'Paraiki' in #T24 is a misreading. Peri Te Huhu is named separately for Orowhana. The minute gives no parentage, so the identification with this Peri rests on the name and the Herekino district.",
+        "documents": "PW-1631352",
+        "status": "name verified on the minute; identity inferred",
         "date": "2026-12-29"
       }
     ]
@@ -13017,6 +13129,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2023/06/Wai1040A57Horseley.pdf#page=126",
         "document_id": "",
         "note": "Horsley, #A57 (2016), pp 122, 126, 191"
+      },
+      {
+        "event_id": "T085-10N347",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Te Pupuke schedule of minors, 30 June 1891: no. 51, 'Ani Wiremu', female, aged 8; trustee Mita Hape.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622548",
+        "note": "Northern MB 10 p 347"
       }
     ],
     "links": [
@@ -18365,6 +18493,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=218",
         "document_id": "",
         "note": "Harris, #E32 (2012), p 211, citing NMB 3 pp 7–8"
+      },
+      {
+        "event_id": "T152-10N348",
+        "type": "Land Court",
+        "date": "1891-06-30",
+        "place_type": "Place",
+        "place_ref": "Kaingapipiwai No 2",
+        "place_detail": "Kaingapipiwai No 2",
+        "latitude": null,
+        "longitude": null,
+        "description": "Kaingapipiwai No 2 schedule of owners, 30 June 1891: owner no. 34 of 34, next to Taniora Rihari (33).",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622549",
+        "note": "Northern MB 10 p 348"
       }
     ],
     "links": [
