@@ -5144,6 +5144,19 @@
         "document_id": "PW-1622541",
         "note": "Northern MB 10 pp 340–341"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T016-RN1",
+        "kind": "name / early record",
+        "field": "other_names",
+        "current": "early names Ruinga, Pūao, Poihākena (as held)",
+        "proposed": "Compare 'Duingho', one of Hongi's 'two little boys' on board the Active at the Bay of Islands on 17 July 1814 (the other was Depero, i.e. Ripiro, 'his eldest son', about eight). Duingho reads as Kendall's spelling of Ruinga.",
+        "evidence": "Kendall's narrative of the Active's voyage, July 1814, in the Marsden Online Archive transcript (machine reading). If Hāre Hongi Hika was born about 1813 he was an infant then, so Duingho may instead be the elder Hāre Hongi who was killed in 1825; not settled. See D042.",
+        "documents": "https://marsdenarchive.otago.ac.nz/sites/all/files/FullTextTranscript.txt",
+        "status": "lead — to test",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -19248,9 +19261,9 @@
         "kind": "whānau kōrero / relationship",
         "field": "identity",
         "current": "Tangiwhare of Pupuke (Tahaawai, Ngāpuhi); parents not recorded",
-        "proposed": "Candidate to test: Riparo, son of Hongi Hika and his wife Tangiwhare, born about 1804, who went with Hongi to Sydney in 1814.",
-        "evidence": "1966 Encyclopaedia of New Zealand, 'Hongi Hika' (Tangiwhare 'the mother of Riparo (born c. 1804) and a daughter'); nothing found on Riparo's later life or on his being called Tangiwhare. See D042.",
-        "documents": "https://teara.govt.nz/en/1966/hongi-hika",
+        "proposed": "Candidate to test: Ripiro (also written Riparo, Depero, Repeero), son of Hongi Hika, born about 1804–06, called Hongi's eldest son by Kendall in 1814; his mother is given as Tangiwhare by the 1966 Encyclopaedia. He went to Sydney with Hongi in 1814 and came home from Parramatta with Marsden in February 1820.",
+        "evidence": "Kendall's narrative, 17–26 July 1814, and Marsden's letters of 12 Oct and 28 Nov 1814 (Marsden Online Archive transcript); S. Percy Smith, Maori Wars (Dromedary, 28 Feb 1820, 'about 15'); 1966 Encyclopaedia of New Zealand, 'Hongi Hika'. Nothing found after 1820, and nothing calling him Tangiwhare. See D042.",
+        "documents": "https://marsdenarchive.otago.ac.nz/sites/all/files/FullTextTranscript.txt",
         "status": "hypothesis — to test at wānanga",
         "date": "2026-12-29"
       }
