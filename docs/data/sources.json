@@ -156,5 +156,25 @@
     "layer": "doc",
     "default_off": true,
     "weight_note": "DOC Public Conservation Land with NaPALIS attributes: 978 conservation areas, reserves and marginal strips in Te Tai Tokerau. Saved at data/crown_property/doc_protected_areas.geojson; geometry simplified to about 30 m for web display. Snapshot, not live."
+  },
+  {
+    "source_id": "S16",
+    "name": "Births, Deaths and Marriages historical index (DIA)",
+    "type": "Civil registration index",
+    "url": "https://www.bdmhistoricalrecords.dia.govt.nz/",
+    "licence": "Crown copyright — Department of Internal Affairs; index entries cited by registration number",
+    "colour": "#5b6c8f",
+    "retrieved": "2026-12-29",
+    "weight_note": "Public index of deaths (50 or more years ago, or born 80 or more years ago) and marriages (75 or more years ago). Gives registration number, names and age or date of birth only; the printout or certificate carries parents, place and cause. Family-name search is exact, and names recorded with \"AKA\" are indexed under the whole string. Māori marriages were registered from 1911 and Māori deaths from 1913, so earlier events are rarely found."
+  },
+  {
+    "source_id": "S17",
+    "name": "Archives New Zealand — Collections search",
+    "type": "Archive catalogue",
+    "url": "https://collections.archives.govt.nz/",
+    "licence": "Catalogue entries cited by R number and record number; files held by Archives New Zealand",
+    "colour": "#7a5c3e",
+    "retrieved": "2026-12-29",
+    "weight_note": "Item listings for probates, Māori Trustee deceased-estate files, coroners' inquests, alienation files and memorials of ownership. A listing shows that a file exists and what it is called; the file itself has not been read. Probates more than 50 years old are imaged on FamilySearch (free account needed); newer ones are requested from Archives."
   }
 ]

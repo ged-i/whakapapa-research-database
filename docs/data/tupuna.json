@@ -730,6 +730,17 @@
         "documents": "1488889",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T901-RN3",
+        "kind": "supporting evidence",
+        "field": "Death registration and estate file",
+        "current": "died 1980; certificate held by the whānau, no registration number on the card",
+        "proposed": "BDM death reg. 1980/54093 — Arama, Rirena Theresa, aged 69. Archives NZ R21662925: \"Maori Trust – Deceased Estates – Arama Rirena\", 1980, record no. 15/11/970 Part 1 (series 1030, Auckland repository).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -1039,6 +1050,19 @@
         "document_id": "PW-1282697",
         "note": "Deceased on List of owners doc 1282697 — Tauaki"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T001-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "died 1966; certificate held by the whānau, no registration number on the card",
+        "proposed": "BDM death reg. 1966/32750 — Arama, Wiremu, aged 59. (Marriage reg. 1928/9192 is already on the card.) No probate or Māori Trustee estate file was found for him.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -1343,6 +1367,17 @@
         "documents": "",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T002-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration — others in the same return",
+        "current": "BDM death reg. 1915010233 on the card (d. 27 Jul 1915, typhoid)",
+        "proposed": "The index confirms 1915/10233 (Taniora, Arama, 35). The next three numbers are 1915/10234 Hemi, Harata (3); 1915/10235 Ritete, Porae (16); 1915/10236 Hape, Tutu P (19) — Ritete and Hape are Whangaroa names in this database, so these look like one local return. Other Arama and Taniora deaths registered in 1915: 1915/10219 Arama, Tata (15); 1915/10361 Arama, Marara Irihapati (15 months); 1915/10363 Arama, Rira (6); 1915/10536 Arama, Riperi (65); 1915/10680 Taniora, Kura (15). The index does not give cause of death, place or parents; the printouts would. Worth ordering for the typhoid account. Archives NZ R18420376: alienation file, Kaingapokeno, from Arama Taniora and others to Hare Roiho, 1912–1916 (record 769).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -1905,6 +1940,17 @@
         "documents": "PW-1631740; PW-1631745",
         "status": "proposed — not applied; question for the whānau: was Harata also called Te Hunga?",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T003-RN7",
+        "kind": "supporting evidence",
+        "field": "Death registration — not found",
+        "current": "died 1922",
+        "proposed": "No death registration found under Rihari, Taniora, Rihare, Rihara, Riihari, Taniera, Tanira, Daniels or Richards for 1922 or nearby. Archives NZ items naming him: R1263957 (alienation file, Pahuhu, Taniora Rihari to Thomas Henry Hayes, 1910–11, record 1910/32); R18421372 (alienation file, Waikukupa H, 1915, record 1868); R24590929 (letter of 17 Dec 1898 from Taniora Rihari and others, Kaeo, about the Native Appellate Court decision on Pahuhu, record 1898/1547); R25285564 (Certificate of Title, Mangaiti No 1, 1873: Arama Whakapeka, Arama Te Wewehi, \"Taniora Rihare\" and Mihi Pou).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "searched — nothing found",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2299,6 +2345,17 @@
         "documents": "",
         "status": "open — for wānanga",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T004-RN5",
+        "kind": "supporting evidence",
+        "field": "Death registration — how it is indexed",
+        "current": "BDM death reg. 1960040268 on the card",
+        "proposed": "Reg. 1960/40268 is indexed with family name \"Arama AKA Adams\" and given name \"Erihapeti AKA Betty\", aged 80. A search on Arama or on Adams alone does not return it. No marriage registration to Arama Taniora was found (married about 1900, before Māori marriages were registered) and no probate.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "verified in the index",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2564,6 +2621,17 @@
         "documents": "1355755; 1688373",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T005-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no death date on the card",
+        "proposed": "BDM death reg. 1984/50871 — Hori, Erihapeti Betty, born 12 June 1930.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2917,6 +2985,17 @@
         "documents": "PW-1622548",
         "status": "verified on the minute",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T006-RN4",
+        "kind": "supporting evidence",
+        "field": "Death registrations confirmed; no marriage or probate",
+        "current": "BDM death reg. 1927012178 and 1927012511 on the card",
+        "proposed": "Both are in the index: 1927/12178 (Tangata, Wiremu, 66) and 1927/12511 (Tangata, Wiremu, 70). 1927/12511 sits six numbers after his daughter Ani Heka (1927/12505), so the two were returned together. No marriage registration to Tura was found and no probate or letters of administration. Other Tangata deaths: 1887/2164 Tangata, Renata, aged 50 (born about 1837) — bears on the Te Kohanga question about Renata Tangata. Tana entries (not shown to be him): 1926/12247 Tana, Wiremu (38); marriage 1936/14209 Matewehe Paneta to Wiremu Tana. Archives NZ R1263713: alienation file, Te Pupuke J, from Wiremu Tangata to William Henry Saies, 1905–1906 (record 1905/131).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "verified in the index; Renata and Tana entries are leads",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -3167,6 +3246,17 @@
         "documents": "PW-1622496; PW-1622530",
         "status": "stated for Hāre Hongi's children as a group; Tura not named one by one",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T007-RN3",
+        "kind": "supporting evidence",
+        "field": "Death and marriage registration — not found",
+        "current": "died 14 May 1905",
+        "proposed": "No death registration (Māori deaths were not required to be registered until 1913) and no marriage registration to Wiremu Tangata. Searched under Tangata, Tana, Wiremu, Hare, Hongi and Tura.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "searched — nothing found",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -3267,7 +3357,20 @@
         "note": "Applicant with Peri Paraihe for an injunction against timber removal on Paihia (NZ Gazette 1899 No 91 p 2066; printed \"Marea Peri\" in one place). Likely Maraea Piri Paraiho; not proven."
       }
     ],
-    "events": []
+    "events": [],
+    "research_notes": [
+      {
+        "note_id": "T008-RN1",
+        "kind": "supporting evidence",
+        "field": "Death and marriage registration — not found",
+        "current": "no dates on the card",
+        "proposed": "No death found for Maraea under Matiu, Matthews, Rihari, Paraihe, Paraihi, Peri or Piri, and no marriage to Rihari Matiu. If the 1917 marriage of a Rihari Matiu (reg. 1917/294) is his, she had died by then.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "searched — nothing found",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T009",
@@ -3500,6 +3603,17 @@
         "documents": "",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T009-RN2",
+        "kind": "supporting evidence",
+        "field": "Marriage registrations",
+        "current": "BDM death reg. 1949033427 on the card; whānau hold his marriage certificate to Rihi Ratana",
+        "proposed": "Marriage reg. 1925/10645 — Rihi Ratana to Rihari Matiu. Two other marriages of a Rihari Matiu are indexed and may or may not be him: 1917/294 (to Toiirangi Kopuwera Ngarua) and 1928/9179 (to Martha Henry). No marriage to Maraea Piri Paraiho is registered. Another man: death 1929/12749 Matiu, Rihiri, aged 44. No probate found.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "registration number found; the 1917 and 1928 entries are leads",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -3835,6 +3949,17 @@
         "documents": "1391476",
         "status": "proposed — not applied",
         "date": "2026-12-26"
+      },
+      {
+        "note_id": "T010-RN3",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "died 17 Jul 1931 aged 75; certificate held, no registration number on the card",
+        "proposed": "BDM death reg. 1931/11279 — Wiripo, Matiu, aged 75. A namesake: 1915/10299 Wiripo, Matiu, aged 55. Archives NZ R24620746: his letter of 26 June 1905 from Whangape applying for a rehearing of Whakarawerua because his name was left out (record 1905/962).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -3975,6 +4100,19 @@
         "confidence": "stated",
         "document_url": "https://drive.google.com/file/d/17hCac38ZCb84CO7oYqy0IVNi7tDPDhDF/view?usp=sharing",
         "note": ""
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T011-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "b. 1847, d. 1927; certificate held, no registration number on the card",
+        "proposed": "BDM death reg. 1927/12357 — Matiu, Mini, aged 80. Caution: a different woman, Mini Reihana Matiu, died in 1922 aged 60 (reg. 1922/11546); records under that fuller name are hers, not this tupuna's. Her son: death reg. 1929/12252 Matiu, Wiripo, aged 42; marriage reg. 1912/391 Makere Maki to Wiripo Matiu.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -4167,6 +4305,17 @@
         "evidence": "Taniora Arapata's whakapapa, given on oath at the Waihapa hearing on 7 Oct 1876 (Northern MB 3 p 10, doc 1631740): Touhuti (m) = Te Wehi (f) > Tanga (f) = Toihamaku(?) > Te Kopiri (m) and Tahuna (f). Te Kopiri > Te Hunga (f) = Rihari (m) > Hemi and Taniora. Tahuna = Te Uki > Te Hiko (m) = Kirikiri (f) > Taniora [Arapata]. Runga Tapu, for the other side, said the genealogy was 'not correct' but accepted that Taniora Arapata descends from Touhuti and that Tanga was his ancestress; he added that Touhuti was killed at Hopekako and Tanga carried captive to Hokianga (pp 15–16). Touhuti's father was Tutua, whose other son Tapuiti was the grandfather of Turikatuku (p 15).",
         "documents": "PW-1631740",
         "status": "proposed — not applied; see T003-RN6",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T012-RN3",
+        "kind": "supporting evidence",
+        "field": "Title record",
+        "current": "died 1885 or 1886",
+        "proposed": "No death registration. Archives NZ R25285516: Certificate of Title, Paekotare at Kaeo, 1867 — owners Rihari Te Kuri and Wiremu Naihi (record 1047).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "lead — to test",
         "date": "2026-12-29"
       }
     ]
@@ -5333,6 +5482,17 @@
         "evidence": "Runga Tapu, Northern MB 3 p 15 (doc 1631745); Kamehoro, MB 2 p 256 (doc 1631719); Otangaroa No 1, MB 3 p 20 (doc 1631750). Who 'Hare Hongi Junr' was is not stated — a son or grandson of Hāre is the natural reading; the database has no such person yet.",
         "documents": "PW-1631745; PW-1631719; PW-1631750",
         "status": "recorded; 'Hare Hongi Junr' not yet identified",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T016-RN4",
+        "kind": "supporting evidence",
+        "field": "Death registration and probate — not found",
+        "current": "died 6 Aug 1885",
+        "proposed": "No death registration and no probate. Archives NZ holds the memorials of ownership in his name from the 1876 Waipuna sitting: R25302475, R25302477, R25302476 (Opuhiiti Nos 3, 4, 5, sole owner); R25302471 (Ohakiri); R25302472 (Opuhiiti No 1); R25302486 (Kaingapipiwai No 1); R25302499 (Okura No 2); R25302467 (Otangaroa No 1); R25292482 (Omaunu No 1, \"Hare Hongi Hika and 33 others\", 1878); R25292435 (Tokatarakihi, 1878); R25284903 (Marutoia, 1870). R10507505: his letter of 1882 from Te Pupuke applying for the Crown Grant of Ohauhau (record 1882/1130).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "searched — nothing found",
         "date": "2026-12-29"
       }
     ]
@@ -6782,6 +6942,17 @@
         "documents": "PW-1631352",
         "status": "name verified on the minute; identity inferred",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T021-RN5",
+        "kind": "supporting evidence",
+        "field": "Death registration and children in the index",
+        "current": "BDM death reg. 1929012251 on the card",
+        "proposed": "Confirmed: 1929/12251 Paraihe, Peri, aged 75. The number before it is 1929/12250 Peri, Nganeko, aged 76, and the number after is Wiripo Matiu (1929/12252). Children in the death index under \"Peri Paraihi/Paraihe\": 1918/16437 Henry Peri (26) and 1918/16436 Edward Peri (15), registered together in 1918, in a run of numbers carrying Pawarenga and Whangape family names (Topia, Amuketi Himiona, Wharewaka, Ratana, Marsh); 1919/9958 Ameria Peri (17); 1928/14155 Atama P (28); 1934/824 Pirini Peri (23); 1935/25367 Takawai Perei (19). Archives NZ: R24600045 (1901, Peri Paraihe and another, Uwhiroa, about the Manukau block hearing, record 1901/1469); R24620579 (22 May 1905, Peri Paraihe, Whangape, asking for an inquiry about the Pakinga block, record 1905/776). No marriage registration and no probate.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "verified in the index; children are probable",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -7060,6 +7231,17 @@
         "documents": "1488889",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T023-RN4",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1926/12488 — Peri, Ruhia, aged 45 (born about 1881), which suits a second wife of Peri Paraihe with children born 1900–1911. Other entries: death 1933/4335 Wiripo, Ruhia (76); marriage 1918/3431 Lucy Peri to Graham Taitimu — possibly a younger Ruhia Peri, which would mean two women share this card's names.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -7387,6 +7569,19 @@
         "shares": "1/5 = .454",
         "source_id": "S07",
         "document_id": "PW-1487280"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T024-RN1",
+        "kind": "supporting evidence",
+        "field": "Death and marriage registrations",
+        "current": "died 17 May 1939",
+        "proposed": "BDM death reg. 1939/30031 — Wharewaka, \"Riaki\", aged 48. Marriage reg. 1930/5504 — Ria Ratahi to Hone Wharewaka. The family name Ratahi suggests she married as the widow of Ratahi Topia (death reg. 1930/13229, aged about 39); that fits Wati Ratahi Topia and Erina Rutuki Topia being among her successors in 1940.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -7903,6 +8098,19 @@
         "source_id": "S07",
         "document_id": "PW-1487280"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T026-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "b. c. 1918; d. before 9 Nov 1970",
+        "proposed": "BDM death reg. 1943/32133 — Matiu, Whina, aged 20. The age is a few years out against a 1918 birth.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -8209,6 +8417,19 @@
         "source_id": "S07",
         "document_id": "PW-1487280"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T027-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "no dates on the card",
+        "proposed": "Death reg. 1950/34868 — Peri, Hone, aged 44, which suits the 1957 succession order on the card. Marriage reg. 1945/9126 — Elizabeth Matthew to Hone Paraihe (not confirmed as him).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -8305,6 +8526,19 @@
         "source_id": "S07",
         "document_id": "PW-1279339"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T028-RN1",
+        "kind": "supporting evidence",
+        "field": "Death and marriage registrations",
+        "current": "died before 1936",
+        "proposed": "BDM death reg. 1928/14155 — Paraihe, Atama P, aged 28. Atama and Okena are used for the same man elsewhere in this whānau (Atama Matiu alias Okena Matiu). The next number, 1928/14156, is Paraihe, Heremia, 9 months. Marriage reg. 1919/146 — Maki Hone Heemi to Atama Peri.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -8320,7 +8554,20 @@
     "source": "Māori Land Court records (Pātaka Whenua) — minute book 15 HK 261, 25 Sep 1936 (doc 1650181)",
     "identities": [],
     "events": [],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T029-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "died before 1936",
+        "proposed": "BDM death reg. 1934/824 — Paraihi, Pirini Peri, aged 23.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T030",
@@ -8789,6 +9036,19 @@
         "shares": ".454",
         "source_id": "S07",
         "document_id": "PW-1487280"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T030-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration and probate",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1940/18098 — Annie Margaret Bristow to Arapeta Peri Paraihe. Probate: Archives NZ R962076, \"PARAIHE Arapeta Peri – Whangarei – Labourer\", Whangarei probates P50/1981. Land development files: R21664311 and R21664312 (Hokianga, 19/K/10 Parts 1–2, 1930–1975).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -9859,6 +10119,19 @@
         "source_id": "S07",
         "document_id": "PW-1487280"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T036-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "b. c. 1888; also Ani Proctor",
+        "proposed": "Marriage reg. 1905/6694 — Ani Amuketi to William Proctor.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -10207,6 +10480,19 @@
         "source_id": "S07",
         "document_id": "PW-1493066"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T041-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1936/14312 — Maata Waipouri to Wati Topia. Death reg. 1973/40329 — Topia, Wati Ratahi, born 17 November 1915.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -10310,6 +10596,19 @@
         "source_id": "S07",
         "document_id": "PW-1493066"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T042-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1937/14676 — Erina Topia to Pateriki Atama.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -10412,6 +10711,19 @@
         "shares": "1/5",
         "source_id": "S07",
         "document_id": "PW-1493066"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T043-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "name read as Rauriti (earlier Ramuti)",
+        "proposed": "Marriage reg. 1943/11925 — Tritana Ratana Hapakuku to Raureti Wharewaka. Supports the reading Rauriti / Raureti.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -10580,6 +10892,19 @@
         "shares": "1/5",
         "source_id": "S07",
         "document_id": "PW-1493066"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T045-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "died before 1989",
+        "proposed": "Marriage reg. 1951/53160 — Martha Matthews to Isaac [Ihaka] Wharewaka. The card already records his successor in 1989 as \"Martha Matthews or Topia\".",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -10857,6 +11182,19 @@
         "relationship": "Grandchild",
         "notes": "through a deceased child not named",
         "source": "Māori Land Court records (Pātaka Whenua) — schedule of ownership orders, Paihia 1D1E (doc 1479952)"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T047-RN1",
+        "kind": "conflict to resolve",
+        "field": "Date of death",
+        "current": "died 31 Oct 1941 (HK 24/168)",
+        "proposed": "The only Atama Matiu in the death index is 1943/31996 — Matiu, Atama, aged 68. No entry in 1941 under Atama or Okena. Either a late registration or the minute-book date needs checking. Archives NZ R21664303: land development file, Hokianga, \"Atama Matiu (deceased) – Pateriki and Erina Atama\", 1930–1955 (19/K/4).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "open — not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -11149,6 +11487,19 @@
         "source_id": "S07",
         "document_id": "PW-1479952"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T049-RN1",
+        "kind": "supporting evidence",
+        "field": "Probate and marriage",
+        "current": "no dates on the card",
+        "proposed": "Probate: Archives NZ R953411, \"ATAMA Toma – Herekino – Farmer\", Whangarei probates P165/1969. Marriage reg. 1919/98 — Iwa Atama to Toma Atama.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -11337,6 +11688,19 @@
         "source_id": "S07",
         "document_id": "PW-1285814"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T051-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1946/14270 — Martha Rudolph to Takuira Atama.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -11430,6 +11794,19 @@
         "shares": ".41",
         "source_id": "S07",
         "document_id": "PW-1285814"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T052-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1929/11335 — Eliza Hakopa to Topia Atama.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -11534,6 +11911,19 @@
         "source_id": "S07",
         "document_id": "PW-1285814"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T053-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage, death and probate",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1937/14676 — Erina Topia to Pateriki Atama. Probate: Archives NZ R953054, \"ADAMS Richard aka ATAMA Pateriki – Kaitaia – Retired Driver\", Whangarei probates P160/1983; death reg. 1982/49142, Adams, Richard, born 19 June 1916.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -11627,6 +12017,19 @@
         "shares": ".41",
         "source_id": "S07",
         "document_id": "PW-1285814"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T054-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1946/14014 — Agnes Campbell to Manuera Atama. Death reg. 1995/39720 — Atama, Manuera, born 2 May 1918.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -12496,6 +12899,19 @@
         "source_id": "S07",
         "document_id": "PW-1280290"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T065-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration and probate",
+        "current": "died 1989",
+        "proposed": "BDM death reg. 1989/38423 — Arama, Makura Albert Cassidy, born 22 August 1940. Probate: Archives NZ R5343133, \"ARAMA Makura Albert Cassidy\", Auckland probates (series 1570), record no. P1522/1989. Less than 50 years old, so not online; ask Archives NZ.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -12562,6 +12978,19 @@
         "shares": ".294",
         "source_id": "S07",
         "document_id": "PW-1280290"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T066-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1983/50308 — Wano, Hannah, born 22 September 1934. Not confirmed as her.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -13393,7 +13822,20 @@
       }
     ],
     "events": [],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T084-RN1",
+        "kind": "conflict to resolve",
+        "field": "Date of death",
+        "current": "d. 1916 (Paihia 1D1C succession)",
+        "proposed": "BDM death reg. 1919/12076 — Ritete, Parani, aged 68. Either the 1916 on the schedule is wrong or this is another Parani Ritete. Check the printout before changing the card.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "open — not applied",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T085",
@@ -13503,6 +13945,17 @@
         "documents": "1279748; 1517616; 1517478; DS-29057",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T085-RN2",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "died 15 Mar 1927; whānau hold an \"Ani Heka\" death certificate",
+        "proposed": "BDM death reg. 1927/12505 — Heka, Ani, aged 44 (born about 1883).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -13917,7 +14370,20 @@
         "note": "Northern MB 3 p 18. She is in the order but not in the list of added names read out on p 17."
       }
     ],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T090-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "no dates on the card; also Mereana Paora",
+        "proposed": "Marriage reg. 1910/5697 — \"Merana Hare\" Hongi to Paora Kira, which explains the name Mereana Paora. Death reg. 1942/34898 — Hongi, Mereana Hare, aged 104 (born about 1838 on that age).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T091",
@@ -14071,6 +14537,17 @@
         "documents": "1428602",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T091-RN3",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1953/35133 — Taniora, Manganui, aged 41. His successor Maria Maudie was vested in 1962. Not confirmed as him.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -14165,6 +14642,19 @@
         "shares": "1/7",
         "source_id": "S07",
         "document_id": "PW-1428316"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T092-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1916/255 — Miria Wi Hone to Rihari Taniora. Death reg. 1938/29697 — Taniora, Rihari, aged 54.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -14261,6 +14751,19 @@
         "shares": ".071",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T093-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1996/55326 — Rapana, Maria Maudie, born 18 April 1928.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -14420,6 +14923,17 @@
         "documents": "1374253",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T094-RN1",
+        "kind": "conflict to resolve",
+        "field": "Death and marriage registrations — two men of the name",
+        "current": "died before 1932",
+        "proposed": "Two deaths: 1924/10965 Taniora, Hetaraka, aged 40, and 1917/9762 Taniora, Hetaraka, aged 52. The 1924 man fits children born 1912–1922; the 1917 man cannot be the father of children born 1919 and 1922 unless those years are wrong. Marriage reg. 1901/5797: Kahera Paki to \"Metaraka\" Taniora (an index misreading of Hetaraka) — a 1901 marriage suits the older man better. Also 1919/9991 Taniora, Hinei Hetaraka (19). The printouts name parents and will settle it.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "open — not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -14630,6 +15144,19 @@
         "shares": ".010",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T097-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "b. c. 1912; d. before 1992; also Hoana Henry",
+        "proposed": "Marriage reg. 1933/512 — Hoana H Taniora to Wera W Henare. Death reg. 1992/37871 — Henry, Joanne Hoana, born 2 February 1909.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15079,6 +15606,17 @@
         "documents": "1280081",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T103-RN2",
+        "kind": "supporting evidence",
+        "field": "Marriage registration; death not settled",
+        "current": "d. before 1983; also Monday Adams",
+        "proposed": "Marriage reg. 1932/514 — Lizzie Ratana to Monday Arama. Two possible deaths: 1948/32969 Adam, Monday, aged 50; and 1972/25042 Arama, Mane Hapeta, born 18 October 1907 (probably another family: Archives NZ R953316 is the 1977 probate of his likely widow, \"ARAMA Mariana Hapata\", Waitaruke). Neither is confirmed.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15129,6 +15667,19 @@
         "shares": ".009",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T104-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1922/4405 — Pepi Taniora to Walter Rudolph.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15208,6 +15759,19 @@
         "source_id": "S07",
         "document_id": "PW-1526219"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T105-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage, death and inquest",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1928/10726 — Hera Henare Hauri to Hone Tiaki Arama. Death reg. 1955/37782 — Arama, Hone Tiaki, aged 45. Coroner's inquest: Archives NZ R23846894, Kaeo, \"Arama, Hone Tiaki\", record COR1955/663. Probate of a likely son: R1192565, \"ARAMA Nako Hone Tiaki aka ARAMA Peter\", Auckland probates P2939/1985 (death reg. 1985/55993, born 9 Nov 1932).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -15257,6 +15821,19 @@
         "shares": ".009",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T106-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "no dates on the card",
+        "proposed": "Marriage reg. 1928/10692 — Raiha Arama to Tane Toru.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15375,6 +15952,17 @@
         "documents": "1280081",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T107-RN2",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "b. c. 1911; d. before 1979; also Tim Adams",
+        "proposed": "Marriage reg. 1951/53081 — Erihapeti Aramu to Taitimu Arama. Death reg. 1979/29538 — Adams, Tim, born 12 January 1915 (the card has born c. 1911; a January 1915 birth is six months before his father died).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15476,6 +16064,19 @@
         "source_id": "S07",
         "document_id": "PW-1526219"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T109-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "b. c. 1912",
+        "proposed": "Marriage reg. 1931/390 — Rirena Arama to Hauraki Hiana. This is Rirena Arama Taniora, a different woman from Rirena Rihari Matiu (who married Wiremu Arama, reg. 1928/9192).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -15535,6 +16136,19 @@
         "shares": ".018",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T110-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "Two candidates: 1964/42281 Pereme, Werahiko, aged 70; and 1978/38081 Kini, Sonny Werahiko Pereme, born 4 July 1918.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15802,6 +16416,17 @@
         "documents": "1526207",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T116-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1948/33521 — Kingi, Peti, aged 114 (as registered). Archives NZ R18422581: alienation file, Waikukupa E, from Peti Henare Kingi and others to Maria Connolly, 1919 (record 3218).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -15946,6 +16571,17 @@
         "documents": "1428602",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T117-RN2",
+        "kind": "supporting evidence",
+        "field": "Death registration — not found",
+        "current": "died 1918",
+        "proposed": "No Matire under Taniora, Rihari or Herewini in 1918. A possible husband: 1919/9992 Herewini, \"Haniuera\" [Hamuera], aged 27.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "searched — nothing found",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -16066,6 +16702,19 @@
         "shares": ".017",
         "source_id": "S07",
         "document_id": "PW-1526219"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T119-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "b. c. 1917",
+        "proposed": "BDM death reg. 1983/32150 — Herewini, William Ngarongo Kahira, born 22 February 1915. Wire is William, and he carries the Hongi name Ngarongo Kahira. Not confirmed as the same man.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -16939,6 +17588,19 @@
         "source_id": "S07",
         "document_id": "PW-1491593"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T136-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1918/16435 — Himiona, Amuketi, aged 65. Registered in the same run as Henry and Edward Peri Paraihi (1918/16436–16437), Peripeti Wharewaka (16442) and Ratana Tamaho (16443).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "index match — name and age agree with the card; printout not yet seen",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -17346,6 +18008,19 @@
         "shares": ".294",
         "source_id": "S07",
         "document_id": "PW-1280290"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T145-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1989/45427 — Arama, Andrew Adams, born 5 August 1932.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -17928,6 +18603,17 @@
         "evidence": "Northern MB 10: p 300 (Taniora Arapata: Te Puhi and his people at Kaeo beat Ngāti Pou; 'an elder brother or cousin of Ngaharuru'); pp 307–308 (Paora Ururoa); pp 318, 320–323, 330 (Mita Hape) — docs 1622501, 1622508, 1622519, 1622521–1622524, 1622531. This matches the whānau kōrero that Te Puhi went to Hokianga when Hongi Hika came into Whangaroa. The witnesses call him a chief of Ngāti Uru, and he is now recorded so here. One thing is still missing: no page says how Arama Patara or Te Patara were related to him — the pages only tie their move to his. 'Ngaharuru' is Ngāhuruhuru: the Dictionary of New Zealand Biography's life of Patuone has the Wesleyan mission at Whangaroa under the mana of Te Puhi and Ngāhuruhuru and their people Ngāti Uru. Hori Te Ara of Ngāti Uru (T166) is the grandfather of Taniora Rihari on record, so both sides of Arama Taniora's parentage may reach the Ngāti Uru chiefs of Kaeo; that is an inference to test, not a statement in the minute. CHANGED 29 Dec 2026 at Ged's direction: Te Puhi's hapū is recorded as Ngāti Uru. It was first entered as Ngāti Pākahi, from the kōrero as first told. The change follows the sworn evidence of 1891 — Paora Ururoa: 'he was a Chief of 'Uru'; Mita Hape: 'pas of N'Uru … belonged to the ancestors of Taniora viz Te Puhi & ors' (Northern MB 10 pp 307, 318, docs 1622508 and 1622519) — and the published record. ADDED 29 Dec 2026 FROM THE 1876 MINUTES (Northern MB 2 pp 248–266, MB 3 pp 1–22): (1) ARAMA TE PUHI HIMSELF swore on 7 Oct 1876 'I belong to the Ngatipukahi Tribe' — Ngāti Pakahi (MB 3 p 7, doc 1631737). So Ngāti Pakahi is Arama's own stated hapū, while the witnesses of 1891 call the old chief Te Puhi a chief of Ngāti Uru. Both stand on the record; they are statements about different men. (2) Heremaia Te Ara of Ngāti Uru: 'Ngahuruhuru was my father. He and Te Puhi were comrades' (MB 3 p 1) — comrades, not brothers; and asked 'Why did Te Puhi and Ngahuruhuru go to Hokianga?' he answered 'Their ancestors belonged to Te Raroa[…] and Ngatipou' (MB 3 p 3; the first name is cut at the page edge, Te Rarawa or Te Roroa). (3) Natanahira Te Pona said 'Te Puhi proposed to come and kill' the people at Kaeo (MB 2 p 266); Heremaia answered that Te Waka, Te Puhi and others came to take them to Hokianga for fear of Hongi. The relationship between Te Puhi and Arama Te Puhi is still not stated anywhere.",
         "documents": "PW-1622524; https://teara.govt.nz/mi/biographies/1p12/patuone-eruera-maihi/print; PW-1631737; PW-1631731",
         "status": "supporting evidence — Te Puhi's move to Hokianga confirmed on oath; his relationship to Arama Patara not stated",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T148-RN4",
+        "kind": "supporting evidence",
+        "field": "Estate — High Court file",
+        "current": "will / letters of administration 10 Nov 1898 (docs 1428316, 1446978)",
+        "proposed": "No death registration (1895) and no probate file found under Patara, Te Puhi or Whakapeka. Archives NZ R23403233: High Court Auckland miscellaneous file 983 (1916), a Land Transfer Acts matter naming Peti Henare Kingi, Pone Rewharewha, Hone Arama, Maraea More and Arama Patara — the two administrators and the deceased. BDM death reg. 1922/11731: Rewharewha, Poni, aged 61.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "lead — to test",
         "date": "2026-12-29"
       }
     ]
@@ -19005,6 +19691,17 @@
         "documents": "PW-1631740",
         "status": "proposed — not applied; see T003-RN6",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T152-RN4",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no death date on the card",
+        "proposed": "BDM death reg. 1916/10962 — Rihari, Hemi, aged about 90. Archives NZ R22401192 (record 1907/81): on 20 Feb 1907 the Stipendiary Magistrate at Russell recommended an allowance for \"Hemi Rihari of Pupuke, Whangaroa\", so he was living then.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19065,6 +19762,19 @@
         "shares": "1/3",
         "source_id": "S07",
         "document_id": "PW-1428614"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T153-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no death date on the card",
+        "proposed": "BDM death reg. 1935/26095 — Putete, Matire, aged 95 (born about 1840).",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19378,6 +20088,17 @@
         "documents": "1522711; 1522745",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T156-RN1",
+        "kind": "supporting evidence",
+        "field": "Death and marriage registrations",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1974/27005 — Topia, Hone Wharewaka Puhirere, born 2 October 1890. Marriages: 1910/5710 Rihi Ratana to Hone Perepeti (Perepeti is a Wharewaka name; death reg. 1918/16442 is \"Peripeti Wharewaka\", aged 62); 1930/5504 Ria Ratahi to Hone Wharewaka; 1942/12516 Celia Matthew to Hone Wharewaka.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19444,6 +20165,19 @@
         "shares": "1/5",
         "source_id": "S07",
         "document_id": "PW-1488209"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T158-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage registration",
+        "current": "b. c. 1915",
+        "proposed": "Marriage reg. 1938/15585 — Merita Wharewaka to Dave Porter.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19544,6 +20278,19 @@
         "source_id": "S07",
         "document_id": "PW-1488209"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T161-RN1",
+        "kind": "supporting evidence",
+        "field": "Marriage and death registrations",
+        "current": "b. c. 1920",
+        "proposed": "Marriage reg. 1942/12787 — Kathleen Ropiha to Perepeti Wharewaka. Death reg. 1985/52175 — Topia, William Perepiti Wharewaka, born 30 July 1921.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -19642,6 +20389,17 @@
         "documents": "1396535; 1396619",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T162-RN1",
+        "kind": "conflict to resolve",
+        "field": "Name and identity",
+        "current": "Riki Hone Wharewaka (Riki Ratana), died 1923",
+        "proposed": "BDM death reg. 1923/10865 reads Wharewaka, Rihi, aged 31, and marriage reg. 1910/5710 is Rihi Ratana to Hone Perepeti — so \"Riki\" is probably Rihi. A Rihi Ratana also married Rihari Matiu in 1925 (reg. 1925/10645), two years after this death: either two women had the name or one of the records is not hers.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "open — not applied",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19886,7 +20644,20 @@
     "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
     "identities": [],
     "events": [],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T171-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no death date on the card",
+        "proposed": "BDM death reg. 1926/12485 — Ritete, Pirini, aged 60.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T172",
@@ -19901,7 +20672,20 @@
     "source": "NZ Gazette notices and Wai 1040 #E32 – see the whenua search records of 20 Dec 2026",
     "identities": [],
     "events": [],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T172-RN1",
+        "kind": "supporting evidence",
+        "field": "Death registration",
+        "current": "no dates on the card",
+        "proposed": "BDM death reg. 1919/9798 — Tahana, Te Wano, aged 70.",
+        "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered.",
+        "documents": "",
+        "status": "probable — to confirm on the printout; not applied",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T173",
