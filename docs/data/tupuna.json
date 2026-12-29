@@ -2273,7 +2273,7 @@
         "field": "aliases",
         "current": "Peti Wiremu Tangata; Betty Arama; Adams",
         "proposed": "Peti Whara (strong whānau kōrero)",
-        "evidence": "Ged, 29 Dec 2026: 'Peti Whara' is strong whānau kōrero, carried by the whānau and not taken from a document. No court or registration record under this name has been found yet. Checked against Heremaia Te Wharawhara (Tahawai, Okakewai 1875): no link shown. See T004-RN4 and D038, update of 29 Dec (6).",
+        "evidence": "Ged, 29 Dec 2026: 'Peti Whara' is strong whānau kōrero, carried by the whānau and not taken from a document. No court or registration record under this name has been found yet. Checked against Heremaia Te Wharawhara (Tahawai, Okakewai 1875): no link shown. See T004-RN4 and D038, update of 29 Dec (6). PĀTAKA WHENUA CHECK, 29 Dec 2026 (current owners only): no owner 'Peti Whara' or 'Peti Whare' found; 'Wharawhara' as a surname turns up only in Waikato, Tauranga and Rotorua blocks (Matamata North, Whakamarama, Okauia, Pukemoremore, Kaitao); no 'Whara' name in Okakewai, Pupuke, Pokaka, Kaingapipiwai or Omaunu blocks; Okakewai A1A1 has one Heremaia, 'Heremaia Mohi Pita' (0.03 shares). The search covers today's owners, not past ones, so it does not test the kōrero.",
         "documents": "",
         "status": "whānau kōrero — recorded, not applied; no document yet",
         "date": "2026-12-29"
@@ -2284,7 +2284,7 @@
         "field": "aliases",
         "current": "Peti Whara (whānau kōrero, T004-RN3)",
         "proposed": "QUESTION FOR THE WĀNANGA: where does 'Whara' come from? (a) A short form of Tangiwhare — her father is on record as Wiremu Tangiwhare (Pokaka) and his father as Tangiwhare or Tangawhare. (b) A name from another line, such as Te Wharawhara: Heremaia Te Wharawhara of Tahawai was an owner at Okakewai, Takahue, in 1875. (c) Something else the whānau hold. Who used the name for her, and where?",
-        "evidence": "Raised by Ged, 29 Dec 2026, after the Okakewai list was read. Neither reading is shown by a record. Pātaka Whenua owner searches for Whara and Wharawhara have not been run: the portal was holding an open PDF that blocks the search.",
+        "evidence": "Raised by Ged, 29 Dec 2026, after the Okakewai list was read. Neither reading is shown by a record. Pātaka Whenua owner searches for Whara and Wharawhara have not been run: the portal was holding an open PDF that blocks the search. ADDED 29 Dec 2026: a name to put beside (a) and (b). In the Te Pupuke rehearing Taniora Arapata gave an ancestress whose name reads 'Iriwharawhara' (the reading is uncertain; it may be Iriwharaohara), daughter of Ngaropuku and Te Pikinga and wife of Paetara, chief of Pukekahikatoa pā (Northern MB 10 pp 296–297, docs 1622497–1622498). She belongs to Taniora Arapata's line, not to any line recorded for Peti; the page states no link.",
         "documents": "",
         "status": "open — for wānanga",
         "date": "2026-12-29"
@@ -2902,7 +2902,7 @@
         "field": "Te Pupuke 1891",
         "current": "Event T006-A57tp cites Northern MB 10 pp 340–342 for the list of 41 owners",
         "proposed": "CONFIRMED ON THE MINUTE (29 Dec 2026): adult owner no. 13 on the Te Pupuke schedule of 30 June 1891 (Northern MB 10 p 347); Tura Wiremu is no. 35; Ani (8), Mate (7) and Peti (7) are minors 51–53 under Mita Hape. The schedule is on pp 347–348 and has 74 names; pp 337–343 are the judgment. Event T006-A57tp cites pp 340–342, which are judgment pages.",
-        "evidence": "Northern MB 10 pp 337–348, read from the scans supplied by Ged (docs 1622538–1622549). The pages give no parentage for Wiremu Tangata and no reason for his inclusion; the evidence pages (10 N 293–336) have not been read.",
+        "evidence": "Northern MB 10 pp 337–348, read from the scans supplied by Ged (docs 1622538–1622549). The pages give no parentage for Wiremu Tangata and no reason for his inclusion; the evidence pages (10 N 293–336) have not been read. UPDATE 29 Dec 2026: the first eleven evidence pages, 10 N 293–303 (17–19 June 1891), are now read and in the database (docs 1622494–1622504). They hold Mita Hape's and Taniora Arapata's whakapapa. Wiremu Tangata is not named on them, and Tangiwhare is not named as a person. Pages 304–336 are still to read.",
         "documents": "PW-1622548",
         "status": "verified on the minute",
         "date": "2026-12-29"
@@ -3145,6 +3145,17 @@
         "documents": "1448916; 1475561",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T007-RN2",
+        "kind": "supporting evidence",
+        "field": "Te Pupuke 1891 — ground of inclusion",
+        "current": "Adult owner no. 35 on the Te Pupuke schedule of 30 June 1891; the schedule gives no ground",
+        "proposed": "The ground for Hāre Hongi's children is now on the record. Mita Hape claimed the block by ancestry from Te Tahapango, by conquest (Te Hau, Ururoa and Hongi Hika) and by occupation, and his sworn whakapapa carries the line down to 'Hare Hongihika > Rongokahira & ors'. Tura is one of the 'others': a great-great-grandchild of Te Tahapango through both Hongi Hika and Turikatuku.",
+        "evidence": "Northern MB 10 p 295 (doc 1622496). Tura is not named on pp 293–303; she is named on the schedule (p 347). The pages read so far do not give a line for her husband Wiremu Tangata (owner no. 13).",
+        "documents": "PW-1622496",
+        "status": "stated for Hāre Hongi's children as a group; Tura not named one by one",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -5154,6 +5165,38 @@
         "document_url": "",
         "document_id": "PW-1622541",
         "note": "Northern MB 10 pp 340–341"
+      },
+      {
+        "event_id": "T016-10N295",
+        "type": "Land Court",
+        "date": "1891-06-18",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Named in Mita Hape's sworn whakapapa as 'Hare Hongihika', son of Hongi Hika and Turikatuku and great-grandson of Te Tahapango on both sides, with 'Rongokahira & ors' set beneath him as his children. This is the line by which his children stood in the Te Pupuke claim.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622496",
+        "note": "Northern MB 10 p 295. The children are not named one by one; Rongokahira Hape is owner no. 3 and Tura Wiremu no. 35 on the schedule of 30 June (p 347)."
+      },
+      {
+        "event_id": "T016-10N301",
+        "type": "Land Court",
+        "date": "1891-06-19",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Taniora Arapata's evidence about the Native Committee, some years before: 'The Native Committee under Hongi gave judgment in this case and the other 10 members agreed to it'. Hongi ran the boundary to Te Tikikiore and gave the land where Whiro's whare and cultivations stood to Whiro's daughter Ngawhare (Rameka was present). Mita Hape and others refused to be bound. When Hongi and the Committee went to point out the boundary 'he was beaten by Paora Ururoa with sticks and had to come away'; he came back saying 'he could do nothing with us or his people'.",
+        "source_id": "S07",
+        "confidence": "inferred",
+        "document_url": "",
+        "document_id": "PW-1622502",
+        "note": "Northern MB 10 pp 301–302. The witness says only 'Hongi'; the judgment (pp 340–341) names 'Hare Hongi the son of Hongi Hika' as the man who gave the Tikikiore line before the Native Committee, and he died on 6 August 1885, so the Committee hearing was before then."
       }
     ],
     "research_notes": [
@@ -5688,6 +5731,22 @@
         "document_url": "",
         "document_id": "PW-1622540",
         "note": "Northern MB 10 pp 339–340"
+      },
+      {
+        "event_id": "T017-10N295",
+        "type": "Land Court",
+        "date": "1891-06-18",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke",
+        "latitude": null,
+        "longitude": null,
+        "description": "Mita Hape's sworn whakapapa in the Te Pupuke rehearing: Te Tahapango > Tuhikura = Hotete > Hongi Hika = Turikatuku > Hare Hongi Hika > 'Rongokahira & others'. Turikatuku is shown as the daughter of Te Koki (another child of Te Tahapango) and his first wife Te Mutunga, so Hongi and Turikatuku were first cousins. 'The conquest of the land was through Te Hau and Ururoa, and Hongi Hika … it was conquered from N'Pou. … When Te Hotete married Tuhikura they left the land and went to the Waimate in Hongi Hika's time.'",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1622496",
+        "note": "Northern MB 10 p 295. Evidence of one party; the Court accepted Mita Hape's account of the conquest in its judgment (pp 337–341)."
       }
     ]
   },
@@ -5842,6 +5901,19 @@
         "document_id": "",
         "note": ""
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T018-RN1",
+        "kind": "supporting evidence",
+        "field": "parents",
+        "current": "Father 'Mutunga II' (DNZB); the notes also cite the Tribunal (Stage 2) that Turikatuku and Tangiwhare were daughters of Te Koki and Te Mutunga",
+        "proposed": "Father Te Koki, a child of Te Tahapango; mother Te Mutunga, Te Koki's first wife. Te Hau and Ururoa were Te Koki's sons by his second wife Nehe, so half-brothers of Turikatuku. Hongi Hika's mother Tuhikura was also a child of Te Tahapango, which makes Hongi and Turikatuku first cousins.",
+        "evidence": "Mita Hape's whakapapa, given on oath on 18 June 1891 in the Te Pupuke rehearing (Northern MB 10 p 295, doc 1622496): '*Te Koki = Te Mutunga (1st wife) > Turikatuku = Hongihika; = Nehe (2nd wife) > Te Hau, Ururoa; = Moerimu > Manawapa'. The table shows only Turikatuku under Te Mutunga; her sister Tangiwhare is not on it. This agrees with the Tribunal's account and not with 'Mutunga II' as her father.",
+        "documents": "PW-1622496",
+        "status": "proposed — not applied",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -5934,7 +6006,20 @@
     "notes": "DNZB: Tuhikura of Ngāti Rēhia, mother of Hongi Hika.",
     "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
     "identities": [],
-    "events": []
+    "events": [],
+    "research_notes": [
+      {
+        "note_id": "T020-RN1",
+        "kind": "supporting evidence",
+        "field": "father",
+        "current": "Parents not recorded",
+        "proposed": "Father Te Tahapango. Her siblings on the same table are Te Putahi (father of Whiro and Taitonga) and Te Koki (father of Turikatuku, Te Hau and Ururoa).",
+        "evidence": "Mita Hape's whakapapa on oath, 18 June 1891 (Northern MB 10 p 295, doc 1622496): 'Te Tahapango' with a line to Te Putahi, 'Tuhikura = Hotete' and Te Koki. The other side's witness, Taniora Arapata, put Te Tahapango one step lower, as a child of Te Puta and Te Korokoangi with Rangitekakaha and Ngaropuku (p 296, doc 1622497), and said 'Ngatitahawai are also descendants of Te Tahapango'.",
+        "documents": "PW-1622496",
+        "status": "proposed — not applied",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T021",
@@ -13497,7 +13582,20 @@
         "note": ""
       }
     ],
-    "links": []
+    "links": [],
+    "research_notes": [
+      {
+        "note_id": "T088-RN1",
+        "kind": "Proposed correction",
+        "field": "identity and parentage",
+        "current": "Recorded as 'a son of Hāre Hongi Hika (inferred from the 1890 succession)'",
+        "proposed": "A daughter of Hāre Hongi Hika, and the same person as Rongokahira Hape. Mita Hape's whakapapa sets 'Rongokahira & ors' beneath Hare Hongihika as his children; the schedule of owners of 30 June 1891 has 'Rongokahira Hape', f, as owner no. 3, next to Mita Hape; and the judgment gives the eastern part of Te Pupuke to 'Mita Hape and Paora Ururoa and Rongokahira and the persons they represent'. Her parentage is stated on oath, not only inferred.",
+        "evidence": "Northern MB 10 p 295 (doc 1622496), p 341 (doc 1622542) and p 347 (doc 1622548). The earlier names on record are 'Ngarongo Kahira Hongi' (Waihapa, 1876) and 'Rongo Kahira' (Otangaroa No 1 succession, 1890).",
+        "documents": "PW-1622496",
+        "status": "proposed — not applied",
+        "date": "2026-12-29"
+      }
+    ]
   },
   {
     "tupuna_id": "T089",
@@ -17537,6 +17635,17 @@
         "proposed": "Te Puhi is likely the father of Tahāwai, the mother of Arama Te Patara. If so, 'te Puhi' in his Court name 'Arama te Puhi' comes through his mother. This is the line of Raiha Arama (Raiha Taniora, T013).",
         "evidence": "Ged, 29 Dec 2026; no document yet. Threads on record: the Court names 'Arama te Puhi' and 'Arama Patara alias Arama te Puhi' (doc 1428316); his sister recorded as 'Horiana Te Puhi' (Whangaroa, 1 Apr 1880); Tauaki set apart in 1974 as a reservation for the descendants of Te Puhi and others (doc 1282700). Published accounts name a Te Puhi as a Whangaroa rangatira in the Boyd affair alongside Te Āra; whether he is the same Te Puhi is to be tested.",
         "documents": "1428316; 1282700",
+        "status": "lead — to test",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T148-RN3",
+        "kind": "supporting evidence",
+        "field": "Te Puhi",
+        "current": "Whānau kōrero: Te Puhi was Ngāti Pakahi and went to Hokianga when Hongi Hika came into Whangaroa (see T148-RN2)",
+        "proposed": "Te Puhi is in sworn evidence of 19 June 1891 as a chief living with his people at Kaeo. Ngāti Pou went to Kaeo to fight him, 'Te Puhi's people were the victors and the fighting ceased'; that was before Hongi and Ururoa drove Ngāti Pou out. He is called 'an elder brother or cousin of Ngaharuru' (as written; probably Ngahuruhuru).",
+        "evidence": "Taniora Arapata, cross-examined by Mita Hape, Northern MB 10 p 300 (doc 1622501). The witness adds that Te Puhi 'had nothing to do with this land' (Te Pupuke). The page does not name Te Puhi's hapū or his children and does not say he went to Hokianga. If 'Ngaharuru' is Ngahuruhuru, this is the Te Puhi named with Te Ara and Ngahuruhuru at Kaeo in the mission accounts of the 1820s; check that against the Hori Te Ara record (T166) before linking.",
+        "documents": "PW-1622501",
         "status": "lead — to test",
         "date": "2026-12-29"
       }

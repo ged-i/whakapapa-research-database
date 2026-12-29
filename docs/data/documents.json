@@ -154453,5 +154453,1494 @@
    }
   ],
   "notes": "Attached to the chat by Ged, 29 Dec 2026 (downloaded from Pātaka Whenua as \"1 N 144\"; the file name carries image number 146, two more than the folio written on the page). The PDF is not in Drive and is kept out of the public repo. Read from the scan; (?) marks an uncertain reading. Part of the run Northern MB 1 pp 142–144 (docs 1631350–1631352)."
+ },
+ {
+  "document_id": "PW-1622494",
+  "doc_no": "1622494",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 293 — Whangaroa sitting opens, 17 Jun 1891; Te Pupuke rehearing called: Mita Hape says the people had decided not to bring the case; Taniora Arapata will not have it withdrawn",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Matangirau",
+   "Pararakau",
+   "Wairaupo",
+   "Waitapu",
+   "Pahuhu",
+   "Te Pato"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-17",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 293",
+  "pages": 1,
+  "page_range": "293–293",
+  "file_name": "01074197_01622494_0293_0293_MIN.pdf",
+  "drive_id": "",
+  "file_size": 93336,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 293. Margin 17/6/91] Whangaroa 17th June 1891. At a sitting of the Native Land Court held on the above date. Present: Judges Barton and von Stürmer; [first name unclear] Tamati, Assessor; W. H. Percival, Clerk; D. T. G. Barclay, Interpreter. Place – The R.M. Court. Court opened at 10 am. [H]unahira te Ponga(?) [name cut at the binding] said his cases viz. Matangirau, Pararakau, Wairaupo & Waitapu had not been gazetted, although applications had been sent in a long time ago. [W]harangi Tukere(?) said that Pahuhu & Te Pato (or Parea) are also not in the present list. Court said that these cases could not be taken at the present sitting – because they are not gazetted. re – Te Pupuke (continued from fol. 287). Mita Hape asks whether the Court had received the letters he and others had sent to Auckland requesting that no Court should come to here as none of the natives would attend. Court replied in the affirmative and further stated that he and Taniora Arapata asked the Court at Waimate on the 14 May to have this case adjourned to Whangaroa. Mita Hape states that the natives had decided after several meetings not to bring this case before the Court. [Tan]iora Arapata in reply to Court said that he doesn't wish Mita Hape to withdraw the case. After a lengthy discussion it was agreed to adjourn the case until to-morrow so as to give Mita Hape time to consult with his people in the meantime. Adjourned until to-morrow.",
+  "names": [
+   {
+    "name": "Mita Hape",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "applicant for the rehearing; told the Court the people had decided after several meetings not to bring the case"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "did not wish the case withdrawn"
+   },
+   {
+    "name": "Hunahira te Ponga(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "name cut at the binding; his cases Matangirau, Pararakau, Wairaupo and Waitapu were not gazetted"
+   },
+   {
+    "name": "Wharangi Tukere(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "name cut at the binding; Pahuhu and Te Pato (or Parea) not on the list"
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 293\", Document-1622494, file 01074197_01622494_0293_0293_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622495",
+  "doc_no": "1622495",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 294 — Whangaroa, 17–18 Jun 1891: cases called (partitions of Okura No 2, Kaingapipiwai Nos 1 and 2, Waihapa, Waikukupa, Otetao, Te Wairahi); Matarau rehearing adjourned",
+  "blocks_recorded": [
+   "Okura No 2",
+   "Kaingapipiwai No 1",
+   "Kaingapipiwai No 2",
+   "Waihapa",
+   "Waikukupa",
+   "Otetao",
+   "Te Wairahi",
+   "Matarau"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-17",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 294",
+  "pages": 1,
+  "page_range": "294–294",
+  "file_name": "01074197_01622495_0294_0294_MIN.pdf",
+  "drive_id": "",
+  "file_size": 79621,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 294] The following cases were called on viz: — Partition — Okura No 2; Kaingapipiwai No 1 & 2; Waihapa; Waikukupa; Otetao; Te Wairahi (Adjd to Kawakawa). Application under 'Equitable Owners Act': Waihapa; Te Wairahi (Adjd to Kawakawa); Okura No 2. Appointment of Trustee in Kaingapipiwai No 2. and adjourned until to-morrow. re – Matarau (Rehearing) contd f. folio 287. No appearance of natives interested. Court adjourned until 10 am to-morrow. THURSDAY 18 JUNE 1891. Present the same. Court opened at 10 am. re – Matarau contd. A telegram was received from Tamati Arawaru(?) requesting that this case may be adjourned to some other date as Hetaraka Taumataiti(?) was ill. Adjourned accordingly.",
+  "names": [
+   {
+    "name": "Tamati Arawaru(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "telegram asking that Matarau be adjourned; reading of the surname uncertain"
+   },
+   {
+    "name": "Hetaraka Taumataiti(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ill; Matarau rehearing"
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 294\", Document-1622495, file 01074197_01622495_0294_0294_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622496",
+  "doc_no": "1622496",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 295 — Te Pupuke rehearing, 18 Jun 1891: Mita Hape sworn (Tahawai hapū) — WHAKAPAPA from Te Tahapango: Tuhikura = Hotete > Hongi Hika = Turikatuku > Hare Hongi Hika > 'Rongokahira & others'; Te Koki's three wives",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Te Wairahi"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-18",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 295",
+  "pages": 1,
+  "page_range": "295–295",
+  "file_name": "01074197_01622496_0295_0295_MIN.pdf",
+  "drive_id": "",
+  "file_size": 118892,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 295. Margin 18/6/91. Header: re – Te Pupuke] No 7 Subdivn – 'Te Wairahi Block'. W. Nelson on behalf of the Kauri Timber Company asks that this case may be adjourned to the Kawakawa Court 10 July 1891. Adjourned accordingly. TE PUPUKE contd f. folio 293. {2396 acres, Plan No 3720}. Mita Hape [fee £1/2 pd] in reply to Court states that they have agreed to proceed with the case and gave a resumé at considerable length why they have asked for a rehearing. Sworn. 'I reside at Te Pupuke on the land now before the Court. I was born at Waimate, but have lived on this land ever since I was a child. I claim the whole block – Taniora Arapata and his people have no rights to any part of the block. I belong to \"Tahawai\" hapu. I claim through ancestry, conquest & occupation. I will give my genealogy.' WHAKAPAPA TABLE 1 — Te Tahapango, with a line drawn beneath him to three children: (1) Te Putahi, whose line is bracketed to two children: Whiro > Ngawhare; and Taitonga > Maaka te Tahuna > Himiona Maaka. (2) Tuhikura = Hotete > Hongihika [written 'Hongihaka'] = Turikatuku > Hare Hongihika > Rongokahira & ors. (3) *Te Koki (3 wives). WHAKAPAPA TABLE 2 — *Te Koki = Te Mutunga (1st wife) > Turikatuku = Hongihika. Te Koki = Nehe (2nd wife) > Te Hau and Ururoa; Te Hau > Haora(?) > Mita Hape & ors; Ururoa > Paora Ururoa & ors. Te Koki = Moerimu [third wife] > Manawapa > Rewhahui(?) > Tuta. 'The conquest of the land was through Te Hau and Ururoa, and Hongi Hika over this land; it was conquered from N'Pou. The occupation commenced from the time of Tahapango. When Te Hotete married Tuhikura they left the land and went to the Waimate in Hongi Hika's time. The parents of Whiro viz Te Putahi was left behind. I don't know the hapu of Te Putahi's wife' [continues p 296]. WHAT THE TABLES SAY: Hongi Hika and Turikatuku were both grandchildren of Te Tahapango (through his children Tuhikura and Te Koki), so first cousins; Turikatuku was half-sister to Te Hau and Ururoa; and the children of Hare Hongi Hika ('Rongokahira & others') stand in the claim by descent from Te Tahapango through both Hongi and Turikatuku. Mita Hape himself descends from Te Koki's second wife Nehe through Te Hau.",
+  "names": [
+   {
+    "name": "Mita Hape",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "sworn; of Tahawai hapū; born at Waimate, lived at Te Pupuke since a child; claims the whole block by ancestry, conquest and occupation; descends from Te Tahapango > Te Koki = Nehe > Te Hau > Haora(?)"
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "root ancestor of the claim; father of Te Putahi, Tuhikura and Te Koki (Mita Hape)"
+   },
+   {
+    "name": "Te Putahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Tahapango; parent of Whiro and Taitonga"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Putahi; parent of Ngawhare"
+   },
+   {
+    "name": "Ngawhare",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Whiro"
+   },
+   {
+    "name": "Taitonga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Putahi (by the bracket on the table); parent of Maaka te Tahuna"
+   },
+   {
+    "name": "Maaka te Tahuna",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Taitonga"
+   },
+   {
+    "name": "Himiona Maaka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Maaka te Tahuna"
+   },
+   {
+    "name": "Tuhikura",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T020",
+    "confidence": "stated",
+    "note": "child of Te Tahapango; married Hotete; mother of Hongi Hika"
+   },
+   {
+    "name": "Hotete",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T019",
+    "confidence": "stated",
+    "note": "'When Te Hotete married Tuhikura they left the land and went to the Waimate'"
+   },
+   {
+    "name": "Hongihika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "written 'Hongihaka' in table 1 and 'Hongihika' in table 2; son of Tuhikura and Hotete; married Turikatuku"
+   },
+   {
+    "name": "Turikatuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T018",
+    "confidence": "stated",
+    "note": "daughter of Te Koki and his first wife Te Mutunga; married Hongi Hika"
+   },
+   {
+    "name": "Hare Hongihika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "stated",
+    "note": "son of Hongi Hika and Turikatuku; 'Rongokahira & ors' are set beneath him as his children"
+   },
+   {
+    "name": "Rongokahira",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T088",
+    "confidence": "inferred",
+    "note": "'Rongokahira & ors' under Hare Hongihika — his child; the Rongokahira Hape (f) who is owner no. 3 on the schedule of 30 June (p 347)"
+   },
+   {
+    "name": "Te Koki",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Tahapango; three wives: Te Mutunga, Nehe, Moerimu"
+   },
+   {
+    "name": "Te Mutunga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "first wife of Te Koki; mother of Turikatuku"
+   },
+   {
+    "name": "Nehe",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "second wife of Te Koki; mother of Te Hau and Ururoa"
+   },
+   {
+    "name": "Te Hau",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "son of Te Koki and Nehe; conqueror of Pupuke with Ururoa and Hongi; grandfather of Mita Hape"
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "son of Te Koki and Nehe; father of Paora Ururoa"
+   },
+   {
+    "name": "Haora(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Hau; parent of Mita Hape & others; reading uncertain"
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'Paora Ururoa & ors', children of Ururoa"
+   },
+   {
+    "name": "Moerimu",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "third wife of Te Koki"
+   },
+   {
+    "name": "Manawapa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Koki and Moerimu"
+   },
+   {
+    "name": "Rewhahui(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Manawapa; reading uncertain (perhaps Rewharewha)"
+   },
+   {
+    "name": "Tuta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Rewhahui(?)"
+   },
+   {
+    "name": "W. Nelson",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "for the Kauri Timber Company; Te Wairahi No 7 subdivision adjourned to Kawakawa, 10 July 1891"
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 295\", Document-1622496, file 01074197_01622496_0295_0295_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622497",
+  "doc_no": "1622497",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 296 — Te Pupuke rehearing, 18 Jun 1891: Taniora Arapata sworn — WHAKAPAPA from Te Puta = Te Korokoangi (Rangitekakaha, Te Tahapango, Ngaropuku) down to himself",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai",
+   "Omaunu"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-18",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 296",
+  "pages": 1,
+  "page_range": "296–296",
+  "file_name": "01074197_01622497_0296_0296_MIN.pdf",
+  "drive_id": "",
+  "file_size": 110855,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 296. Margin 18/6/91. Header: re – Te Pupuke] [Mita Hape, end:] 'perhaps she belonged to Ngatiwai hapu.' This ends Mita Hape's prima facie case. After midday recess. Taniora Arapata [fee £1/2 pd] Sworn. 'I live at Kaingapipiwai. I belong to \"Whanaupani\"(?) hapu [the word is cramped at the edge of the page]. I claim through ancestry and landed rights (occupation). My ancestor was Te Puta who married Te Korokoangi.' WHAKAPAPA TABLE — Te Puta = Te Korokoangi, with a line to three children: Rangitekakaha; Te Tahapango; Ngaropuku = Pikin[ga]. Beneath Ngaropuku: Paetara = Iriwharawhara(?) [the second name is hard to read: Iriwharawhara or Iriwharaohara], with a line to three children: Te Hora; Te Pekatahi; Te Kauwhata(?). Beneath Te Kauwhata: Kirikiri > Taniora Arapata. 'This ancestor Te Puta had rights over all the Whangaroa lands including Te Pupuke, his three childrens had also the same rights and also their descendants down to the present time & down to the time of Iriwharawhara including his children Te Kauwhata, Te Horo and Te Pekatahi have continually occupied this land. \"Tumimi\"(?) is the name of the latters hapu and the children of Iriwharawhara belonged to this hapu. At the time of Te Puta there was another hapu called Ng[ati]watea(?) and his children belonged to it. Ngatitahawai are also descendants of Te Tahapango. From the time of Iriwharawhara this lands was occupied. Te Pikinga [and] Ngaripuku occupied this land, they were the first occu[piers]. I don't know where Te Pikinga and Ngaripuku were bo[rn]; their hapu was called \"Ngaitawhia\"(?). Te Pikinga was a descendant of Te Puta, but she had a right to this land [as] had her husband and their lands joined together – th[ey] had also lands at Kaingapipiwai and Omaunu adj[oining] this block under investigation; they had equal ri[ghts] to this block before they were married. Ngai[tawhia] was Te Pikinga's hapu and Ngaropuku's was Ngati[…]' [the right edge and foot of the page are lost in the scan shadow; continues p 297]. Taniora Arapata's table makes Te Tahapango, the ancestor of Hongi Hika and of Te Koki's children in Mita Hape's table (p 295), a child of Te Puta and Te Korokoangi and a sibling of Rangitekakaha and Ngaropuku.",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "sworn; lives at Kaingapipiwai; hapū read as 'Whanaupani'(?); claims through Te Puta; son of Kirikiri"
+   },
+   {
+    "name": "Te Puta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "ancestor; married Te Korokoangi"
+   },
+   {
+    "name": "Te Korokoangi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "wife of Te Puta"
+   },
+   {
+    "name": "Rangitekakaha",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Puta and Te Korokoangi"
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Puta and Te Korokoangi in this table; 'Ngatitahawai are also descendants of Te Tahapango'"
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Puta and Te Korokoangi; married Te Pikinga; also written Ngaripuku"
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "wife of Ngaropuku; hapū read as Ngaitawhia(?)"
+   },
+   {
+    "name": "Paetara",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "husband of Iriwharawhara(?)"
+   },
+   {
+    "name": "Iriwharawhara(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Ngaropuku and Te Pikinga; reading uncertain"
+   },
+   {
+    "name": "Te Hora",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "also written Te Horo; the 'Te Horu' of the judgment (p 339)"
+   },
+   {
+    "name": "Te Pekatahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Kauwhata(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "parent of Kirikiri; the 'Kauohata' of the judgment (p 339)"
+   },
+   {
+    "name": "Kirikiri",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "mother of Taniora Arapata (p 297)"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "his prima facie case ends"
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 296\", Document-1622497, file 01074197_01622497_0296_0296_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622498",
+  "doc_no": "1622498",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 297 — Te Pupuke rehearing, 18 Jun 1891: Taniora Arapata on Pukekahikatoa pā, the kāinga and cultivations (Puremu, Whakapipi, Pukaka) and the burial places; cross-examination by Mita Hape begins",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-18",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 297",
+  "pages": 1,
+  "page_range": "297–297",
+  "file_name": "01074197_01622498_0297_0297_MIN.pdf",
+  "drive_id": "",
+  "file_size": 127319,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 297. Header: re – Te Pupuke] [Taniora Arapata, continued:] 'They were married at Pukekahikatoa, a fortified pa here. Paetara was the Chief of that pa, he was the husband of Iriwharawhara; he did not build the pa, but after his marriage he lived there – it was Ngaropuku who built the pa as a place of abode after his marriage with Te Pikinga – I cannot say whether it was built before or after their marriage, it is such a long time ago. From the time of Iriwharawhara we have occupied this land and also through her children down to my mother Kirikiri and myself. Cultivations and Kaingas occupied by them are still to be seen. We lived at Puremu(?) it was a kainga and cultivation was there also, the cultivations had no names. We had cultivations at Whakapipi down from our ancestors to my time – Iriwharawhara cultivated there, afterwards her children & their descendts down to my mother and myself. (points out the places on the map & also Pukekahikatoa pa). I also can point out to the Court the places on the land. Pukaka is another cultn; it belonged to my parents & myself – it has been abandoned. Umuwhau is a burial ground, many people have been buried there. Parawaipuku(?) is another burial ground, Te Kauwhata & ors are buried there; another sacred place is at Parawaipuku, Whiro is buried there, the place belonged to Ngawhare daughter of Whiro. Another burial is at Whakapipi, Te Pikinga is buried in the Whakapipi bush on the banks of the river. There is another dating from the time of the Missionaries, is close to Pukekahikatoa, it has no name. Marak[…] is buried there, he was a child of mine. [interlined:] Ngawhare's parents & herself cultivated at those places.' Xd by Mita Hape: 'I am now living at Kaingapipiwai – not on this block before the Court, I came to live there through the division of the land. All I know about the land I have already pointed out to the Court,' [continues p 298]. The burial places are named in the public minute; they are recorded here as text only and are not placed on the map.",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "evidence in chief; cross-examined by Mita Hape"
+   },
+   {
+    "name": "Kirikiri",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'my mother Kirikiri'"
+   },
+   {
+    "name": "Paetara",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "chief of Pukekahikatoa pā"
+   },
+   {
+    "name": "Iriwharawhara(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "built Pukekahikatoa pā"
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Kauwhata(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngawhare",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'daughter of Whiro'"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "cross-examines"
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 297\", Document-1622498, file 01074197_01622498_0297_0297_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622499",
+  "doc_no": "1622499",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 298 — Te Pupuke rehearing, 18–19 Jun 1891: Taniora Arapata's boundary as laid down by the Waitangi Native Committee (Wiremu Katene chairman); 19 June, cross-examination continued",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-18",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 298",
+  "pages": 1,
+  "page_range": "298–298",
+  "file_name": "01074197_01622499_0298_0298_MIN.pdf",
+  "drive_id": "",
+  "file_size": 106961,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 298. Margin 18/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape:] 'My boundary commences at the water called \"Pahuhu\" which was laid down by the Committee; thence to Te Rangikatau(?), to Whararua(?), Te Tikiponga, Maroa (swamp) down the [stream] and where it joins Te Pahuhu the point of commencement. That is the land to which my ancestors had a right. After the land was surveyed the Native Committee decided these boundaries I have given. It was the Waitangi Native Committee who laid down the bounds – Wiremu Katene was Chairman. I have no right outside the line you now point out on the map – only inside the line laid down by the Committee. Pukaka is included in the land belonging to me and I am also entitled to all the places marked by me on the map viz Puremu, Whakapipi, Pukaka and Pukekahikatoa pa.' Court adjd until 10 am tomorrow Friday 19th June. FRIDAY 19th JUNE 1891. Present the same. Court opened at 10 am. [Margin: Fees – Clmt £1 pd; Cr £1 pd] Cross-examination of Taniora Arapata continued. 'My ancestors cultivated at Te Whakapipi. The descendants of Te Tahapango viz Whiro & Te Putahi lived at Pukekahikatoa – they were the only ones who also lived at Te Whakapipi. Hongi & Ururoa only cultivated there, they did not reside there. Te Tahapango & others [interlined: down to Ururoa] had mana over the land with the exception of occupying it. My right over the entire block is through Te Puta. Our ancestors were his descendants and had entire mana over the block and it extended to us from them. The Pukekahikatoa was built by Ngaropuku' [foot of page lost; continues p 299].",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "cross-examined by Mita Hape"
+   },
+   {
+    "name": "Wiremu Katene",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "chairman of the Waitangi Native Committee that laid down the boundary"
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'Te Tahapango & others down to Ururoa had mana over the land with the exception of occupying it'"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Putahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'Hongi & Ururoa only cultivated there, they did not reside there' (Taniora Arapata)"
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Puta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "cross-examines"
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 298\", Document-1622499, file 01074197_01622499_0298_0298_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622500",
+  "doc_no": "1622500",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 299 — Te Pupuke rehearing, 19 Jun 1891: Taniora Arapata — his people stayed through the fighting, 'had rights through Hongi'; the hapū of Te Pikinga, its Upokorau section 'represented by Te Tana'",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Upokorau"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-19",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 299",
+  "pages": 1,
+  "page_range": "299–299",
+  "file_name": "01074197_01622500_0299_0299_MIN.pdf",
+  "drive_id": "",
+  "file_size": 120171,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 299. Margin 19/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape:] 'My ancestors lived on this land down to my parents and myself, they all remained on the land during the fighting which took place over the Whangaroa District with the exception of my father who went to Hokianga and after the fighting was over he sent me back to this land. My father had no rights here, but my immediate ancestors did not leave this land, but he was a descendant of Te Waaka who sent for him. I was born at Hokianga. The people who remained here during the conquest had rights through Hongi & occupied the land. If they had no \"mana\" over it they would have been killed, and it is only now that we forget to know each other. They had their rights to the land and were not left on it out of consideration. Rangitekakaha, Te Tahapango and Ngaropuku were all brave Chiefs and the descendants of Te Tahapango were all brave warriors and the descendants of Rangitekakaha and Ngaropuku went under the guidance of the descts of Te Tahapango. I have not heard of any particular warrior's name being handed down to us. I remember the meeting of the Native Committee, I was asked to state my claim and mentd the names of Ngaropuku & Te Pikinga as my ancestors and the latter belonged to \"Ngaitawhia\"(?), but this hapu has now ceased to exist. I do not call myself now a Ngaitawhia, it belonged to our ancestors. I know Te Tana – this section of \"Ngaitawhia\" lived at Upukorau [first written Pukerau] and another section at Te Whakapipiwai(?), Puremu. Those of Upukurau are represented by Te Tana. Ngaitawhia is not now our hapu name and we are the descendants of Te Pikinga and it was after her marriage that she lived at Pukerau. She left her hapu name (\"Ngaitawhia\") behind her when she came to Pukerau. When she married' [continues p 300]. The hapū name is written several ways on pp 296 and 299 and the reading 'Ngaitawhia' is uncertain. 'Te Tana' is given no other name here.",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "born at Hokianga; his father went to Hokianga at the fighting and was a descendant of Te Waaka"
+   },
+   {
+    "name": "Te Tana",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'I know Te Tana … Those of Upukurau are represented by Te Tana' — represents the Upokorau section of Te Pikinga's hapū; no other name given"
+   },
+   {
+    "name": "Te Waaka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Tamati Waka (see p 301)"
+   },
+   {
+    "name": "Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'The people who remained here during the conquest had rights through Hongi'"
+   },
+   {
+    "name": "Rangitekakaha",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 299\", Document-1622500, file 01074197_01622500_0299_0299_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622501",
+  "doc_no": "1622501",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 300 — Te Pupuke rehearing, 19 Jun 1891: Taniora Arapata on Te Tahapango's boundary post at Maroa, Ngāti Pou on the block, and TE PUHI and his people at Kaeo defeating Ngāti Pou",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-19",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 300",
+  "pages": 1,
+  "page_range": "300–300",
+  "file_name": "01074197_01622501_0300_0300_MIN.pdf",
+  "drive_id": "",
+  "file_size": 123386,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 300. Margin 19/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape; of Te Pikinga:] 'Ngaropuku, she lived at Pukerau, Whakapipi, Puremu, Kaingapipiwai & other places on this block. She had other rights to this land besides through her marriage, she occupied this land before it, but cannot state under what right – she had a cultivation there of kumaras & taro and caught kiwis. Her rights were through her children. I did not hear that this block was seized by Tahapango. I heard this in Court, the old people said this in Court. There is a post of Te Tahapango's standing on the place you pointed out on the map, the place is called Maroa. The N.W. boundary is Te Tahapango's line, with his two brothers. The Ngatipo did occupy this block before the Court. [interlined: Te Tahapango] had another pa at Taumatapukepuke (marked on the map); if he had a right over one pa he would have also over others. I know that the boundaries laid down by Te Tahapango – it was with the consent of his brothers; they acted together. N'Pou did live on this land – [interlined: my ancestors'] rights were never lost – my ancestors never lost their \"mana\" when it was occupied by N'Pou, the latter had a separate right – they merely came there. My ancestors & parents never fought against N'Pou. Ngaharuru(?) was no connection of the ancestors I have mentioned. Te Puhi was an elder brother or cousin of Ngaharuru but had nothing to do with this land. Te Puhi did fight with N'Pou but I have had nothing to do with their fighting. There was only one fight between them and N'Pou were beaten. Te Puhi & his people were living at Kaeo during the time the fighting took place. Some of N'Pou were living on this block & some outside, they went to Kaeo to fight Te Puhi. Some of N'Pou lived at Te Totara and some at Taratara: Te Puhi's people were the victors and the fighting ceased. Some of the N'Pou remained on the land. When Hongi and Ururoa came Ngatipo were beaten & driven off the' [continues p 301].",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "his post stands at Maroa; the N.W. boundary is his line, laid down with his two brothers; a pā at Taumatapukepuke"
+   },
+   {
+    "name": "Te Puhi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'Te Puhi & his people were living at Kaeo'; fought Ngāti Pou once and beat them; 'an elder brother or cousin of Ngaharuru(?)'; 'had nothing to do with this land' (Taniora Arapata)"
+   },
+   {
+    "name": "Ngaharuru(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "reading uncertain"
+   },
+   {
+    "name": "Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 300\", Document-1622501, file 01074197_01622501_0300_0300_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622502",
+  "doc_no": "1622502",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 301 — Te Pupuke rehearing, 19 Jun 1891: Taniora Arapata — Ngāti Pou fought at Mangamuka; 'the Native Committee under Hongi gave judgment'; Hongi beaten with sticks by Paora Ururoa at the boundary",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-19",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 301",
+  "pages": 1,
+  "page_range": "301–301",
+  "file_name": "01074197_01622502_0301_0301_MIN.pdf",
+  "drive_id": "",
+  "file_size": 119568,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 301. Margin 19/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape:] 'N'Pou were not fought against on this block but at Mangamuka in the Hokianga District. I did state that some of N'Pou lived on this land, but when Hongi Hika & Ururoa came here they left – they were afraid to be killed. It was at the time my father & mother left for Hokianga, Tamati Waaka sent for them. Te Kauwhata, Kirikiri & children remained behind on the land. Te Horo, Pekatahi and Kauwhata were no relations of Ngatipo. The original \"mana\" still remained nor have they ever lost their right; the fact of their living was their right. After N'Pou left for Hokianga the \"mana\" of the land remained with Hongi – I mean the eastern part of Te Pupuke only – N'Pou never lived on the Western part of the block. Te Hora and his ancestors had no claim to this land. Te Kohuroa lived at Puketarata on this block also my ancestors. Te Waimiro also lived at the latter place, he was killed at or near it, I don't know who Te Waimiro sprung from; I heard you saying that he was a relative of yours. Te Kohuroa was a child of Te Waimiro. Whiro & others took revenge for the death of Te Waimiro, my ancestors took part with Whiro, I don't know where the fight with N'Pou took place. I have heard my old people say that they (my ancestors) took part to revenge Te Waimiro's death. The Native Committee under Hongi gave judgment in this case and the other 10 members agreed to it that the boundy should commence as given by me yesterday – but Mita Hape & others objected saying that they will not be bound by the judgment of the Committee. The boundary did not stop at the Whangapipi(?) river (bridge) but ran to Te Tikikiore by Hongi. When the latter came back to us he said he could do nothing with us or his people. He & the Committee went to point out the boundary & he was beaten by Paora Ururoa with sticks and had to come away' [continues p 302]. 'Hongi' at the head of the Native Committee is Hare Hongi Hika (died 6 August 1885): the judgment (pp 340–341) names him as 'Hare Hongi the son of Hongi Hika' who gave the Tikikiore line before the Native Committee.",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "inferred",
+    "note": "'The Native Committee under Hongi gave judgment' with ten other members; ran the boundary to Te Tikikiore; beaten with sticks by Paora Ururoa when he and the Committee went to point it out — Hare Hongi Hika (compare pp 340–341)"
+   },
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'when Hongi Hika & Ururoa came here they [Ngāti Pou] left'; 'the mana of the land remained with Hongi – I mean the eastern part of Te Pupuke only'"
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "beat Hongi with sticks at the boundary"
+   },
+   {
+    "name": "Mita Hape",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "refused to be bound by the Committee"
+   },
+   {
+    "name": "Tamati Waaka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "sent for Taniora's father and mother to Hokianga"
+   },
+   {
+    "name": "Te Waimiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "killed at or near Puketarata; Whiro and others avenged him"
+   },
+   {
+    "name": "Te Kohuroa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "child of Te Waimiro; lived at Puketarata"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Kauwhata(?)",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Kirikiri",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Horo",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Pekatahi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 301\", Document-1622502, file 01074197_01622502_0301_0301_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622503",
+  "doc_no": "1622503",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 302 — Te Pupuke rehearing, 19 Jun 1891: Taniora Arapata — Hongi's boundary and his gift of Whiro's whare and cultivations to Ngawhare; 'the gift by Hongi to me held good'; the Mangonui judgment",
+  "blocks_recorded": [
+   "Te Pupuke",
+   "Kaingapipiwai"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-19",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 302",
+  "pages": 1,
+  "page_range": "302–302",
+  "file_name": "01074197_01622503_0302_0302_MIN.pdf",
+  "drive_id": "",
+  "file_size": 120049,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 302. Margin 19/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape:] 'Paora and others wished that I should have none of [the] land given in the Judgment. Hongi did not come to us to point out the boundaries. When he came back to [us] he said that he had been beaten by the Committee & no division of the land was carried out. I am well aware that trouble had arisen over this land. I did not go with Hongi as I would not agree to the alteration of the boundaries. He did not tell me when he came [back] about the alterations of the bounds. He simply came and said you two had beaten him, he did not speak of the alterations of the boundaries on his arrival. I have heard he gave that land where Whiro's whare & cultns were should be given to his daughter – he did not say the Western side of that line should be given to us. Te Puta's \"mana\" extended over this block & all Whangaroa; when he died, his descendants held it. Te Puta had a Kainga here and outside and other places along the Coast inland from here – he had a Kainga at Matinehenehe(?), it was the Kainga of his hapu.' After midday recess. 'I gave Ngaropuku and Te Pikinga as my ancestors at the Mangonui Court. The gift by Hongi to me held good i.e. the boundaries laid down by the Committee. He did not tell me of the new boundary which I have already mentioned. I did [interlined: not to him] say that I would not agree to the alteration when Hongi came to me about the boundary, he gave that portion to Ngawhare. He never mentioned the alteration of the boundary to me – so I did not object to it. He came to give the cultivations to Ngawhare – Rameka was present. The Judgment of the Mangonui Court extended to the [interlined: Pupuke] river and joined at the Kaingapipiwai Block (the Western side). It was the Judges who so arranged it. The judgment is still in force, it has not yet been upset – I have not caused trouble, you have applied for a rehearing.' [continues p 303]",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Hongi",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "inferred",
+    "note": "Hare Hongi Hika as head of the Native Committee: 'The gift by Hongi to me held good i.e. the boundaries laid down by the Committee'; gave Whiro's whare and cultivations to Ngawhare"
+   },
+   {
+    "name": "Ngawhare",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "daughter of Whiro; given her father's whare and cultivations by Hongi"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Paora",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "Paora Ururoa"
+   },
+   {
+    "name": "Rameka",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "present when Hongi gave the cultivations to Ngawhare"
+   },
+   {
+    "name": "Te Puta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "kāinga at Matinehenehe(?)"
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 302\", Document-1622503, file 01074197_01622503_0302_0302_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
+ },
+ {
+  "document_id": "PW-1622504",
+  "doc_no": "1622504",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 10 p 303 — Te Pupuke rehearing, 19 Jun 1891: Taniora Arapata — 'Whiro was a relative of Hongi Hika' and was spared at Ririwha; examined by the Court; admits he set up Te Pikinga at Mangonui in 1885 to deceive",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1891-06-19",
+  "effective_date": "",
+  "court": "Native Land Court, rehearing at Whangaroa (R.M. Court)",
+  "judge": "G. E. Barton and S. von Stürmer",
+  "minute_book": "10 N 303",
+  "pages": 1,
+  "page_range": "303–303",
+  "file_name": "01074197_01622504_0303_0303_MIN.pdf",
+  "drive_id": "",
+  "file_size": 124063,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio 303. Margin 19/6/91. Header: re – Te Pupuke] [Taniora Arapata, cross-examined by Mita Hape:] 'The original line of the boundary laid down by the Native Committee extends from Pahuhu to Tikikiore to Te Rangikatawa as I have mentioned in my evidence yesterday, and I agreed to it and also to the boundary laid down afterwards by the Native Land Court at Mangonui, the latter did not follow the boundary of the Native Committee, I got more land through the other Judgment (N.L.Court). Whiro (child of Putahi) were not killed by Hongi because they were related. I do remember that they wished to kill Whiro. Whiro was a relative of Hongi Hika. The killing of Whiro was only talked about at that time. I did hear that the war party went to Ririwha to kill him – but he was not killed, I do not know the reason why they did not. Ururoa went inland to let them know that a war party was coming. I do not know the reason why other relatives of Whiro were not killed at Ririwha by Hongi. I know of the killing and I have heard of their being relatives.' Xd By Court: 'Te Puta is the ancestor through whom I claim this land. He had no pas on the land – nor cultivations – nor signs or marks. Rangitekakaha had a pa (fortified) at [blank]; it is on the other side of Pukekahikatoa, it is about six chains apart. He had no other pas besides this. There were cultivations outside the pa – but had no names. He cultivated at other places but I do not know the names of them. Ngaropuku had only Pukekahikatoa pa, the only one I know of. Rangikakaha, Te Tahapango and Ngaropuku are the ancestors to whom this land belonged, I got this information from my old people. At the Mangonui Court in 1885 I was afraid to mention these ancestors [struck out: as the opposing party] I wanted [to] deceive the other party. It was wrong on my part [to] set up Te Pikinga as my ancestor but I was afraid the other side deceived so I did not set up the' [continues p 304].",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "Witness",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "cross-examined by Mita Hape, then by the Court; admits setting up Te Pikinga as his ancestor at Mangonui in 1885 to deceive the other party"
+   },
+   {
+    "name": "Whiro",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "'child of Putahi'; 'a relative of Hongi Hika'; not killed when the war party went to Ririwha"
+   },
+   {
+    "name": "Hongi Hika",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T017",
+    "confidence": "stated",
+    "note": "'Whiro … were not killed by Hongi because they were related'"
+   },
+   {
+    "name": "Ururoa",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "went inland to warn that a war party was coming"
+   },
+   {
+    "name": "Te Puta",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Rangitekakaha",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": "a fortified pā about six chains from Pukekahikatoa"
+   },
+   {
+    "name": "Te Tahapango",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Ngaropuku",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   },
+   {
+    "name": "Te Pikinga",
+    "role": "Mentioned",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "stated",
+    "note": ""
+   }
+  ],
+  "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"10 N 303\", Document-1622504, file 01074197_01622504_0303_0303_MIN.pdf). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost in the scan. Part of the run Northern MB 10 pp 293–336 (docs 1622494–1622537), the evidence in the Te Pupuke rehearing; the judgment and the schedule of owners are pp 337–348."
  }
 ]
