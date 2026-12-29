@@ -165625,5 +165625,271 @@
    }
   ],
   "notes": "Read on 29 Dec 2026 in Ged's logged-in Pātaka Whenua session (document \"3 N 22\", Document-1631752). Nothing was downloaded; the PDF is not in Drive and is not in the public repo. Read from enlarged captures of the scan; (?) marks an uncertain reading and [ ] a word supplied where the edge of the page is lost. One sitting of the Native Land Court at Waipuna, Whangaroa, 5–9 October 1876, runs from Northern MB 2 p 248 to MB 3 p 22 (docs 1631711–1631729 and 1631731–1631752): the first titles to Okura, Kaingapipiwai, Waikukupa, Waihapa, Otangaroa and the small Hongi blocks."
+ },
+ {
+  "document_id": "PW-1629164",
+  "doc_no": "1629164",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 6 p 327 — Mangonui, 19 Feb 1885: Pahuhu adjourned; Te Pupuki (2,396 acres) — Taniora Arapata's claim",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1885-02-19",
+  "effective_date": "1885-02-19",
+  "court": "Native Land Court, Mangonui",
+  "judge": "E. W. Puckey (named in the 1891 judgment; the opening page of this sitting has not been read)",
+  "minute_book": "6 N 327",
+  "pages": 1,
+  "page_range": "327",
+  "file_name": "01074296_01629164_0327_0327_MIN.pdf",
+  "drive_id": "",
+  "file_size": 0,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio] 327. No 37 New Claim – Motukanga(?) – Dismissed – no plan. 34 Motuwai(?) – Dismissed – no plan. New Claim No 1 – Pahuhu: 'Heremaia te Ara stated that this was land given back by the Government. Could not produce any documents to show to whom it had been given back. Adjourned to a future Court to enable applicant to apply to Commissioner of Native Reserves.' No 24 – TE PUPUKI, 2396 acres (plan 3720). 'Taniora Arapata sworn – I belong to Wanaupani(?) hapu [the hapū name is hard to read; Whānau Pani is the likeliest]. I live at Te Pupuke. I know the land before the Court & I have a claim to it from ancestry – Te Pikinga was my ancestor.' [Table: Te Pikinga > Iriwharawhara > Te Kowhata (f), Te Horu, Te Pekatahi (no issue marked); beneath them Kirikiri and Heremaia te Ara.] 'I claim the Western side. The Eastern part belongs to Paora Ururoa & Te Hongi. Pikinga dug gum(?) on this land. Iriwharawhara lived there, also Te Kowhata, also Te Kirikiri. I have lived there all my life – Heremaia te Ara lives there too. I apply for an order of the part of the block lying to the W. of Pupuke [last words lost at the foot of the page].'",
+  "names": [
+   {
+    "name": "Taniora Arapata",
+    "role": "claimant, sworn",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Heremaia te Ara",
+    "role": "applicant (Pahuhu); named as living on Te Pupuke",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Paora Ururoa",
+    "role": "named as owner of the eastern part",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Te Hongi",
+    "role": "named as owner of the eastern part",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T016",
+    "confidence": "name on the minute; identity inferred",
+    "note": "Hāre Hongi Hika, living in February 1885"
+   }
+  ],
+  "notes": "Read in the browser from Pātaka Whenua on 29 Dec 2026; nothing downloaded. Northern MB 6 is doc number = folio + 1628837. The Gazette of 6 Jan 1885 (No 5, p 104) notified a sitting at Mangonui for 18 February 1885. Readings marked (?) are uncertain."
+ },
+ {
+  "document_id": "PW-1629165",
+  "doc_no": "1629165",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 6 p 328 — Mangonui, 19 Feb 1885: \"Pupuki West\" ordered in 67 names, restricted; Omaunu No 2 withdrawn; list nos. 1–12",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1885-02-19",
+  "effective_date": "1885-02-19",
+  "court": "Native Land Court, Mangonui",
+  "judge": "E. W. Puckey (named in the 1891 judgment; the opening page of this sitting has not been read)",
+  "minute_book": "6 N 328",
+  "pages": 1,
+  "page_range": "328",
+  "file_name": "01074296_01629165_0328_0328_MIN.pdf",
+  "drive_id": "",
+  "file_size": 0,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio] 328. 'Counter claimant – Natanahira te Pona claims admission – admitted. No other counter claimant. The Court adjourned till 2 P.M. The Court resumed at 2 P.M. PUPUKI WEST resumed. Order in the names of sixty seven. Restricted. Certificate to issue when a properly certified plan has been prepared & furnished to the Court.' [Margin: Fees – Oath 2/-, Hearing £1-0-0, Certif. £1-0-0, £2.2.0 paid.] 'Adjourned Claims. No 2 – Omaunu No 2 – withdrawn.' [...] 'The Court adjourned till tomorrow at 10 A.M.' PUPUKI LIST: 1 Heremia Te Ara; 2 Ihapera Taikato; 3 Hone Heremaia; 4 Hana te Uwinga(?); 5 Taniora Arapata; 6 Hera Himiona; 7 Rapi Taniora Arapata; 8 Keina(?) Taniora; 9 Eru Patuone; 10 Hau Eru; 11 Heta Eru; 12 Eru Heta. Nobody appears for the eastern side: no evidence is recorded from Mita Hape, Paora Ururoa or Hāre Hongi, which agrees with the 1891 judgment that they walked out and left Taniora to make what claim he pleased.",
+  "names": [
+   {
+    "name": "Natanahira te Pona",
+    "role": "counter-claimant, admitted",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Heremia Te Ara",
+    "role": "owner no. 1",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Taniora Arapata",
+    "role": "owner no. 5",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Rapi Taniora Arapata",
+    "role": "owner no. 7",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   }
+  ],
+  "notes": "Read in the browser from Pātaka Whenua on 29 Dec 2026; nothing downloaded. Northern MB 6 is doc number = folio + 1628837. The Gazette of 6 Jan 1885 (No 5, p 104) notified a sitting at Mangonui for 18 February 1885. Readings marked (?) are uncertain."
+ },
+ {
+  "document_id": "PW-1629166",
+  "doc_no": "1629166",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 6 p 329 — Pupuki West list, nos. 13–45",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1885-02-19",
+  "effective_date": "1885-02-19",
+  "court": "Native Land Court, Mangonui",
+  "judge": "E. W. Puckey (named in the 1891 judgment; the opening page of this sitting has not been read)",
+  "minute_book": "6 N 329",
+  "pages": 1,
+  "page_range": "329",
+  "file_name": "01074296_01629166_0329_0329_MIN.pdf",
+  "drive_id": "",
+  "file_size": 0,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio] 329. List continued: 13 Paapu Pauni(?); 14 Rawi Paapu; 15 Mereana Pauni(?); 16 Maata Tono(?); 17 Meri Tukariri; 18 Rahera Eru; 19 Rangi Tukariri; 20 Raiha Rakena; 21 Hohepa Rakena; 22 Hoha(?) Rakena; 23 Rora(?) Natanahira; 24 Matire te Kerepa(?); 25 Harata Tame; 26 Manahara(?) Te Pona; 27 Taunoha(?); 28 Hone Pihama; 29 Marea More; 30 Marara Pirahunga(?); Hemaima Pihama [the clerk's '30' stands beside this name, so one line above is mis-divided]; Henare Hemi; Henare Hohepa; Meri Hepehi; Mariwai(?) Hepehi; Paapu Hepehi; Rangi Tukohu(?); Mihi Mangamuka(?); Tame Heta; Kainamu Pumipi; 40 Makereta Tame; Meri Patu; Harata Pumipi; Hera Hemi; Te Hemiota(?) Rapi; Wiremu Arama Hoi(?). The foot of the page may hold one or two more names (nos. 46–47), not captured.",
+  "names": [
+   {
+    "name": "Hone Pihama",
+    "role": "owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Marea More",
+    "role": "owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Kainamu Pumipi",
+    "role": "owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "as written",
+    "note": ""
+   },
+   {
+    "name": "Wiremu Arama Hoi(?)",
+    "role": "owner",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "reading uncertain",
+    "note": "not identified with any card"
+   }
+  ],
+  "notes": "Read in the browser from Pātaka Whenua on 29 Dec 2026; nothing downloaded. Northern MB 6 is doc number = folio + 1628837. The Gazette of 6 Jan 1885 (No 5, p 104) notified a sitting at Mangonui for 18 February 1885. Readings marked (?) are uncertain."
+ },
+ {
+  "document_id": "PW-1629167",
+  "doc_no": "1629167",
+  "type": "MIN",
+  "type_label": "Minute book",
+  "folder": "Pupuke",
+  "title": "Northern MB 6 p 330 — Pupuki West list, nos. 48–67, with Hemi Rihari (49) and Rihari Te Kuri (50); Friday 20 Feb 1885 begins",
+  "blocks_recorded": [
+   "Te Pupuke"
+  ],
+  "block_ids": [],
+  "record_date": "1885-02-19",
+  "effective_date": "1885-02-19",
+  "court": "Native Land Court, Mangonui",
+  "judge": "E. W. Puckey (named in the 1891 judgment; the opening page of this sitting has not been read)",
+  "minute_book": "6 N 330",
+  "pages": 1,
+  "page_range": "330",
+  "file_name": "01074296_01629167_0330_0330_MIN.pdf",
+  "drive_id": "",
+  "file_size": 0,
+  "url": "",
+  "source_id": "S07",
+  "status": "transcribed",
+  "summary": "[Folio] 330. List continued: 48 Taniora Arama Hoi(?); 49 Hemi Rihari; 50 Rihari Te Kuri; 51 Hana Tiare; 52 Ane Maaka; 53 Riete(?) Maaka; 54 Taurea(?) Maaka; 55 Ani Ngakete(?); 56 Mereana Paapu; 57 Pera Hakena; 58 Taikato Hakena; 59 Wiremu Tupe; 60 Henare Tupe; 61 Hemi Tupe; 62 Piripi Hemi; 63 Tipene Pouhau(?); 64 Hohaia Pouhau(?); 65 Makereta Heremaia; 66 Pera Heta; [one name not captured]; 67 Hana Pihema. 'Friday February 20th 1885. The Court met at 10 A.M. Present – the same. New Claim No 5 – Waiaua, 147 acres, plan 5538. Ngapi(?) Rakena sworn: I live at Peria. My hapu is Ngatiaukiwa …' The list is the 67 owners of Pupuki West under the order of 19 February 1885. Wiremu Tangata, Hāre Hongi, Paora Ururoa and Mita Hape are not on it. Archives NZ R25302677 catalogues a Certificate of Title for Te Pupuke, 1885, as 'Arihia Hemi and 73 others' — 74 names, the number on the 1891 list — so that certificate should be compared with this list.",
+  "names": [
+   {
+    "name": "Hemi Rihari",
+    "role": "owner no. 49",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T152",
+    "confidence": "name on the minute; identity inferred",
+    "note": ""
+   },
+   {
+    "name": "Rihari Te Kuri",
+    "role": "owner no. 50",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "T012",
+    "confidence": "name on the minute; identity inferred",
+    "note": "died 15 Oct 1885 or 1886"
+   },
+   {
+    "name": "Taniora Arama Hoi(?)",
+    "role": "owner no. 48",
+    "sex": "",
+    "age": "",
+    "shares": "",
+    "tupuna_id": "",
+    "confidence": "reading uncertain",
+    "note": "not identified with any card"
+   }
+  ],
+  "notes": "Read in the browser from Pātaka Whenua on 29 Dec 2026; nothing downloaded. Northern MB 6 is doc number = folio + 1628837. The Gazette of 6 Jan 1885 (No 5, p 104) notified a sitting at Mangonui for 18 February 1885. Readings marked (?) are uncertain."
  }
 ]

@@ -1951,6 +1951,17 @@
         "documents": "",
         "status": "searched — nothing found",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T003-RN8",
+        "kind": "land / court record",
+        "field": "A 1919 letter from W. H. Saies",
+        "current": "died 1922",
+        "proposed": "R22407287: received 10 Nov 1919 from W. H. Saies, Saies — \"Indigent Native – Dafaur Taniora requires assistance\" (record 1919/651, ACIH 16036 1219, Wellington). The first name is as catalogued and may be a misreading; whether this is Taniora Rihari in his last years is not known.",
+        "evidence": "Archives New Zealand Collections search, 29 Dec 2026; item listings only, files not seen. All are saved in the \"Claude Search\" list in the whānau Archives account.",
+        "documents": "",
+        "status": "lead — to test",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2995,6 +3006,28 @@
         "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
         "documents": "",
         "status": "verified in the index; Renata and Tana entries are leads",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T006-RN5",
+        "kind": "land / court record",
+        "field": "Te Pupuke J — the alienation files",
+        "current": "D031 asks for Saies's transfer and the Board's confirmation",
+        "proposed": "Two files answer to D031. (1) R1263713, \"Tai Tokerau alienation file – Te Pupuke J – FROM: Wiremu Tangata – TO: Willian Henny Saies\" [William Henry Saies], 1905–1906, record 1905/131, Archives reference BAAI 11466 A39 3/m (box 3), Auckland repository, open access, not digitised. (2) R18420022, \"Tai Tokerau alienation file – Te Pupuke J\", 1905–1912, record 169, same box. A file of this series normally holds the application to confirm the sale or lease, the deed, the price, the Board's inquiry into whether the seller kept enough other land, and the confirmation. Saies was a storekeeper and settler at Saies, Whangaroa (R25498973; NZ Gazette 1912 p 3332). He is the buyer in other files too: Te Pupuke H from \"Mate Wiremu and others\", 1912 (R18420590, record 999, and R18420284, record 627) and Omaunu, 1912 (R18420705, record 1052). Mate Wiremu is probably Mate, daughter of Wiremu Tangata.",
+        "evidence": "Archives New Zealand Collections search, 29 Dec 2026; item listings only, files not seen. All are saved in the \"Claude Search\" list in the whānau Archives account.",
+        "documents": "",
+        "status": "located — files to be ordered or viewed; not yet read",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T006-RN6",
+        "kind": "land / court record",
+        "field": "Te Pupuke 1885 — the first hearing",
+        "current": "The 1885 Mangonui hearing had not been found",
+        "proposed": "FOUND: Northern MB 6 pp 327–330, Mangonui, Thursday 19 February 1885 (docs 1629164–1629167). It is short. Taniora Arapata alone gives evidence, claims the western side through Te Pikinga, and says the eastern part belongs to Paora Ururoa and Te Hongi. Natanahira te Pona is admitted as counter-claimant. The Court orders \"Pupuki West\" in 67 names, restricted. Wiremu Tangata is not on the list of 67 and is not mentioned; nor are Hāre Hongi, Paora Ururoa or Mita Hape, whose side stayed out. Rihari Te Kuri (50) and Hemi Rihari (49) are on it. So Wiremu Tangata's place in Te Pupuke comes from the 1891 rehearing list, not from 1885.",
+        "evidence": "Northern MB 6 pp 327–330, read in the browser from Pātaka Whenua, 29 Dec 2026.",
+        "documents": "PW-1629164; PW-1629165; PW-1629166; PW-1629167",
+        "status": "verified on the minute",
         "date": "2026-12-29"
       }
     ]
@@ -4282,6 +4315,22 @@
         "document_url": "https://whangaroapapahapu.org.nz/wp-content/uploads/2025/05/E032Oral%26Trad-Harris.pdf#page=193",
         "document_id": "",
         "note": "Harris, #E32 (2012), p 186"
+      },
+      {
+        "event_id": "T012-6N330",
+        "type": "Land Court",
+        "date": "1885-02-19",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke (Pupuki West), heard at Mangonui",
+        "latitude": null,
+        "longitude": null,
+        "description": "Owner no. 50 of the 67 in \"Pupuki West\" under the Mangonui order of 19 Feb 1885 (list, Northern MB 6 p 330).",
+        "source_id": "S07",
+        "confidence": "name on the minute; identity inferred",
+        "document_url": "",
+        "document_id": "PW-1629167",
+        "note": "Northern MB 6 pp 327–330"
       }
     ],
     "research_notes": [
@@ -4545,6 +4594,17 @@
         "evidence": "Ged, 29 Dec 2026; no document yet.",
         "documents": "",
         "status": "lead — to test",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T013-RN4",
+        "kind": "hapū — sources",
+        "field": "Hapū — associations and their sources",
+        "current": "T013-RN2 gives Ngāti Uru through Te Puhi",
+        "proposed": "Through her father Arama Te Puhi: NGĀTI PAKAHI, on his own sworn statement of 1876. Through her great-grandfather Te Puhi: NGĀTI URU, on the 1891 sworn evidence. Both are kept. This is also the documentary footing for the whānau statement that Arama Taniora, her son, was of Ngāti Pakahi.",
+        "evidence": "SOURCES. Ngāti Pakahi: Arama Te Puhi's own sworn evidence on the Waikukupa claim, Native Land Court at Waipuna, 7 Oct 1876 — 'I belong to the Ngatipukahi Tribe' — Northern MB 3 p 7 (doc 1631737); the same words are on the Waikukupa memorial record (doc 1428624). Ngāti Uru: said of the elder Te Puhi, not of Arama, in sworn evidence at the Te Pupuke rehearing — Paora Ururoa, 20 June 1891, Te Puhi at Kaeo 'was a Chief of 'Te Uru, an ancestor of Taniora's', Northern MB 10 p 307 (doc 1622508); Mita Hape, 23 June 1891, the pā of Ngāti Uru 'belonged to the ancestors of Taniora viz Te Puhi & ors', MB 10 p 318 (doc 1622519); Mita Hape, 24 June 1891, 'Te Puhi was the Chief there' [Kaeo], MB 10 p 330 (doc 1622531). In 1876 Ngahuruhuru, Te Puhi's comrade, is called 'one of the Ngatiuru' (Northern MB 2 p 264, doc 1631727; MB 3 p 1, doc 1631731). Te Rarawa or Te Roroa, and Ngāti Pou: in cross-examination on 5 Oct 1876 the answer to 'Why did Te Puhi and Ngahuruhuru go to Hokianga?' is 'Their ancestors belonged to Te Raroa[…] and Ngatipou' — the first name is cut at the page edge (Northern MB 3 p 3, doc 1631733). The link between them: 'Arama Patara and his hapu lived at Omaunu No 2 when Te Puhi went to Hokianga. This man Te Patara lived at Omaunu before going to Hokianga' (MB 10 p 323, doc 1622524). The minutes do not state how Arama descends from Te Puhi; that step is whānau whakapapa (Te Puhi → Patara te Whakarorowai → Arama te Puhi → Raiha), as is the name Tahāwai for Arama's mother. Also the Crown's Memorial of Ownership for Waikukupa, 1876 (Archives NZ R25292409, record 3319), catalogued as 'Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi, Ngatipakahi Hapus and Ngapuhi Tribe': the title itself names both hapū (the memorial has not been seen; the wording is the catalogue's).",
+        "documents": "PW-1631737; PW-1428624; PW-1622508; PW-1622519; PW-1622531; PW-1631727; PW-1631731; PW-1631733; PW-1622524",
+        "status": "recorded — by descent, each hapū with its source",
         "date": "2026-12-29"
       }
     ]
@@ -5448,6 +5508,22 @@
         "document_url": "",
         "document_id": "PW-1631718",
         "note": "Northern MB 2 pp 248–266 and MB 3 pp 1–22. This gathers the whole sitting; the memorials for Waihapa and Otangaroa No 1 already have events of their own (7 and 9 Oct 1876). The claims were put as conquest by 'Hongi and Ururoa'; Wi Pirihongo and Runga Tapu also call Te Kaingaahi 'Hongi's tribe'."
+      },
+      {
+        "event_id": "T016-6N327",
+        "type": "Land Court",
+        "date": "1885-02-19",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke (Pupuki West), heard at Mangonui",
+        "latitude": null,
+        "longitude": null,
+        "description": "At the first hearing of Te Pupuke (2,396 acres) Taniora Arapata swore: \"I claim the Western side. The Eastern part belongs to Paora Ururoa & Te Hongi.\" Hāre Hongi gave no evidence and is not among the 67 owners of Pupuki West.",
+        "source_id": "S07",
+        "confidence": "name on the minute; identity inferred",
+        "document_url": "",
+        "document_id": "PW-1629164",
+        "note": "Northern MB 6 pp 327–330"
       }
     ],
     "research_notes": [
@@ -5493,6 +5569,17 @@
         "evidence": "BDM historical index (bdmhistoricalrecords.dia.govt.nz), searched 29 Dec 2026. The index gives only the registration number, names and age or date of birth; the printout has not been ordered. Archives New Zealand Collections search (collections.archives.govt.nz), searched 29 Dec 2026; item listing only, file not seen.",
         "documents": "",
         "status": "searched — nothing found",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T016-RN5",
+        "kind": "land / court record",
+        "field": "Te Pupuke — the 1885 title",
+        "current": "1885 hearing not yet found",
+        "proposed": "R25302677: \"Certificate of Title – TE PUPUKE at Te Pupuke in the District of Bay of Islands … Arihia Hemi and 73 others\", 1885, record 3948 (ABWN 8910 W5278 29, Wellington). This is the title that came out of the first hearing, before the 1891 rehearing replaced it.",
+        "evidence": "Archives New Zealand Collections search, 29 Dec 2026; item listings only, files not seen. All are saved in the \"Claude Search\" list in the whānau Archives account.",
+        "documents": "",
+        "status": "located — not yet read",
         "date": "2026-12-29"
       }
     ]
@@ -14382,6 +14469,17 @@
         "documents": "",
         "status": "index match — name and age agree with the card; printout not yet seen",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T090-RN2",
+        "kind": "land / court record",
+        "field": "Te Pupuke H — alienation file",
+        "current": "no alienation recorded on the card",
+        "proposed": "R1264073: \"Tai Tokerau alienation file – Te Pupuke H – FROM: Mereana Paora and others – TO: John William Hayes\", 1910, record 1910/167 (BAAI 11466 A39 32/d).",
+        "evidence": "Archives New Zealand Collections search, 29 Dec 2026; item listings only, files not seen. All are saved in the \"Claude Search\" list in the whānau Archives account.",
+        "documents": "",
+        "status": "located — file not yet read",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -18615,6 +18713,28 @@
         "documents": "",
         "status": "lead — to test",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T148-RN5",
+        "kind": "hapū — sources",
+        "field": "Hapū — associations and their sources",
+        "current": "Earlier notes give one hapū at a time (Ngāti Pakahi, then Ngāti Uru)",
+        "proposed": "Both stand, and each has its own source. NGĀTI PAKAHI is the hapū Arama Te Puhi named for himself on oath in 1876. NGĀTI URU is the hapū the 1891 witnesses give the elder Te Puhi, the chief at Kaeo, from whom the whānau whakapapa brings Arama down. A third association, to Te Rarawa or Te Roroa and Ngāti Pou, is given for Te Puhi's ancestors in 1876. A tupuna can belong to more than one hapū; nothing here is a conflict.",
+        "evidence": "SOURCES. Ngāti Pakahi: Arama Te Puhi's own sworn evidence on the Waikukupa claim, Native Land Court at Waipuna, 7 Oct 1876 — 'I belong to the Ngatipukahi Tribe' — Northern MB 3 p 7 (doc 1631737); the same words are on the Waikukupa memorial record (doc 1428624). Ngāti Uru: said of the elder Te Puhi, not of Arama, in sworn evidence at the Te Pupuke rehearing — Paora Ururoa, 20 June 1891, Te Puhi at Kaeo 'was a Chief of 'Te Uru, an ancestor of Taniora's', Northern MB 10 p 307 (doc 1622508); Mita Hape, 23 June 1891, the pā of Ngāti Uru 'belonged to the ancestors of Taniora viz Te Puhi & ors', MB 10 p 318 (doc 1622519); Mita Hape, 24 June 1891, 'Te Puhi was the Chief there' [Kaeo], MB 10 p 330 (doc 1622531). In 1876 Ngahuruhuru, Te Puhi's comrade, is called 'one of the Ngatiuru' (Northern MB 2 p 264, doc 1631727; MB 3 p 1, doc 1631731). Te Rarawa or Te Roroa, and Ngāti Pou: in cross-examination on 5 Oct 1876 the answer to 'Why did Te Puhi and Ngahuruhuru go to Hokianga?' is 'Their ancestors belonged to Te Raroa[…] and Ngatipou' — the first name is cut at the page edge (Northern MB 3 p 3, doc 1631733). The link between them: 'Arama Patara and his hapu lived at Omaunu No 2 when Te Puhi went to Hokianga. This man Te Patara lived at Omaunu before going to Hokianga' (MB 10 p 323, doc 1622524). The minutes do not state how Arama descends from Te Puhi; that step is whānau whakapapa (Te Puhi → Patara te Whakarorowai → Arama te Puhi → Raiha), as is the name Tahāwai for Arama's mother. Also the Crown's Memorial of Ownership for Waikukupa, 1876 (Archives NZ R25292409, record 3319), catalogued as 'Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi, Ngatipakahi Hapus and Ngapuhi Tribe': the title itself names both hapū (the memorial has not been seen; the wording is the catalogue's).",
+        "documents": "PW-1631737; PW-1428624; PW-1622508; PW-1622519; PW-1622531; PW-1631727; PW-1631731; PW-1631733; PW-1622524",
+        "status": "recorded — each hapū kept with the source that states it",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T148-RN6",
+        "kind": "land / court record",
+        "field": "Waikukupa — the 1916 High Court file and what it concerns",
+        "current": "T148-RN (29 Dec) lists R23403233 as a lead",
+        "proposed": "R23403233 (BBAE 4982 A48 52, record 983; High Court Auckland miscellaneous files, 1916) names Winifred Gray Crosher, Joseph Hare, Charles Crosher, William Spickman, Arthur Spickman [Aata Paikimana], Peti Henare Kingi, Hemi Riwhi, Pone Rewharewha, Tame Ru, Hone Arama, Maraea More, Arama Patara and Albert Nisbet. The six Māori names after the Spickmans are exactly the successors to Arthur Spickman in Waikukupa under the order of 10 Nov 1898 (doc 1428316), made the same day as the letters of administration for Arama Patara; William and Arthur Spickman and Arama Te Puhi are original owners of 1876 (Northern MB 3 p 8). So the file is about the Land Transfer title to part of Waikukupa, and it ties Arthur Spickman's interest to Arama Patara's people. Related: R18803247, probate of \"SPICKMAN Arthur – Kaeo – Settler\", 1883 (Auckland probates, first sequence, record 1237); R25544993, \"Waikukupa J – Sec PR 27/105\", 1916, and R25545243, \"Waikukupa A to H – Extract from minutes of Native Land Court – Antevesting of Partition Orders\", 1917 (District Land Registrar correspondence); R18424617, alienation file Waikukupa J, 1908–1916. THE MEMORIAL: R25292409, \"Memorial of Ownership – WAIKUKUPA at Whangaroa … Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi, Ngatipakahi Hapus and Ngapuhi Tribe\", 1876, record 3319 (ABWN 8910 W5278 23, Wellington). This Crown title names both hapū for the Waikukupa owners and is a second source for the hapū note on this card.",
+        "evidence": "Archives New Zealand Collections search, 29 Dec 2026; item listings only, files not seen. All are saved in the \"Claude Search\" list in the whānau Archives account.",
+        "documents": "",
+        "status": "located — files to be ordered or viewed; the reading of what the 1916 file decided waits on the file",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19193,6 +19313,17 @@
         "documents": "1282700",
         "status": "proposed — not applied",
         "date": "2026-12-17"
+      },
+      {
+        "note_id": "T150-RN1",
+        "kind": "hapū — sources",
+        "field": "Hapū — associations and their sources",
+        "current": "No hapū recorded on this card",
+        "proposed": "Through his father Te Puhi (whānau whakapapa): NGĀTI URU, on the 1891 sworn evidence about Te Puhi. Through his son Arama Te Puhi's own statement: NGĀTI PAKAHI (1876). The minutes name 'Te Patara' as living at Omaunu before going to Hokianga, but give him no hapū directly.",
+        "evidence": "SOURCES. Ngāti Pakahi: Arama Te Puhi's own sworn evidence on the Waikukupa claim, Native Land Court at Waipuna, 7 Oct 1876 — 'I belong to the Ngatipukahi Tribe' — Northern MB 3 p 7 (doc 1631737); the same words are on the Waikukupa memorial record (doc 1428624). Ngāti Uru: said of the elder Te Puhi, not of Arama, in sworn evidence at the Te Pupuke rehearing — Paora Ururoa, 20 June 1891, Te Puhi at Kaeo 'was a Chief of 'Te Uru, an ancestor of Taniora's', Northern MB 10 p 307 (doc 1622508); Mita Hape, 23 June 1891, the pā of Ngāti Uru 'belonged to the ancestors of Taniora viz Te Puhi & ors', MB 10 p 318 (doc 1622519); Mita Hape, 24 June 1891, 'Te Puhi was the Chief there' [Kaeo], MB 10 p 330 (doc 1622531). In 1876 Ngahuruhuru, Te Puhi's comrade, is called 'one of the Ngatiuru' (Northern MB 2 p 264, doc 1631727; MB 3 p 1, doc 1631731). Te Rarawa or Te Roroa, and Ngāti Pou: in cross-examination on 5 Oct 1876 the answer to 'Why did Te Puhi and Ngahuruhuru go to Hokianga?' is 'Their ancestors belonged to Te Raroa[…] and Ngatipou' — the first name is cut at the page edge (Northern MB 3 p 3, doc 1631733). The link between them: 'Arama Patara and his hapu lived at Omaunu No 2 when Te Puhi went to Hokianga. This man Te Patara lived at Omaunu before going to Hokianga' (MB 10 p 323, doc 1622524). The minutes do not state how Arama descends from Te Puhi; that step is whānau whakapapa (Te Puhi → Patara te Whakarorowai → Arama te Puhi → Raiha), as is the name Tahāwai for Arama's mother. Also the Crown's Memorial of Ownership for Waikukupa, 1876 (Archives NZ R25292409, record 3319), catalogued as 'Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi, Ngatipakahi Hapus and Ngapuhi Tribe': the title itself names both hapū (the memorial has not been seen; the wording is the catalogue's).",
+        "documents": "PW-1631737; PW-1428624; PW-1622508; PW-1622519; PW-1622531; PW-1631727; PW-1631731; PW-1631733; PW-1622524",
+        "status": "recorded — by descent only; no direct statement for Patara himself",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -19625,6 +19756,22 @@
         "document_url": "",
         "document_id": "PW-1622549",
         "note": "Northern MB 10 p 348"
+      },
+      {
+        "event_id": "T152-6N330",
+        "type": "Land Court",
+        "date": "1885-02-19",
+        "place_type": "Place",
+        "place_ref": "Te Pupuke",
+        "place_detail": "Te Pupuke (Pupuki West), heard at Mangonui",
+        "latitude": null,
+        "longitude": null,
+        "description": "Owner no. 49 of the 67 in \"Pupuki West\" under the Mangonui order of 19 Feb 1885 (list, Northern MB 6 p 330), the name before his father Rihari Te Kuri.",
+        "source_id": "S07",
+        "confidence": "name on the minute; identity inferred",
+        "document_url": "",
+        "document_id": "PW-1629167",
+        "note": "Northern MB 6 pp 327–330"
       }
     ],
     "links": [
