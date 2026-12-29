@@ -33,7 +33,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": ""
+        "source": "",
+        "basis": "Whānau record"
       },
       {
         "link_id": "L003",
@@ -1090,7 +1091,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Transcription error on death certificate reads, \"Ngatitira\"",
-        "source": ""
+        "source": "",
+        "basis": "Death registration 1915/10233 (certificate held by the whānau)",
+        "as_recorded": "Ngatitira"
       },
       {
         "link_id": "L009",
@@ -1102,7 +1105,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Transcription error on death certificate through his mother's line reads, Ngatipakari",
-        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing",
+        "basis": "Death registration 1915/10233, through his mother (certificate held by the whānau)",
+        "as_recorded": "Ngatipakari"
       },
       {
         "link_id": "L010",
@@ -1406,7 +1411,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Transcription error, \"Ngatitira\"",
-        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing",
+        "basis": "Death registration of his son Arama Taniora, 1915/10233",
+        "as_recorded": "Ngatitira"
       },
       {
         "link_id": "L330",
@@ -1631,6 +1638,54 @@
         "relationship": "Mother",
         "notes": "",
         "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+      },
+      {
+        "link_id": "L708",
+        "tupuna_id": "T003",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Taniora Rihari’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L709",
+        "tupuna_id": "T003",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Taniora Rihari’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L710",
+        "tupuna_id": "T003",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Taniora Rihari’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "name": "Taniora Rihari",
@@ -1990,7 +2045,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://drive.google.com/file/d/1fJ7MXVUxDjsxi-9aScU5EM18ThB3P1p3/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1fJ7MXVUxDjsxi-9aScU5EM18ThB3P1p3/view?usp=sharing",
+        "basis": "Death registration 1960/40268 (certificate held by the whānau)"
       },
       {
         "link_id": "L016",
@@ -2132,6 +2188,22 @@
         "relationship": "Child",
         "notes": "",
         "source": "Māori Land Court records (Pātaka Whenua) — Taupo 23C succession order schedule, 29 Feb 1932 (doc 1527268)"
+      },
+      {
+        "link_id": "L722",
+        "tupuna_id": "T004",
+        "location_type": "Hapū",
+        "location_ref": "Tahaawai",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "“Erihapeti Wiremu Tangata was Tahaawai.” Also carried down from her father Wiremu Tangata, whose 1927 death registration gives Tahaawai.",
+        "source": "Whānau kōrero",
+        "as_recorded": "",
+        "document_id": "",
+        "source_id": "S05",
+        "basis": "Whānau kōrero, recorded December 2026"
       }
     ],
     "name": "Erihapeti Arama (nee Wiremu Tangata)",
@@ -2703,7 +2775,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Two death certificates - one with Tahaawai and one with Ngāpuhi. Maunga: Maungaemiemi (whānau kōrero, 20 Dec 2026; Māori Maps, Tahaawai marae).",
-        "source": "https://drive.google.com/file/d/1PUQgjUGvdDGytfeg68-0NLKUY0kLCS3Y/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1PUQgjUGvdDGytfeg68-0NLKUY0kLCS3Y/view?usp=sharing",
+        "basis": "Death registration 1927/12178 (certificate held by the whānau)",
+        "as_recorded": "Tahaawai"
       },
       {
         "link_id": "L028",
@@ -2715,7 +2789,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Two death certificates - one with Tahaawai and one with Ngāpuhi",
-        "source": "https://drive.google.com/file/d/1ncpRP9EHkNoVmfcazfHCGL8d3hM93ms_/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1ncpRP9EHkNoVmfcazfHCGL8d3hM93ms_/view?usp=sharing",
+        "basis": "Death registration 1927/12511 (certificate held by the whānau)",
+        "as_recorded": "Ngāpuhi"
       },
       {
         "link_id": "L032",
@@ -3343,6 +3419,22 @@
         "relationship": "Child",
         "notes": "per Hira's birth certificate (whānau records)",
         "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)"
+      },
+      {
+        "link_id": "L728",
+        "tupuna_id": "T008",
+        "location_type": "Iwi",
+        "location_ref": "Te Rarawa",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Mother entered as “Maria Matiu” (Te Rarawa).",
+        "source": "Birth registration of Hira Rihari Matiu, 1913 (as recorded on the card)",
+        "as_recorded": "Te Rarawa",
+        "document_id": "",
+        "source_id": "S05",
+        "basis": "Birth registration of her child Hira, 1913"
       }
     ],
     "name": "Maraea Piri Paraiho",
@@ -3522,7 +3614,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Father's side",
-        "source": "https://drive.google.com/file/d/1USUcURPsapkrHIVJQ3yR_q6xnOa0JcDy/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1USUcURPsapkrHIVJQ3yR_q6xnOa0JcDy/view?usp=sharing",
+        "basis": "Death registration 1949/33427, father’s side"
       },
       {
         "link_id": "L041",
@@ -3534,7 +3627,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Mother's side",
-        "source": "https://drive.google.com/file/d/1USUcURPsapkrHIVJQ3yR_q6xnOa0JcDy/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1USUcURPsapkrHIVJQ3yR_q6xnOa0JcDy/view?usp=sharing",
+        "basis": "Death registration 1949/33427, mother’s side"
       },
       {
         "link_id": "L101",
@@ -3663,7 +3757,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing",
+        "basis": "Certificate held by the whānau (linked)"
       },
       {
         "link_id": "L045",
@@ -3675,7 +3770,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://drive.google.com/file/d/17qkgvcuXk-THBnFCqT8Fd6cJ1uZYEQS-/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/17qkgvcuXk-THBnFCqT8Fd6cJ1uZYEQS-/view?usp=sharing",
+        "basis": "Certificate held by the whānau (linked)"
       },
       {
         "link_id": "L043",
@@ -4009,7 +4105,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Mother's side on her death certificate.",
-        "source": "https://drive.google.com/file/d/1oxLtMUqjlgTr08OOu2k67U44eJ-T6Ejk/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1oxLtMUqjlgTr08OOu2k67U44eJ-T6Ejk/view?usp=sharing",
+        "basis": "Her death certificate, 1927 (held by the whānau, linked)"
       },
       {
         "link_id": "L048",
@@ -4021,7 +4118,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Father's side as named on her death certificate.",
-        "source": "https://drive.google.com/file/d/1oxLtMUqjlgTr08OOu2k67U44eJ-T6Ejk/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1oxLtMUqjlgTr08OOu2k67U44eJ-T6Ejk/view?usp=sharing",
+        "basis": "Her death certificate, 1927 (held by the whānau, linked)"
       },
       {
         "link_id": "L049",
@@ -4223,6 +4321,54 @@
         "relationship": "Spouse / partner",
         "notes": "",
         "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+      },
+      {
+        "link_id": "L714",
+        "tupuna_id": "T012",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Rihari Te Kuri’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L715",
+        "tupuna_id": "T012",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Rihari Te Kuri’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L716",
+        "tupuna_id": "T012",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Rihari Te Kuri’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "name": "Rihari Te Kuri",
@@ -4406,7 +4552,9 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Transcription error, \"Nagtipakari\"",
-        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1tEgE5_i1G0oXsyJfLE4qRopmufUHCzsw/view?usp=sharing",
+        "basis": "Death registration of her son Arama Taniora, 1915/10233",
+        "as_recorded": "Ngatipakari"
       },
       {
         "link_id": "L595",
@@ -4479,6 +4627,54 @@
         "relationship": "Child",
         "notes": "1/7 successor to Raiha Taniora, 16 Jul 1898",
         "source": "Māori Land Court records (Pātaka Whenua) — Waikukupa succession order list (doc 1428316)"
+      },
+      {
+        "link_id": "L705",
+        "tupuna_id": "T013",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Raiha Taniora’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L706",
+        "tupuna_id": "T013",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Raiha Taniora’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L707",
+        "tupuna_id": "T013",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Raiha Taniora’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "name": "Raiha Taniora",
@@ -4622,7 +4818,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing",
+        "basis": "Certificate held by the whānau (linked)"
       }
     ],
     "name": "Iriaka Te Moki",
@@ -4666,7 +4863,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing"
+        "source": "https://drive.google.com/file/d/1mke0SYEFY25MibINSho5DCBqSvuf4OxU/view?usp=sharing",
+        "basis": "Certificate held by the whānau (linked)"
       },
       {
         "link_id": "L060",
@@ -4722,7 +4920,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Maunga: Maungaemiemi (whānau kōrero, 20 Dec 2026; Māori Maps, Tahaawai marae).",
-        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika"
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories"
       },
       {
         "link_id": "L061",
@@ -4734,7 +4933,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Maunga: Maungaemiemi (whānau kōrero, 20 Dec 2026; Māori Maps, Tahaawai marae).",
-        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika"
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories"
       },
       {
         "link_id": "L062",
@@ -4746,7 +4946,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "Maunga: Maungaemiemi (whānau kōrero, 20 Dec 2026; Māori Maps, Tahaawai marae).",
-        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika"
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories"
       },
       {
         "link_id": "L064",
@@ -4853,6 +5054,54 @@
         "relationship": "Sibling",
         "notes": "Hariata Rongo, sister of Hāre Hongi Hika",
         "source": "Whānau whakapapa (S05); both children of Hongi Hika and Turikatuku"
+      },
+      {
+        "link_id": "L723",
+        "tupuna_id": "T016",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "NZHistory lists his hapū as Ngāpuhi, Ngāti Uru, Ngāi Tawake and Te Tahawai. The Tribunal calls him “Ngāti Uru of Whangaroa” (Stage 2 Part I, Vol 2, p 834).",
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "as_recorded": "Ngāti Uru",
+        "document_id": "",
+        "source_id": "S09",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories; Waitangi Tribunal, Wai 1040 Stage 2"
+      },
+      {
+        "link_id": "L724",
+        "tupuna_id": "T016",
+        "location_type": "Hapū",
+        "location_ref": "Ngāi Tāwake",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "NZHistory lists his hapū as Ngāpuhi, Ngāti Uru, Ngāi Tawake and Te Tahawai.",
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "as_recorded": "Ngāi Tawake",
+        "document_id": "",
+        "source_id": "S09",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories"
+      },
+      {
+        "link_id": "L725",
+        "tupuna_id": "T016",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "",
+        "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika",
+        "as_recorded": "Ngāpuhi",
+        "document_id": "",
+        "source_id": "S09",
+        "basis": "Published: NZHistory biography of the He Whakaputanga signatories"
       }
     ],
     "name": "Hāre Hongi Hika",
@@ -5597,7 +5846,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L070",
@@ -5609,7 +5859,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L071",
@@ -5621,7 +5872,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L072",
@@ -5633,7 +5885,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L073",
@@ -6195,6 +6448,38 @@
         "relationship": "Child",
         "notes": "",
         "source": "https://nzhistory.govt.nz/politics/declaration/signatory/h%C4%81re-hongi-hika"
+      },
+      {
+        "link_id": "L726",
+        "tupuna_id": "T018",
+        "location_type": "Hapū",
+        "location_ref": "Te Hikutū",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Daughter of Mutunga II, of Te Hikutū and Ngāti Rēhia.",
+        "source": "https://teara.govt.nz/en/biographies/1t114/turikatuku",
+        "as_recorded": "Te Hikutū",
+        "document_id": "",
+        "source_id": "S04",
+        "basis": "Published: Dictionary of New Zealand Biography, ‘Turikatuku’"
+      },
+      {
+        "link_id": "L727",
+        "tupuna_id": "T018",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Rēhia",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Daughter of Mutunga II, of Te Hikutū and Ngāti Rēhia.",
+        "source": "https://teara.govt.nz/en/biographies/1t114/turikatuku",
+        "as_recorded": "Ngāti Rēhia",
+        "document_id": "",
+        "source_id": "S04",
+        "basis": "Published: Dictionary of New Zealand Biography, ‘Turikatuku’"
       }
     ],
     "name": "Turikatuku",
@@ -6380,7 +6665,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L067",
@@ -6392,7 +6678,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L068",
@@ -6404,7 +6691,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       }
     ],
     "name": "Hōtete",
@@ -6445,7 +6733,8 @@
         "longitude": null,
         "relationship": "Affiliated",
         "notes": "",
-        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika"
+        "source": "https://teara.govt.nz/en/biographies/1h32/hongi-hika",
+        "basis": "Published: Dictionary of New Zealand Biography"
       },
       {
         "link_id": "L084",
@@ -6983,6 +7272,22 @@
         "relationship": "Mother",
         "notes": "Moengaroa Tatoru on Peri's 1929 death certificate",
         "source": "NZ Births, Deaths and Marriages — certificate held by the whānau (copy not published)"
+      },
+      {
+        "link_id": "L729",
+        "tupuna_id": "T021",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Kuri",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Put forward for Ngāti Kuri with Herepeti Kingi, in a settlement with Te Rarawa.",
+        "source": "Northern MB 1 pp 143–144",
+        "as_recorded": "Ngāti Kuri",
+        "document_id": "PW-1631351",
+        "source_id": "S07",
+        "basis": "Title record: one of four names on the memorial of ownership for Epakauri, 6 March 1877"
       }
     ],
     "research_notes": [
@@ -18489,6 +18794,86 @@
         "shares": "",
         "source_id": "S07",
         "document_id": "PW-1439296"
+      },
+      {
+        "link_id": "L694",
+        "tupuna_id": "T148",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Sworn as claimant for Waikukupa: “I belong to the Ngatipukahi Tribe.”",
+        "source": "Northern MB 3 p 7",
+        "as_recorded": "Ngatipukahi",
+        "document_id": "PW-1631737",
+        "source_id": "S07",
+        "basis": "His own statement on oath, Native Land Court at Waipuna, 7 October 1876"
+      },
+      {
+        "link_id": "L695",
+        "tupuna_id": "T148",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Sworn evidence in the Te Pupuke rehearing, June 1891. Paora Ururoa: “he was a Chief of ’Uru”. Mita Hape: the “pas of N’Uru … belonged to the ancestors of Taniora viz Te Puhi & ors”; “Te Puhi was the Chief there.” How Arama descends from Te Puhi is whānau whakapapa; the minutes do not state it.",
+        "source": "Northern MB 10 pp 307, 318",
+        "as_recorded": "’Uru; N’Uru",
+        "document_id": "PW-1622508",
+        "source_id": "S07",
+        "basis": "By descent from Te Puhi, who is called a chief of Ngāti Uru in sworn evidence of 1891"
+      },
+      {
+        "link_id": "L696",
+        "tupuna_id": "T148",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Arama Te Puhi’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L697",
+        "tupuna_id": "T148",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Arama Te Puhi’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L698",
+        "tupuna_id": "T148",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Arama Te Puhi’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "name": "Arama Te Patara",
@@ -19300,6 +19685,102 @@
         "shares": "",
         "source_id": "S07",
         "document_id": "PW-1439296"
+      },
+      {
+        "link_id": "L699",
+        "tupuna_id": "T150",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "His children Arama te Puhi and Horiana succeeded to “their father Patara Roro’s (Patara Kairau) of Ngati Uru interests” in Otangaroa. The 1880 minute itself has not been read.",
+        "source": "Whangaroa Papa Hapū report (2006), pp 64–65",
+        "as_recorded": "Ngati Uru",
+        "document_id": "",
+        "source_id": "S13",
+        "basis": "Court record of 1 April 1880, as summarised in the Whangaroa Papa Hapū report (2006), pp 64–65"
+      },
+      {
+        "link_id": "L700",
+        "tupuna_id": "T150",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "“At Mangaiti is Ngati Pakahi. Ko Patara te tupuna, no Ngati Kahu ia.”",
+        "source": "Wai 1040 #E32 (Harris, 2012), p 37",
+        "as_recorded": "Ngati Pakahi",
+        "document_id": "",
+        "source_id": "S13",
+        "basis": "Oral history given at Mangaiti, recorded in Wai 1040 evidence (Harris #E32, 2012, p 37)"
+      },
+      {
+        "link_id": "L701",
+        "tupuna_id": "T150",
+        "location_type": "Iwi",
+        "location_ref": "Ngāti Kahu",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "“Ko Patara te tupuna, no Ngati Kahu ia.”",
+        "source": "Wai 1040 #E32 (Harris, 2012), p 37",
+        "as_recorded": "Ngati Kahu",
+        "document_id": "",
+        "source_id": "S13",
+        "basis": "Oral history given at Mangaiti, recorded in Wai 1040 evidence (Harris #E32, 2012, p 37)"
+      },
+      {
+        "link_id": "L702",
+        "tupuna_id": "T150",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Patara Whakarorowai’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L703",
+        "tupuna_id": "T150",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Patara Whakarorowai’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L704",
+        "tupuna_id": "T150",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Patara Whakarorowai’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "research_notes": [
@@ -19803,6 +20284,54 @@
         "relationship": "Mother",
         "notes": "",
         "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+      },
+      {
+        "link_id": "L711",
+        "tupuna_id": "T152",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatiuru",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Hemi Rihari’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L712",
+        "tupuna_id": "T152",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngatipakahi",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Hemi Rihari’) in the Memorial of Ownership for Waikukupa"
+      },
+      {
+        "link_id": "L713",
+        "tupuna_id": "T152",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Archives NZ catalogues the memorial (R25292409, record 3319) as ‘Arama Te Tuhi [Te Puhi] and 19 other members of the Ngatiuru, Ngatipakahi … Hapus and Ngapuhi Tribe’. It names the twenty owners together, not each person’s own hapū. The memorial itself has not been seen; the Court’s order listing the twenty owners is Northern MB 3 p 8.",
+        "source": "https://collections.archives.govt.nz/web/arena/search#/?q=R25292409",
+        "as_recorded": "Ngapuhi Tribe",
+        "document_id": "PW-1631738",
+        "source_id": "S17",
+        "basis": "Title record, 1876: an owner (as ‘Hemi Rihari’) in the Memorial of Ownership for Waikukupa"
       }
     ],
     "research_notes": [
@@ -20575,6 +21104,38 @@
         "relationship": "Spouse / partner",
         "notes": "",
         "source": "NZ Births, Deaths and Marriages — certificate held by the whānau (copy not published)"
+      },
+      {
+        "link_id": "L718",
+        "tupuna_id": "T163",
+        "location_type": "Hapū",
+        "location_ref": "Tahaawai",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Father entered as Tangiwhare, “of Pupuke, Tahaawai”.",
+        "source": "BDM death registration 1927/12178 (certificate held by the whānau)",
+        "as_recorded": "Tahaawai",
+        "document_id": "",
+        "source_id": "S16",
+        "basis": "Death registration of his son Wiremu Tangata, 1927/12178"
+      },
+      {
+        "link_id": "L719",
+        "tupuna_id": "T163",
+        "location_type": "Iwi",
+        "location_ref": "Ngāpuhi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Father entered as “Tangawhare”, of Pupuke, Ngāpuhi.",
+        "source": "BDM death registration 1927/12511 (certificate held by the whānau)",
+        "as_recorded": "Ngāpuhi",
+        "document_id": "",
+        "source_id": "S16",
+        "basis": "Death registration of his son Wiremu Tangata, 1927/12511"
       }
     ],
     "research_notes": [
@@ -20615,7 +21176,40 @@
     "source": "NZ Births, Deaths and Marriages — certificate held by the whānau (copy not published)",
     "identities": [],
     "events": [],
-    "links": []
+    "links": [
+      {
+        "link_id": "L720",
+        "tupuna_id": "T164",
+        "location_type": "Hapū",
+        "location_ref": "Tahaawai",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Mother entered as Ani Tangiwhare, “of Pupuke, Tahaawai”.",
+        "source": "BDM death registration 1927/12178 (certificate held by the whānau)",
+        "as_recorded": "Tahaawai",
+        "document_id": "",
+        "source_id": "S16",
+        "basis": "Death registration of her son Wiremu Tangata, 1927/12178"
+      },
+      {
+        "link_id": "L721",
+        "tupuna_id": "T164",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Pākahi",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "Mother entered as Ani, of Pupuke, “Ngāti Pakihi”.",
+        "source": "BDM death registration 1927/12511 (certificate held by the whānau)",
+        "as_recorded": "Ngāti Pakihi",
+        "document_id": "",
+        "source_id": "S16",
+        "basis": "Death registration of her son Wiremu Tangata, 1927/12511"
+      }
+    ]
   },
   {
     "tupuna_id": "T165",
@@ -20706,6 +21300,22 @@
         "relationship": "Spouse / partner",
         "notes": "",
         "source": "Wai 1040 #G2: Brief of Evidence of Rawiri David Hemi (Wai 1333, claim of Erimana Taniora for Ngātiuru and Te Whānaupani), 24 Jun 2013, para 1.2, p 2"
+      },
+      {
+        "link_id": "L717",
+        "tupuna_id": "T166",
+        "location_type": "Hapū",
+        "location_ref": "Ngāti Uru",
+        "location_detail": "",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Affiliated",
+        "notes": "“Ko Hori Te Ara te tupuna. Ko ia tetahi o nga rangatira e toru o Ngati Uru, o Whangaroa.”",
+        "source": "Wai 1040 #G2 (Rawiri David Hemi, 2013), para 1.2",
+        "as_recorded": "Ngati Uru",
+        "document_id": "",
+        "source_id": "S13",
+        "basis": "Wai 1040 evidence of Rawiri David Hemi (#G2, 2013), para 1.2"
       }
     ],
     "research_notes": [
