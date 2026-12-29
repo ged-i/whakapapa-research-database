@@ -2272,10 +2272,21 @@
         "kind": "whānau kōrero / alias",
         "field": "aliases",
         "current": "Peti Wiremu Tangata; Betty Arama; Adams",
-        "proposed": "Peti Whara (whānau: a known alias)",
-        "evidence": "Ged, 29 Dec 2026. No record under this name is in the database yet; the block and date of the record that carries it are needed. Checked against Heremaia Te Wharawhara (Tahawai, Okakewai 1875): no link shown; 'Whara' may equally be a clipped Tangiwhare. See D038, update of 29 Dec (6).",
+        "proposed": "Peti Whara (strong whānau kōrero)",
+        "evidence": "Ged, 29 Dec 2026: 'Peti Whara' is strong whānau kōrero, carried by the whānau and not taken from a document. No court or registration record under this name has been found yet. Checked against Heremaia Te Wharawhara (Tahawai, Okakewai 1875): no link shown. See T004-RN4 and D038, update of 29 Dec (6).",
         "documents": "",
-        "status": "proposed — not applied; source needed",
+        "status": "whānau kōrero — recorded, not applied; no document yet",
+        "date": "2026-12-29"
+      },
+      {
+        "note_id": "T004-RN4",
+        "kind": "question for wānanga",
+        "field": "aliases",
+        "current": "Peti Whara (whānau kōrero, T004-RN3)",
+        "proposed": "QUESTION FOR THE WĀNANGA: where does 'Whara' come from? (a) A short form of Tangiwhare — her father is on record as Wiremu Tangiwhare (Pokaka) and his father as Tangiwhare or Tangawhare. (b) A name from another line, such as Te Wharawhara: Heremaia Te Wharawhara of Tahawai was an owner at Okakewai, Takahue, in 1875. (c) Something else the whānau hold. Who used the name for her, and where?",
+        "evidence": "Raised by Ged, 29 Dec 2026, after the Okakewai list was read. Neither reading is shown by a record. Pātaka Whenua owner searches for Whara and Wharawhara have not been run: the portal was holding an open PDF that blocks the search.",
+        "documents": "",
+        "status": "open — for wānanga",
         "date": "2026-12-29"
       }
     ]
