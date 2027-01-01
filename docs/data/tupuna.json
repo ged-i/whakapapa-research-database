@@ -3440,12 +3440,12 @@
         "tupuna_id": "T008",
         "location_type": "Tupuna",
         "location_ref": "T062",
-        "location_detail": "Hira Rihari Matiu",
+        "location_detail": "Hira Rihari Matiu (the elder)",
         "latitude": null,
         "longitude": null,
         "relationship": "Child",
-        "notes": "per Hira's birth certificate (whānau records)",
-        "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)"
+        "notes": "per Hira's birth certificate (whānau records); '23 Hira f.d. [no issue]' among the issue of Rihari and Maraea (6 KT 129, doc 1716262)",
+        "source": "Whānau records — 1913 birth certificate; Māori Land Court records (Pātaka Whenua) — 6 KT 129, 3 Mar 1970 (doc 1716262)"
       },
       {
         "link_id": "L728",
@@ -3686,12 +3686,24 @@
         "tupuna_id": "T009",
         "location_type": "Tupuna",
         "location_ref": "T062",
-        "location_detail": "Hira Rihari Matiu",
+        "location_detail": "Hira Rihari Matiu (the elder)",
         "latitude": null,
         "longitude": null,
         "relationship": "Child",
-        "notes": "inferred from the name and the equal 5.317-share pattern with Rirena; whānau birth certificate 1913 names Maraea as mother",
-        "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)"
+        "notes": "stated: 'Issue of Rihari = (1) Maraea … 23 Hira f.d. [no issue]' (6 KT 129); whānau birth certificate 1913 names Maraea as mother",
+        "source": "Māori Land Court records (Pātaka Whenua) — 6 KT 129, 3 Mar 1970 (doc 1716262)"
+      },
+      {
+        "link_id": "L730",
+        "tupuna_id": "T009",
+        "location_type": "Tupuna",
+        "location_ref": "T174",
+        "location_detail": "Hira Rihari Matiu (the younger)",
+        "latitude": null,
+        "longitude": null,
+        "relationship": "Child",
+        "notes": "stated: 'Rihari = (3) Maata H…(?): … 27 Hira f.a. Auckland' (6 KT 129) — a child of the third marriage",
+        "source": "Māori Land Court records (Pātaka Whenua) — 6 KT 129, 3 Mar 1970 (doc 1716262)"
       },
       {
         "link_id": "L266",
@@ -3702,8 +3714,8 @@
         "latitude": null,
         "longitude": null,
         "relationship": "Child",
-        "notes": "inferred from the name and the equal share pattern — not stated",
-        "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)"
+        "notes": "stated: 'Rihari = (3) Maata H…(?): 26 Rata Rihari Matiu f.a. Auckland' (6 KT 129) — a child of the third marriage",
+        "source": "Māori Land Court records (Pātaka Whenua) — 6 KT 129, 3 Mar 1970 (doc 1716262)"
       },
       {
         "link_id": "L460",
@@ -3714,7 +3726,7 @@
         "latitude": null,
         "longitude": null,
         "relationship": "Child",
-        "notes": "1970 succession to Matiu Wiripo alongside Rirena, Rata and Hira",
+        "notes": "stated: 'Rihari = (3) Maata H…(?): … 28 Hare m.a.' (6 KT 129) — a child of the third marriage; 1970 successor to Matiu Wiripo with Rirena, Rata and the younger Hira",
         "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)"
       }
     ],
@@ -13087,73 +13099,28 @@
   },
   {
     "tupuna_id": "T062",
-    "name": "Hira Rihari Matiu",
+    "name": "Hira Rihari Matiu (the elder)",
     "other_names": "",
     "born": "1913",
-    "died": "",
+    "died": "before 1970-03-03",
     "birthplace": "",
-    "mother": "",
-    "father": "",
-    "notes": "Owner (no. 6, \"Hira Rihari Matui\" — clerk's spelling) of 5.318 shares in Paihia 1D1E2, still on title in the 1990s. Whānau records: Hira's 1913 birth certificate names her mother as Maraea Rihari / Maria Matiu (see Maraea Piri Paraiho). Not among Maraea's children in the whakapapa read to the Court in 1936 (Rirena, Tame, Whina) — a discrepancy to resolve.",
-    "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)",
-    "identities": [
-      {
-        "identity_id": "N001",
-        "name": "Hira Rihari Matui",
-        "source_id": "S07",
-        "date": "c. 1979",
-        "document_url": "https://drive.google.com/file/d/1Tdq70cMlZD8AunjUVj-hnIxjsT_EovJr/view",
-        "document_id": "PW-1284640",
-        "note": "Owner on List of owners doc 1284640 — Paihia 1D1E2"
-      }
-    ],
+    "mother": "Maraea Piri Paraiho",
+    "father": "Rihari Matiu",
+    "notes": "Daughter of Maraea (Piri Paraiho) and Rihari Matiu, born 1913. Whānau records: her 1913 birth certificate names her mother as Maraea Rihari / Maria Matiu (see Maraea Piri Paraiho). She died without children: '23 Hira f.d. no issue' — Rirena Rihari Matiu's sworn evidence, Māori Land Court, Kaitaia, 3 March 1970 (6 KT 129, doc 1716262). She is missing from the whakapapa of Maraea's children read in Court on 25 Sep 1936 (Rirena, Tame, Whina; 15 HK 261, doc 1650181), so she had most likely died by then; the date and place are not known. SPLIT 1 Jan 2027: this card used to carry the Paihia 1D1E2 and Rotokakahi A3B1B1B shares as well. Those belong to her younger half-sister of the same name, daughter of Rihari's third wife Maata (T174), and have moved to that card. That is why the 1936 whakapapa and the Paihia owner list seemed to disagree (D002).",
+    "source": "Whānau records — 1913 birth certificate; Māori Land Court records (Pātaka Whenua) — 6 KT 129 (doc 1716262)",
+    "identities": [],
     "events": [],
-    "links": [
-      {
-        "link_id": "L287",
-        "tupuna_id": "T062",
-        "location_type": "Block",
-        "location_ref": "30723",
-        "location_detail": "Paihia 1D1E2",
-        "latitude": -35.3437,
-        "longitude": 173.2911,
-        "relationship": "Owner",
-        "notes": "",
-        "source": "Māori Land Court records (Pātaka Whenua) — doc 1284640",
-        "as_recorded": "Hira Rihari Matui",
-        "linz_title": "",
-        "shares": "5.318",
-        "source_id": "S07",
-        "document_id": "PW-1284640"
-      },
-      {
-        "link_id": "L477",
-        "tupuna_id": "T062",
-        "location_type": "Block",
-        "location_ref": "30211",
-        "location_detail": "Rotokakahi A 3 B 1 B 1 B",
-        "latitude": -35.3276,
-        "longitude": 173.273,
-        "relationship": "Owner",
-        "notes": "by succession",
-        "source": "Māori Land Court records (Pātaka Whenua) — doc 1279339",
-        "as_recorded": "Hira Rihari Matiu",
-        "linz_title": "",
-        "shares": "1.299",
-        "source_id": "S07",
-        "document_id": "PW-1279339"
-      }
-    ],
+    "links": [],
     "research_notes": [
       {
         "note_id": "T062-RN1",
         "kind": "identity caution",
         "field": "Two women named Hira Rihari Matiu",
         "current": "card: born 1913 (birth certificate naming Maraea) and owner of 5.318 in Paihia 1D1E2",
-        "proposed": "The 1970 evidence lists two: '23 Hira f.d. no issue', a child of Maraea — the 1913 birth — and '27 Hira f.a. Auckland', a child of the third marriage, who is the successor of 1970 and the Paihia 1D1E2 owner. Proposed, not applied: keep this card for the elder Hira (b. 1913, died without issue before 1970) and make a second card for the younger, moving the land to her.",
+        "proposed": "The 1970 evidence lists two: '23 Hira f.d. no issue', a child of Maraea — the 1913 birth — and '27 Hira f.a. Auckland', a child of the third marriage, who is the successor of 1970 and the Paihia 1D1E2 owner. Proposed, not applied: keep this card for the elder Hira (b. 1913, died without issue before 1970) and make a second card for the younger, moving the land to her. APPLIED 1 Jan 2027: T174 made for the younger Hira; the two block links, the recorded name and the ownership records moved there. Proposed still, not applied: died before 25 Sep 1936 (she is absent from the 1936 whakapapa) — the card carries the certain bound, before 3 Mar 1970.",
         "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027.",
-        "documents": "PW-1716262",
-        "status": "proposed — not applied",
+        "documents": "PW-1716262; PW-1650181",
+        "status": "applied 1 Jan 2027 at Ged’s direction — this card is the elder Hira; the younger is T174",
         "date": "2027-01-01"
       }
     ]
@@ -13167,7 +13134,7 @@
     "birthplace": "",
     "mother": "",
     "father": "",
-    "notes": "Owner (no. 23, \"Rata Rihari Matui\") of 5.317 shares in Paihia 1D1E2; deceased by 14 Sep 1994 when a vesting order (2 KH(1) 132) passed the shares to Sharon Amanda Hutchinson(?), Edwin Walter, Arthur John, Barbara Kathleen, Norman James and Andrea Rosilyn (0.886 each — surnames not repeated on the schedule). Equal shares with Hira and Rirena Rihari Matiu suggest a third child of Rihari Matiu and Maraea; not in the 1936 whakapapa.",
+    "notes": "Owner (no. 23, \"Rata Rihari Matui\") of 5.317 shares in Paihia 1D1E2; deceased by 14 Sep 1994 when a vesting order (2 KH(1) 132) passed the shares to Sharon Amanda Hutchinson(?), Edwin Walter, Arthur John, Barbara Kathleen, Norman James and Andrea Rosilyn (0.886 each — surnames not repeated on the schedule). Equal shares with Hira and Rirena Rihari Matiu suggest a third child of Rihari Matiu and Maraea; not in the 1936 whakapapa. CORRECTION (1 Jan 2027): Rata is a child of Rihari's third marriage, to Maata H…(?) — '26 Rata Rihari Matiu f.a. Auckland' (6 KT 129, doc 1716262). She is Rirena's half-sister through their father, not a child of Maraea, which is why she is not in the 1936 whakapapa.",
     "source": "Māori Land Court records (Pātaka Whenua) — Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)",
     "identities": [
       {
@@ -18331,7 +18298,7 @@
     "birthplace": "",
     "mother": "",
     "father": "",
-    "notes": "Son of Rihari Matiu (m.): one of the four Rihari Matiu successors (with Rirena, Rata and Hira) to their grandfather Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 (list no. 21, 1.2xx shares). Not in the 1936 whakapapa.",
+    "notes": "Son of Rihari Matiu (m.): one of the four Rihari Matiu successors (with Rirena, Rata and Hira) to their grandfather Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 (list no. 21, 1.2xx shares). Not in the 1936 whakapapa. CONFIRMED (1 Jan 2027): a child of Rihari's third marriage, to Maata H…(?) — '28 Hare m.a.' (6 KT 129, doc 1716262); Rirena's half-brother. The 'Hira' among the four successors is the younger Hira (T174).",
     "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)",
     "identities": [],
     "events": [],
@@ -21641,5 +21608,78 @@
     "identities": [],
     "events": [],
     "links": []
+  },
+  {
+    "tupuna_id": "T174",
+    "name": "Hira Rihari Matiu (the younger)",
+    "other_names": "Hira Rihari Matui",
+    "born": "",
+    "died": "",
+    "birthplace": "",
+    "mother": "Maata H…(?), third wife of Rihari Matiu",
+    "father": "Rihari Matiu",
+    "notes": "Daughter of Rihari Matiu and his third wife Maata H…(?): '27 Hira [Rihari Matiu] f.a. Auckland' — Rirena Rihari Matiu's sworn evidence, Māori Land Court, Kaitaia, 3 March 1970 (6 KT 129, doc 1716262). Half-sister of Rirena through their father. She is the Hira who succeeded to Matiu Wiripo on 3 March 1970 with Rirena, Rata and Hare: 1.299 in Rotokakahi A3B1B1B (still in her name on Pātaka Whenua, 1 Jan 2027) and 5.318 in Paihia 1D1E, now Paihia 1D1E2, where the clerk wrote 'Hira Rihari Matui' (still on title in the 1990s). Living in Auckland in 1970. Her birth date is not known; she is not in the whakapapa read in Court in 1936 because that covered only the children of Maraea. SPLIT 1 Jan 2027: this card was made from T062, which had combined her with her elder half-sister of the same name (born 1913, daughter of Maraea, died without children). The land, the recorded name and the ownership records moved here; the 1913 birth stayed with T062.",
+    "source": "Māori Land Court records (Pātaka Whenua) — 6 KT 129 (doc 1716262); Paihia 1D1E2 owner list and schedule of ownership orders (doc 1284640)",
+    "identities": [
+      {
+        "identity_id": "N001",
+        "name": "Hira Rihari Matui",
+        "source_id": "S07",
+        "date": "c. 1979",
+        "document_url": "https://drive.google.com/file/d/1Tdq70cMlZD8AunjUVj-hnIxjsT_EovJr/view",
+        "document_id": "PW-1284640",
+        "note": "Owner on List of owners doc 1284640 — Paihia 1D1E2"
+      }
+    ],
+    "events": [],
+    "links": [
+      {
+        "link_id": "L287",
+        "tupuna_id": "T174",
+        "location_type": "Block",
+        "location_ref": "30723",
+        "location_detail": "Paihia 1D1E2",
+        "latitude": -35.3437,
+        "longitude": 173.2911,
+        "relationship": "Owner",
+        "notes": "",
+        "source": "Māori Land Court records (Pātaka Whenua) — doc 1284640",
+        "as_recorded": "Hira Rihari Matui",
+        "linz_title": "",
+        "shares": "5.318",
+        "source_id": "S07",
+        "document_id": "PW-1284640"
+      },
+      {
+        "link_id": "L477",
+        "tupuna_id": "T174",
+        "location_type": "Block",
+        "location_ref": "30211",
+        "location_detail": "Rotokakahi A 3 B 1 B 1 B",
+        "latitude": -35.3276,
+        "longitude": 173.273,
+        "relationship": "Owner",
+        "notes": "by succession",
+        "source": "Māori Land Court records (Pātaka Whenua) — doc 1279339",
+        "as_recorded": "Hira Rihari Matiu",
+        "linz_title": "",
+        "shares": "1.299",
+        "source_id": "S07",
+        "document_id": "PW-1279339"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T174-RN1",
+        "kind": "identity",
+        "field": "How she is told apart from the elder Hira (T062)",
+        "current": "new card, split from T062",
+        "proposed": "Two daughters of Rihari Matiu were named Hira. The elder, by Maraea, was born in 1913 and died without children ('23 Hira f.d. no issue'). The younger, by Maata, was a living adult in Auckland in 1970 ('27 Hira f.a. Auckland') and took shares that day. A woman who died childless cannot be the 1970 successor or the owner still on title in the 1990s, so every land record belongs to the younger. She shares with Rirena only in land from their father's side (Matiu Wiripo), not in land from Maraea's side (Peri Paraihe). Not yet found: her birth, marriage or death.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence, Māori Land Court, Kaitaia, 3 March 1970 (6 KT 129, doc 1716262). Orders of the same day: Rotokakahi A3B1B1B '1/7 25, 26, 27 & 28 eq.' and Paihia 1D1E '1/7 25, 26, 27' (6 KT 131, doc 1716264). Paihia 1D1E2 owner list (doc 1284640). Pātaka Whenua ownership list for Rotokakahi A 3 B 1 B 1 B, 1 Jan 2027.",
+        "documents": "PW-1716262; PW-1716264; PW-1284640; PW-1279339",
+        "status": "verified on the minute — split applied 1 Jan 2027",
+        "date": "2027-01-01"
+      }
+    ]
   }
 ]

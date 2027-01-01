@@ -213,7 +213,7 @@
     "sex": "f.",
     "age": "",
     "shares": "1.299",
-    "tupuna_id": "T062",
+    "tupuna_id": "T174",
     "confidence": "stated",
     "note": "no. 20"
    },
@@ -2674,7 +2674,7 @@
     "sex": "f.",
     "age": "",
     "shares": "5.318",
-    "tupuna_id": "T062",
+    "tupuna_id": "T174",
     "confidence": "stated",
     "note": "no. 6; not struck — still on title"
    },
@@ -122510,7 +122510,8 @@
     "name": "Hira Rihari Matiu",
     "role": "successor 1970",
     "sex": "f",
-    "shares": "5.318"
+    "shares": "5.318",
+    "tupuna_id": "T174"
    },
    {
     "name": "Arapeta Piriparaihe",
@@ -140274,7 +140275,7 @@
    {
     "name": "Hira Rihari Matiu",
     "role": "owner (list of 31)",
-    "tupuna_id": "T062",
+    "tupuna_id": "T174",
     "confidence": "confirmed"
    },
    {
@@ -166411,9 +166412,9 @@
     "sex": "",
     "age": "",
     "shares": "",
-    "tupuna_id": "",
+    "tupuna_id": "T174",
     "confidence": "stated",
-    "note": "no. 27, f.a., Auckland — child of the third marriage; see the note on T062"
+    "note": "no. 27, f.a., Auckland — child of the third marriage"
    },
    {
     "name": "Hare Rihari Matiu",
