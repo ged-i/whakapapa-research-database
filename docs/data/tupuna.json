@@ -707,6 +707,22 @@
         "document_url": "https://drive.google.com/file/d/1buvblrnlqjAZcmkqSEt0DdirWn9weQpX/view",
         "document_id": "PW-1493066",
         "note": "The schedule records 'all owners, list nos 1–99, 99.000 — Conf. Sale 26.5.47'; the individual owners are not named on the sale entry"
+      },
+      {
+        "event_id": "T901-6KT127",
+        "type": "Land Court",
+        "date": "1970-03-03",
+        "place_type": "Place",
+        "place_ref": "Kaitaia",
+        "place_detail": "Māori Land Court, Kaitaia",
+        "latitude": null,
+        "longitude": null,
+        "description": "Sworn at Kaitaia as applicant in the succession to her grandfather Matiu Wiripo: named his seven children and their issue; each line took a seventh. Also applied to succeed her sister Whina (adjourned).",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1716260",
+        "note": "6 KT 127–132"
       }
     ],
     "research_notes": [
@@ -742,6 +758,17 @@
         "documents": "",
         "status": "index match — name and age agree with the card; printout not yet seen",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T901-RN4",
+        "kind": "land / court record",
+        "field": "Her evidence at Kaitaia, 3 March 1970",
+        "current": "the 1970 order was known only from the schedules",
+        "proposed": "Rirena applied for and gave the whakapapa on which Matiu Wiripo's lands were divided: seven children, each line a seventh. She was sworn as his granddaughter who 'looked after him & was present when he died', and said she wished to keep the land. She took a quarter of Rihari's seventh in Rotokakahi A3B1B1B, a third of it in Paihia 1D1E, and Owhata B, Paihia 1D1L and 1D1M(?) alone. The same day she applied to succeed her sister Whina; that was adjourned to find whether the land came from their mother (Rirena alone) or their father (Rirena, Rata, Hira and Hare). It went to Rirena alone on 9 Nov 1970 (6 KT 315).",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. 6 KT 132 (doc 1716265).",
+        "documents": "PW-1716260; PW-1716261; PW-1716262; PW-1716263; PW-1716264; PW-1716265",
+        "status": "verified on the minute",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -3741,6 +3768,17 @@
         "documents": "",
         "status": "registration number found; the 1917 and 1928 entries are leads",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T009-RN3",
+        "kind": "relationship",
+        "field": "Three marriages and their children, as given in Court in 1970",
+        "current": "card: 'remarried several times'; marriages indexed to Rihi Ratana (1925/10645) and possibly Martha Henry (1928/9179)",
+        "proposed": "(1) Maraea: Manuera — the same person as Tame — (deceased, no issue), Whina (deceased, no issue), Hira (deceased, no issue) and Rirena. (2) Lizzie Ratana: no issue. (3) Maata H…(?): Rata, Hira and Hare, all living in Auckland in 1970. This agrees with the two indexed marriages and answers D002: the Hira and Rata who hold beside Rirena in Paihia 1D1E2 are her half-sisters by the third marriage.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027.",
+        "documents": "PW-1716262",
+        "status": "verified on the minute",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -3899,7 +3937,7 @@
         "location_detail": "Wiremu Matiu",
         "latitude": null,
         "longitude": null,
-        "relationship": "Child",
+        "relationship": "Grandchild",
         "notes": "inferred — equal line-share with Reta Waipouri in the 1970 succession",
         "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)"
       },
@@ -3911,7 +3949,7 @@
         "location_detail": "Reta Waipouri",
         "latitude": null,
         "longitude": null,
-        "relationship": "Child",
+        "relationship": "Grandchild",
         "notes": "inferred — as for Wiremu Matiu",
         "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)"
       },
@@ -4054,6 +4092,22 @@
         "document_url": "https://drive.google.com/file/d/1XVSEXmu9IAiqin57HCFoF2meZ00kZTv8/view",
         "document_id": "PW-1279339",
         "note": ""
+      },
+      {
+        "event_id": "T010-6KT127",
+        "type": "Land Court",
+        "date": "1970-03-03",
+        "place_type": "Place",
+        "place_ref": "Kaitaia",
+        "place_detail": "Māori Land Court, Kaitaia",
+        "latitude": null,
+        "longitude": null,
+        "description": "Succession orders on his lands — Rotokakahi A3B1B1B, Paihia 1D1E and others — a seventh to each of his seven children's lines.",
+        "source_id": "S07",
+        "confidence": "stated",
+        "document_url": "",
+        "document_id": "PW-1716264",
+        "note": "6 KT 127–131"
       }
     ],
     "research_notes": [
@@ -4089,6 +4143,28 @@
         "documents": "",
         "status": "index match — name and age agree with the card; printout not yet seen",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T010-RN4",
+        "kind": "relationship",
+        "field": "Children — seven, on Rirena’s oath",
+        "current": "card links: Rihari, Atama, and (until today) Wiremu Matiu and Reta Waipouri as children",
+        "proposed": "1 Rawiri (deceased; issue Wiremu Matiu and Reta Waipouri). 2 Te Okena (= Atama Matiu). 3 Ruiha = Piri Paraihe. 4 Rihari = (1) Maraea, (2) Lizzie Ratana, (3) Maata H…(?). 5 Katarina = Manuera Maihi. 6 Amiria = Wikitaringi Taitimu. 7 Maata = Ratana Hapakuku. 'Persons entitled Nos. 1 to 7 with substitution of issue': a seventh to each line. Lands in the orders: Rotokakahi A3B1B1B, Paihia 1D1E, 1D1K, 1D1L, 1D1M(?), Owhata B, Wairoa A2 and C2 — all at Pawarenga and Whangape; none at Karikari or Ahipara. Proposed, not applied: cards for Rawiri, Katarina, Amiria and Maata. Also on Pātaka Whenua: 'Pereene Wiremu Matiu Wiripo', 0.115 in Te Puna Topu o Hokianga — the same share as Rihari Matiu Wiripo's; not placed.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. Pātaka Whenua ownership search, 1 Jan 2027.",
+        "documents": "PW-1716260; PW-1716261; PW-1716262; PW-1716263; PW-1716264",
+        "status": "verified on the minute; new cards proposed, not applied",
+        "date": "2027-01-01"
+      },
+      {
+        "note_id": "T010-RN5",
+        "kind": "conflict to resolve",
+        "field": "Wife’s name and year of death, as given in 1970",
+        "current": "card: wife Mini Matiu (d. 4 Nov 1927); died 17 Jul 1931 aged 75 (reg. 1931/11279)",
+        "proposed": "Rirena's evidence reads 'Married only once to … Ripeka(?)' and 'Died 1927 aged 70'. The death registrations give the wife as Mini ('Mino') and his death as 1931. Rirena was speaking about forty years on and may have run her grandparents' deaths together (Mini died in 1927). Whether Mini was also called Ripeka is a question for the whānau; a granddaughter was named Ripeka (Ripeka Brass).",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. The word read as 'Ripeka' is clear at close view but was read from a screen image.",
+        "documents": "PW-1716260; PW-1716261",
+        "status": "open — for wānanga",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -4244,6 +4320,17 @@
         "documents": "",
         "status": "index match — name and age agree with the card; printout not yet seen",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T011-RN2",
+        "kind": "conflict to resolve",
+        "field": "Named Ripeka(?) in 1970; her daughter-in-law Hannah placed",
+        "current": "card: Mini Matiu; informant on her 1927 death registration 'Hannah Matiu, daughter-in-law'",
+        "proposed": "Rirena's 1970 evidence names Matiu Wiripo's only wife as Ripeka(?) — see T010. The informant Hannah Matiu is now placed: she was the wife of Rawiri Matiu Wiripo, the eldest child (births of Eva 1922, Wiremu 1925, Lizzie 1925 and John 1926 are registered to mother Hannah and father Rawiri). A Rawiri Matiu died in 1953 aged 81 (reg. 1953/35444); not confirmed as this son.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. BDM historical births and deaths indexes, searched 1 Jan 2027.",
+        "documents": "PW-1716261",
+        "status": "open — for wānanga; the index matches are leads",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -7634,6 +7721,17 @@
         "documents": "",
         "status": "lead — to test",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T023-RN5",
+        "kind": "death / children",
+        "field": "Children, as given in Court in 1970",
+        "current": "card: mother of Hone, Okena, Pirini and Arapeta Peri Paraihe (1936); 'the name suggests a daughter of Matiu Wiripo'",
+        "proposed": "Confirmed: 'Ruiha Matiu Wiripo', child no. 3 of Matiu Wiripo, '= Piri Paraihe'. Seven children listed: Arapeta (living, Kamo), Te Okena (deceased, five children, unknown), Hone (deceased, issue), Tukawai(?) (f., deceased, no issue), Moengaroa(?) (f., deceased, no issue), Heneri (deceased, no issue) and Pirini (deceased, no issue). The two daughters and Heneri are not on the 1936 order. Moengaroa(?) carries the name of Peri Paraihe's mother.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027.",
+        "documents": "PW-1716261",
+        "status": "verified on the minute; the two daughters’ names are uncertain readings",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -8229,6 +8327,19 @@
         "source_id": "S07",
         "document_id": "PW-1487280"
       }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T025-RN1",
+        "kind": "death / successors",
+        "field": "Died without issue — his 9.091 shares are still in his name",
+        "current": "card: no death; Hannah's land list had this as remote, 'only if Tame died without issue'",
+        "proposed": "'21 Manuera Rihari Matiu m.d. No issue … 24 Tame … same person as Manuera' — Rirena on oath, 3 March 1970. So he died before that date and left no children. Pātaka Whenua still shows 'Tame Rihari Matiu 9.091' in Rotokakahi A 3 B 1 B 1 B (1 Jan 2027). His share has the same origin as Whina's (Peri Paraihe 1936, through their mother Maraea), and Whina's went to Rirena alone. On that footing Tame's would fall to Rirena's line: an eighth to Makura's children, a third of that to Hannah — about 0.379 of a share. If the Court treated it as coming from the father, Rata, Hira and Hare would share and Hannah's part would be about 0.095. The Court decides; this is not legal advice. Proposed, not applied: died before 3 Mar 1970.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. Pātaka Whenua ownership list, 1 Jan 2027. Order of 9 Nov 1970 for Whina (6 KT 315) as recorded on doc 1279339.",
+        "documents": "PW-1716262; PW-1716265; PW-1279339",
+        "status": "verified on the minute — Hannah’s land list moved from remote to possible succession; the death date is proposed, not applied",
+        "date": "2027-01-01"
+      }
     ]
   },
   {
@@ -8502,6 +8613,17 @@
         "documents": "",
         "status": "lead — to test",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T026-RN2",
+        "kind": "date check",
+        "field": "Death, and how her share came to Rirena",
+        "current": "card: born c. 1918 (aged 18 on 25 Sep 1936); died before 9 Nov 1970",
+        "proposed": "'Died 12 August 1943 at Pawarenga … She was 18 years of age. No issue. No will.' The date is new; the age does not fit the 1936 order, which already has her at 18 — she would have been about 25. Proposed, not applied: died 12 Aug 1943.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. 6 KT 132 (doc 1716265).",
+        "documents": "PW-1716264; PW-1716265",
+        "status": "proposed — not applied; the age conflict is noted",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -11587,6 +11709,17 @@
         "documents": "",
         "status": "open — not applied",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T047-RN2",
+        "kind": "death / children",
+        "field": "Children, as given in Court in 1970",
+        "current": "card: seven Atama children inferred from equal shares",
+        "proposed": "He is 'Te Okena Matiu Wiripo', no. 2 of Matiu Wiripo's seven children. Issue as listed: Topia (Auckland), Takuira (Kaitaia), Patariki ('same person as Patariki Atama'), Minnie Maunsell (deceased; her children Peter, Douglas, Lena, Wati and Katarina Maunsell, Auckland), Manuera (Auckland), Iwa, Toma (deceased, ten children) and Mane (Auckland) — eight, not seven. His seventh of Rotokakahi A3B1B1B went to the six living children; his seventh of Paihia 1D1E to Peter and Douglas Maunsell.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027.",
+        "documents": "PW-1716261; PW-1716263; PW-1716264",
+        "status": "verified on the minute — a card for Minnie Maunsell is proposed, not applied",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -12315,6 +12448,17 @@
         "documents": "",
         "status": "probable — to confirm on the printout; not applied",
         "date": "2026-12-29"
+      },
+      {
+        "note_id": "T053-RN2",
+        "kind": "identity",
+        "field": "Patariki Te Okena = Patariki Atama; not the Patrick John Matiu of Karikari",
+        "current": "card: 'Pataraki Te Okena or Pataraki Atama' on the Rotokakahi schedule; Richard Adams aka Pateriki Atama, b. 19 June 1916, d. 1982",
+        "proposed": "The Court's own margin note: 'Same person as Patariki Atama', against '12 Patariki [Te Okena Matiu] m.a.', Kaitaia, 3 March 1970. Son of Te Okena Matiu Wiripo (T047) and Pati Wharewaka. He still holds 0.866 in Rotokakahi A3B1B1B as 'Patariki Te Okena'. The 'Patrick John Matiu or Mathews' of Karikari 2 Residue (2.963) is another man: a successor in 1974 to Pipi Karaka Motu with Wisteria Mary Erikson and Martin Mathews (a third each), whose other interests are all with the Karikari–Ahipara Matiu family — Ahipara A11 16.249, Te Kohanga Lots 1 & 3–27 1.443 and 0.288, Kapehu I 4.962, Okakewai D2 1.666, Waitaha C 0.011. A death is indexed for a Patrick John Mathews born 28 Nov 1926 (reg. 1991/51607); not confirmed as him.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. Karikari 2 Residue schedule, doc 1406922 p 8. Pātaka Whenua ownership search for 'Patrick John Matiu', 1 Jan 2027. BDM historical deaths index, searched 1 Jan 2027.",
+        "documents": "PW-1716261; PW-1406922; PW-1265157",
+        "status": "verified on the minute; the Karikari man identified from the schedule and his holdings — the 1974 minute was not found",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -12998,6 +13142,19 @@
         "shares": "1.299",
         "source_id": "S07",
         "document_id": "PW-1279339"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T062-RN1",
+        "kind": "identity caution",
+        "field": "Two women named Hira Rihari Matiu",
+        "current": "card: born 1913 (birth certificate naming Maraea) and owner of 5.318 in Paihia 1D1E2",
+        "proposed": "The 1970 evidence lists two: '23 Hira f.d. no issue', a child of Maraea — the 1913 birth — and '27 Hira f.a. Auckland', a child of the third marriage, who is the successor of 1970 and the Paihia 1D1E2 owner. Proposed, not applied: keep this card for the elder Hira (b. 1913, died without issue before 1970) and make a second card for the younger, moving the land to her.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027.",
+        "documents": "PW-1716262",
+        "status": "proposed — not applied",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -18207,7 +18364,7 @@
     "birthplace": "",
     "mother": "",
     "father": "",
-    "notes": "Successor (m.a., ratio .072 ≈ 1/14, 2.577 shares) to Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 — of the generation of Matiu Wiripo's children or a grandchild taking a full line; probably a son (inferred). Also \"Wiremu Matui\" 7.976 on the Paihia 1D1E2 list.",
+    "notes": "Successor (m.a., ratio .072 ≈ 1/14, 2.597 shares) to Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 — of the generation of Matiu Wiripo's children or a grandchild taking a full line; probably a son (inferred). Also \"Wiremu Matui\" 7.976 on the Paihia 1D1E2 list. CORRECTION (1 Jan 2027): he is a GRANDSON of Matiu Wiripo — 'Issue of Rawiri: 8 Wiremu Matiu m.a. Mangere' (6 KT 128, doc 1716261). The 'probably a son' above was an inference from the share and was wrong; the link from Matiu Wiripo now reads grandchild. See the research note.",
     "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)",
     "identities": [],
     "events": [],
@@ -18225,9 +18382,22 @@
         "source": "Māori Land Court records (Pātaka Whenua) — doc 1279339",
         "as_recorded": "Wiremu Matiu",
         "linz_title": "",
-        "shares": ".072 = 2.577",
+        "shares": ".072 = 2.597",
         "source_id": "S07",
         "document_id": "PW-1279339"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T141-RN1",
+        "kind": "relationship / birth",
+        "field": "Parents, birth and identity",
+        "current": "card: 'probably a son' of Matiu Wiripo (inferred from the share); no parents or dates",
+        "proposed": "Son of Rawiri Matiu Wiripo and Hannah; grandson of Matiu Wiripo; first cousin of Rirena. Birth reg. 1925/33653 (Matiu, Wiremu — mother Hannah, father Rawiri), so born by 1925. Living at Mangere on 3 March 1970. Still holds 2.597 in Rotokakahi A3B1B1B and 7.976 in Paihia 1D1E2 in his own name; 'Wiremu Rawiri Matiu', 3.5 in Paihia 1G2D1B (13 KT 189–190), is probably him. He is NOT the Wiremu Matiu of Karikari 2 Residue (3.176): that man was a son of Matiu Paewoi (d. 26 Jul 1910) and Kiritiana and was on the Karikari title from 1922, before this Wiremu was born. A third Wiremu Matiu, son of Reihana, holds in Te Kohanga and Waitaha C (12 AT 48). Proposed, not applied: a card for Rawiri Matiu Wiripo with Wiremu and Reta as his children; father and mother on this card. Deaths indexed for a Wiremu Matthews (b. 31 Aug 1920, reg. 1997/50252) and a Wiremu Matiu (b. 4 Dec 1930, reg. 2007/28626) are not matched to him.",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. BDM historical births and deaths indexes, searched 1 Jan 2027 (index only; no printout ordered). Pātaka Whenua ownership searches, 1 Jan 2027. Karikari 2 schedules, docs 1407032 and 1407079.",
+        "documents": "PW-1716261; PW-1716264; PW-1407032; PW-1681990",
+        "status": "verified on the minute — the link from Matiu Wiripo was changed from child to grandchild; the rest is proposed, not applied",
+        "date": "2027-01-01"
       }
     ]
   },
@@ -18240,7 +18410,7 @@
     "birthplace": "",
     "mother": "",
     "father": "",
-    "notes": "Successor (f.a., ratio .071, 2.577 shares) to Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 — same share as Wiremu Matiu; a daughter or grandchild of Matiu Wiripo (inferred). \"Reta Waipouri\" 7.976 on the Paihia 1D1E2 list.",
+    "notes": "Successor (f.a., ratio .071, 2.597 shares) to Matiu Wiripo in Rotokakahi A3B1B1B, 3 Mar 1970 — same share as Wiremu Matiu; a daughter or grandchild of Matiu Wiripo (inferred). \"Reta Waipouri\" 7.976 on the Paihia 1D1E2 list. CORRECTION (1 Jan 2027): she is a GRANDDAUGHTER of Matiu Wiripo — 'Issue of Rawiri: … 9 Reta Waipouri f.a. Awanui' (6 KT 128, doc 1716261); the link from Matiu Wiripo now reads grandchild. See the research note.",
     "source": "Māori Land Court records (Pātaka Whenua) — Rotokakahi A3B1B1B list of owners 1940 and schedule of ownership orders 1969–1990s (doc 1279339)",
     "identities": [],
     "events": [],
@@ -18258,9 +18428,22 @@
         "source": "Māori Land Court records (Pātaka Whenua) — doc 1279339",
         "as_recorded": "Reta Waipouri",
         "linz_title": "",
-        "shares": ".071 = 2.577",
+        "shares": ".071 = 2.597",
         "source_id": "S07",
         "document_id": "PW-1279339"
+      }
+    ],
+    "research_notes": [
+      {
+        "note_id": "T142-RN1",
+        "kind": "relationship / birth",
+        "field": "Parents and successors",
+        "current": "card: 'a daughter or grandchild of Matiu Wiripo (inferred)'",
+        "proposed": "Daughter of Rawiri Matiu Wiripo and Hannah; sister of Wiremu Matiu (T141); of Awanui in 1970. Rawiri and Hannah's registered children are Eva (1922/31630), Wiremu (1925/33653), Lizzie (1925/33654) and John (1926/30901); Reta may be the Lizzie of 1925 (Riheta = Lizzie) — an inference. Her 2.597 in Rotokakahi A3B1B1B has since passed to Harriet Coburn, Linda Harris, Margaret Singh and Kathleen Waipouri (0.6492–0.6493 each).",
+        "evidence": "Rirena Rihari Matiu's sworn evidence and the Court's orders, Kaitaia, 3 March 1970 (6 KT 127–131, docs 1716260–1716264), read in Pātaka Whenua on 1 Jan 2027. BDM historical births index, searched 1 Jan 2027. Pātaka Whenua ownership list for Rotokakahi A 3 B 1 B 1 B, 1 Jan 2027.",
+        "documents": "PW-1716261; PW-1716264",
+        "status": "verified on the minute — the link from Matiu Wiripo was changed from child to grandchild; the birth match is a lead",
+        "date": "2027-01-01"
       }
     ]
   },

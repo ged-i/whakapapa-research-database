@@ -114,14 +114,14 @@
       "line": "rirena",
       "status": "held",
       "holder": "Hannah Margaret Adams 1.948 (Christine Anne 1.948, Jason 1.949)",
-      "path": "Matiu Wiripo → (3 Mar 1970) Rihari Matiu line incl. Rirena; Rirena’s holdings → (20 Oct 1981, 12 AT 360) eight children incl. Makura 1.299 each, plus Makura’s 4.546 vested by Rirena in 1969 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama. Pātaka Whenua shows Hannah 1.948 today, so Makura’s interest did come to his three children (the earlier note that it went to Michael Arama is superseded). Block is in the Rotokakahi A3B1B1B Ahu Whenua Trust.",
+      "path": "Matiu Wiripo → (3 Mar 1970, 6 KT 127–131) Rihari Matiu line incl. Rirena; Rirena’s holdings → (20 Oct 1981, 12 AT 360) eight children incl. Makura 1.299 each, plus Makura’s 4.546 vested by Rirena in 1969 → (20 Apr 1993, 8 RGTO 120) Christine Anne Arama, Hannah Margaret Adams and Jason Arama. Pātaka Whenua shows Hannah 1.948 today, so Makura’s interest did come to his three children (the earlier note that it went to Michael Arama is superseded). Block is in the Rotokakahi A3B1B1B Ahu Whenua Trust.",
       "docs": "1279339; 1279342; 1355796",
       "hannah_share": "1.948",
       "block_ids": [
         30211
       ],
       "source": "Pātaka Whenua ownership search, 17 Dec 2026",
-      "opportunity": "Hannah is a current owner (1.948). Also on this title: Tame Rihari Matiu 9.091, Rirena’s brother, still in his name — see the remote entry.",
+      "opportunity": "Hannah is a current owner (1.948). Also on this title: Tame Rihari Matiu 9.091, Rirena’s brother, still in his name — see the possible-succession entry below; he died without children (6 KT 129).",
       "area": [
         {
           "block_id": 30211,
@@ -691,16 +691,27 @@
     {
       "block": "Rotokakahi A3B1B1B — Tame Rihari Matiu",
       "line": "rirena",
-      "status": "remote",
+      "status": "inline",
       "block_ids": [
         30211
       ],
-      "holder": "Tame Rihari Matiu 9.091 — still in his name",
-      "hannah_share": "only if Tame died without issue",
-      "path": "Tame (also recorded as Manuera Rihari Matiu) is Rirena’s brother. If he left no children, his siblings’ lines (including Rirena’s, and so Makura’s children) would succeed.",
-      "opportunity": "Remote — establish whether Tame had children.",
-      "docs": "",
-      "source": "Pātaka Whenua ownership search, 17 Dec 2026"
+      "holder": "Tame Rihari Matiu 9.091 — still in his name; he died before March 1970 without children",
+      "hannah_share": "≈0.379 (indicative)",
+      "path": "Tame (also recorded as Manuera Rihari Matiu) is Rirena’s full brother. Rirena swore on 3 Mar 1970 that he had died without issue (6 KT 129). His 9.091 has the same origin as their sister Whina’s 9.091 (Peri Paraihe 1936, through their mother Maraea), and Whina’s went to Rirena alone on 9 Nov 1970 (6 KT 315). On that footing: Rirena → her eight children → Makura’s three. If the Court treated it as land from the father, Rata, Hira and Hare would share and Hannah’s part would be about 0.095.",
+      "opportunity": "No longer conditional: the Court record has him dying without children. No one has succeeded to the 9.091 shares. Rirena’s successors — Makura’s children among them — could apply. The Court decides the derivation and the shares.",
+      "docs": "1716262; 1716265; 1279339",
+      "source": "Pātaka Whenua ownership list, 1 Jan 2027; 6 KT 129 and 132",
+      "area": [
+        {
+          "block_id": 30211,
+          "area_ha": 22.59,
+          "total_shares": 63.636,
+          "shares": 0.37879,
+          "m2": 1344.7,
+          "basis": "Tame 9.091 × 1/8 (Makura) × 1/3 (Hannah), if it follows Whina’s share, which went to Rirena alone in 1970"
+        }
+      ],
+      "area_m2_total": 1344.7
     },
     {
       "block": "Okura No. 2",

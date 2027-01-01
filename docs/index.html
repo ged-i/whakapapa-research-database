@@ -1446,12 +1446,17 @@ window.exportDirectLand=function(){ const rows=directCfg.land.map(x=>[x.block,li
 // ---- hapū and iwi, carried down the line of descent ----
 function hapuCanon(n){ return hapuKey(String(n||'').split('/')[0].trim().replace(/^te\s+(?=\S)/i,'')); }
 function nmShort(t){ return t?(t.name||'').replace(/\s*\(.*$/,''):''; }
-function ancestorsOf(id){ const G=kinGraph(); const M=new Map(); const walk=(i,gen,path)=>{ (G.parents.get(i)||[]).forEach(p=>{ const e=M.get(p); if(!e||gen<e.gen){ const np=[...path,p]; M.set(p,{gen,path:np}); walk(p,gen+1,np); } }); }; if(G.byId.has(id)) walk(id,1,[id]); return {G,M}; }
+function ancestorsOf(id){ const G=kinGraph(); const M=new Map(); const gps=new Map(); const addGp=(gc,gp)=>{ if(!gps.has(gc)) gps.set(gc,new Set()); gps.get(gc).add(gp); };
+  tupuna.forEach(t=>t.links.forEach(l=>{ if(l.location_type!=='Tupuna'||!G.byId.has(l.location_ref)) return; if(l.relationship==='Grandchild') addGp(l.location_ref,t.tupuna_id); else if(l.relationship==='Grandparent') addGp(t.tupuna_id,l.location_ref); }));
+  const better=(e,gen)=>!e||gen<e.gen||(gen===e.gen&&e.path.includes('?'));
+  const walk=(i,gen,path)=>{ (G.parents.get(i)||[]).forEach(p=>{ if(better(M.get(p),gen)){ const np=[...path,p]; M.set(p,{gen,path:np}); walk(p,gen+1,np); } });
+    (gps.get(i)||[]).forEach(gp=>{ const e=M.get(gp); if(!e||gen+1<e.gen){ const np=[...path,'?',gp]; M.set(gp,{gen:gen+1,path:np}); walk(gp,gen+2,np); } }); };
+  if(G.byId.has(id)) walk(id,1,[id]); return {G,M}; }
 function hapuRecord(t){ const {G,M}=ancestorsOf(t.tupuna_id); const rows=new Map();
   const add=(p,gen,path)=>(p.links||[]).forEach(l=>{ if(l.location_type!=='Hapū'&&l.location_type!=='Iwi') return; const k=l.location_type+'|'+hapuCanon(l.location_ref); let r=rows.get(k); if(!r){ r={type:l.location_type,label:String(l.location_ref).split('/')[0].trim(),near:gen,origins:[]}; rows.set(k,r); } const w=l.as_recorded&&l.as_recorded!==l.location_ref?l.as_recorded:(String(l.location_ref)!==r.label?String(l.location_ref):''); r.origins.push({t:p,gen,path,l,written:w}); });
   add(t,0,[t.tupuna_id]); [...M.entries()].sort((a,b)=>a[1].gen-b[1].gen||a[0].localeCompare(b[0])).forEach(([id,e])=>add(G.byId.get(id),e.gen,e.path));
   return {G,rows:[...rows.values()].sort((a,b)=>(a.type===b.type?0:(a.type==='Hapū'?-1:1))||a.near-b.near||a.label.localeCompare(b.label))}; }
-function hapuLine(G,o){ return o.path.slice().reverse().map(id=>nmShort(G.byId.get(id))); }
+function hapuLine(G,o){ return o.path.slice().reverse().map(id=>id==='?'?'(a child, no card yet)':nmShort(G.byId.get(id))); }
 function srcHtml(x){ if(!x) return ''; if(/^https?:\/\//.test(x)){ let h=''; try{ h=new URL(x).hostname.replace(/^www\./,''); }catch(e){} return `<a href="${esc(x)}" target="_blank" rel="noopener">${esc(/drive\.google/.test(h)?'whānau document':h)}</a>`; } return esc(x); }
 function hapuHtml(t){ const {G,rows}=hapuRecord(t); const head=`<h3>Hapū and iwi <span class="hint">(recorded for this tupuna, and carried down from the tupuna above them)</span></h3>`;
   if(!rows.length) return `<div class="hapubox">${head}<div class="hint">None recorded yet for this tupuna or the tupuna above them. Link a hapū or iwi under “Locations of interest” and it carries down to every descendant.</div></div>`;
